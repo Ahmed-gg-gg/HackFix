@@ -1,0 +1,117 @@
+{
+ "format": 1,
+ "date": "2026-12-23",
+ "app": "5.0",
+ "routes": [
+  {"key": "xe",
+   "name": "WhateverXe",
+   "link": "https://github.com/b00t0x/WhateverXe",
+   "ids": ["8086:9a40", "8086:9a49", "8086:9a59", "8086:9a60", "8086:9a68", "8086:9a70", "8086:9a78", "8086:9ac0", "8086:9ac9", "8086:9ad9", "8086:9af8", "8086:46d0", "8086:46d1", "8086:46d2", "8086:46d3", "8086:46d4", "8086:4626", "8086:4628", "8086:462a", "8086:46a0", "8086:46a1", "8086:46a2", "8086:46a3", "8086:46a6", "8086:46a8", "8086:46aa", "8086:46b0", "8086:46b1", "8086:46b2", "8086:46b3", "8086:46c0", "8086:46c1", "8086:46c2", "8086:46c3", "8086:a720", "8086:a7a0", "8086:a7a8", "8086:a7aa", "8086:a7ab", "8086:a721", "8086:a7a1", "8086:a7a9", "8086:a7ac", "8086:a7ad", "8086:4680", "8086:4682", "8086:4688", "8086:468a", "8086:468b", "8086:4690", "8086:4692", "8086:4693", "8086:a780", "8086:a781", "8086:a782", "8086:a783", "8086:a788", "8086:a789", "8086:a78a", "8086:a78b"],
+   "first": 20,
+   "last": 25,
+   "state": {"ar": "Apple ماعملتش تعريف للكارت ده، بس مشروع WhateverXe بيشغّله بتسريع كامل. تجريبي: ممكن الشاشة تسود أو الجهاز يهنّج أحيانًا، وفيديوهات Netflix و Apple TV ممكن ماتشتغلش، والنوم مش مضمون. التطبيق بيضيف تعريفه في الـ EFI، وبعد التسطيب بيركّب آخر حتة من جوه ماك.", "en": "Apple wrote no driver for this one, but the WhateverXe project runs it with full acceleration. It is experimental: expect an occasional black screen or freeze, protected video such as Netflix or Apple TV may not play, and sleep is not dependable. HackFix puts its driver into your EFI and, after the installation, installs one last piece from inside macOS."},
+   "before": [
+    {"t": {"ar": "لو لقيت DVMT Pre-Allocated خليه 96MB أو أكتر. لو مش موجود عادي، التطبيق عامل حساب ده.", "en": "If you find DVMT Pre-Allocated, set it to 96MB or more. If it is not there, that is fine; the app allows for it."}}],
+   "after": [
+    {"t": {"ar": "الشاشة هتبقى بطيئة لحد الخطوة دي، وده طبيعي. افتح System Settings ثم General ثم Software Update وحدّث ماك لآخر نسخة من نفس الإصدار.", "en": "The screen stays slow until this step, which is normal. Open System Settings > General > Software Update and update macOS to the latest release of the same version."}},
+    {"t": {"ar": "افتح HackFix على الماك ودوس الزرار اللي جنب «ناقص آخر حتة في تعريف الشاشة». هو هينزّل الباقي من صفحة المشروع ويتأكد منه ويركّبه، وبعدها اعمل إعادة تشغيل.", "en": "Open HackFix on the Mac and press the button next to The last piece of the graphics driver is missing. It downloads the rest from the project's page, checks it and installs it. Then restart."}},
+    {"t": {"ar": "ماتحدّثش ماك لإصدار جديد غير لما HackFix أو صفحة المشروع يقولوا إنه مدعوم.", "en": "Do not move to a new macOS release until HackFix or the project's page says it is supported."}, "code": "https://github.com/b00t0x/WhateverXe"}]},
+  {"key": "rembrandt",
+   "name": "Radeonized",
+   "link": "https://github.com/FranciumOS-org/Radeonized",
+   "ids": ["1002:1681", "1002:164d"],
+   "first": 24,
+   "last": 25,
+   "state": {"ar": "Apple ماعملتش تعريف للكارت ده، بس مشروع Radeonized شغّله بتسريع كامل على كذا لابتوب. تجريبي: شاشة اللابتوب بس اللي بتشتغل، ومخرج HDMI و USB-C للشاشات لأ، والنوم مش مضمون، وبيتركّب يدوي بعد التسطيب.", "en": "Apple wrote no driver for this one, but the Radeonized project runs it with full acceleration on several laptops. It is experimental: only the built-in screen works, HDMI and USB-C displays do not, sleep is not dependable, and you install it by hand after macOS."},
+   "before": [
+    {"t": {"ar": "لو جهازك فيه كارت شاشة تاني، خلي الوضع على كارت المعالج بس (اسمه iGPU only أو Eco أو UMA). من غيره شاشة اللابتوب مش هتشتغل مع التعريف ده. في أجهزة ASUS الاختيار ده من Armoury Crate في الويندوز.", "en": "If the machine has a second graphics card, switch it to the processor's graphics only (called iGPU only, Eco or UMA). Without that this driver cannot reach the laptop's screen. On ASUS machines the switch is in Armoury Crate in Windows."}}],
+   "after": [
+    {"t": {"ar": "الشاشة هتبقى بطيئة لحد ما تركّب تعريف Radeonized. اتبع خطوات صفحته بالترتيب، لأنه محتاج ملف بيتاخد من جهازك انت.", "en": "The screen stays slow until you install Radeonized. Follow its page in order, because it needs a file taken from your own machine."}, "code": "https://github.com/FranciumOS-org/Radeonized"},
+    {"t": {"ar": "لو الجهاز ماقامش بعدها، دوس مسافة في قايمة OpenCore وادخل Recovery، لأنها بتقوم من غير التعريف.", "en": "If the machine does not start afterwards, press Space in the OpenCore menu and open Recovery, which starts without the driver."}}]},
+  {"key": "phoenix",
+   "name": "nullarc",
+   "link": "https://github.com/luuumi-dev/nullarc",
+   "ids": ["1002:15bf", "1002:1900"],
+   "first": 25,
+   "last": 25,
+   "state": {"ar": "Apple ماعملتش تعريف للكارت ده. فيه مشروع اسمه nullarc شغّله بتسريع، بس لسه نسخة أولية (alpha) متجربة على جهاز واحد بس، وعلى macOS 26 بس. الشاشات الخارجية لأ، وتركيبه بيقلل حماية النظام. جرّبه بس لو بتحب التجارب ومش محتاج الجهاز لشغل.", "en": "Apple wrote no driver for this one. A project called nullarc runs it with acceleration, but it is an alpha release tested on a single machine, on macOS 26 only. External displays do not work, and installing it lowers the system's protection. Try it only if you enjoy experiments and do not depend on this machine."},
+   "after": [
+    {"t": {"ar": "الشاشة هتبقى بطيئة لحد ما تركّب nullarc. اقرا صفحة التركيب كلها الأول، وخلي فلاشة الإقلاع جنبك.", "en": "The screen stays slow until you install nullarc. Read its whole installation page first, and keep the boot drive at hand."}, "code": "https://github.com/luuumi-dev/nullarc/blob/main/docs/INSTALL.md"}]},
+  {"key": "vega",
+   "name": "NootedRed",
+   "link": "https://github.com/ChefKissInc/NootedRed",
+   "ids": ["1002:15d8", "1002:15dd", "1002:15e7", "1002:1636", "1002:1638", "1002:164c"],
+   "first": 20,
+   "last": 25,
+   "state": {"ar": "Apple ماعملتش تعريف للكارت ده، بس مشروع NootedRed بيشغّل كروت Vega المدمجة. تجريبي وممكن يهنّج. ترخيصه خاص، فالتطبيق مش بينزّله ولا بيعدّل فيه: بتنزّله انت من صفحته بعد ما تقرا شروطه، والتطبيق بيجهّز باقي الـ EFI.", "en": "Apple wrote no driver for this one, but the NootedRed project runs integrated Vega graphics. It is experimental and can freeze. It has its own licence, so this app neither downloads nor changes it: you get it from its page after reading the terms, and the app prepares the rest of the EFI."},
+   "after": [
+    {"t": {"ar": "الشاشة هتبقى بطيئة لحد ما تضيف NootedRed. نزّله من صفحته واقرا شروطه ونسخ ماك اللي بيدعمها.", "en": "The screen stays slow until you add NootedRed. Download it from its page, and read its terms and which macOS versions it supports."}, "code": "https://github.com/ChefKissInc/NootedRed/releases"},
+    {"t": {"ar": "حط NootedRed.kext في فولدر EFI/OC/Kexts، وافتح HackFix واختار إصلاح «تسجيل الكيكستات اللي ضفتها بنفسك».", "en": "Put NootedRed.kext in EFI/OC/Kexts, open HackFix and choose the fix Register kexts you added yourself."}}]},
+  {"key": "nvidia",
+   "name": "NullMoth",
+   "link": "https://github.com/nullmoth/nvidia-macos-driver",
+   "ids": ["10de:1e00-2fff"],
+   "first": 24,
+   "last": 25,
+   "state": {"ar": "Apple و NVIDIA مالهومش تعريف للكارت ده، بس مشروع NullMoth بيشغّل كروت GTX 16 و RTX. تجريبي: معظم تجاربه على RTX 5060 مكتبي، وعلى اللابتوب التحكم في إضاءة الشاشة ممكن مايشتغلش. بتركّبه من جوه ماك.", "en": "Neither Apple nor NVIDIA has a driver for this one, but the NullMoth project runs GTX 16 and RTX cards. It is experimental: most of its testing is on a desktop RTX 5060, and on laptops brightness control may not work. You install it from inside macOS."},
+   "after": [
+    {"t": {"ar": "الشاشة هتبقى بطيئة لحد ما تركّب تعريف NullMoth. نزّل برنامج 1401 للماك من صفحته، وهو بيعدّل الـ EFI ويركّب التعريف وبيعمل نسخة احتياطية.", "en": "The screen stays slow until you install the NullMoth driver. Download the 1401 Mac app from its page; it adjusts the EFI, installs the driver and makes a backup."}, "code": "https://github.com/nullmoth/nvidia-macos-driver/releases"}]}
+ ],
+ "soon": [
+  {"link": "https://github.com/watchthelight-labs/WTLIntelGfx",
+   "ids": ["8086:7d55", "8086:7dd5", "8086:7d45", "8086:7d40", "8086:7d67", "8086:7d51", "8086:7dd1", "8086:7d41"],
+   "why": {"ar": "كارت معالجات Core Ultra ليه تعريف لسه تحت التجربة اسمه WTLIntelGfx، اشتغل على كام لابتوب بس ولسه بيعمل انهيار. أول ما يستقر هيبقى فيه أمل.", "en": "Core Ultra graphics have a driver that is still in testing, WTLIntelGfx. It has run on a handful of laptops and still crashes. There is hope once it settles."}},
+  {"link": "https://github.com/luuumi-dev/nullarc",
+   "ids": ["1002:15c8", "1002:1901"],
+   "why": {"ar": "كارت Radeon 740M ليه تعريف تحت التطوير (nullarc)، بس لسه محدش أكّد إنه بيشتغل على النوع ده.", "en": "The Radeon 740M has a driver in development (nullarc), but nobody has confirmed it on this chip yet."}}
+ ],
+ "apu": ["1002:15d8", "1002:15dd", "1002:15e7", "1002:1636", "1002:1638", "1002:164c", "1002:1681", "1002:164d", "1002:164e", "1002:13c0", "1002:1506", "1002:15bf", "1002:15c8", "1002:1900", "1002:1901", "1002:150e", "1002:1586", "1002:1114"],
+ "kexts": {
+  "AMDRyzenCPUPowerManagement.kext": {"product": "AMDRyzen", "path": "AMDRyzenCPUPowerManagement.kext", "version": "0.7.2", "url": "https://github.com/trulyspinach/SMCAMDProcessor/releases/download/0.7.2f1/AMDRyzenCPUPowerManagement.kext.zip", "sha": "844cd318a3f137d46a10e204e1367dbc9593716120289f5261dc2d48110869b4"},
+  "AMFIAnchor.kext": {"product": "AMFIAnchor", "path": "AMFIAnchor-0.1.2-Release/AMFIAnchor.kext", "version": "0.1.2", "url": "https://github.com/b00t0x/AMFIAnchor/releases/download/0.1.2/AMFIAnchor-0.1.2-RELEASE.zip", "sha": "7c4f416bf97e599cf9fe85347ad55a3c454e0eb9944a439a1b04ad16e8beb8bd"},
+  "AMFIAnchorInjector.kext": {"product": "AMFIAnchorInjector", "path": "", "version": "1.0.0", "url": "https://raw.githubusercontent.com/b00t0x/AMFIAnchor/a53eb2f4187ea7c83163ef68c21288d8fa1781f1/Injectors/AMFIAnchorInjector.kext/Contents/Info.plist", "sha": "787000ebd869d2654d169098daa6e8dac646caf29b842695833f9d5847e2ec68"},
+  "AppleIGB.kext": {"product": "AppleIGB", "path": "AppleIGB.kext", "version": "5.11.4", "url": "https://raw.githubusercontent.com/lzhoang2801/lzhoang2801.github.io/main/public/extra-files/AppleIGB-v5.11.4.zip", "sha": "e4401fddb1fd7734977c295181fb64ee02b3c7effe72b2ee50596fce7b910773"},
+  "AppleIGC.kext": {"product": "AppleIGC", "path": "AppleIGC.kext", "version": "1.9", "url": "https://github.com/SongXiaoXi/AppleIGC/releases/download/v1.9/AppleIGC.kext.zip", "sha": "3398c5cf609b26be9485445c4f10fe2ef2c43554db1c25f406d8bc955c399466"},
+  "AtherosE2200Ethernet.kext": {"product": "AtherosE2200", "path": "AtherosE2200Ethernet-V2.4.0/Release/AtherosE2200Ethernet.kext", "version": "2.4.0", "url": "https://github.com/Mieze/AtherosE2200Ethernet/releases/download/v2.4.0/AtherosE2200Ethernet-V2.4.0.zip", "sha": "4702edfcda5cc1b9c7e2ec1278130bb02c5c5a42c77f39b525fa5ac1ca900bfb"},
+  "CtlnaAHCIPort.kext": {"product": "CtlnaAHCIPort", "path": "CtlnaAHCIPort.kext", "version": "341.0.2", "url": "https://raw.githubusercontent.com/lzhoang2801/lzhoang2801.github.io/main/public/extra-files/CtlnaAHCIPort-v3.4.1.zip", "sha": "c8cf54f8b98995d076f365765025068e3d612f6337e279774203441c06f1a474"},
+  "IntelLucy.kext": {"product": "IntelLucy", "path": "IntelLucy-V1.1.5/Release/IntelLucy.kext", "version": "1.1.5", "url": "https://github.com/Mieze/IntelLucy/releases/download/v1.1.5/IntelLucy-V1.1.5.zip", "sha": "4398b6653235c5d507ba888b71e7e1ac823102ac074dcc7119838029bc0be981"},
+  "RTL812xLucy.kext": {"product": "RTL812xLucy", "path": "RTL812xLucy-V1.1.4/Release/RTL812xLucy.kext", "version": "1.1.4", "url": "https://github.com/Mieze/RTL812xLucy/releases/download/v.1.1.4/RTL812xLucy-V1.1.4.zip", "sha": "ce04fc255b42a2de7e6c439af4d6c868ba5115e16d3078aef12eaf117ea56f2d"},
+  "RealtekCardReader.kext": {"product": "RealtekCardReader", "path": "RealtekCardReader.kext", "version": "0.9.8", "url": "https://github.com/0xFireWolf/RealtekCardReader/releases/download/v0.9.8/RealtekCardReader_0.9.8_380819f_RELEASE.zip", "sha": "46c8bccdb1fad730b3dfd06ac1b0b986df04c3b0b5a83bd9505d7c8c927026e1"},
+  "RealtekCardReaderFriend.kext": {"product": "RealtekCardReaderFriend", "path": "RealtekCardReaderFriend.kext", "version": "1.0.5", "url": "https://github.com/0xFireWolf/RealtekCardReaderFriend/releases/download/v1.0.5/RealtekCardReaderFriend_1.0.5_fd3ac4b_RELEASE.zip", "sha": "a9916a0d68de8ceaa7bcad7d3911f7966fe2b3e514e535279cfc6f8694906c10"},
+  "SMCAMDProcessor.kext": {"product": "SMCAMDProcessor", "path": "SMCAMDProcessor.kext", "version": "1.0.1", "url": "https://github.com/trulyspinach/SMCAMDProcessor/releases/download/0.7.2f1/SMCAMDProcessor.kext.zip", "sha": "2b767df8e145c60bc581322749651026f4e85008b4e3deafe4e620e6eadbfcb5"},
+  "SimpleBCM.kext": {"product": "SimpleBCM", "path": "SimpleBCM-v1.2.1-RELEASE/EFI/OC/Kexts/SimpleBCM.kext", "version": "1.2.1", "url": "https://github.com/laobamac/SimpleBCM/releases/download/v1.2.1/SimpleBCM-v1.2.1-RELEASE.zip", "sha": "3fbe9243616734291c22a6b2d19fe4f8d91f759c81d83839e984fad3b0fbf245"},
+  "SimpleHDA.kext": {"product": "SimpleHDA", "path": "SimpleHDA-Tahoe-v1.0.3-RELEASE/SimpleHDA.kext", "version": "1.0.3", "url": "https://github.com/laobamac/SimpleHDA/releases/download/v1.0.3/SimpleHDA-Tahoe-v1.0.3-RELEASE.zip", "sha": "b7876d9dc18da056d9dd9467fc4a2efc6bc8b64daeccf6a023770096c0a8dc3e"},
+  "USBToolBox.kext": {"product": "USBToolBox", "path": "USBToolBox.kext", "version": "1.2.0", "url": "https://github.com/USBToolBox/kext/releases/download/1.2.0/USBToolBox-1.2.0-RELEASE.zip", "sha": "c315a3a5acfd496dd97d0d19b4fbd1d487103d2fd541c5651583d4c9cebcfe07"},
+  "UTBDefault.kext": {"product": "USBToolBox", "path": "UTBDefault.kext", "version": "1.2.0", "url": "https://github.com/USBToolBox/kext/releases/download/1.2.0/USBToolBox-1.2.0-RELEASE.zip", "sha": "c315a3a5acfd496dd97d0d19b4fbd1d487103d2fd541c5651583d4c9cebcfe07"},
+  "WhateverXe.kext": {"product": "WhateverXe", "path": "WhateverXe.kext", "version": "0.9.0", "url": "https://github.com/b00t0x/WhateverXe/releases/download/0.9.0/WhateverXe-0.9.0-RELEASE.zip", "sha": "cd360df8065b0a4a2ee360885f3b4eff20736e8a9a4dccc229e9bafc14c33e28"},
+  "itlwm.kext": {"product": "itlwm", "path": "itlwm.kext", "version": "2.3.0", "url": "https://github.com/OpenIntelWireless/itlwm/releases/download/v2.3.0/itlwm_v2.3.0_stable.kext.zip", "sha": "31ed2e5b4bca92645bfab0a397a1f50212c72a04ea15591c061fe74233e4f82b"}
+ },
+ "packages": {
+  "xe-graphics": {"title": {"ar": "تركيب باقي تعريف الشاشة (WhateverXe-Graphics)", "en": "Install the rest of the graphics driver (WhateverXe-Graphics)"},
+   "route": "xe", "kext": "WhateverXe", "link": "https://github.com/b00t0x/WhateverXe-Graphics", "version": "0.4.6",
+   "url": "https://github.com/b00t0x/WhateverXe-Graphics/releases/download/v0.4.6/WhateverXe-Graphics-0.4.6.pkg", "sha": "70d5045937c3d34dabf6c5b7faf001bec904f6c64b6c1d4d0d350bea62200933",
+   "undo_url": "https://raw.githubusercontent.com/b00t0x/WhateverXe-Graphics/85767abfcebaa200b4fee22a1a198d08c9bdb1b0/uninstall.sh", "undo_sha": "7fe12e97ea090a39fcae4ca1ed6be3871c1516125ce9c02913afb0a7431ff1d4",
+   "needs": {"11": "11.7.11", "12": "12.7.6", "13": "13.7.8", "14": "14.8.9", "15": "15.8", "26": "26.7"}}
+ },
+ "devices": [],
+ "codecs": [],
+ "symptoms": [],
+ "mac": {
+  "latest": "27",
+  "names": {"27": "Golden Gate", "26": "Tahoe"},
+  "ubuntu": "26.04",
+  "asahi": ["M1", "M1 Pro", "M1 Max", "M1 Ultra", "M2", "M2 Pro", "M2 Max", "M2 Ultra", "M3", "M3 Pro", "M3 Max"],
+  "slow": ["M3", "M3 Pro", "M3 Max"],
+  "t2": ["iMacPro1,1", "MacPro7,1", "Macmini8,1", "MacBookAir8,1", "MacBookAir8,2", "MacBookAir9,1", "MacBookPro15,1", "MacBookPro15,2", "MacBookPro15,3", "MacBookPro15,4", "MacBookPro16,1", "MacBookPro16,2", "MacBookPro16,3", "MacBookPro16,4", "iMac20,1", "iMac20,2"],
+  "boards": {
+   "26": ["Mac-27AD2F918AE68F61", "Mac-5F9802EFE386AA28", "Mac-A61BADE1FDAD7B05", "Mac-AF89B6D9451A490B", "Mac-CFF7D910A743CAAF", "Mac-E1008331FDC96864"],
+   "15": ["Mac-0CFF9C7C2B63DF8D", "Mac-1E7E29AD0135F9BC", "Mac-53FDB3D8DB8CA971", "Mac-63001698E7A34814", "Mac-7BA5B2D9E42DDD94", "Mac-7BA5B2DFE22DDD8C", "Mac-827FB448E656EC26", "Mac-937A206F2EE63C01", "Mac-AA95B1DDAB278B95", "Mac-E7203C0F68AA0004"],
+   "14": ["Mac-226CB3C6A851A671", "Mac-827FAC58A8FDFA22"],
+   "13": ["Mac-4B682C642B45593E", "Mac-551B86E5744E2388", "Mac-77F17D7DA9285301", "Mac-B4831CEBD52A0C4C", "Mac-BE088AF8C5EB4FA2", "Mac-CAD6701F7CEA0921", "Mac-EE2EBD4B90B839A8"],
+   "12": ["Mac-06F11F11946D27C5", "Mac-06F11FD93F0323C5", "Mac-35C5E08120C7EEAF", "Mac-473D31EABEB93F9B", "Mac-65CE76090165799A", "Mac-66E35819EE2D0D05", "Mac-937CB26E2E02BB01", "Mac-9AE82516C7C6B903", "Mac-9F18E312C5C2BF0B", "Mac-A369DDC4E67F1C45", "Mac-A5C67F76ED83108C", "Mac-B809C3757DA9BB8D", "Mac-DB15BD556843C820", "Mac-E43C1C25D4880AD6", "Mac-F60DEB81FF30ACF6", "Mac-FFE5EF870D7BA81A"],
+   "11": ["Mac-189A3D4F975D5FFC", "Mac-2BD1B31983FE1663", "Mac-35C1E88140C3E6CF", "Mac-3CBD00234E554E41", "Mac-42FD25EABCABB274", "Mac-7DF21CB3ED6977E5", "Mac-81E3E92DD6088272", "Mac-BE0E8AC46FE800CC"],
+   "10.15": ["Mac-00BE6ED71E35EB86", "Mac-031AEE4D24BFF0B1", "Mac-031B6874CF7F642A", "Mac-27ADBB7B4CEE8E61", "Mac-2E6FAB96566FE58C", "Mac-4B7AC7E43945597E", "Mac-66F35F19FE2A0D05", "Mac-6F01561E16C75D06", "Mac-77EB7D7DAF985301", "Mac-7DF2A3B5E5D671ED", "Mac-AFD8A9D944EA4843", "Mac-C3EC7CD22292981F", "Mac-F65AE981FFA204ED", "Mac-FC02E91DDD3FA6A4"],
+   "10.13": ["Mac-4BC72D62AD45599E", "Mac-742912EFDBEE19B3", "Mac-7BA5B2794B2CDB12", "Mac-8ED6AF5B48C039E1", "Mac-942452F5819B1C1B", "Mac-942459F5819B171B", "Mac-94245A3940C91C80", "Mac-94245B3640C91C81", "Mac-942B59F58194171B", "Mac-942B5BF58194151B", "Mac-942C5DF58193131B", "Mac-C08A6BB70A942AC2", "Mac-F2208EC8", "Mac-F22589C8"]
+  }
+ }
+}

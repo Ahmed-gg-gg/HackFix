@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>HackFix</title>
+<style>/*CSS*/
+main{max-width:920px}
+.best{background:#1240e0;color:#fff;border-radius:12px;padding:22px 24px;margin:0 0 28px}.best small{font-size:14px;opacity:.92}.best strong{display:block;font-size:34px;line-height:1.2;margin:2px 0 8px}.best p{margin:0;max-width:60ch}
+.disk{display:flex;gap:3px;height:46px;margin:10px 0 12px;direction:ltr}.disk i{border-radius:6px;min-width:8px;background:var(--line)}
+.disk .mac,.key .mac{background:#1240e0}.disk .windows,.key .windows{background:#0b7a43}.disk .linux,.key .linux{background:#b45300}.disk .gap{background:repeating-linear-gradient(45deg,var(--line) 0 4px,transparent 4px 10px);border:1px solid var(--line)}
+.sys{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}.sys i{width:14px;height:14px;border-radius:4px;background:var(--line)}.sys small{color:var(--mute);font-size:15px}
+.asks button{display:grid;gap:2px}.asks small{font-weight:400;color:var(--mute);font-size:14px;line-height:1.45}.asks button[aria-pressed=true]{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}
+#step{scroll-margin-top:16px}#step h2{font-size:28px;line-height:1.25;margin:32px 0 8px}#step>p{max-width:68ch;margin:0 0 12px}
+.fit{border-inline-start:4px solid var(--line);padding:2px 16px;margin:0 0 18px}.fit.ok{border-color:var(--ok)}.fit.warn,.fit.vm{border-color:var(--warn)}.fit.no{border-color:var(--bad)}.fit b{color:inherit}.fit ul{color:var(--ink);margin:4px 0;padding-inline-start:20px}.fit.no b{color:var(--bad)}
+ol.how{padding-inline-start:26px;max-width:72ch}ol.how li{padding:8px 0 8px 4px}ol.how button{margin-top:8px}
+.stick{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--line);cursor:pointer}.stick input{width:20px;height:20px;accent-color:#1240e0}.stick small{display:block;color:var(--mute)}
+button.del{background:#b3131a;border-color:#b3131a;color:#fff;font-weight:600}
+#job[data-fix] #stop{display:none}
+footer{color:var(--mute);font-size:14px;margin-top:40px;max-width:72ch}
+@media(max-width:560px){.best strong{font-size:27px}.sys{grid-template-columns:14px minmax(0,1fr)}.sys button{grid-column:2;justify-self:start}}
+</style>
+</head>
+<body>
+<header><h1>HackFix</h1><p id="machine"></p><select id="lang"></select><button id="quit"></button></header>
+<main>
+ <div id="top"></div>
+ <div id="prog"></div>
+ <div id="disk"></div>
+ <h3 id="askH"></h3><div class="asks" id="asks"></div>
+ <section id="step" tabindex="-1"></section>
+ <footer id="foot"></footer>
+</main>
+<div id="msg" role="status" hidden><span></span><button></button></div>
+<script>{
+/*JS*/
+Object.assign(S,{
+ lastH:['آخر نسخة ماك لجهازك','The newest macOS for this Mac'],have:['اللي عليه دلوقتي: macOS {1}','On it now: macOS {1}'],isNew:['جهازك على آخر نسخة','This Mac has the newest version'],asking:['بسأل Apple عن رقم آخر تحديث…','Asking Apple for the exact release…'],inWin:['شغال دلوقتي: {1}','Running now: {1}'],
+ noMac:['مش لاقي قسم ماك على الهارد ده. الرجوع للماك تحت بيشرح إزاي ترجّعه من النت.','There is no macOS partition on this disk. Back to macOS, below, shows how to bring it back over the internet.'],
+ diskH:['اللي على هارد الماك','On the disk of this Mac'],mac:['الماك','macOS'],windows:['ويندوز','Windows'],linux:['لينكس','Linux'],gap:['مساحة فاضية مش مستخدمة','Unused space'],vm:['ويندوز أو نظام تاني جوه برنامج','A system inside a program'],free:['{1} فاضية','{1} free'],
+ p_linux:['لينكس','Linux'],p_stub:['مُقلع لينكس','Linux starter'],p_efi:['ملفات إقلاع لينكس','Linux boot files'],un:['شيله','Remove'],join:['ضم المساحة للماك','Give it to macOS'],
+ askH:['عايز تعمل إيه؟','What would you like to do?'],
+ windowsA:['أنزّل ويندوز','Install Windows'],linuxA:['أنزّل لينكس','Install Linux'],unwindowsA:['أشيل ويندوز','Remove Windows'],unlinuxA:['أشيل لينكس','Remove Linux'],macosA:['أرجع للماك أو أنزّل آخر نسخة','Back to macOS, or get the newest version'],
+ fitok:['ينفع على جهازك','Works on this Mac'],fitwarn:['ينفع، بس خد بالك','Works, but take note'],fitvm:['جوه الماك بس، مش جنبه','Inside macOS only, not next to it'],fitno:['مش هينفع دلوقتي','Not possible right now'],fit:['خد بالك','Take note'],about:['مهم تعرفه قبل ما تبدأ','Good to know before you start'],
+ howH:['الخطوات','Steps'],page:['الصفحة الرسمية','Official page'],save:['احفظ الخطوات كملف','Save the steps as a file'],saveT:['ابعتها لموبايلك، عشان الجهاز هيبقى مقفول وانت بتعملها.','Send it to your phone; this Mac will be busy while you follow the steps.'],
+ do_bootcamp:['افتح Boot Camp Assistant','Open Boot Camp Assistant'],do_disks:['افتح Disk Utility','Open Disk Utility'],do_startup:['افتح Startup Disk','Open Startup Disk'],do_update:['افتح Software Update','Open Software Update'],do_installer:['افتح ملف التثبيت','Open the installer'],do_asahi:['افتح برنامج Asahi','Open the Asahi installer'],do_linuxusb:['جهّز فلاشة لينكس','Prepare the Linux drive'],do_macusb:['اعمل فلاشة ماك','Make a macOS drive'],do_macos:['نزّل النسخة','Download it'],do_erase:['امسح لينكس','Remove Linux'],
+ noLin:['مفيش لينكس على هارد الماك ده.','There is no Linux on the disk of this Mac.'],noWin:['مش لاقي ويندوز على هارد الماك ده.','Windows was not found on the disk of this Mac.'],
+ erH:['هيتمسح نهائي','This is erased for good'],erT:['{1} هترجع للماك. الماك نفسه وملفاتك عليه مش بيتلمسوا.','{1} go back to macOS. macOS itself and your files there are not touched.'],erA:['{1} هتفضى، بس فيه قسم بينها وبين الماك فمش هتنضم له لوحدها.','{1} are freed, but another partition sits between them and macOS, so they do not join it by themselves.'],
+ erE:['ملفات إقلاع لينكس الصغيرة بتتشال من قسم الـ EFI المشترك، وبيتاخد لها نسخة الأول.','The small Linux boot files are taken off the shared EFI partition, after a copy is made.'],erOk:['معايا نسخة احتياطية، وعارف إن كل اللي على لينكس هيتمسح','I have a backup, and I know that everything on Linux is erased'],
+ erN:['الميزة دي جديدة، واتجربت على هارد وهمي بس لحد دلوقتي. ماتبدأش من غير نسخة احتياطية.','This is new, and so far tested on simulated disks only. Do not start without a backup.'],
+ stW:['الجهاز بيفتح على نظام تاني لوحده. افتح Startup Disk واختار Macintosh HD الأول، وبعدها ارجع هنا ودوس «افحص تاني».','This Mac starts another system by default. Open Startup Disk, choose Macintosh HD, then come back and press Scan again.'],batW:['الجهاز شغال على البطارية. وصّل الشاحن الأول.','This Mac runs on battery. Plug in the charger first.'],
+ usbH:['اختار الفلاشة','Choose the drive'],usbN:['مش لاقي فلاشة. وصّلها ودوس «دوّر تاني».','No drive found. Plug one in and press Look again.'],usbA:['دوّر تاني','Look again'],usbE:['فاضية أو من غير اسم','empty or without a name'],usbOk:['عارف إن كل اللي على الفلاشة هيتمسح','I know that everything on the drive is erased'],usbGo:['امسح الفلاشة وجهّزها','Erase the drive and prepare it'],
+ dl:['{1}: حوالي {2}. بتتنزّل من Apple على Applications.','{1}: about {2}, from Apple into Applications.'],
+ dErase:['لينكس اتمسح','Linux is gone'],dGrew:['الماك رجع له {1}.','macOS got {1} back.'],dJoin:['المساحة اتضمت للماك','The space went to macOS'],dMac:['النسخة نزلت، وموجودة في Applications.','The installer is in Applications.'],
+ dMusb:['فلاشة الماك جاهزة. وصّلها في الجهاز اللي عايز تثبت عليه. أجهزة M: فضل دايس على زرار الباور واختارها. أجهزة Intel: دوس على Option (Alt) وانت بتفتح الجهاز واختارها، ولو جهاز 2018 أو أحدث اسمح بالإقلاع من فلاشة الأول من Startup Security Utility.','The macOS drive is ready. Plug it into the Mac you want to install on. Apple silicon: hold the power button and choose it. Intel: hold Option (Alt) while starting and choose it; from 2018 on, first allow external boot in Startup Security Utility.'],
+ dLusb:['فلاشة {1} جاهزة واتراجعت. كمّل من الخطوة اللي بعدها.','The {1} drive is ready and checked. Go on with the next step.'],first:['نزّل النسخة الأول من الخطوة اللي فوق.','Download macOS first (the step above).'],
+ kindH:['الجهاز ده مش من Apple. جهازك اللي من Apple نوعه إيه؟','This computer is not made by Apple. Which kind is your Apple computer?'],kindT:['من علامة التفاحة فوق › About This Mac. لو مكتوب Chip يبقى M، ولو مكتوب Processor يبقى Intel.','Apple menu > About This Mac. If it says Chip, it is Apple silicon; if it says Processor, it is Intel.'],
+ arm:['معالج M (من آخر 2020)','Apple silicon (since late 2020)'],t2:['Intel من 2018 لـ 2020','Intel, 2018 to 2020'],intel:['Intel قبل 2018','Intel, before 2018'],kindN:['لو التطبيق على الماك نفسه، افتح نسخة الماك من HackFix عليه وهي هتعمل الخطوات بدالك.','On the Mac itself, open the Mac edition of HackFix; it does these steps for you.'],
+ hack:['ارجع لصفحة الهاكنتوش','Go to the Hackintosh page'],
+ foot:['HackFix مش تابع لـ Apple ولا Microsoft ولا Asahi Linux. التقسيم بتاع ويندوز بيعمله برنامج Apple، وتثبيت لينكس على أجهزة M بيعمله برنامج Asahi الرسمي. HackFix بيمسح بنفسه أقسام لينكس بس، وبعد ما توافق.','HackFix is not affiliated with Apple, Microsoft or Asahi Linux. Apple\'s program does the partitioning for Windows, and the official Asahi program installs Linux on Apple silicon. HackFix itself deletes Linux partitions only, after you agree.'],
+});
+let sec='',kind='',U=null,pick='',ask='',sure=false,done=null,look=0;
+const gb=n=>n>=1e12?(n/1e12).toFixed(1)+' TB':n>=1e9?Math.round(n/1e9)+' GB':Math.round(n/1e6)+' MB',size=n=>`<bdi dir="ltr">${gb(n)}</bdi>`,here=()=>D.real&&!D.windows&&!D.other,ver=v=>'macOS '+v.name+' '+(v.version||v.id);
+function top(){const l=D.latest;
+ if(!D.real)return `<div class="card"><h3>${t('kindH')}</h3><p>${t('kindT')}</p><div class="row">${['arm','t2','intel'].map(k=>`<button id="k-${k}" data-kind="${k}" aria-pressed="${kind===k}" class="${kind===k?'go':''}">${t(k)}</button>`).join('')}</div>${kind?`<p>${t('kindN')}</p>`:''}</div>`;
+ const same=l.version&&D.macos===l.version;
+ return `<div class="best"><small>${t('lastH')}</small><strong>${l.name?`<bdi dir="ltr">${h(ver(l))}</bdi>`:'macOS'}</strong><p>${D.windows?h(t('inWin',D.windows))+(D.keeps?'':'<br>'+t('noMac')):same?t('isNew'):h(t('have',D.macos))}${l.asking?`<br>${t('asking')}`:''}</p></div>${D.notes.map(n=>`<p class="note">${h(m(n))}</p>`).join('')}`}
+function diskHTML(){const l=D.layout;if(!l)return '';const sum=k=>l.parts.filter(p=>k.includes(p.kind)).reduce((a,p)=>a+p.size,0),mac=sum(['mac']),win=sum(['windows','winsys']),lin=sum(['linux','stub']);
+ const seg=[...l.parts.map(p=>({c:{winsys:'windows',stub:'linux'}[p.kind]||p.kind,n:p.size})).filter(p=>p.n>2e9)];if(D.gap)seg.splice(seg.findIndex(s=>s.c==='mac')+1,0,{c:'gap',n:D.gap});
+ const row=(c,name,info,btn)=>`<div class="sys key"><i class="${c}"></i><div><b>${name}</b> <small>${info}</small></div>${btn||''}</div>`;
+ return `<h3>${t('diskH')}</h3><div class="disk" aria-hidden="true">${seg.map(s=>`<i class="${s.c}" style="flex:${Math.max(s.n/l.size,.01)}"></i>`).join('')}</div>`+
+ row('mac',t('mac'),size(mac)+(l.free?' · '+h(t('free',gb(l.free))):''))+(D.win_here?row('windows',t('windows'),size(win),`<button data-sec="unwindows">${t('un')}</button>`):'')+(D.linux?row('linux',t('linux'),size(D.linux.frees),`<button data-sec="unlinux">${t('un')}</button>`):'')+
+ (D.gap?row('gap',t('gap'),size(D.gap),D.linux?'':`<button data-run="join">${t('join')}</button>`):'')+D.vms.map(v=>row('',h(v),t('vm'),`<button data-sec="unwindows">${t('un')}</button>`)).join('')}
+const lab=s=>({erase:!!D.linux}[s]??true);
+function stepHTML(x){const btn=x.do&&here()&&lab(x.do)?`<br><button data-do="${x.do}" class="${x.do==='erase'?'del':'go'}">${t('do_'+x.do)}</button>`:'';
+ const code=x.code&&!(btn&&x.do==='asahi')?x.code.startsWith('https://')?`<br><a href="${h(x.code)}" target="_blank" rel="noreferrer"><bdi dir="ltr">${h(x.code)}</bdi></a>`:`<pre>${h(x.code)}</pre>`:'';
+ return `<li>${h(m(x.t))}${code}${btn}${x.do&&ask===x.do?askHTML(x.do):''}</li>`}
+function askHTML(k){
+ if(k==='erase'){const w=D.linux;if(!w)return '';const stop=D.startup?`<p class="note">${t('stW')}</p><div class="row"><button data-do="startup">${t('do_startup')}</button><button id="scan">${t('scan')}</button></div>`:D.battery?`<p class="note">${t('batW')}</p><div class="row"><button id="scan">${t('scan')}</button></div>`:'';
+  return `<div class="card" style="margin-top:12px"><h3>${t('erH')}</h3><ul>${w.delete.map(p=>`<li>${t('p_'+p.kind)}${p.name?' · '+h(p.name):''} · <bdi dir="ltr">${h(p.dev)}</bdi> · ${size(p.size)}</li>`).join('')}</ul><p>${h(t(w.apart?'erA':'erT',gb(w.frees)))}${w.shared?' '+t('erE'):''}</p>${stop||`<p class="note">${t('erN')}</p><label class="pick"><input type="checkbox" id="sure" ${sure?'checked':''}>${t('erOk')}</label><div class="row"><button class="del" data-run="erase" ${sure?'':'disabled'}>${t('do_erase')}</button><button id="no">${t('stop')}</button></div>`}</div>`}
+ if(k==='macusb'||k==='linuxusb')return `<div class="card" style="margin-top:12px"><h3>${t('usbH')}</h3>${U?.length?U.map(u=>`<label class="stick"><input type="radio" name="usb" value="${h(u.dev)}" ${pick===u.dev?'checked':''}><span><b><bdi>${h(u.name)}</bdi></b><small>${h(u.holds.join(lang.sep)||t('usbE'))}</small></span>${size(u.size)}</label>`).join('')+`<label class="pick"><input type="checkbox" id="sure" ${sure?'checked':''}>${t('usbOk')}</label><div class="row"><button class="del" data-run="${k}" ${sure&&pick?'':'disabled'}>${t('usbGo')}</button><button id="no">${t('stop')}</button></div>`:`<p>${t('usbN')}</p><div class="row"><button id="usb" class="go">${t('usbA')}</button><button id="no">${t('stop')}</button></div>`}</div>`;
+ return ''}
+function panel(){const s=D.guide?.find(x=>x.id===sec);if(!s)return '';const f=s.state||(s.limits?'warn':''),none=here()&&(sec==='unlinux'&&!D.linux?t('noLin'):sec==='unwindows'&&D.kind!=='arm'&&D.layout&&!D.win_here?t('noWin'):'');
+ return `<h2>${h(m(s.title))}</h2><p>${h(m(s.text))}</p>${none?`<p class="note">${none}</p>`:''}${s.limits?`<div class="fit ${f}"><b class="${f==='vm'?'warn':f}">${t(D.other?'about':s.state?'fit'+f:'fit')}</b><ul>${s.limits.map(x=>`<li>${h(m(x))}</li>`).join('')}</ul></div>`:''}`+
+ (sec==='macos'&&here()&&D.latest.size?`<p>${h(t('dl',ver(D.latest),gb(D.latest.size)))}</p>`:'')+
+ (s.steps?.length?`<h3>${t('howH')}</h3><ol class="how">${s.steps.map(stepHTML).join('')}</ol>`:'')+
+ (s.hard?more('hard-'+s.id,h(m(s.hard_t)),`<ol class="how">${s.hard.map(stepHTML).join('')}</ol>`):'')+
+ `<div class="row" style="margin-top:20px"><button id="save">${t('save')}</button>${s.link?`<a href="${h(s.link)}" target="_blank" rel="noreferrer">${t('page')}</a>`:''}</div><p style="color:var(--mute)">${t('saveT')}</p>`}
+function progHTML(){if(J?.running)return bar();if(!done)return '';const r=done.result||{},x={erase:r.joined?t('dJoin'):t('dErase'),macos:t('do_macos'),macusb:t('do_macusb'),linuxusb:t('do_linuxusb')}[done.kind];
+ const p=done.kind==='erase'?(r.grew>0?h(t('dGrew',gb(r.grew))):''):done.kind==='macos'?t('dMac'):done.kind==='macusb'?t('dMusb'):h(t('dLusb',r.name));
+ return `<div class="card" id="done"><h3>${x} ✓</h3>${p?`<p>${p}</p>`:''}${r.notes?.length?ul(r.notes):''}${done.kind==='macos'?`<div class="row"><button class="go" data-do="installer">${t('do_installer')}</button></div>`:''}</div>`}
+function draw(){$('#quit').textContent=t('quit');
+ if(!D){$('#top').innerHTML=`<h2>${t('scanning')}</h2>`;return}
+ $('#machine').innerHTML=D.real?[D.name,D.chip||D.model,D.ram?D.ram+' GB':''].filter(Boolean).map(x=>`<bdi>${h(x)}</bdi>`).join(' · '):'';
+ $('#top').innerHTML=top();$('#prog').innerHTML=progHTML();if(J?.running&&(J.kind==='erase'))$('#job').dataset.fix='';$('#disk').innerHTML=diskHTML();
+ const G=(D.guide||[]).filter(s=>D.real||D.other);$('#askH').textContent=G.length?t('askH'):'';
+ $('#asks').innerHTML=G.map(s=>`<button id="s-${s.id}" data-sec="${s.id}" aria-pressed="${sec===s.id}">${t(s.id+'A')}${s.state&&s.state!=='ok'&&!D.other?`<small class="${s.state==='no'?'bad':'warn'}">${t('fit'+s.state)}</small>`:''}</button>`).join('');
+ $('#step').innerHTML=G.length?panel():'';
+ $('#foot').innerHTML=t('foot')+(D.newer?` · <a href="${h(D.get)}" target="_blank" rel="noreferrer">${h(t('newApp',D.newer))}</a>`:'')+`<br><a href="/?stay${h(location.hash)}">${t('hack')}</a>`+termsFoot()}
+async function scan(){D=await api('mac/scan',{});draw();answers()}
+// Apple answers late; the rest of the page does not wait for it.
+function answers(){clearTimeout(look);if(D?.latest?.asking)look=setTimeout(async()=>{const l=await api('mac/latest',{}).catch(()=>null);if(l&&D&&!D.other){const was=JSON.stringify(D.latest);D.latest=l;if(!l.asking){const g=await api('mac/guide',{}).catch(()=>null);if(g)D.guide=D.guide.map(s=>s.id==='macos'?g.guide.find(x=>x.id==='macos'):s)}if(was!==JSON.stringify(l))keep(draw)}answers()},2500)}
+async function finished(j,old){if(j.result&&!old){done=j;ask='';sure=false;pick='';await scan();$('#done')?.scrollIntoView({block:'center'})}else draw()}
+const drives=async()=>{U=await api('mac/usb',{});if(!U.some(u=>u.dev===pick)){pick='';sure=false}};
+const show=()=>$('#step').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.sec){sec=d.sec;ask='';sure=false;keep(draw);show()}
+ else if(d.kind)run(b,async()=>{kind=d.kind;const v=await api('mac/guide',{kind});D={...v,real:false,other:true};sec=sec||'macos';keep(draw)});
+ else if(b.id==='no'){ask='';sure=false;keep(draw)}
+ else if(b.id==='usb')run(b,async()=>{await drives();keep(draw)});
+ else if(d.do)run(b,async()=>{
+  if(d.do==='erase'){ask='erase';sure=false;keep(draw)}
+  else if(d.do==='linuxusb'||d.do==='macusb'){if(d.do==='macusb'&&!D.latest.path)throw Error(t('first'));sure=false;await drives();ask=d.do;keep(draw)}
+  else if(d.do==='macos'){await api('mac/run',{id:'macos'});await watch();$('#prog').scrollIntoView({block:'center'})}
+  else await api('mac/open',{id:d.do})});
+ else if(d.run)run(b,async()=>{const q={id:d.run,dev:pick,ids:d.run==='erase'?D.linux.delete.map(p=>p.uuid):undefined};await api('mac/run',q);ask='';sure=false;done=null;await watch();$('#prog').scrollIntoView({block:'center'})});
+ else if(b.id==='save')run(b,async()=>{const r=await api('mac/save',D.other?{kind:D.kind}:{}),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([r.html],{type:'text/html'}));a.download='HackFix-Mac.html';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1e4)})});
+document.addEventListener('change',e=>{const x=e.target;if(x.id==='sure'){sure=x.checked;keep(draw)}else if(x.name==='usb'){pick=x.value;keep(draw)}});
+begin(async()=>{await scan();watch(true)});
+}</script>
+</body>
+</html>

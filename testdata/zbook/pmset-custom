@@ -1,0 +1,4 @@
+Battery Power:
+ hibernatemode        3
+AC Power:
+ powernap 1

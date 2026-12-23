@@ -1,0 +1,1399 @@
+5ae42dfa	EFI/OC e EFI/BOOT/BOOTx64.efi são copiados para a partição EFI do disco e verificados.
+e369b38f	Se já houver um OpenCore antigo lá, primeiro é feito um backup dele.
+0d5b9f7c	Os arquivos do Windows (EFI/Microsoft) não são tocados, e o pendrive fica como está.
+9a5d10e1	O OpenCore entra sozinho na lista de inicialização da BIOS na primeira vez que você inicia pelo disco.
+3d04584d	Verificar de novo
+38d96da6	Verificando…
+ffedb1c8	Copiar relatório
+b3eb37ac	Sair
+a4fe6526	Idioma
+36ecb4f8	Teclado
+a1c5ae7b	Problema
+9d60841e	Conferir
+c939327c	Bom
+d8da2c49	Nota
+879349f6	Corrigir agora
+e6de681a	Adicionar às correções
+befbd50c	Abrir o guia
+c1ebc781	Precisa de atenção
+a92f0449	Funcionando
+7d9ff1cb	Notas e opções
+3dc9f569	Experimental
+0d8bb923	Não está na lista? Procure aqui
+923b8ebd	Digite o que acontece, uma palavra da mensagem de erro, ou escolha uma categoria.
+e3497929	Por exemplo: tela preta, EXITBS, Bluetooth
+668813fc	Nada encontrado. Tente uma palavra mais curta.
+15af50a0	Notebook
+9bd88f24	PC de mesa
+4b1f31b1	Correções escolhidas
+84bc866d	Nenhuma correção escolhida ainda. Escolha nos resultados ou no guia.
+5844b1db	Revisar as correções escolhidas ({1})
+1a1d092e	Problemas encontrados neste EFI
+13c714d4	Nenhum problema encontrado neste EFI.
+b68f0845	Se você deixar o layout vazio, será usado o que já está no seu EFI, ou o modo genérico se não houver nenhum.
+eaa8d8e1	A máquina que você quer consertar não inicia? Conecte aqui o disco ou o pendrive de inicialização dela e escolha o EFI na lista. As correções que dependem do hardware, como as de vídeo, são calculadas para a máquina onde o HackFix está rodando, então não use essas em outra diferente.
+6725e7bb	Sistema
+a29e9b81	O HackFix verificou sua máquina e sabe do que cada peça precisa. Antes de cada mudança é feito um backup.
+adf1e326	Nenhum problema encontrado
+58b2fe12	{1} coisas para conferir
+e564ee9e	1 coisa para conferir
+e6cc5c19	Correções de inicialização (EFI)
+bb29fb37	Elas são gravadas na partição EFI e valem depois de reiniciar. Tenha à mão um pendrive de inicialização que funcione.
+4204b067	Abrir EFI
+ed077f3d	Aberto
+49df61fb	a máquina iniciou por este
+e6a22175	Nenhuma partição EFI encontrada
+7d020407	Atualizar os kexts conhecidos para a última versão
+b1e0d22f	Problemas do config.plist que qualquer mudança também vai corrigir
+6c8d4e43	Problemas que você precisa resolver à mão primeiro
+330c32c4	Ver as mudanças
+85045ccc	Aplicar as mudanças
+6eb4bc42	O que vai mudar
+abc7e989	Arquivos
+78aa4421	Nada para mudar
+5474eef8	Um momento…
+1e7d5ae2	Pronto. Reinicie para usar as mudanças. Se algo der errado, restaure o backup por aqui.
+11a6767d	Pronto
+f75282ff	Pronto. Encerre a sessão e entre de novo para valer.
+e36aaea5	Pronto. Reinicie agora para o macOS refazer os ajustes.
+3334fee2	Backups
+a76e13b9	Restaurar
+8652b557	Para restaurar um backup, abra primeiro a mesma partição EFI.
+e442a674	Desfazer mudanças do sistema
+a8283ade	Desfazer
+4fd00b75	Chip de áudio
+a5119091	Layout
+7ca41615	Escolher…
+bebeadfe	Relatório copiado. Ele não contém números de série.
+565339bc	OK
+1405adf9	O HackFix foi fechado. Você pode fechar esta página.
+0ecda042	Suas escolhas
+7296ad85	As mesmas opções mostradas ao criar o EFI. Mude o que quiser e depois veja as mudanças.
+7b0bd218	Ajustes avançados
+13001175	Ligado
+ca7981b4	Desligado
+1095e75c	Perguntar a uma IA
+ce66d9a0	O HackFix escreve uma mensagem com o seu hardware, tudo o que ele adicionou e onde você parou. Envie ao Claude ou a qualquer outro modelo e ele continua daí. A mensagem não leva números de série nem o seu nome.
+ce7eae1a	Onde você parou?
+9d61c41d	Descreva exatamente o que acontece e o último texto na tela
+cfa86831	Escrever a mensagem
+27f8268c	A mensagem está pronta. Copie e envie, com uma foto da tela se tiver.
+e21f935f	Copiar
+68e43d55	Copiado. Cole na conversa.
+3f871485	Abrir o Claude
+01e9fe3c	Se a resposta tiver uma parte que começa com HACKFIX, cole a resposta aqui
+0387ca24	Ler as mudanças
+ab18ae91	As mudanças aparecem aqui. Confira antes de aplicar.
+9d79712e	Ele pede sua senha para poder ler o EFI e escrever a mensagem completa.
+b1e7cd4a	Mover o EFI para o disco
+340e0cf3	Disco
+1d606e50	Este EFI está em um pendrive. Mova para o disco interno para a máquina iniciar sem ele. O que acontece:
+e117a999	Pronto. Reinicie, tire o pendrive, abra o menu de inicialização e escolha o disco. Depois da primeira vez, o OpenCore aparece sozinho na lista. Se ele não aparecer ou o Windows iniciar direto, volte ao Windows, abra o HackFix e clique em “Travou?”.
+9b35e032	O HackFix não está rodando. Abra de novo.
+e899e0a5	Tem um computador Apple de verdade? Windows e Linux nele, e como voltar ao macOS
+1758aa9f	Pronto. As mudanças estão no pendrive; tente iniciar por ele agora.
+8c45a486	Termos de uso
+3b83b75b	Leia uma vez antes de começar. O HackFix não verifica nem muda nada até você concordar.
+b722f987	Li os termos e concordo com eles
+cd9fb68c	Entrar no HackFix
+494f0b08	Para especialistas
+b65800cf	Cada opção e cada correção separadas, se você sabe o que está fazendo. Você não precisa disso para sua máquina funcionar.
+0f3a05f1	O que não funciona?
+b6e05e4b	Clique no que você está vendo. O HackFix tenta a solução certa para a sua máquina e, se não resolver, a próxima.
+ad906d7d	Confira isto primeiro
+2def5bb6	O último texto na tela tem algo disto?
+763650c3	Deixar o HackFix tentar uma solução
+76900f1b	Voltar
+522d9f57	Tocar um som de teste
+c3fb2fec	O HackFix mudou algo no EFI
+69efc91d	O HackFix tentou uma solução, e ela já está valendo
+85d38806	Ejete o pendrive com segurança, reinicie e inicie por ele. Se o problema continuar, volte aqui e clique em “Continua com problema”.
+0bf97eb0	Reinicie e veja. Quando você abrir o HackFix de novo, ele pergunta se o problema sumiu.
+f0c4f666	Veja agora. Resolveu?
+a64d06bd	Funcionou
+f18a3e8f	Continua com problema, tentar a próxima
+fc94cd7f	Continua com problema, tentar a próxima (faltam {1})
+b987d029	Da última vez tentamos uma solução para “{1}”. Resolveu?
+45989de4	Detalhes
+b98538fb	Não há mais soluções prontas
+ea34b052	Tentar todas de novo
+04425a5a	Escrever uma mensagem para uma IA
+c1628643	Desfazer a última mudança
+d9d895f7	A última mudança foi desfeita. Reinicie.
+aed67af2	Ótimo. A mudança fica.
+19766ed6	Cancelar
+26a52cb7	Etapa {1} de {2}
+6bf4675e	Tentar esta correção
+5c94fc64	Lista de soluções atualizada em {1}
+afcc9b46	Saiu um HackFix mais novo ({1})
+a661fde2	Cancelado. Nada mudou.
+b2f2595c	Não foi possível abrir a partição EFI.
+df70473a	Não há OpenCore nesta partição. Tente outra.
+11959faf	Falta espaço na partição EFI. Nada mudou.
+0055b848	O EFI mudou fora do HackFix. Abra de novo.
+2a62775b	Faltam arquivos do OpenCore nesta partição (OpenCore.efi ou BOOTx64.efi).
+e0f36bfd	Algo falhou e os arquivos originais foram colocados de volta.
+78e367c2	Esse backup é igual ao que está instalado.
+13530a62	Esse backup é de outra partição EFI.
+32c301b2	Um download não passou na verificação e foi rejeitado. Tente de novo.
+d2d2ec67	Sem internet, e esta correção precisa de um download.
+c3a2646d	Inicialização e instalação
+34e108c0	Tela
+bc1b8890	Áudio
+a2776d5f	Teclado e touchpad
+d7015ba1	Energia e calor
+d466bcf5	Repouso
+1744b964	Rede
+26d8951c	USB e discos
+eea6fa4b	Apps e sistema
+bc1d5dea	Junto com o Windows
+775ba637	Corrigir tudo ({1})
+d621d619	Será corrigido com “Corrigir tudo”
+c27789cf	Aguardando reiniciar
+e70f1ec3	Reinicie para terminar
+01d8a5af	As mudanças foram gravadas e valem depois de reiniciar. Depois abra o HackFix de novo e ele verifica a máquina mais uma vez.
+1246fc93	Corrigido
+d96729fe	Nada precisa mudar.
+73d6a573	Reinicie para usar as mudanças. Se algo der errado, clique em “Desfazer a última mudança”.
+4e55ecd1	O macOS iniciou pelo pendrive
+ea3b6ebb	Sem o pendrive esta máquina não inicia o macOS. Mova para o disco ({1}) para ela iniciar sozinha. Os arquivos do Windows não são tocados, e o pendrive fica como está para emergências.
+0011db2a	Mover para o disco
+bb2db4db	Instalado. Reinicie para o driver de vídeo assumir.
+5ac7c4c7	Sua máquina
+1c917afc	Espaço para o macOS
+3f3f044a	Pendrive
+84ce5d81	BIOS
+569ca49f	Instalar
+f5b47a24	Depois de instalar
+32216945	Travou?
+794ac081	Conecte o pendrive de inicialização nesta máquina e clique no que aconteceu.
+364b5c4f	O HackFix não é afiliado à Apple. A licença do macOS só o permite em hardware da Apple; a decisão é sua. O app grava somente no pendrive que você escolher e não muda nada no Windows, a menos que você clique no botão para isso.
+25b987e4	Lendo o seu hardware…
+6e60dc6d	O melhor para esta máquina
+cfb8b2b8	O veredito sobre a sua máquina
+d6e6cdd8	Página do projeto
+83b79414	Ler mais
+f791f05a	Vídeo com um driver experimental
+c521a077	O HackFix conhece cada peça da sua máquina e coloca o driver de cada uma sozinho. Você não precisa escolher nada.
+74e492d5	Antes de começar
+82cd8a1b	O que você precisa saber
+91739458	Todas as peças e seus drivers ({1})
+0a2fed88	Vai funcionar
+fb7099ad	Conferir de novo
+ada46f22	O resto está pronto
+0ea59770	Como?
+74e6353c	Desligar agora
+6f680c4f	Se você aceitou o aviso do Windows, está corrigido. Reinicie.
+5cc3deb4	Se você aceitou o aviso do Windows, já está desligado.
+7984adea	Abrir os ajustes do BitLocker
+063ae24a	Corrigir o relógio
+2778db74	Abrir o Gerenciamento de Disco
+21337c1c	Nenhuma escolha aqui é definitiva. A edição para Mac mostra as mesmas opções.
+da2dcfb4	Versão do macOS
+91f28645	A melhor para você
+8513528f	Não vai funcionar
+78bb971c	Tudo é compatível
+88d7de5c	1 coisa precisa de atenção
+638bf5db	{1} coisas precisam de atenção
+cf0163d4	Voltar tudo aos melhores ajustes
+6cd984a2	Você mudou as opções em “Para especialistas”.
+b67f6b69	Os arquivos de inicialização (EFI)
+67e00f07	Criar só o EFI
+d836c4f9	Pronto para o macOS {1}
+e9a6aad3	Tudo o que foi adicionado para a sua máquina
+4976b1b8	Preparar o pendrive
+d87c610e	Conecte um pendrive de 4 GB ou mais e clique no botão. O HackFix prepara os arquivos de inicialização para o seu hardware exato, baixa o macOS da própria Apple (cerca de 800 MB) e copia tudo. Os arquivos que já estão no pendrive ficam.
+a35c1d8b	Prepare tudo para mim
+723be831	Aguardando um pendrive…
+a5fcf859	Este pendrive será usado
+8f1810a5	Há mais de um pendrive. Escolha um.
+3619c6c8	Formatar
+e0071dc6	Este pendrive precisa ser formatado primeiro, o que apaga tudo nele.
+b5275bb4	O Windows abre a janela de formatação. Escolha FAT32 e clique em Iniciar. Feche quando terminar, e o app continua sozinho.
+eab3112f	Este pendrive tem mais de 32 GB, e o Windows não consegue formatá-lo do jeito certo. O mais fácil é um de 32 GB ou menos. Ou use o Rufus: em Boot selection escolha Non bootable, em File system escolha Large FAT32 e clique em Start (isso apaga o pendrive).
+de82b7c1	Copiar só o EFI para o pendrive
+a5c64cbf	O pendrive está pronto
+4cd25cd4	Ele contém os arquivos de inicialização, o macOS, a edição do HackFix para Mac e o guia. Deixe conectado.
+ff2560f2	Salvar o guia para o celular
+c19e495c	A partir daqui você sai do Windows, então leve o guia: salve e envie para o seu celular.
+24fc0764	Tecla da BIOS
+75b11f3e	Tecla do menu de inicialização
+1ff57a29	Avançar
+db379caf	Mudar o EFI do pendrive
+9a5db134	As mudanças são gravadas direto no pendrive, com um backup guardado neste PC.
+81f383c6	Conecte o pendrive que tem o EFI e clique em “Abrir EFI”.
+82e0cb43	Nenhum pendrive com OpenCore encontrado
+a1e98300	Este EFI foi feito para outra máquina. As correções que dependem do hardware não servem para ela a partir daqui.
+45d43534	Digite uma palavra do último texto na tela, ou o que acontece.
+a3e0a5dc	O macOS mais novo para este Mac
+bf7d830b	Nele agora: macOS {1}
+a4028074	Este Mac tem a versão mais nova
+4723c629	Perguntando à Apple qual é a versão exata…
+2c579ba0	Rodando agora: {1}
+70ddfe44	Não há partição do macOS neste disco. “Voltar ao macOS”, abaixo, mostra como recuperá-lo pela internet.
+c9db81bd	No disco deste Mac
+aed6b7aa	macOS
+d598026a	Windows
+4828e602	Linux
+4549d6ec	Espaço sem uso
+1468f40a	Um sistema dentro de um programa
+35d23afa	{1} livres
+eba13ad0	Inicializador do Linux
+48951459	Arquivos de inicialização do Linux
+c3812fc4	Remover
+219b4933	Dar ao macOS
+fb0d95c2	O que você quer fazer?
+76e4730b	Instalar o Windows
+195fefeb	Instalar o Linux
+56669a0a	Remover o Windows
+eab15c3d	Remover o Linux
+248c83cc	Voltar ao macOS ou obter a versão mais nova
+14298ae7	Funciona neste Mac
+ad3d782b	Funciona, mas preste atenção
+c551c456	Só dentro do macOS, não ao lado dele
+a4e5e61d	Não é possível agora
+d2d6de1a	Preste atenção
+51d7fc56	Bom saber antes de começar
+1de3df70	Etapas
+bcc3fdb9	Página oficial
+f7ed9d4e	Salvar as etapas em um arquivo
+edef7b6a	Envie para o seu celular; este Mac vai estar ocupado enquanto você segue as etapas.
+44fc24dc	Abrir o Assistente do Boot Camp
+72ba567f	Abrir o Utilitário de Disco
+1ecd5714	Abrir Disco de Inicialização
+6ed29f4a	Abrir Atualização de Software
+c73ed300	Abrir o instalador
+ee964622	Abrir o instalador do Asahi
+3d0395b7	Preparar o pendrive do Linux
+f4556310	Criar um pendrive do macOS
+3273c402	Baixar
+20436ed3	Não há Linux no disco deste Mac.
+201b12c6	O Windows não foi encontrado no disco deste Mac.
+5cbd3a14	Isto será apagado para sempre
+75a263b0	{1} voltam para o macOS. O próprio macOS e os seus arquivos nele não são tocados.
+f7db86cd	{1} ficam livres, mas há outra partição entre eles e o macOS, então não se juntam a ele sozinhos.
+6bf293ea	Os pequenos arquivos de inicialização do Linux saem da partição EFI compartilhada, depois de feita uma cópia.
+3a3edc31	Tenho um backup e sei que tudo no Linux será apagado
+ca1520bd	Isto é novo e, até agora, só foi testado em discos simulados. Não comece sem um backup.
+1dfc82a6	Este Mac inicia outro sistema por padrão. Abra Disco de Inicialização, escolha Macintosh HD, volte aqui e clique em “Verificar de novo”.
+de7e8d5c	Este Mac está na bateria. Conecte o carregador primeiro.
+c2fee27e	Escolha o pendrive
+d4e4143c	Nenhum pendrive encontrado. Conecte um e clique em “Procurar de novo”.
+d36feef0	Procurar de novo
+fca1a5ad	vazio ou sem nome
+a174e857	Sei que tudo no pendrive será apagado
+57882ac4	Apagar o pendrive e prepará-lo
+03510c13	{1}: cerca de {2}, da Apple para Aplicativos.
+a78d81d0	O Linux foi removido
+15cbe0e3	O macOS recuperou {1}.
+dfb36602	O espaço foi para o macOS
+11528956	O instalador está em Aplicativos.
+3961b9ec	O pendrive do macOS está pronto. Conecte no Mac em que quer instalar. Chip da Apple: segure o botão liga/desliga e escolha o pendrive. Intel: segure Option (Alt) ao iniciar e escolha o pendrive; de 2018 em diante, permita antes a inicialização externa no Utilitário de Segurança da Inicialização.
+2a00ebb0	O pendrive do {1} está pronto e verificado. Siga para a próxima etapa.
+671e58e6	Baixe o macOS primeiro (a etapa acima).
+15c5c6cd	Este computador não é da Apple. De que tipo é o seu computador Apple?
+e4cfbe4c	Menu Apple > Sobre Este Mac. Se aparecer Chip, é chip da Apple; se aparecer Processador, é Intel.
+af033024	Chip da Apple (desde o fim de 2020)
+1dc07a0f	Intel, de 2018 a 2020
+b01a4a13	Intel, antes de 2018
+a11a6633	No próprio Mac, abra a edição do HackFix para Mac; ela faz estas etapas por você.
+4790d6a0	Ir para a página do Hackintosh
+6f2aa648	O HackFix não é afiliado à Apple, à Microsoft nem ao Asahi Linux. O programa da Apple faz a partição para o Windows, e o programa oficial do Asahi instala o Linux nos Macs com chip da Apple. O HackFix em si só apaga partições do Linux, depois que você concorda.
+17e462ed	O que é o HackFix
+a40e433b	O HackFix é um programa gratuito e independente. Não pertence à Apple, Microsoft, OpenCore, Asahi Linux nem a nenhuma outra empresa, e nenhuma delas o revisou ou aprovou. Nomes e marcas pertencem aos seus donos. Você pode usá-lo, e passá-lo adiante sem alterações, de graça.
+e56f03ac	O macOS e a licença da Apple
+c681c42e	A licença da Apple permite instalar o macOS somente em computadores da Apple. O HackFix não contém arquivos do macOS; ele os baixa dos servidores da Apple quando você pede. Instalar o macOS em qualquer outro computador é decisão e responsabilidade sua, então informe-se sobre o que diz a lei onde você mora.
+703e5c7d	Sem garantia
+09a1a9f6	O programa é oferecido como está. Ele pode não funcionar no seu computador, e um passo errado pode deixar um computador sem iniciar ou causar perda de arquivos. Até onde a lei permite, quem o fez não responde por arquivos perdidos, danos ou qualquer outra perda causada pelo uso.
+81e44126	Faça um backup primeiro
+8af9d528	Antes de mudar qualquer coisa, copie seus arquivos importantes para outro disco e tenha um jeito de recuperar o sistema. O HackFix faz backup dos arquivos de inicialização antes de mudá-los, mas não dos seus próprios arquivos.
+2ecf8975	Coisas que apagam
+bf390adf	Preparar um pendrive, formatar, particionar um disco e remover um sistema apagam dados para sempre. Confira o nome da unidade ou partição antes de concordar, porque o que é apagado não volta.
+c59824a5	Partes ainda experimentais
+8e34848d	Tudo o que estiver marcado como “Experimental” pode não funcionar ou causar problemas novos. Se você depende de um computador para algo importante, não teste nele.
+bd8901cd	Programas de outras pessoas
+8e637145	O HackFix baixa programas como OpenCore, drivers, macOS e Ubuntu de quem os publica, e abre programas como o Boot Camp e o Asahi. Cada um tem sua licença e seus termos, e quem concorda com eles é você.
+5b7021bf	Só nos seus próprios computadores
+3bbf90f7	Use em um computador que seja seu, ou cujo dono concordou. Não use para passar por um bloqueio, como o Bloqueio de Ativação ou uma senha da BIOS, nem com um número de série de outra pessoa.
+2d90c27c	A garantia do seu computador
+0beb0d79	Mudar os ajustes da BIOS ou o sistema pode afetar a garantia do computador. Se a garantia é importante para você, pergunte antes ao fabricante.
+d2a7115d	Sua privacidade
+16c64fea	Todas as verificações acontecem no seu computador. Não há conta nem rastreamento, e os resultados não são enviados a ninguém. O programa usa a internet para baixar o que você pede e procurar soluções e versões mais novas; esses sites veem o seu endereço IP, como em qualquer download. A mensagem para uma IA é escrita quando você pede, e quem a envia é você.
+269416dd	Sua concordância
+13ff9c2f	Ao clicar em “Entrar no HackFix” você confirma que leu estes termos e concorda com eles. Se não concorda, feche o programa e apague-o. Se você é jovem demais para concordar sozinho, peça a um responsável que leia e concorde. Se os termos mudarem, o programa pergunta de novo. Se houver diferença entre os idiomas, vale o texto em inglês.
+06657cc0	Ainda preparando no Windows
+376b938d	A máquina não inicia pelo pendrive
+f5738538	O menu do OpenCore não aparece ou está incompleto
+aac8e3d3	Para em um texto ou no logo da Apple ao iniciar
+21e3bb70	Fica reiniciando sozinha
+f766c211	Um problema dentro do instalador do macOS
+8400b1a3	O Windows ou o menu dá problema depois de instalar
+4cf6bb6f	O macOS funciona, mas alguma coisa não
+cc728431	Outra coisa
+3d3bcc37	Não há mudanças nesta resposta. Ela precisa de uma parte que comece com HACKFIX e termine com END; peça para a IA escrever.
+179c4ba1	Linha não reconhecida e deixada de fora: {1}
+208efc3b	A resposta tem uma parte HACKFIX, mas nenhuma mudança nela foi reconhecida.
+5523b596	Todas as correções prontas para o repouso já estão no lugar. O que resta costuma ser as portas USB, que precisam de um mapa que só você pode fazer, uma vez: abra a ferramenta USBToolBox no Windows, conecte um pendrive em cada porta, uma por vez, e ela gera o UTBMap.kext. Coloque-o em EFI/OC/Kexts, abra o HackFix e, em “Para especialistas”, escolha “Registrar os kexts que você adicionou”. A ferramenta: github.com/USBToolBox/tool
+9fe82572	O Windows inicia direto, ou a máquina não vê o pendrive
+c4a73d7b	Desligue por completo (segure Shift ao escolher Desligar) e depois ligue a máquina apertando várias vezes a tecla do menu de inicialização.
+e4d0a22f	Escolha a unidade marcada como UEFI.
+991856e7	Não aparece? Tente outra porta USB da própria máquina, não um hub, e confira se o Secure Boot está desligado na BIOS.
+5d73ab84	Isto vem dos ajustes da BIOS, não do EFI. Volte à etapa da BIOS e confira linha por linha.
+289e9413	O menu aparece, mas falta o macOS ou o disco
+2bf8a272	Aperte a barra de espaço no menu; algumas entradas ficam ocultas.
+8f4bf1e3	Para em muito texto ou no logo da Apple
+2c40393e	Espere 10 minutos primeiro. Pausas longas são normais, principalmente na primeira vez.
+161f67ca	Nenhum destes
+395dc357	A tela fica preta e continua preta
+141d21a1	Com um monitor externo, tente outro cabo ou porta (DisplayPort em vez de HDMI).
+e55ebadc	Em um notebook, aumente o brilho e olhe de perto: a imagem pode estar lá, mas muito escura.
+86f8a160	Um sinal de proibido 🚫
+e7b2b650	Mude o pendrive para outra porta USB. As USB 2.0 (as pretas) funcionam melhor.
+6244eca3	Durante a instalação a máquina reinicia 3 ou 4 vezes, o que é normal. A cada vez, inicie pelo pendrive e escolha macOS Installer.
+31ad83f1	O instalador não vê o disco
+6f5c2b19	No Utilitário de Disco escolha Visualizar > Mostrar Todos os Dispositivos.
+eb4955a3	Na BIOS o modo do disco precisa ser AHCI, não RAID, VMD ou Optane.
+8af1caeb	O instalador diz que não há conexão
+e91a5394	O Wi-Fi não funciona durante a instalação. Use um cabo de rede, ou um iPhone no cabo USB com o Acesso Pessoal ligado.
+179cdc05	Se você está conectado e isso continua, o relógio está errado. Abra o Terminal no menu Utilitários e digite: sntp -sS time.apple.com
+9cd20b8d	Se a própria placa de rede não funciona, um adaptador USB Ethernet (AX88179 ou RTL8153) não precisa de driver.
+0c08def0	Sem som
+52f1aae9	Abra Ajustes do Sistema > Som e confira se os alto-falantes estão escolhidos e sem mudo.
+aa402617	Seu chip de áudio não tem um driver que funcione por enquanto. Áudio USB e Bluetooth funcionam na hora sem ele.
+0ea777c5	O microfone ou a entrada de fone não funciona
+a072b8ea	Os microfones dos notebooks recentes geralmente não têm driver no macOS. Um microfone USB ou um fone Bluetooth resolve.
+c3df7dd1	O brilho não muda
+c51640bd	O teclado ou o touchpad não funciona
+44196e34	Conecte um teclado e um mouse USB para continuar até isso ser resolvido.
+d953d158	Acorda logo depois de entrar em repouso
+e26b19d8	Nunca entra em repouso, ou fica quente em repouso
+b98a8642	Feche os apps, desconecte tudo do USB e escolha Repousar no menu Apple. Se agora entrar em repouso, a causa é um app ou um dispositivo USB.
+b7b2d65d	Reinicia ou desliga durante o repouso
+17075752	A tela fica preta depois do repouso
+74df5a38	Tudo está lento e nada é transparente
+4c997c4d	Isso significa que o driver de vídeo não está rodando. Tenha à mão o pendrive de inicialização: se a tela ficar preta depois de uma tentativa, inicie por ele e clique em “Desfazer a última mudança”.
+6cbda02b	O Wi-Fi não funciona
+3fa93de0	Com placas Intel, abra o app HeliPort; ele mostra as redes.
+93be547d	Uma placa que não é Intel nem Broadcom não tem driver. Use uma Intel, um cabo ou a conexão de um celular pelo USB.
+0005089c	O Bluetooth não funciona
+a2cad501	Desligue, tire da tomada por um minuto e ligue de novo. Se ainda falhar, a placa provavelmente não tem driver, e um adaptador Bluetooth USB barato resolve.
+52a8f0cb	Uma porta USB não funciona
+22e59fea	A App Store ou o iMessage não deixa entrar
+a49b0fe8	Isto mantém a máquina acordada agora, então feche: {1}
+42aaa10b	Conecte o pendrive de inicialização nesta máquina e tente de novo.
+d52c3455	Há mais de um pendrive com OpenCore conectado. Deixe só o de inicialização.
+1cc48a6b	Não está claro por qual partição EFI a máquina iniciou. Abra você mesmo em “Para especialistas”.
+16bdbafd	Todas as soluções que tenho para isto já foram tentadas. Escreva abaixo a mensagem para a IA: ela leva cada detalhe da sua máquina e tudo o que foi tentado.
+dd41f0fd	Antes de voltar ao início
+ca3a4522	Não há backup deste EFI.
+861686ad	Não está claro qual é o disco certo. Mova você mesmo em “Para especialistas”.
+7eab17a3	Baixando o OpenCore {1}
+d4bce923	OpenCore {1} oficial com os drivers {2}, OpenRuntime e ResetNvramEntry
+a5f976b3	Modelo de Mac: {1}
+ea3a22af	Não foi possível ler as tabelas ACPI desta máquina, e um EFI feito sem elas pode não iniciar. Feche o app e abra de novo.
+ddf57234	o dispositivo EC com o nome que o macOS procura
+266fa235	a energia das portas USB
+5eb67394	os núcleos do processador listados do jeito que o macOS lê
+6034a2a4	o gerenciamento de energia do processador
+044fe6ea	o relógio do sistema de que o macOS precisa
+917245b1	uma NVRAM que funciona em placas Intel série 300
+de820536	o controle de brilho
+614d875b	ativa o touchpad I2C do jeito que o Windows faz
+bf410f41	o mecanismo de gerenciamento de que o vídeo Intel precisa
+98d94f75	O essencial
+e0bb5a27	Rodar o vídeo Intel Xe (WhateverXe)
+0979022a	Portas USB antes do mapeamento
+b5a682a9	Registrar os kexts que você adicionou
+5722cd65	Todos os kexts da pasta Kexts já estão registrados
+ecf64836	{1}: o Info.plist dele falta ou está danificado
+4f1ffaae	Registrar {1}
+c8f86959	não pode rodar junto com {1}
+0faf665a	o mapa de portas definitivo já está no lugar
+6d02a542	Evitar kernel panics do MacPro7,1 em AMD
+5318ca32	Esta correção é só para processadores AMD
+e54269d5	Adicionar {1}
+29426799	entra em conflito com VirtualSMC
+f961bb4d	entra em conflito com o outro driver de áudio
+d20c9305	não deve ser usado no macOS 12 e posteriores; estraga o Bluetooth
+981c3d9d	BrcmPatchRAM3 o substitui
+79da0170	BrcmFirmwareData o substitui
+aa920e56	o que está em uso é AirportItlwm
+e0b460ee	entra em conflito com itlwm
+7950ba55	é só para notebooks e causa problemas em PCs de mesa
+28bdd87e	é só para processadores Intel
+6ea1cbac	RealtekCardReader o substitui
+d9aaafc7	Kexts que entram em conflito entre si
+5d856963	Falta um kext essencial
+23a27058	Lilu e VirtualSMC precisam estar lá e ligados; sem eles o macOS não inicia, ou a maioria dos plug-ins fica desligada.
+5687b508	Kexts na pasta que não estão registrados
+be125ff3	Eles estão em EFI/OC/Kexts, mas o OpenCore não os carrega: {1}. Se foi você que adicionou, registre-os.
+dab271cc	O Lilu é antigo demais para o macOS 26
+07297f9d	Você tem {1}.{2}.{3}; é preciso 1.7.1 ou mais novo, senão todos os plug-ins que dependem dele ficam desligados.
+a5d93e27	XhciPortLimit está ligado
+cfc2b0f8	Desde o macOS 11.3 essa opção causa reinícios em loop e problemas de USB. Desligue e use um mapa de portas.
+6b6037c9	O vídeo está preso no modo seguro
+1ca928b0	Um argumento de inicialização desliga a aceleração. Ele serve só para diagnóstico.
+f16c6631	Uma placa compatível está sendo escondida
+972d4f24	{1} ({2}) é compatível, mas -wegnoegpu a esconde. Remova esse argumento para usar a placa.
+a6a5a635	Este modelo de Mac é mais antigo que o sistema
+bbfa19aa	{1} vai até o macOS {2}, então as atualizações não aparecem. Escolha no guia um modelo mais novo com um número de série novo, ou use esta correção.
+5c9d275e	As atualizações podem não aparecer
+0d21b2b6	{1} precisa do RestrictEvents e do SecureBootModel desligado desde o 14.4 para receber atualizações.
+4f5c87de	O número de série ainda é o de exemplo
+7ad8448d	iMessage, FaceTime e iCloud não vão funcionar. Crie o seu pelo guia; o HackFix não gera números de série.
+dacdfd3e	O ROM ainda tem o valor de exemplo
+4ad8b5b8	Coloque ali o endereço MAC da sua placa de rede para o iMessage.
+3bae8b76	O ajuste de SMBIOS está pela metade
+fead9bf9	UpdateSMBIOSMode = Custom também precisa de CustomSMBIOSGuid.
+e91dac97	Um notebook se passando por um Mac de mesa
+eec67405	{1} pode prejudicar o gerenciamento de energia. O guia traz o modelo mais adequado ao seu processador.
+dc54a402	A Proteção da Integridade do Sistema está parcialmente desligada
+50248927	Valor 0x{1}. Normal se você usa o OpenCore Legacy Patcher; caso contrário, 00000000 é mais seguro.
+78dd1dbb	O OpenCore não mostra todos os discos
+b9042cbc	Se um disco ou pendrive falta no menu de inicialização, a correção mostra todos.
+c5f16448	OpenRuntime.efi não está ligado
+21c7b612	A maioria das máquinas não inicia sem ele. Adicione o da sua própria versão do OpenCore.
+bd21e52e	Não há driver HFS+
+5553c9b1	Sem ele você não consegue iniciar um pendrive com o instalador do macOS.
+4a746338	Há mais de um SSDT-PNLF
+016e09d8	Deixe só um ligado, ou o controle de brilho pode falhar.
+d660d21a	A proteção contra kernel panic no repouso está desligada
+6ea451a2	Ligue se houver kernel panics ao entrar em repouso ou desligar.
+b21640b0	O número de núcleos está errado
+cb468f07	Os patches dizem {1}; o processador tem {2}.
+f178b8d5	Kexts na pasta que não estão na lista
+d0e2c4da	Os arquivos estão lá, mas o OpenCore não os carrega.
+86f25b06	{1} já está lá e ligado
+5717167f	{1} já está lá
+6c558d5c	Ligar {1}
+066237c9	Desligar {1}: faltam arquivos ou estão danificados
+3a26c68d	Desligar o {1} duplicado
+f651e7bb	Colocar os kexts na ordem de dependência
+076137a2	Desligar {1}: falta o arquivo
+09590ba8	O config.plist não tem a seção {1}
+eba19b6c	Falta o driver {1}
+2a0d3bdc	Desligar {1}: {2}
+031afa7f	Configurar a aceleração do vídeo Intel
+2c4ee104	Esconder a placa de vídeo não compatível
+e7c28da6	Rodar a placa AMD com um ID compatível
+0d0e8d3f	Corrigir a tela preta em placas AMD Navi
+b0572119	Trazer a tela de volta depois do repouso (Intel)
+2c0d0547	Corrigir brilho travado ou preto (Intel de 7ª a 10ª ger.)
+e2b914fb	Permitir 4K no vídeo Intel
+f806b35f	Evitar kernel panics com um painel 4K de notebook (Intel)
+1473d859	Configurar o vídeo Ice Lake
+b65d54bb	Contornar a pouca memória de vídeo na BIOS (Intel)
+79e613e2	Nenhuma GPU Intel foi encontrada nesta máquina
+97c77fea	Sair do modo seguro de vídeo
+e1933c5d	Ligar o controle de brilho
+09f88ba2	Ligar as teclas de brilho
+015a118d	Ligar o áudio
+bf147788	Escolha primeiro o chip de áudio e o layout
+cb54e92f	Trazer o áudio de volta no macOS 26
+4d26e33f	Esta correção é só para o macOS 26
+5f0f4848	entra em conflito com SimpleHDA
+02eb5526	o modo genérico não precisa dele
+b059a534	Mostrar a bateria
+c374183f	Isto é um PC de mesa e não tem bateria
+f8921439	Você usa FakeSMC; troque-o antes à mão por VirtualSMC
+4ae40e3f	Teclado e touchpad PS/2
+3e53716b	Touchpad I2C
+33577fdd	Touchpad ELAN (I2C)
+9eb99949	Touchpad Synaptics (I2C)
+b275c64e	VoodooRMI o substitui
+976bda79	Touchpad Synaptics (SMBus), como nos ThinkPads
+1b2677ed	Intel Ethernet
+804852b2	Intel I210/I211/I350 Ethernet
+0e0faa23	Intel I225/I226 Ethernet
+6f60b24f	Intel 10Gb Ethernet
+48f4f4f1	Realtek Ethernet
+264b0ddb	Realtek 2.5Gb/5Gb Ethernet
+fea69af1	Atheros/Killer Ethernet
+e4d00c6d	Aquantia 10Gb Ethernet
+c5a66efc	Marcar a Ethernet como interna
+66a67943	Wi-Fi Intel
+fc69d140	Wi-Fi Broadcom
+422c56f6	Bluetooth Intel
+9504ec96	não deve ser usado no macOS 12 e posteriores
+2a7dd00a	Bluetooth Broadcom
+dbcf478f	Evitar que acorde logo após o repouso
+940f2b99	Energia e estabilidade do NVMe
+5f035d31	Ligar o TRIM em SSDs SATA
+6885e1a9	Acelerar a inicialização com um SSD
+d4d9ef0c	Pular a etapa de TRIM ao iniciar
+43a187a8	Mostrar uma unidade SATA que não aparece
+32bea704	Leitor de cartões Realtek
+07194024	Leitor de cartões SDHC
+36a06a12	Desligar o XhciPortLimit
+beec36d8	Fazer as atualizações do macOS aparecerem
+98e1e21f	Esconder o aviso de memória (MacPro7,1)
+5a4d30d3	Nome real do processador em Sobre Este Mac
+e680a166	Sidecar e AirPlay em modelos antigos
+8ae8471c	Suportar uma CPU sem AVX2 (macOS 13 e posteriores)
+64a63ca0	Leitura de temperatura e ventoinhas
+addaa524	Energia e temperatura do Ryzen
+d47737aa	Renovar os patches do processador AMD
+fb8c2e93	Sincronizar os relógios da CPU
+d0d32b5f	Gerenciamento de energia da CPU Intel
+ba5ab00f	Ligar a NVRAM em placas Intel série 300
+931df092	Impedir que a BIOS se redefina
+21e782e2	Evitar kernel panics ao repousar ou desligar
+74749c21	Desligar kexts em conflito
+43cdcfde	Mostrar todos os discos no menu de inicialização
+d4df8a24	Desligar o Vault
+2ecbdaca	Desligar o SecureBootModel
+3007a1d6	Passar do PCI configuration
+eff669e9	Fazer o USB funcionar durante a inicialização
+51446948	Esconder do Windows a identidade de Mac
+0fda0726	A identidade de Mac só é mostrada ao macOS
+de0da6c3	Tela de inicialização limpa
+772dc6ec	Mostrar o texto de inicialização para achar a falha
+401b3160	Atualizar kexts
+d71eb898	Reparar o config.plist
+3d8c3b5a	O SimpleBCM já o inclui
+de1ac0e4	Parar de bloquear o IOSkywalkFamily
+1d446a54	Este firmware não usa o método que esta correção muda, ou a correção já está no lugar
+cce86efd	Renomear {1} para XPRW
+5f613aec	O número de núcleos do processador é desconhecido
+59d38cf0	Novos patches AMD: {1}, número de núcleos {2}
+b2977e46	Atualizar {1} de {2} para {3}
+e8771073	Todos os kexts conhecidos estão em dia
+f497419b	O macOS não tem driver para esta GPU Intel
+3aa54e38	O vídeo {1} não é compatível com este macOS. Use uma versão mais antiga ou o OpenCore Legacy Patcher
+4e1527b0	Esta geração precisa ser configurada à mão pelo guia
+7672bef0	Propriedades de {1}: {2}
+2eccc026	Nenhuma placa aqui precisa desta mudança
+ef22ecc7	A posição da placa não é conhecida, então isto não pode ser gravado
+9fbf10aa	Não há placa para esconder
+58c6a2c0	O outro jeito: no disco do Windows (só se você se dá bem com comandos)
+6608216a	Não foi possível lê-las pelo Windows, e sem elas não dá para criar um EFI correto. Feche o app e abra de novo.
+d78f5a73	Tabelas ACPI
+787aef1e	Modo de inicialização
+b72833c8	O Windows roda no modo UEFI.
+d86e513b	O Windows está instalado no antigo modo Legacy. O OpenCore precisa de UEFI. Para instalar no mesmo disco, converta antes; seus arquivos ficam.
+fdae5050	Faça primeiro um backup dos arquivos importantes.
+bc83e9e2	Abra o Prompt de Comando como administrador e confira se o disco pode ser convertido:
+1762b453	Se disser Validation completed successfully, converta:
+c80834be	Entre na BIOS ({1}), coloque o modo de inicialização em UEFI e desligue o CSM.
+5604a42d	Criptografia BitLocker
+b0bac2ea	A unidade do Windows está criptografada. Uma mudança na BIOS pode fazer o Windows pedir uma chave longa, e sem ela seus arquivos ficam trancados.
+ffa12270	Abra o guia abaixo e fotografe ou anote sua chave de recuperação.
+4316fdcc	Abra o Prompt de Comando como administrador, desligue a criptografia e espere terminar (pode levar uma hora ou mais):
+c35fc8ef	Isto mostra o progresso. Continue quando marcar 0%:
+c1fc792d	Desligado.
+97c7c1a0	Não foi possível ler o estado. Procure Criptografia do dispositivo ou BitLocker nas Configurações do Windows e desligue se estiver ligado.
+c1dc83ab	Ligado. Assim o Windows só desliga pela metade, o que atrapalha Wi-Fi, Bluetooth e discos compartilhados quando você passa para o macOS.
+861c6ea0	Abra o Prompt de Comando como administrador e digite:
+259538c8	Ligado. Precisa ser desligado na BIOS para o OpenCore iniciar. Desligue o BitLocker antes.
+f21b4b9b	O controlador de disco está em modo RAID ou VMD, que o macOS não enxerga. Mude para AHCI nesta ordem para o Windows continuar iniciando:
+844c28c5	Modo do disco
+02837433	Reinicie na BIOS ({1}) e coloque SATA Mode em AHCI, ou desligue Intel VMD / RST.
+202af21f	O Windows inicia em Modo de Segurança. Abra o Prompt de Comando como administrador, digite isto e reinicie:
+c3963aed	Memória
+ceb5cecb	{1} GB. O macOS precisa de pelo menos 4.
+dae9985e	{1} GB. Vai rodar, mas 8 ou mais é muito mais confortável.
+0bb669e7	{1} GB.
+7ee2c945	Há um segundo disco além do disco do Windows ({1}, {2} GB). É o lugar mais fácil e seguro para o macOS.
+4aba6d5d	Não foi possível ler os discos. São necessários pelo menos {1} GB.
+dd4e42f0	Só há {1} GB livres no disco do Windows, e o macOS precisa de pelo menos {2}. Libere espaço ou adicione um disco.
+bf1f752a	Há espaço no disco do Windows, mas a partição EFI dele tem {1} MB e o macOS precisa de 200. As etapas para aumentá-la estão em “macOS ao lado do Windows”.
+567f4eae	Há espaço no disco do Windows ({1} GB livres).
+7a5ab307	macOS ao lado do Windows
+ad428611	Você tem um segundo disco, então o macOS fica com ele inteiro e o Windows não é tocado.
+709d371e	Tire tudo o que for importante de {1} ({2} GB); ele será apagado por completo.
+acd994e0	Ao instalar, escolha este disco pelo nome e tamanho no Utilitário de Disco e apague-o: APFS, com o esquema Mapa de Partição GUID.
+d774855a	Se tem medo de apagar o disco errado, desconecte o do Windows até a instalação acabar.
+d7a2f48b	Os dois sistemas vão dividir um disco. Faça estas etapas no Windows antes de instalar, e primeiro copie seus arquivos importantes para uma unidade externa.
+15eb1a78	O jeito mais fácil e seguro é dar ao macOS um disco só dele. Dividir o disco do Windows exige comandos difíceis, porque a partição EFI tem {1} MB e o macOS pede 200.
+26d7570b	Adicione um segundo disco ({1} GB ou mais, de preferência um SSD). Se não houver lugar dentro da máquina, serve um SSD externo com cabo USB 3.
+7fdfef35	Ao instalar, escolha este disco pelo nome e tamanho no Utilitário de Disco e apague-o: APFS, com o esquema Mapa de Partição GUID. Não mexa no disco do Windows.
+8679f6e0	Primeiro copie seus arquivos importantes para uma unidade externa.
+1740f3f6	Este disco é MBR. Converta antes para GPT (veja “Modo de inicialização” na verificação da máquina).
+df27e328	Abra o Gerenciamento de Disco (Windows + X).
+aed9fb96	Clique com o botão direito em C:, escolha Diminuir Volume e digite o espaço para o macOS em MB ({1} GB = {2}). 100 GB ou mais é melhor.
+b7e9cd74	Crie uma partição EFI maior no espaço que você acabou de liberar. Abra o Prompt de Comando como administrador e digite estas linhas uma a uma:
+41d092a0	Mova os arquivos de inicialização do Windows para a nova partição:
+cf8900f7	Confira se a linha device agora mostra partition=S:
+3ffbda3c	Reinicie. Se o Windows iniciar normalmente, apague só a antiga (tipo Sistema), porque duas causam problemas. X é o número dela na lista; confira o tamanho duas vezes. Esta é a etapa mais arriscada: se não tiver certeza, deixe como está e pergunte a quem entende.
+7cc57234	No Gerenciamento de Disco, clique com o botão direito no espaço livre e crie um Novo Volume Simples. Escolha exFAT e dê o nome MAC para reconhecê-lo ao instalar.
+f2319f28	Ao instalar, selecione só o MAC embaixo do disco no Utilitário de Disco e apague-o como APFS. Nunca apague o disco inteiro; isso eliminaria o Windows.
+5414bb97	Se mais tarde o relógio ficar errado ao trocar de sistema, volte aqui e corrija.
+893c2e9b	Depois de instalar, o menu do OpenCore oferece macOS e Windows a cada início. Se o Windows iniciar sozinho, coloque o OpenCore em primeiro na ordem de inicialização da BIOS.
+ff7b4836	Ajustes da BIOS
+57e7bd17	Ligue a máquina apertando várias vezes {1}. Os nomes variam entre as máquinas; pule as opções que não encontrar.
+32978681	Desligue: Secure Boot
+f03be50f	Desligue: Fast Boot
+aefea563	Desligue: CSM ou Legacy Boot, e use só UEFI
+ce2d16b4	Desligue: IOMMU
+04935d65	Desligue: VT-d (deixe ligado se sua placa de rede for Aquantia)
+1c1e84de	Desligue: CFG Lock, se existir
+7d6b61b6	Desligue: Intel SGX e Platform Trust
+246a9189	Ligue: Above 4G Decoding e Resizable BAR
+6cf6513e	Ligue: Above 4G Decoding, e desligue Resizable BAR
+7bb4ae2f	Coloque SATA Mode em AHCI{1}
+b567e490	Coloque DVMT Pre-Allocated em 64MB ou mais, se existir
+a1274ff4	Em Acer: defina antes uma Supervisor Password para poder mudar o Secure Boot, e ligue o F12 Boot Menu
+15a2cc8e	Salve e saia (geralmente F10).
+d1fced39	Instalando o macOS
+4b21ced2	A partir daqui você está fora do Windows. Deixe esta página no celular ou fotografe: o mesmo guia está salvo no pendrive como HackFix-Guide.html.
+873a02ef	Conecte um cabo de rede, ou um iPhone compartilhando a conexão pelo USB. O instalador baixa cerca de 13 GB da Apple.
+e56233af	Deixe o pendrive conectado, ligue a máquina apertando várias vezes {1} e escolha o pendrive (a entrada marcada como UEFI).
+4be9a122	Aparece o menu do OpenCore. Escolha macOS Base System, ou a entrada que termina em (dmg).
+52308657	Aparece muito texto. É normal e pode levar 10 minutos. Se parar por mais tempo, fotografe a tela, volte ao Windows, abra o HackFix e clique em “Travou?”.
+3698d8dc	Abra o Utilitário de Disco, escolha Visualizar > Mostrar Todos os Dispositivos e prepare o espaço como descrito em “macOS ao lado do Windows”. Feche-o quando terminar.
+71d296fd	Escolha Reinstalar macOS {1} e continue.
+a5ba56bd	A máquina reinicia 3 ou 4 vezes. A cada vez, inicie pelo pendrive e escolha macOS Installer; quando ele sumir, escolha o nome do seu disco do macOS.
+4639b486	Na primeira vez, pule a etapa do Apple ID e faça depois.
+1faab4bf	A edição do HackFix para Mac está esperando no pendrive. Ela assume dentro do macOS.
+5eca8d31	Abra o pendrive no Finder, clique duas vezes em HackFix-Mac.zip, mova o HackFix para Aplicativos e abra.
+67eb9793	Ele avisa que a máquina iniciou pelo pendrive. Clique em “Mover para o disco” para ela iniciar sem ele daí em diante. Guarde o pendrive para emergências.
+bc67c1ba	Clique em “Corrigir tudo” se aparecer. Se algo não funcionar (som, brilho, touchpad), clique nele na lista e o app tenta uma solução após a outra.
+19a41535	Opcional: se uma porta USB estiver lenta ou morta, faça o mapa das portas com a ferramenta USBToolBox no Windows. Ela gera o UTBMap.kext: coloque-o em EFI/OC/Kexts no pendrive, abra o HackFix e, em “Para especialistas”, escolha “Registrar os kexts que você adicionou”.
+a9ae1868	iMessage e FaceTime precisam de um número de série só seu. O HackFix não os cria; o guia explica como.
+ba9a21bc	Para o Wi-Fi, pegue o HeliPort no Mac; ele lista as redes.
+3862f3e9	Em AMD, renove os patches AMD pelo app antes de qualquer grande atualização do macOS.
+9a9fe7ad	(siga antes “Modo do disco” na verificação da máquina, ou o Windows não inicia)
+06edbbc5	Outra tarefa está em andamento; espere ou cancele
+d353a99e	Cancelado
+880f1532	entra em conflito com {1}
+2304b103	Novos drivers para peças desta máquina
+6e39c2be	Não há driver novo para nada nesta máquina
+d37d536f	{1} precisa estar rodando antes. Adicione ao EFI e reinicie.
+a1a0fe1f	Este driver ainda não suporta a sua versão do macOS ({1}).
+48c71a5d	Atualize o macOS primeiro: abra Ajustes do Sistema > Geral > Atualização de Software. O driver precisa do {1} ou posterior, e este é o {2}.
+53c252fd	Baixando: {1}
+6d5ff054	Instalando. O macOS vai pedir sua senha.
+b93a0d64	Os termos mudaram. Abra a página de novo e leia.
+363b09e5	Este idioma não está disponível
+19573d0d	Tocar para clicar
+a46e8f8d	Usar F1 a F12 como teclas padrão
+b4ea1135	Rolar como no Windows
+0e47ee7f	Repetir uma letra enquanto a tecla é segurada
+3fe63e78	Reiniciar o áudio
+0e5923b2	Reiniciar o Bluetooth
+3e94be7c	Acertar o relógio pela internet
+7a4e51f8	Limpar o cache de DNS
+fc445a85	Refazer o índice do Spotlight
+42e9f498	Redefinir as interfaces de rede
+0bca1f16	Corrigir os ajustes de repouso
+24dcb0c4	Nenhum ajuste de repouso precisa mudar
+20b8da4d	O Assistente do Boot Camp não faz parte deste macOS
+de190415	Baixe o macOS primeiro
+0887d93e	Esse projeto é só para o chip da Apple
+9b7cde9a	Ainda não dá para instalar o Linux neste Mac ({1}). O projeto Asahi Linux está trabalhando nisso, sem data.
+0d8f9410	Atualize o macOS primeiro: é preciso 13.5 ou posterior.
+4d4d2132	Conecte o carregador primeiro. Se a bateria acabar no meio, o Mac pode não iniciar.
+0ea17e53	Este Mac ainda inicia o Linux por padrão. Faça do macOS o disco de inicialização e depois remova o Linux.
+fdcca4e6	As partições mudaram desde a verificação. Verifique de novo.
+6bb34835	Não há espaço livre ao lado do macOS
+90d0d892	A Apple não oferece aqui um instalador completo para este Mac. Use a Atualização de Software, ou o segundo jeito abaixo das etapas, que pega a versão certa direto da Apple.
+39a2ea8e	Ainda aguardando a Apple dizer qual é a versão mais nova. Confira a conexão e tente de novo em um minuto.
+d632d3de	O macOS precisa de {1} GB livres para baixar
+fa2b933a	Baixando macOS {1} {2} da Apple
+3332dd07	O download terminou, mas o instalador não está em Aplicativos. Pegue o macOS {1} na App Store.
+961993ae	O pendrive é pequeno demais. São necessários {1} GB ou mais.
+77ad1c6d	Um Mac com chip da Apple não inicia o Linux por um pendrive. Use o instalador do Asahi.
+e976eee1	Procurando a versão mais nova
+8026fd5d	Baixando {1}
+efc9ae05	O download precisa de {1} GB livres neste Mac
+bee5febc	Verificando o download
+6a0b48d2	O download estava danificado e foi apagado. Tente de novo.
+690a0e4a	Windows e Linux em {1}
+fc9ef1e0	Este não é um computador da Apple
+6170f1c5	Não foi possível ler as partições do disco, então nada será tocado
+1f7d7da4	Não há Linux no disco deste Mac
+6cc2f8ca	Não foi possível fazer do macOS o sistema de inicialização. Se o Mac não o iniciar sozinho, segure Option ao iniciar, escolha Macintosh HD e depois selecione-o em Ajustes do Sistema > Geral > Disco de Inicialização.
+fe5ab9c5	Os pequenos arquivos de inicialização do Linux ficam na partição EFI. Não fazem mal, mas EFI Boot pode continuar aparecendo no menu do Option.
+80a35ed1	Removendo {1}
+67992b11	A partição {1} fica, porque pode não ser só do Linux.
+150998a3	Dando o espaço ao macOS. O Mac pode travar por um tempo; deixe.
+b7d61952	O espaço está livre, mas o macOS não conseguiu usá-lo. Reinicie, abra o HackFix e clique em “Dar ao macOS”. Se acontecer de novo, rode Primeiros Socorros no disco do Mac em Recuperação > Utilitário de Disco e tente mais uma vez. ({1})
+1c68fffe	Parou em {1} porque o disco não está como esperado. O próprio macOS não foi tocado. Verifique de novo.
+379b34d1	os arquivos de inicialização do Linux
+b6064b51	o inicializador do Linux
+7d2a2845	O pendrive foi desconectado ou mudou. Conecte de novo e escolha-o outra vez.
+46c07e9b	o macOS mais novo para este Mac
+68fbd55f	Primeiro copie seus arquivos para um disco externo. No macOS: Ajustes do Sistema > Geral > Time Machine.
+24242baa	Instalando o Windows
+7f6a7440	O Windows não pode ser instalado ao lado do macOS em um Mac com chip da Apple; não existe jeito. O que funciona: Windows 11 dentro do macOS, em um programa, como qualquer outra janela.
+a4c82fb7	Jogos pesados e jogos com anti-cheat quase nunca funcionam
+b997af4e	Precisa de pelo menos 8 GB de memória (16 é melhor) e 64 GB livres
+897916af	A licença do Windows você compra da Microsoft
+7b84224f	Este Mac tem {1} GB de memória, então feche outros programas enquanto o Windows roda
+0d6d6f6a	Baixe o VMware Fusion da VMware. É grátis e pode pedir que você crie uma conta.
+fc2864d6	Instale e abra, depois clique em + e Novo.
+0c0a8b6b	Escolha Obter o Windows da Microsoft. O programa baixa sozinho o Windows 11 certo.
+2d185868	Siga as etapas até o Windows abrir. Se disser que não há internet, escolha Máquina Virtual > Instalar VMware Tools.
+1c9c989f	Outros programas que fazem o mesmo
+f2f2df80	Parallels Desktop: pago, e o mais fácil.
+d0253494	UTM: grátis, mas mais lento no vídeo.
+9834d75e	Fica ao lado do macOS com o próprio programa da Apple (Assistente do Boot Camp). Você escolhe o sistema quando o Mac inicia.
+456e48e3	A Apple só suporta o Windows 10. O Windows 11 não é suportado em Macs Intel.
+295e82c2	O suporte normal ao Windows 10 acabou; as atualizações de segurança extras para consumidores vão até outubro de 2027
+e7ea1d82	Precisa de pelo menos 64 GB livres, 128 é melhor
+307b057a	O Touch ID e alguns gestos do trackpad não funcionam no Windows
+108bb335	O Windows já está neste Mac
+88937b0f	Há Linux no disco. O Boot Camp se recusa a funcionar enquanto ele estiver lá, então remova-o antes.
+c060ab7e	Só há {1} GB livres. Deixe pelo menos 75.
+9c04b67b	Baixe o Windows 10 da Microsoft: escolha Windows 10, o idioma e depois 64-bit Download.
+5025f918	Abra o Assistente do Boot Camp (em Aplicativos > Utilitários) e escolha o arquivo do Windows que você baixou.
+45ffb2e4	Arraste a linha entre macOS e Windows para definir o tamanho do Windows. Ele não pode crescer depois, então escolha bem agora. Clique em Instalar.
+becd7e8a	O Mac reinicia na instalação do Windows. Sem chave, clique em Não tenho a chave do produto. Se pedir uma partição, escolha só a que se chama BOOTCAMP.
+792660ba	Quando o Windows abrir, aparece a janela do Boot Camp. Clique em Instalar: são os drivers da Apple para som, Wi-Fi e teclado.
+42b67742	Para escolher o sistema, segure Option (Alt) enquanto o Mac inicia.
+e916a688	Instalando o Linux
+05912fae	O Linux já está neste Mac
+c8472305	Fica ao lado do macOS com o instalador oficial do projeto Asahi Linux. O macOS fica, e precisa ficar.
+59e90b03	Funciona em M1, M2 e M3 (exceto o Mac Studio com M3 Ultra). M4 e posteriores: ainda não.
+91762b5c	O Touch ID não funciona, e telas externas por USB-C ainda estão em desenvolvimento
+2acdcfab	O macOS precisa manter 38 GB livres, além do espaço que você der ao Linux
+22cbfb41	No M3 o vídeo ainda não tem aceleração, então é lento
+ab1071d8	Só há {1} GB livres. Deixe pelo menos 70.
+25923786	Abra o instalador do Asahi. Ele roda em uma janela do Terminal e pede a senha deste Mac (nada aparece enquanto você digita).
+5de8cea9	Ele pergunta o que fazer: digite r e aperte Enter para diminuir o macOS e abrir espaço, depois digite o tamanho que fica com o macOS.
+660236de	Depois escolha f para instalar no espaço livre, escolha Fedora Asahi Remix e um nome.
+607f745d	No fim ele desliga o Mac. Leia o que está na tela e espere 25 segundos com o Mac desligado.
+d3ae8318	Aperte e segure o botão liga/desliga até aparecer Carregando opções de inicialização, escolha o novo sistema e siga o que ele disser.
+b766de7d	Para voltar ao macOS, segure o botão liga/desliga e escolha Macintosh HD.
+5f06d427	Ubuntu ao lado do macOS. O HackFix baixa a versão para este Mac e prepara o pendrive; você escolhe o espaço.
+74e05237	Este Mac tem o chip T2, então usa o Ubuntu do projeto t2linux. No comum, o teclado e o trackpad não funcionam.
+997a9e9b	Repouso e Bluetooth funcionam só em alguns modelos
+06f3d8b7	O Wi-Fi precisa de uma etapa depois de instalar (veja abaixo)
+80c7417b	Em muitos Macs, a internet durante a instalação precisa de um cabo ou de um celular pelo USB
+bd4236fd	Os modelos de 2016 e 2017 têm problemas com som e repouso
+0ddae4e5	Com {1} GB de memória, o Ubuntu será lento
+2b4c4473	Só há {1} GB livres. Deixe pelo menos 50.
+74ca9e99	Prepare um pendrive de 8 GB ou mais. Tudo nele será apagado.
+d4db6b19	Abra espaço: no Utilitário de Disco, escolha o disco do Mac, clique em Particionar, depois + e, se perguntar, escolha Adicionar Partição (não Adicionar Volume). Dê o nome LINUX, formato ExFAT, e defina o tamanho (40 GB ou mais).
+b6b2bb32	Permita iniciar por um pendrive: desligue e inicie segurando Command-R. No menu: Utilitários > Utilitário de Segurança da Inicialização. Escolha Sem Segurança e Permitir inicialização a partir de mídia externa.
+f1108dec	Conecte o pendrive e reinicie segurando Option (Alt). Escolha o EFI Boot laranja; se houver dois, o da direita.
+9a015cf2	Comece a instalar o Ubuntu. Se ele oferecer software de terceiros, marque.
+c68f7f20	A etapa mais importante: quando perguntar como instalar, escolha Instalação manual. Nunca escolha Apagar disco; isso elimina o macOS.
+0a842e50	Escolha a partição que você criou (dá para reconhecer pelo tamanho e pelo tipo exfat), clique em Alterar, coloque Ext4 e ponto de montagem /. Deixe o resto como está e continue.
+05b7809f	Wi-Fi: quando o Ubuntu estiver rodando, abra o Terminal, digite esta linha e reinicie.
+ce739266	Para escolher o sistema, segure Option (Alt) enquanto o Mac inicia. Macintosh HD é o macOS, EFI Boot é o Linux.
+cb6f71f6	Removendo o Windows
+326a9e4f	Aqui o Windows é um arquivo dentro de um programa, então removê-lo é fácil e não toca no macOS.
+e6dd1d96	Copie do Windows para o macOS os arquivos de que precisa.
+aa273612	Desligue o Windows por dentro.
+3a371325	VMware Fusion: em Janela > Biblioteca de Máquinas Virtuais, clique com o botão direito no Windows, depois Apagar e Mover para o Lixo.
+077bc6ea	Parallels: na Central de Controle, clique com o botão direito no Windows, depois Remover e Mover para o Lixo. UTM: botão direito e Apagar.
+b1f2c166	Esvazie o Lixo para recuperar o espaço. Se também não precisa do programa, arraste-o de Aplicativos para o Lixo.
+270fa19d	O próprio programa da Apple o remove e devolve o espaço ao macOS. Tudo no Windows é apagado.
+57d09c16	O Linux também está lá. Remova-o primeiro, porque o programa da Apple se recusa a funcionar com ele.
+baa40cf4	Você está no Windows agora. Copie seus arquivos para um disco externo, reinicie segurando Option (Alt) e escolha Macintosh HD.
+2a5cc4ac	Copie do Windows os arquivos de que precisa.
+2608cee4	Abra o Assistente do Boot Camp (em Aplicativos > Utilitários).
+33b906d6	Clique em Continuar. Se houver opções, marque só Remover o Windows 10 ou versão posterior.
+5bf78334	Clique em Restaurar e espere terminar. Não desligue o Mac.
+7a6aac96	Se o Assistente do Boot Camp se recusar
+7498c7b9	Garanta que você tem um backup. A Apple só recomenda o próprio programa dela, então use este jeito quando ele se recusar.
+a001495a	Abra o Utilitário de Disco, escolha o disco do Mac à esquerda e clique em Particionar.
+01e675eb	Escolha BOOTCAMP no círculo, clique em − e depois em Aplicar. Não toque em nenhuma outra partição.
+b92e7cd3	Removendo o Linux
+f6a80abc	O HackFix remove só as partições do Linux e devolve o espaço ao macOS. O macOS e os seus arquivos nele não são tocados; tudo no Linux é apagado.
+6cd9bbc6	Isto é feito pelo macOS: reinicie segurando Option (Alt), escolha Macintosh HD e abra a edição do HackFix para Mac.
+d4ca7db9	Deixe o macOS como padrão: Ajustes do Sistema > Geral > Disco de Inicialização, e escolha Macintosh HD.
+f5fc0a56	Conecte o carregador, abra o HackFix e clique em “Remover o Linux”.
+e885d643	Espere até ele dizer que terminou. O Mac pode travar por um tempo enquanto o macOS cresce; isso é normal.
+59cb5d6b	Ligue a proteção de novo: inicie segurando Command-R, depois Utilitários > Utilitário de Segurança da Inicialização > Segurança Total.
+22aebb60	À mão no Terminal (só se você se dá bem com comandos)
+0754ad5d	Veja as partições. As do Linux se chamam Linux Filesystem.
+6482f768	Para cada partição do Linux, com o número dela no lugar de diskXsY.
+84b0a9a7	A pequena partição Apple_APFS do Linux (cerca de 2,5 GB), e depois a partição EFI logo em seguida, com o comando acima.
+bcdf9cd1	Nunca toque em Apple_APFS_ISC, Apple_APFS_Recovery ou na partição grande. Sem elas o Mac não inicia.
+1b585e8f	Não toque na primeira partição EFI nem na Apple_APFS.
+41f8ae6f	Devolva o espaço, com o número da partição Apple_APFS grande.
+c88c54a2	Voltar ao macOS, com a versão mais nova
+d9d6ec50	Com o segundo jeito abaixo, a própria Apple escolhe a versão certa para este Mac.
+242f587d	A última versão que a Apple fez para este Mac: {1}. Não há nada mais novo para este modelo.
+e9386b03	A última versão para Macs Intel: {1}. As seguintes são só para o chip da Apple.
+e3c7a787	A versão mais nova para este Mac: {1}.
+8bb7ba71	A última versão para Macs Intel é o macOS 26 Tahoe, e modelos mais antigos param antes. O segundo jeito abaixo escolhe a certa sozinho.
+bb0422c7	Se o macOS funciona e você só quer a versão mais nova: Ajustes do Sistema > Geral > Atualização de Software. Seus arquivos e apps ficam.
+960fcc58	Para o instalador completo: no Mac, o HackFix o baixa da Apple para Aplicativos.
+ca29f7e5	Abra e clique em Continuar. Ele instala por cima do que existe sem apagar seus arquivos.
+127ef673	Ou crie um pendrive do macOS (32 GB) para um Mac que não inicia, ou para uma instalação limpa.
+fd4a4243	O macOS sumiu ou não inicia?
+129afd37	Desligue. Segure o botão liga/desliga até aparecer Carregando opções de inicialização, depois escolha Opções e Continuar.
+f077f904	Conecte ao Wi-Fi, escolha Reinstalar macOS e siga as etapas. Seus arquivos ficam, a menos que você apague o disco.
+7cc48634	Se essa tela não aparecer de jeito nenhum, o Mac precisa de outro Mac e um cabo USB-C para voltar (Reviver ou, se falhar, Restaurar, que apaga tudo).
+b2152689	Conecte o carregador. Ligue o Mac segurando Option-Command-R até aparecer o globo. Em um teclado do Windows: Alt-Windows-R.
+7aef9233	Escolha seu Wi-Fi e digite a senha. A Apple baixa a versão mais nova que serve neste Mac.
+3173cc6f	Para apagar tudo (Windows e Linux também): Utilitário de Disco > Visualizar > Mostrar Todos os Dispositivos, escolha a linha de cima, clique em Apagar: nome Macintosh HD, formato APFS, esquema Mapa de Partição GUID.
+027df4b1	Feche o Utilitário de Disco, escolha Reinstalar macOS e siga as etapas. Mantenha o Mac conectado à internet.
+6644e1ce	Se instalar uma versão antiga, atualize pela Atualização de Software quando estiver rodando.
+80bb572b	Antes de apagar o disco, tenha certeza de saber o Apple ID e a senha; o Mac pode pedir.
+ddd5a39e	Você está no Windows agora. Copie seus arquivos para um disco externo.
+b81fc5a7	O macOS vai pedir sua senha
+438ca130	O pendrive é pequeno demais
+2400753b	Gravando o pendrive
+4c56c5f2	Cancelado. O pendrive precisa ser feito de novo.
+cb741089	Verificando o pendrive
+20ea0a0d	O pendrive devolveu dados errados. Tente outro.
+a543bf0b	O instalador não é assinado pela Apple ou está incompleto. Apague-o de Aplicativos e baixe de novo.
+9318e9ce	Preparando o pendrive
+792e0d13	Copiando o macOS para o pendrive. Leva de 10 a 40 minutos.
+67764bb0	boot-args passa a ser: {1}
+071501db	Antes de restaurar {1}
+09bae7ac	Antes de mover o EFI para este disco
+6496059e	Concorde primeiro com os termos de uso
+baec6010	Abra o EFI primeiro, para as mudanças terem para onde ir
+9df05828	Mostrar o texto de inicialização
+aaced6b4	Deixe ligado até a máquina ficar estável: se ela parar, o texto na tela diz por quê.
+1c07427e	Seletor de sistema
+7632e691	O menu onde você escolhe macOS ou Windows cada vez que a máquina inicia.
+1745303b	Esperar eu escolher
+225abfbe	Esperar 5 segundos
+e5c4e3fa	Esperar 10 segundos
+f4278253	Esperar 30 segundos
+32ffabea	Oculto (segure Option ao iniciar para mostrar)
+e05bea4b	Idioma do instalador
+071aeae4	Você pode mudar dentro do macOS quando quiser.
+e1253073	Layout de áudio
+42c59402	Se não há som, ou falta o microfone ou o fone, tente outro número aqui.
+08d51bd1	O Windows vê a identidade real da máquina
+0bb6b6dd	Sem isto, o Windows iniciado pelo menu do OpenCore vê um Mac e pode pedir para ser ativado de novo.
+b89e0747	Desligar a placa de vídeo dedicada no macOS
+2b987753	Economiza bateria e calor quando a placa não tem driver. O Windows não é afetado.
+9939b762	Modelo de Mac
+a67ae0ce	O mais parecido é escolhido para você. Se mudar depois de criar um número de série, crie um novo para o novo modelo.
+d8128693	Ajuste de tela Intel
+25e457fd	Se a tela fica preta ou o HDMI falha, tente outro ajuste (ig-platform-id).
+18be27d6	A BIOS dá menos de 96 MB ao vídeo Intel
+1c052a69	Deixe ligado se você não conseguiu mudar o DVMT Pre-Allocated. Se colocou 96 MB ou mais na BIOS, desligue.
+7df9391a	A tela do notebook apaga quando o macOS assume (Intel 11ª ger.)
+dc0a18eb	Tente só se a tela apagar depois do texto de inicialização.
+275655b9	Registrar o OpenCore na lista de inicialização da BIOS
+3c4b06b4	Útil quando o EFI já está no disco interno: o OpenCore continua em primeiro mesmo se o Windows mudar a ordem. Deixe desligado em um pendrive.
+120a8dde	Mostrar entradas extras no seletor
+9747d572	Como Recuperação e redefinir NVRAM. Quando desligado, aperte a barra de espaço para vê-las.
+700dea72	Se a inicialização parar em EB|#LOG:EXITBS:START, tente o outro valor.
+0c27973a	A mesma parada; placas de 2020 em diante geralmente precisam dele desligado.
+632e6cca	Necessário em placas Z390 e posteriores.
+f684dabd	Para máquinas antigas (antes de 2018). O oposto de RebuildAppleMemoryMap.
+0e4e6213	Para máquinas mais novas (2018 em diante).
+c282b4f4	Vai junto com RebuildAppleMemoryMap.
+6a121bd6	Desligue só se o CFG Lock estiver desativado na BIOS.
+b9bd923d	Ignora o VT-d. Placas de rede Aquantia e algumas I225 precisam dele desligado.
+e2599552	Se a BIOS se redefine depois de usar o macOS.
+b55779d3	Só para macOS 10.15 e anteriores; precisa estar desligado nos posteriores.
+63b4d412	Se o teclado ou o pendrive some durante a inicialização.
+57e73a67	Para máquinas HP cujos discos não aparecem no seletor.
+ed88672f	Argumentos de inicialização extras
+82cbfa6e	Separe com espaços. Argumentos controlados por outras opções não aparecem.
+01e01d0f	Argumentos de inicialização demais
+e4ff713d	Este argumento não é aceito aqui: {1}
+cc31939d	{1}: este valor não está disponível: {2}
+b8d31e85	ligado
+b4dc66dd	desligado
+43f37f77	para notebook
+920ee1b3	com monitor
+60159207	sem monitor
+4bc9b527	Este é um processador ARM (Snapdragon). O macOS roda só em processadores Intel e AMD, ou nos da própria Apple.
+8b79fa97	Placas Threadripper precisam de um mapa de memória (MMIO) feito à mão pelo guia.
+8ea9227e	Este processador é mais antigo do que os patches AMD suportam.
+e0fba78f	Este processador não é compatível.
+cd96ab96	Há quem tenha rodado o macOS em processadores Core Ultra de mesa, mas eles precisam de uma placa de vídeo compatível, como uma RX 6600, e não há uma receita estabelecida para este app seguir.
+1e3afbd2	Algumas pessoas iniciaram o macOS em processadores Core Ultra, mas nenhum método está comprovado o suficiente ainda.
+a6fb6ba3	Os processadores Core Ultra mais novos (Lunar Lake e Panther Lake) têm um vídeo sem nenhum driver para macOS, nem mesmo em teste.
+b77223e8	Processadores de workstation e servidor (X79/X99/X299) precisam de etapas extras do guia.
+b6d39710	Este processador é antigo e as máquinas dele geralmente não têm UEFI, de que este app precisa.
+c12773bc	O macOS não roda neste tipo de processador (como Atom e a maioria dos Celeron N e Pentium N).
+54aac653	Processador
+337253f2	Wi-Fi
+8bb29098	Bluetooth
+681e1209	Ethernet
+517832ef	Teclado e touchpad
+a69c4dec	Armazenamento
+ba7af0b7	Impressão digital
+bd32a7df	{1} precisa do {2} ou posterior.
+ccd90e20	O macOS 13 e posteriores precisam de AVX2, que este processador não tem. O macOS 12 é o último que serve.
+52d74a50	Roda com os patches AMD, que são adicionados para você. Docker, máquinas virtuais e alguns apps da Adobe não vão funcionar.
+d79d91ef	A Apple nunca usou este processador, então ele é apresentado ao macOS como o compatível mais próximo.
+72e8712a	Compatível.
+bcef8319	Nenhuma placa de vídeo aqui tem driver nesta versão.
+acb33d04	Sua placa roda pelo projeto experimental {1}, que só cobre de {2} a {3}.
+299b073b	Uma placa como uma RX 580 ou RX 6600 resolve.
+4f041677	A placa precisa de outro ID, e a posição dela não é conhecida.
+24374dd4	Ela será apresentada com o ID de uma placa compatível da mesma família.
+eacec510	A Apple retirou o driver dela no macOS 13; ela roda com o do Kaby Lake. É muito usado, mas uma grande atualização pode quebrar.
+f5c13b33	Compatível com aceleração total; os ajustes são escritos para você.
+bf3b71f1	Compatível. O ajuste que evita a tela preta é adicionado.
+9263f118	Compatível com a Apple sem fazer nada.
+8873cc6e	Não tem driver nesta versão. Conecte o monitor à outra placa e, se a inicialização parar nela, desative-a na BIOS.
+35e23dd5	Não vai funcionar nesta versão, então é desligada só no macOS. O Windows não é afetado.
+2e830f14	Não vai funcionar no macOS e vai continuar gastando bateria. Se a BIOS puder desligá-la (iGPU only ou UMA), faça isso enquanto usa o macOS.
+b5bcd4d3	Uma porta HDMI ligada a ela não vai funcionar no macOS.
+31ae1bbc	Nenhum chip de áudio conhecido foi encontrado. Áudio USB, Bluetooth e do monitor funcionam.
+a1d70ff9	O AppleALC não lista este chip. Áudio USB e Bluetooth funcionam.
+4918dbb4	A Apple retirou o driver de áudio do macOS 26. O SimpleHDA é adicionado para trazê-lo de volta; é novo e pode não funcionar em todo lugar.
+a08d7ab3	Funciona com o AppleALC. Talvez você precise tentar mais de um número de layout.
+8dd99690	Funciona com o itlwm e o app HeliPort; no macOS 26 os resultados variam. O AirDrop não vai funcionar.
+2a36a8ab	Funciona com o itlwm; você escolhe as redes no app HeliPort. O AirDrop não vai funcionar.
+0030590e	A Apple a retirou no macOS 14. O SimpleBCM é adicionado; é um projeto novo.
+eef21827	Compatível, geralmente com AirDrop.
+9816e67a	Esta placa não tem um driver estável para macOS. Troque por uma Intel, ou use um cabo ou o celular pelo USB.
+21269768	{1} é adicionado.
+e5e58490	Usa o driver da própria Apple; o VT-d precisa estar ligado na BIOS.
+0f36f996	O HackFix não conhece esta placa de rede.
+e8e242b2	A instalação precisa de conexão. Tenha um adaptador USB Ethernet ou o celular pelo USB prontos.
+244a3f5b	O Wi-Fi não funciona durante a instalação, e a instalação precisa de conexão. Tenha pronto um adaptador USB Ethernet, ou um iPhone compartilhando a conexão pelo USB.
+6e9ef898	Os kexts de firmware dela são adicionados.
+37ba5363	O BrcmPatchRAM é adicionado.
+33838722	O teclado usa o VoodooPS2 e o touchpad o VoodooI2C. Tenha um mouse USB à mão na primeira vez.
+89183f05	Pelo VoodooPS2. Tenha um mouse e um teclado USB à mão na primeira vez.
+2db4ed23	O leitor de impressão digital não funciona no macOS.
+0152fd69	Esta unidade é conhecida por travar o macOS. Instale em outra, ou troque-a.
+d40397e7	O macOS não vê discos neste modo. É preciso mudar para AHCI na BIOS; o guia aqui mostra como preparar o Windows antes.
+91b9ff1b	Nenhuma versão do macOS serve nesta máquina como ela está.
+414b117c	É a versão em que a maior parte do seu hardware funciona, e ainda é recente. O macOS 26 é mais novo, mas a Apple retirou o driver de áudio dele, e só um complemento novo o traz de volta.
+b5c1fa28	É a única versão que o driver de vídeo suporta.
+bb61d756	O macOS mais novo que roda em Intel e AMD, e ele suporta as partes essenciais desta máquina.
+d049a988	A última versão que seu processador roda, já que as seguintes precisam de AVX2.
+932e4fb5	A última versão com driver para o seu vídeo.
+adfa5f87	O servidor da Apple respondeu com o código {1}. Tente de novo daqui a pouco.
+43e122c4	Parte do download do macOS está danificada. Baixe de novo.
+826c2a39	O download do macOS é maior do que deveria. Baixe de novo.
+7e5c6767	Verificando {1}
+ca2e819b	Perguntando ao servidor da Apple sobre {1}
+d5e72f6e	Baixando {1} da Apple
+ff9bd036	Esta correção depende do WhateverGreen, que não pode rodar junto com {1}
+4dfbd4e3	Esta correção é só para vídeo Intel da 11ª à 14ª geração
+6667b2a8	O WhateverXe cobre do macOS 11 ao macOS 26
+25f46c86	entra em conflito com WhateverXe
+1c45810a	SIP: abrir a parte de que o driver precisa ({1})
+3b64047b	Possível, com um driver experimental
+dffd56b2	Versão sugerida: {1}.
+ed41e14e	Instale em outro disco ou ao lado do Windows, e não dependa dele para trabalho importante.
+17f6ee60	Placa: {1} ({2})
+82123609	Para macOS em um notebook, procure um processador Intel da 6ª à 10ª geração com o vídeo integrado.
+a4294b66	Sua máquina está como estava: o app não mudou nada.
+103e7e97	O macOS não pode ser instalado nesta máquina
+aa4d75de	Possível, mas à mão e não com este app
+6e18542a	Ainda não é possível
+13565eea	O processador funciona com o macOS, mas o vídeo ({1}) não tem driver.
+3613f9c5	O processador funciona com o macOS, mas nenhuma placa de vídeo reconhecível foi encontrada.
+d7668f80	Nenhuma versão do macOS roda ao mesmo tempo o processador e o vídeo ({1}).
+9d7e1e29	Possível, com outra placa de vídeo
+a6ac96a3	Uma placa como uma RX 580 ou RX 6600 resolve. Coloque uma e confira de novo.
+fb9408a3	Se a máquina é pequena demais para uma placa, o macOS não pode ser instalado nela.
+0e1e1665	Nenhuma versão do macOS roda ao mesmo tempo o processador e o vídeo ({1}), e o vídeo de um notebook não pode ser trocado.
+f094ce5f	é compatível com a Apple
+35ef46e2	tem um driver experimental ({1})
+4865a08a	Um ajuste da BIOS precisa mudar primeiro
+b9074ca6	O vídeo do processador ({1}) não tem driver para macOS, e a tela está ligada a ele agora. Sua outra placa ({2}) {3}.
+f246d558	Entre na BIOS e procure Discrete GPU only, dGPU Mode, MUX ou Discrete Graphics. Escolha, depois abra o app e confira de novo.
+706efb82	Se você já escolheu e ainda vê esta mensagem, procure também um ajuste que desligue o vídeo do processador (Integrated Graphics).
+ea2b099f	Se a sua máquina não tem esse ajuste, o macOS não pode ser instalado nela.
+63ff3f4a	Nenhuma placa de vídeo reconhecível foi encontrada.
+49c67146	O vídeo ({1}) não tem driver em nenhuma versão do macOS, da Apple ou de qualquer projeto externo. Sem ele o macOS fica lento demais para usar, e o vídeo de um notebook não pode ser trocado.
+dfcb7c16	Bateria
+60320c98	Este é um Mac de verdade com chip da Apple
+0959f13b	O HackFix é para PCs com macOS, então não há nada para corrigir aqui. Você ainda pode abrir o EFI do disco ou pendrive de outra máquina.
+35f65e53	Saiu um driver novo para uma peça desta máquina: {1}
+63f2673e	OpenCore não detectado
+7315022a	As correções de EFI só funcionam com o OpenCore. Se você o usa, ligue ExposeSensitiveData em Misc › Security. Se usa o Clover, pense em mudar para o OpenCore.
+d6a28535	O OpenCore é antigo demais para o macOS 26
+bd4b805b	É preciso a versão 1.0.5 ou posterior para os kexts carregarem. Atualize o próprio OpenCore pelo guia, já que a estrutura do config.plist muda.
+f465adf4	OpenCore detectado
+cc1dfb05	O macOS 26 é a última versão oficial para Intel e AMD
+86305de7	A Apple abandonou a Intel no macOS 27 e o OpenCore não o suporta. Um projeto experimental, o Liberator, já o iniciou em um PC de mesa e não foi testado em notebooks, então não use na sua máquina principal.
+ae3d026c	O modelo de Mac escolhido é mais antigo que o sistema
+18988b6d	{1} vai até o macOS {2}, então as atualizações não aparecem sozinhas. A correção as mostra sem mudar o modelo.
+bb8a0f81	As atualizações podem não aparecer nos Ajustes
+06d12a27	Desde o macOS 14.4 este modelo precisa de um ajuste extra. Pule se as atualizações aparecem.
+d52ade64	Mensagem "Memory modules misconfigured"
+09b8afec	Aparece em qualquer PC que se passa por um MacPro7,1 e é inofensiva. A correção a esconde.
+5077dde0	A causa provável é o driver de Wi-Fi.
+666db81a	A causa provável é o driver de Bluetooth. Atualize os kexts; se continuar, desative o IntelBTPatcher.
+2c740f7b	A causa provável é a unidade NVMe. O NVMeFix ajuda, mas as Samsung PM981 e PM991 e a Micron 2200S precisam ser trocadas.
+36e7d10d	A causa provável é o driver do touchpad ou do teclado.
+3b9197f9	A causa provável é o driver de áudio.
+c34c536e	A causa provável é o driver de vídeo AMD. Versões mais novas do Lilu e do WhateverGreen corrigem os kernel panics do macOS 26.
+a9cba115	A causa provável é a configuração do vídeo Intel.
+ff18b916	Acontece ao entrar em repouso. A correção evita o kernel panic; um mapa USB elimina a causa.
+441297d9	A causa provável é o USB. Faça um mapa de portas.
+ee882a9b	Os relógios dos núcleos do processador estão fora de sincronia.
+100b02d4	A causa é o gerenciamento de energia da CPU: o CFG Lock está ligado, ou há um kext antigo em uso.
+e4c1c627	O sistema travou até ser interrompido, geralmente pelo disco ou pela placa de vídeo.
+6bf72444	Atualizar os kexts costuma ajudar.
+8a1f18dd	Kernel panics nos últimos 14 dias: {1}
+0b789aee	Não dá para ler a temperatura e a velocidade da AMD
+9d82ffe8	A correção adiciona os kexts do Ryzen. Máquinas virtuais, Docker e alguns apps da Adobe não rodam em AMD, e isso não tem correção.
+4695b8ed	Não dá para ler temperaturas e ventoinhas
+573aec50	Opcional, para apps como iStat ou Stats.
+930d51c5	O gerenciamento de energia da CPU está desligado
+2398e651	O processador pode ficar em uma só velocidade. Em Haswell e mais novos, a correção adiciona o SSDT-PLUG. Processadores mais antigos precisam do ssdtPRGen.
+09a23f5f	A inicialização mostra texto de depuração
+6e7de5bd	Este é um modo de diagnóstico. Desligue quando a máquina estiver estável.
+d5b851fa	Veja no Monitor de Atividade.
+cbeecb14	Acontece quando a máquina está quente ou um kext travou. Limpe as ventoinhas e atualize os kexts.
+eb1ba222	Normal depois de uma instalação ou atualização; termina sozinho.
+3a6797f8	Acontece quando falta aceleração de vídeo.
+b583bad7	Um processo está usando muita CPU
+5729af2b	A aceleração de vídeo funciona
+4f047293	Falta a última peça do driver de vídeo
+d2df94a5	A parte do EFI está rodando; falta a parte dentro do macOS. Este botão a baixa da página do projeto WhateverXe (cerca de 95 MB), verifica e instala. Reinicie depois. Você pode removê-la quando quiser em “Desfazer mudanças do sistema”.
+71435c71	O vídeo Intel Xe precisa de um driver experimental
+5b27bd1d	A placa precisa de um driver experimental: {1}
+bf82d811	A placa AMD precisa de outro ID
+c3b312c4	É de uma família compatível, mas tem outro ID. A correção a apresenta com o compatível.
+4f986f77	Sem aceleração de vídeo
+a3d024b1	A mesa ficará lenta e sem transparência. A correção escreve os ajustes de {1} para a sua GPU ({2}). Se a tela ficar preta depois, inicie pelo pendrive e restaure o backup.
+eba2d3d5	A placa é compatível, mas está sem aceleração
+9995b7c7	Confira se o WhateverGreen está presente, e se na BIOS o CSM está desligado e o Above 4G Decoding ligado.
+76bb8fb6	Este macOS retirou o driver da sua placa
+d719b66d	Um macOS mais antigo é a resposta mais segura. O OpenCore Legacy Patcher traz muitos drivers de volta, mas não suporta oficialmente Hackintoshes, precisa do SIP parcialmente desligado e tem que ser rodado de novo após cada atualização. Confira na página dele se cobre a sua versão.
+63ac301c	Nenhuma placa de vídeo compatível
+05353a26	Este macOS não tem driver para a sua placa. Em um PC de mesa, uma placa como RX 580 ou RX 6600 funciona direto. Em um notebook não há solução oficial.
+59040cbf	O vídeo Skylake roda com um contorno
+a8926415	A Apple o retirou no macOS 13, e ele roda como se fosse Kaby Lake. Uma grande atualização pode quebrar.
+56e86801	Gasta bateria e gera calor. Uma porta HDMI ligada a ela não vai funcionar no macOS.
+7258b011	Uma placa de vídeo está ligada mas não pode ser usada
+b331be82	{1} ({2}) não tem driver neste macOS.
+1545bd24	A correção a esconde só do macOS; o Windows não é afetado.
+85c19902	Brilho e volume de um monitor externo
+1f527046	O macOS não controla isso sozinho. O app gratuito MonitorControl liga as teclas do seu teclado a eles.
+43e9f6a2	O controle de brilho funciona
+a110d5a4	O brilho está esperando o driver de vídeo
+7411c3be	O SSDT-PNLF está presente. O controle começa a funcionar quando o driver de vídeo funcionar.
+70366770	O brilho está definido, mas inativo
+88a42632	O SSDT-PNLF está presente, então a causa provável é a configuração do vídeo. Se a aceleração funciona, tente esta correção.
+97f7b42d	Falta o controle de brilho
+96c64e46	A correção adiciona o SSDT-PNLF e o WhateverGreen.
+b641b7b6	As teclas de brilho precisam de ajuda
+af249ee5	Pule se suas teclas de brilho funcionam. Se não, o BrightnessKeys resolve na maioria dos notebooks.
+980acc3b	Áudio interno detectado
+2f5808f3	Se o som sumir depois de usar o Windows, desligue o Windows segurando Shift e depois inicie o macOS.
+8a922e0d	O macOS 26 não traz mais o driver de áudio
+b33de4b3	A correção adiciona o SimpleHDA, um projeto novo que traz o driver de volta ao iniciar sem tocar em arquivos do sistema. Se continuar sem som, clique em “Sem som” e o app tenta outro ajuste.
+612aa297	Este notebook usa Intel Smart Sound, cujo microfone interno não tem driver para macOS, então você provavelmente vai precisar de um externo.
+bc0e88dd	Alto-falantes encontrados, microfone ausente
+54f01ee5	Geralmente o chip de áudio precisa de outro ajuste. Clique em “O microfone ou a entrada de fone não funciona” e o app os tenta um após o outro.
+91af91a0	Sem áudio interno
+707f5ce2	A correção adiciona o AppleALC com o ajuste mais próximo da sua máquina. Se continuar sem som, clique em “Sem som” e o app tenta outro.
+f880e425	Bateria não detectada
+9ebfc86f	A correção adiciona o SMCBatteryManager e o ECEnabler. Ignore se a bateria foi retirada ou morreu.
+0e1212f6	Ciclos de carga: {1}.
+162979fc	Saúde da bateria: {1}%.
+7009d217	A própria bateria está gasta.
+56a76ccd	Bateria detectada
+b6ef32a9	O driver do teclado do notebook não está carregado
+c9a6eb82	Se o teclado interno não digita, a correção adiciona o VoodooPS2. Pule se ele digita.
+b459073f	Driver do teclado carregado
+b28d699d	Dispositivo de toque {1} sem driver
+bc0abf21	Se os gestos do touchpad funcionam, isto é provavelmente a tela de toque. Se não, a correção adiciona o driver. Algumas máquinas também precisam do SSDT-GPIO do guia.
+a14ecc4a	Driver do touchpad carregado
+c37aef06	Tipo de touchpad desconhecido
+18d113de	A maioria dos notebooks antigos funciona com o VoodooPS2. Para um ThinkPad, veja a correção SMBus no guia de sintomas.
+e6f966d7	Tocar para clicar está desligado
+c69b3a7b	É por isso que tocar duas vezes no touchpad não abre as coisas.
+30558d26	O macOS não tem driver para ele, e não há correção.
+60f96ede	Este modelo exato da Goodix tem um projeto experimental, o NativeTouchID.
+1f9fe788	Leitor de impressão digital
+6d3f0187	Câmera não detectada
+413e85b5	A maioria das câmeras de notebook é USB e funciona sozinha. Se a sua sumiu, as causas comuns são um mapa de portas USB incompleto ou uma chave que desliga a câmera.
+f2313816	Placa de rede Aquantia
+35da206d	Os tipos AQC-107 e AQC-113 usam o driver da própria Apple. Se a sua não funciona, a correção ativa o suporte; o VT-d precisa estar ligado na BIOS.
+36027d3c	O HackFix não conhece esta placa de rede
+50129e7c	{1} ({2}). Procure o driver dela no guia. Um adaptador USB Ethernet funciona sem driver.
+9d3f4dbf	A Ethernet não tem driver
+25ddde05	A correção adiciona {1} para {2}.
+63bec17c	A interface de rede en0 não é interna
+e02177e6	Isto impede a App Store, o iMessage e o FaceTime. A correção marca sua placa Ethernet. Se é a própria ordem que está errada, redefina as interfaces pelo guia de sintomas.
+fc2c4679	Driver de Wi-Fi Intel carregado
+eeb4a692	O Wi-Fi Intel não tem driver
+f222179e	A correção adiciona o itlwm. Depois instale o HeliPort para escolher uma rede. No macOS 26 os resultados variam, e o AirDrop não funciona.
+b9e4d3cc	O Wi-Fi Broadcom está configurado
+9c9fc877	O Wi-Fi Broadcom foi retirado no macOS 14
+3e16b31c	Pule se funciona para você, por exemplo com o OpenCore Legacy Patcher. Se não, a correção adiciona o SimpleBCM, um projeto novo que o faz rodar sem tocar em arquivos do sistema.
+c90ddb81	A placa é compatível. Se não funciona, a correção adiciona o AirportBrcmFixup.
+448cc015	Este Wi-Fi Realtek tem um driver experimental
+21922ce6	O projeto Feixiao cobre esta família e é instalado à mão pela página dele. Trocar por uma placa Intel é mais seguro.
+03fd19d7	O projeto AirPort_RTW89 cobre esta placa, com AirDrop em alguns modelos. É uma prévia e é instalado à mão pela página dele.
+28ea3a0d	Troque por uma placa Intel, ou use Ethernet ou o celular pelo USB.
+d376e164	Placas Atheros antigas funcionavam até o macOS 10.15.
+ebe204a1	Esta placa Wi-Fi não tem driver para macOS
+9dbca101	O Bluetooth funciona
+a91e3b5e	O macOS 26 também precisa de -ibtcompatbeta, que a correção adiciona.
+507f4517	O próprio módulo Bluetooth não aparece no USB, então, se a correção não ajudar, a porta dele falta no seu mapa USB.
+ece79048	O Bluetooth não está funcionando
+cb4bc6af	A correção adiciona o kext de firmware da Intel e o BlueToolFixup.
+41c9d6d2	O Bluetooth Broadcom não está funcionando
+a933000a	A correção adiciona o BrcmPatchRAM e seus companheiros.
+1a2ca174	Este Bluetooth não tem driver para macOS
+31e4a3e4	Use outra placa ou um adaptador do guia.
+849d0db5	Bluetooth não detectado
+dfebd401	Se esta máquina tem Bluetooth, a porta USB dele provavelmente falta no mapa de portas.
+d68d711f	Os ajustes de repouso podem acordar a máquina
+3d67862c	Ajustes: {1}. A correção os desliga; você pode desfazer.
+6ad48aee	Os ajustes de repouso parecem certos
+bbc9f53c	Apps que impedem o repouso agora
+edf4c3d4	Se a máquina acorda segundos depois de repousar, a correção cobre este firmware.
+b6acfb73	Motivos recentes de despertar
+9e91000d	XHC ou EHC significa que um dispositivo USB a acordou; um mapa de portas USB resolve.
+0c0f11b1	O disco avisa que está falhando
+0096ddb8	Copie agora seus arquivos importantes para outro disco e troque este.
+d1ba2188	Só {1} GB livres
+9d00f7f9	Isto deixa o sistema lento e impede atualizações. Libere espaço em Ajustes › Geral › Armazenamento.
+c845a862	Portas USB demais
+fa97341a	{1} portas em um controlador; o macOS permite 15. Isso costuma estragar o repouso e o Bluetooth. Para mapear é preciso conectar algo em cada porta: use o USBToolBox no Windows.
+ad38a7a6	As portas USB podem carregar devagar
+a729dcdf	Opcional: se celulares carregam devagar ou pendrives desconectam, a correção informa ao macOS quanta energia as portas podem dar.
+a8b87969	O TRIM está desligado em um SSD SATA
+6582e92a	Sem ele a unidade fica lenta com o tempo. A correção o liga.
+a2b327d5	O armazenamento está em modo RAID ou VMD
+91faaa97	O macOS não vê os discos atrás dele. Mude para AHCI na BIOS. Se o Windows está instalado nele, prepare o Windows antes ou ele deixa de iniciar.
+9fe37b21	Unidade NVMe Samsung
+2f16dfb0	Alguns modelos OEM (PM981, PM991) causam kernel panics. Se você os vê, a correção adiciona o NVMeFix; se continuarem, troque a unidade.
+66efadd6	Economia de energia do NVMe
+2f7d1b62	Opcional: o NVMeFix reduz o calor e o consumo.
+187f0bbb	O leitor de cartões não tem driver
+5aea9483	Se você usa cartões SD, a correção adiciona o driver da Realtek.
+961ee367	O pendrive precisa ser FAT32. Formate-o primeiro com o botão ao lado.
+7639ff59	Falta espaço livre no pendrive: são necessários {1} MB
+8a85e4f8	Copiando arquivos para o pendrive
+27a67c07	O pendrive já tinha uma pasta EFI; agora ela se chama {1}
+13a38907	O EFI está no pendrive
+2cf51b36	O instalador do macOS está no pendrive
+cafc2b34	Este pendrive não está conectado
+150884bf	O pendrive precisa ser FAT32. Formate-o primeiro.
+ecc62f11	O pendrive é pequeno demais. Use um de 4 GB ou mais.
+9ecd77cc	Crie o EFI primeiro
+f7ef00d6	O download parou por causa da conexão. Confira e tente de novo. ({1})
+2219bd71	macOS {1} em {2}
+64a1c9ce	Ligue o texto de inicialização com esta correção e fotografe as últimas linhas antes de parar.
+4868b919	Procure aqui uma palavra da última linha, como EXITBS, PCI ou Waiting for root device.
+0f5cddff	A máquina não inicia? Conecte o disco ou o pendrive de inicialização dela a um Mac que funcione e abra aqui aquele EFI.
+76d6c43f	Parado no logo da Apple sem pista do motivo
+9f659e53	Isto vem dos ajustes de Booter ou dos patches do processador, antes de o próprio macOS iniciar.
+f4eeee35	Intel: ligue AppleXcpmCfgLock, ou desligue o CFG Lock na BIOS.
+1820f37d	Placas de 2020 em diante: desligue SetupVirtualMap. Nas antigas: deixe ligado.
+19870532	AMD: renove os patches e confira o número de núcleos. A correção AMD daqui usa o número de núcleos da máquina onde o HackFix está rodando.
+e57b6abd	Parado em EB|#LOG:EXITBS:START
+e6f79b09	Atualize a BIOS, ligue Above 4G Decoding e desligue o CSM.
+51fa5d96	Se não houver a opção Above 4G, use esta correção. Nunca use as duas juntas.
+8344c364	Placas Intel série 300 e mais novas precisam do SSDT-AWAC; notebooks antigos precisam do SSDT-HPET da ferramenta SSDTTime.
+d39e8663	Parado em PCI configuration begin, RTC, HPET ou previous shutdown cause
+c1025ee0	Por um pendrive: tente uma porta USB 2.0, depois outra, e ligue XHCI Handoff na BIOS.
+649b6077	Por um disco SATA: coloque o armazenamento em AHCI e, se o controlador não for compatível, use a correção SATA.
+f927b232	Por NVMe: Samsung PM981 e PM991 e Micron 2200S não funcionam.
+070f0d21	Sinal de proibido ou Waiting for root device
+413ba4e2	AMD RX 5000 ou 6000: use a correção Navi.
+63621d99	Intel: use a correção de aceleração Intel. Se a BIOS dá menos de 64 MB à GPU e não muda, adicione a correção DVMT.
+d73fc77a	PC de mesa: tente outra saída de vídeo, e ligue o monitor na placa de vídeo, não na placa-mãe.
+04d8ac88	Placas NVIDIA da série GTX 900 em diante não têm driver oficial.
+b034229d	Tela preta depois de gIOScreenLockState ou antes da janela de login
+0e8dee9c	Em muitas máquinas, principalmente Dell, HP, X99, X299 e AMD, a causa são relógios da CPU fora de sincronia.
+5ed94113	Congela logo antes ou depois da janela de login
+5bb3784d	O modelo de Mac no config.plist é mais antigo que o sistema. O melhor é um modelo mais novo com um número de série novo, pelo guia.
+a351ae9c	O macOS 26 suporta MacBookPro16,1, 16,2 e 16,4, iMac20 e MacPro7,1.
+7b4ca7e0	"This version of Mac OS X is not supported"
+603199e8	A correção faz o OpenCore mostrar todos os discos.
+24f2ac37	Aperte a barra de espaço no menu para mostrar a Recuperação e as ferramentas ocultas.
+2f656d67	O HfsPlus.efi precisa estar presente para pendrives de instalação.
+111bb814	O menu de inicialização está vazio ou falta um disco
+07663c85	no vault provided: desligue o Vault.
+3e5929f8	Security Violation: desligue o SecureBootModel e ligue de novo quando a máquina iniciar.
+07c89ee5	"no vault provided" ou "Security Violation"
+b08caf5c	Desde o macOS 11.3 o XhciPortLimit precisa estar desligado, com um mapa de portas no lugar.
+483f81ac	Reinicia em AppleUSBHostPort::createDevice
+ac1b026e	O macOS não consegue gravar na NVRAM. Em placas Intel série 300 de verdade (Z390, B360, H310, H370, Q370) a correção resolve.
+ea7eef31	Dê meia hora primeiro; às vezes termina sozinho.
+c5e521fe	O instalador trava em 2 minutos restantes
+3021ea75	Você precisa de internet por cabo ou do celular pelo USB, com o kext de Ethernet no EFI.
+668dc5d5	Acerte o relógio no Terminal: sntp -sS time.apple.com
+45d98254	“Não foi possível contatar o servidor de recuperação”
+867a19ee	Escolha Visualizar, depois Mostrar Todos os Dispositivos, e apague o disco inteiro, não a partição. Tudo nele é eliminado.
+1b96b1da	Se não aparece: mude RAID, VMD ou Optane para AHCI na BIOS.
+d98be318	Se um disco SATA ainda não aparece, tente a correção SATA.
+df1b8616	O Utilitário de Disco não consegue apagar o disco ou não o vê
+5facce2b	O macOS grava na memória CMOS de um jeito que algumas placas rejeitam.
+8e041dbe	Se a correção não ajudar, troque a pilha da placa, ou use o RTCMemoryFixup do guia.
+40651768	A BIOS se redefine ou entra em modo seguro
+dc3dccaf	Muitas unidades, principalmente Samsung, demoram muito para terminar o TRIM a cada início.
+edd43cf4	A correção pula essa etapa. A desvantagem é que o espaço liberado não é limpo ao iniciar, então a longo prazo vale uma unidade mais adequada, como uma WD.
+cd7c7a64	Inicialização muito lenta com um SSD
+0e042c43	Atualize os kexts e o OpenCore antes de uma atualização, não depois.
+3a18e688	Abra o EFI dela por um pendrive de inicialização ou outro Mac, e atualize os kexts daqui.
+628f6150	AMD: grandes atualizações precisam de patches novos.
+9d1cd005	Não inicia depois de uma atualização do macOS
+f50400a1	Processadores Intel anteriores ao Haswell precisam do CryptexFixup, e do OpenCore Legacy Patcher para o vídeo.
+b951c91b	Processador antigo sem AVX2 no macOS 13 ou posterior
+a5b38944	Intel: tente esta correção.
+a948fc21	AMD: tente DisplayPort em vez de HDMI, e atualize o WhateverGreen.
+098a1b32	Tela preta depois do repouso
+2840889f	Aplique primeiro a correção de brilho. Se não ajudar e você tem Intel da 7ª à 10ª geração, tente a segunda.
+8fcaf001	Brilho travado no máximo, ou a imagem está lá mas muito escura
+c9235dfd	Notebook com duas GPUs: uma saída ligada ao chip NVIDIA não funciona no macOS. Tente USB-C ou uma dock.
+14a16e95	Intel: cada porta precisa de um patch de conector no framebuffer, achado por tentativa com o guia.
+d4244092	O monitor externo não funciona por HDMI ou DisplayPort
+bb916779	Tente a correção, e um cabo DisplayPort se puder.
+a3f06b68	Coloque a memória de vídeo (DVMT) em 64 MB na BIOS.
+8a5ad0c6	4K ou 60 Hz não aparecem no vídeo Intel
+d0c2b340	O driver da Intel lê errado a velocidade de conexão do painel. A correção acerta.
+3a3b4271	Notebook com painel 4K dá kernel panic ou fica preto
+f90604e6	Ele precisa de três ajustes extras para evitar o kernel panic do relógio CD.
+31ae31e9	Processador Intel 10ª ger. Ice Lake (G4 ou G7)
+85fae7c8	O macOS só ajusta o texto para telas Retina. O app BetterDisplay libera os modos HiDPI nas comuns.
+d6562a07	O texto fica borrado em uma tela 1080p ou 1440p
+da450141	A Apple nunca fez um driver para eles. O projeto WhateverXe roda alguns (Tiger, Alder e Raptor Lake) de forma experimental e precisa da última atualização da sua versão do macOS.
+81785588	Em um PC de mesa, uma placa AMD compatível é mais segura. Em um notebook, leia antes os problemas conhecidos do projeto.
+246eb4a9	Intel 11ª ger. ou mais nova (Iris Xe ou UHD 7xx)
+752b4729	GTX 600 e 700 (Kepler): até o macOS 11, depois com o OpenCore Legacy Patcher.
+0fb7b6a3	GTX 900 e 1000: até o macOS 10.13. RTX: sem driver oficial.
+66fe63c0	Em um PC de mesa use uma placa AMD; em um notebook esconda o chip.
+b918c414	Placas de vídeo NVIDIA
+ad001ff0	Desde o macOS 11, vídeo protegido no Safari precisa de uma placa AMD compatível. Só com vídeo Intel ele não toca.
+e39b5fb2	Use o Chrome ou o Firefox; funcionam em resolução menor.
+23eef0d6	Apple TV ou Netflix fica preto no Safari
+170e40f7	A aceleração de vídeo está desligada. Veja o resultado da verificação acima.
+19964a15	Se você tem vídeo Intel, use esta correção.
+eb0a464b	macOS 26: use a segunda correção (SimpleHDA). Versões anteriores: a primeira.
+afc07cc6	Tente cada número de layout do seu chip de áudio, reiniciando a cada vez.
+4ccfb2c6	Se a máquina esteve no Windows por último, desligue o Windows por completo segurando Shift.
+4150efcf	Nenhum som
+5b775eff	Comum com Realtek ALC255, ALC256, ALC295 e outros, geralmente depois do repouso.
+ef957738	Tente outro layout primeiro. Se falhar, o ALCPlugFix ou o ComboJack envia ao chip os comandos que faltam.
+0cfd1a2a	O fone chia ou fica mudo
+7c0641ec	Em notebooks de 2019 em diante, o microfone passa pelo Intel Smart Sound, que não tem driver para macOS.
+8da51e3b	Use um headset ou microfone USB. Nesse caso não há correção por software.
+f94a9b75	Em máquinas mais antigas costuma ser o número de layout.
+cd8a5cb1	O microfone interno não funciona
+b4468a6e	AMD: funciona sozinho quando o AppleALC ou o SimpleHDA está no lugar.
+5772c5fe	Intel: o tipo de conector precisa ser HDMI no framebuffer (00080000).
+5467ad76	Sem som pelo HDMI ou DisplayPort
+f52376a0	Geralmente são os relógios dos núcleos do processador. Comum em AMD, X99 e X299.
+4fd7708e	Tente também desligar o XMP na BIOS como teste.
+99e8b98a	O som estala ou corta
+66c0abf6	Conecte um teclado USB e aplique a correção.
+827ad4a7	O teclado do notebook não digita
+09837359	Alguns Dell nunca enviam o sinal de tecla solta. O guia tem o arquivo SSDT-KEY-DELL-WN09 para isso.
+e888ca0c	Uma tecla fica se repetindo sozinha (Dell)
+66344fc1	Teclas de brilho: BrightnessKeys.
+f2dbc074	Para usar F1 a F12 sem Fn, aplique a segunda correção e encerre a sessão.
+3459ef06	ASUS precisa do AsusSMC, e Lenovo do YogaSMC, para as outras teclas.
+da22d369	F1 a F12, teclas de brilho e volume
+4c507d8c	Ajustes › Teclado › Atalhos de Teclado › Teclas Modificadoras, e troque-as em cada teclado.
+226c40f5	Command e Option estão trocadas
+237a2790	O macOS abre um menu de acentos no lugar. A correção traz a repetição de volta depois que você encerra a sessão.
+b44cc12e	Segurar uma tecla não a repete
+26a4fd4a	A maioria dos ThinkPads do T440 até cerca de 2020 usa SMBus.
+3b4a166f	Aplique esta correção; se o touchpad parar, restaure o backup.
+ee5003da	O touchpad de um ThinkPad ou Synaptics é ruim ou não tem gestos
+9a90e6dc	Escolha uma correção pelo tipo: Synaptics, ELAN ou I2C genérico. A verificação sugere a certa.
+4575a74f	Se não ajudar, sua máquina precisa do SSDT-GPIO ou SSDT-XOSI do guia.
+30e4802c	Um touchpad moderno não funciona de jeito nenhum
+87e68ce9	A correção o faz funcionar como no Windows depois que você encerra a sessão.
+d1fb236f	A rolagem vai para o lado errado
+597eb63c	O desbloqueio facial do Windows Hello não tem solução no macOS.
+0dcc07c9	Leitores de impressão digital não têm driver, exceto o Goodix 27C6:533C com um projeto experimental.
+e8eddd86	Desbloqueio por digital ou rosto
+8c0ddfee	A correção cobre a maioria dos notebooks. Os antigos precisam de um patch de bateria DSDT do guia.
+26bf23f7	A bateria não aparece ou o nível nunca muda
+0e56e682	A maior causa é um chip NVIDIA que continua ligado. A correção o esconde.
+cda880c2	O NVMeFix e os ajustes de repouso também ajudam.
+cc74262a	A bateria dura pouco ou a máquina esquenta
+12181f90	macOS 12.2 e anteriores com Haswell ou mais novo: use a correção.
+54b00fc9	O modelo de Mac precisa ser próximo do seu processador. Depois disso o CPUFriend ajusta as velocidades.
+7936fa02	O processador fica em uma só velocidade
+52a91247	A correção escolhe o certo: Intel, Dell ou AMD.
+1d10a2c8	Apps de temperatura e ventoinha não mostram nada
+2559a45a	A causa comum é o USB continuar com energia. A solução é o SSDT FixShutdown, editado com o nome do seu controlador USB.
+cabf703f	Em ASUS e outras placas, tente ligar o ErP ou desligar o despertar por USB na BIOS.
+b5dfd700	A máquina reinicia em vez de desligar
+9162e604	A primeira correção funciona se o firmware tem GPRW ou UPRW; o HackFix confere para você.
+9d01ba91	Depois faça o mapa das portas USB, e tire o receptor do mouse como teste.
+fd66e779	Repousa e acorda na hora
+96e4eb37	A solução de verdade é um mapa USB. A correção evita o kernel panic até você fazer um.
+6900e91d	Unidades Samsung PM981 causam o mesmo sintoma.
+9d3f1bb9	Kernel panics ou reinícios em repouso
+b9b4d4ea	Veja “Apps que impedem o repouso agora” nos resultados acima.
+d62940ab	O compartilhamento de arquivos, impressora e mídia impede o repouso.
+373de9f0	Nunca entra em repouso sozinha
+8cf549bc	Faça o mapa das portas USB, depois aplique a correção de energia das portas.
+7f69099b	“Disco não ejetado corretamente”, ou a câmera some depois do repouso
+ba823223	A interface en0 precisa ser interna. A primeira correção faz isso.
+ebd0c30f	Se a numeração está errada (não há en0), redefina as interfaces e reinicie. Os ajustes salvos de Wi-Fi e VPN são apagados.
+5bf31f0c	O número de série precisa ser só seu, nunca de outra pessoa.
+7dc8b1d2	A App Store, o iMessage ou o FaceTime não deixa entrar
+4e6cc7c9	Placas Intel com itlwm não os suportam. O ForbiddenItlwm adiciona o AirDrop de forma experimental, e o autor avisa que ele pode impedir a máquina de iniciar, então tenha um pendrive de inicialização pronto.
+ea73895f	Placas Broadcom eram a resposta confiável até o macOS 13. A partir do macOS 14 elas precisam do SimpleBCM ou do OpenCore Legacy Patcher.
+0ed7939d	AirDrop e Handoff não funcionam
+6eb10186	Alguns tipos Realtek têm um driver da comunidade; confira na página dele a sua versão do macOS. Sem AirDrop.
+6651edfa	Mais simples: Ethernet, celular pelo USB, ou um pequeno roteador de viagem na Ethernet.
+96db78f7	Adaptadores Wi-Fi USB
+bef428ab	Instale o HeliPort mais novo e confira se o itlwm e o AirportItlwm não estão ligados ao mesmo tempo.
+878265ec	Use WPA2 no roteador e tente a rede de 5 GHz.
+1b5124b9	O Wi-Fi Intel cai ou é lento
+0ef8f7f3	Reinicie-o primeiro.
+3b753db8	Depois use a correção da sua placa, e confira se a porta do Bluetooth está no seu mapa USB como Internal (255).
+8772c2c5	O Bluetooth aparece mas não liga, ou some depois do repouso
+9279a120	No macOS 13 e posteriores a correção adiciona o AppleIGC.
+b85515d9	No macOS 12 e anteriores, use device-id F2150000 do guia.
+95d4e5fd	Intel I225-V em placas Z490 e mais novas
+cda90acf	Tente limpar o cache de DNS.
+d2733c64	Os sites não abrem, embora a internet funcione
+d25b7b46	Faça um mapa de portas com o USBToolBox no Windows: conecte um pendrive USB 2 e um USB 3 em cada porta.
+e16de39b	Cada porta USB 3 conta duas vezes, e o limite é 15 por controlador.
+a0bb2037	“Portas USB antes do mapeamento” as faz funcionar por enquanto, o que basta para instalar. Quando tiver o UTBMap.kext, coloque-o em EFI/OC/Kexts e escolha “Registrar os kexts que você adicionou”.
+5658ff6b	Uma porta USB está morta ou lenta
+f3e45b99	A correção informa ao macOS quanta energia as portas podem dar.
+adaed82a	O iPhone ou iPad carrega devagar, ou dispositivos USB desconectam
+7beecc54	Realtek: a primeira correção. Um leitor SDHC comum da Intel: a segunda.
+4d95c70d	RTS5228 e RTS5261 ainda não são compatíveis.
+64d53a30	O leitor de cartão de memória não funciona
+47344809	Conecte antes de ligar. Conectar com a máquina ligada precisa de um SSDT escrito para a sua máquina exata.
+aa4d1c7e	O Thunderbolt ou uma dock não é reconhecido com a máquina ligada
+3d663a51	Problemas conhecidos: Samsung PM981 e PM991, Micron 2200S, Intel 600p, SK hynix PC711 antes do macOS 26, e Intel Optane.
+21f5b914	O NVMeFix às vezes ajuda; trocar a unidade é a resposta final.
+f740a1c7	A Samsung 970 EVO Plus precisa do firmware mais novo.
+4c0088e4	Trava ou dá kernel panic com uma unidade NVMe
+7ec898d1	Aparece com o modelo MacPro7,1 e é inofensivo. A correção o esconde.
+a40396d0	É só estético; a correção mostra o nome real.
+7c3228ed	Sobre Este Mac mostra um processador errado ou desconhecido
+8336fa04	Desde o macOS 14.4, modelos com chip T2 e modelos não compatíveis precisam desta correção.
+cd939531	As atualizações do macOS não aparecem
+ead71bc9	Docker, Parallels e VMware precisam de um processador Intel. O VirtualBox 6 funciona em sistemas antigos.
+4a6eda55	Alguns apps da Adobe têm contornos da comunidade no guia.
+98916c89	Apps travam em um processador AMD
+46f47478	Modelos antigos precisam do FeatureUnlock, e de uma placa Wi-Fi que suporte AirDrop.
+b6440d3e	Falta o Sidecar ou o AirPlay para o Mac
+bc6cf3bb	A correção refaz o índice, o que leva um tempo.
+27c63c6f	O Spotlight não acha arquivos
+62743b6c	Precisa de uma placa Broadcom feita pela Apple e do iMessage funcionando.
+41c0e58d	Desbloquear com o Apple Watch
+fcca1edc	No Windows, abra o cmd como administrador e rode:
+d96c1901	No macOS, esta correção acerta o relógio agora.
+b8b21a72	O relógio fica errado depois de ir para o Windows
+f070c621	A correção mostra a identidade de Mac só ao macOS. Faz mais diferença em Dell e Sony VAIO.
+79c8d4b2	O Windows perdeu a ativação ou acha que o PC é um Mac
+519ac4c7	Inicie-o pelo menu de inicialização da BIOS (F9 ou F12) para confirmar que está saudável.
+0acd1932	Tela azul: geralmente um SSDT sem a checagem de macOS. Todo arquivo ACPI que o HackFix adiciona tem essa checagem.
+93fc8cde	O Windows não inicia pelo OpenCore
+519a9db9	O Windows volta a se colocar em primeiro. Na BIOS, ponha o OpenCore de volta no topo.
+c7591457	LauncherOption = Full no OpenCore o registra na BIOS e evita isso.
+87f06238	O macOS parou de iniciar depois de uma atualização do Windows
+565bb76f	Este modelo carrega o relator de erros Intel da Apple, que trava máquinas AMD a partir do macOS 12.
+2d515d43	A correção impede que ele inicie sem mudar o modelo.
+313d2b0f	Kernel panic em AMD com o modelo MacPro7,1 (AppleIntelMCEReporter)
+0cf2cf42	Instalar o resto do driver de vídeo (WhateverXe-Graphics)
+323ac530	A tela fica lenta até esta etapa, o que é normal. Abra Ajustes do Sistema > Geral > Atualização de Software e atualize o macOS para o último lançamento da mesma versão.
+db22a002	Abra o HackFix no Mac e clique no botão ao lado de “Falta a última peça do driver de vídeo”. Ele baixa o resto da página do projeto, verifica e instala. Depois reinicie.
+2eb16ef0	Não passe para uma nova versão do macOS até o HackFix ou a página do projeto dizer que é compatível.
+544e4761	Se encontrar DVMT Pre-Allocated, coloque em 96MB ou mais. Se não existir, tudo bem; o app leva isso em conta.
+cdce7305	A Apple não fez driver para este, mas o projeto WhateverXe o roda com aceleração total. É experimental: espere uma tela preta ou travada de vez em quando, vídeo protegido como Netflix ou Apple TV pode não tocar, e o repouso não é confiável. O HackFix coloca o driver no seu EFI e, depois da instalação, instala uma última peça de dentro do macOS.
+f8309381	A tela fica lenta até você instalar o Radeonized. Siga a página dele em ordem, porque ele precisa de um arquivo tirado da sua própria máquina.
+06cf8758	Se depois a máquina não iniciar, aperte a barra de espaço no menu do OpenCore e abra a Recuperação, que inicia sem o driver.
+3dd5d2ce	Se a máquina tem uma segunda placa de vídeo, mude para usar só o vídeo do processador (chamado iGPU only, Eco ou UMA). Sem isso este driver não alcança a tela do notebook. Em máquinas ASUS a chave fica no Armoury Crate, no Windows.
+2182a5cc	A Apple não fez driver para este, mas o projeto Radeonized o roda com aceleração total em vários notebooks. É experimental: só a tela interna funciona, telas por HDMI e USB-C não, o repouso não é confiável, e você o instala à mão depois do macOS.
+c6b140ca	A tela fica lenta até você instalar o nullarc. Leia antes a página de instalação inteira dele, e tenha à mão o pendrive de inicialização.
+4209bdac	A Apple não fez driver para este. Um projeto chamado nullarc o roda com aceleração, mas é uma versão alfa testada em uma única máquina, só no macOS 26. Telas externas não funcionam, e instalá-lo reduz a proteção do sistema. Tente só se você gosta de experiências e não depende desta máquina.
+34ac4850	A tela fica lenta até você adicionar o NootedRed. Baixe da página dele, e leia os termos e quais versões do macOS ele suporta.
+7941a4f1	Coloque NootedRed.kext em EFI/OC/Kexts, abra o HackFix e escolha a correção “Registrar os kexts que você adicionou”.
+f0b2b1a5	A Apple não fez driver para este, mas o projeto NootedRed roda o vídeo Vega integrado. É experimental e pode travar. Ele tem licença própria, então este app não o baixa nem o altera: você o pega na página dele depois de ler os termos, e o app prepara o resto do EFI.
+31b7f47e	A tela fica lenta até você instalar o driver NullMoth. Baixe da página dele o app 1401 para Mac; ele ajusta o EFI, instala o driver e faz um backup.
+0b8fa86d	Nem a Apple nem a NVIDIA têm driver para esta, mas o projeto NullMoth roda placas GTX 16 e RTX. É experimental: a maior parte dos testes é em uma RTX 5060 de mesa, e em notebooks o controle de brilho pode não funcionar. Você o instala de dentro do macOS.
+d8234a1e	O vídeo Core Ultra tem um driver ainda em teste, o WTLIntelGfx. Ele já rodou em alguns notebooks e ainda trava. Há esperança quando ele amadurecer.
+e9ee2b00	A Radeon 740M tem um driver em desenvolvimento (nullarc), mas ninguém o confirmou neste chip ainda.

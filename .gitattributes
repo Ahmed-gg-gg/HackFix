@@ -1,0 +1,8 @@
+# The app carries these files along, and tests compare them byte for byte.
+* text=auto eol=lf
+*.aml binary
+*.icns binary
+*.png binary
+*.syso binary
+data/codecs.json linguist-generated
+data/src/SSDT-PNLF.dsl linguist-vendored

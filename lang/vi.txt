@@ -1,0 +1,1399 @@
+5ae42dfa	EFI/OC và EFI/BOOT/BOOTx64.efi được chép vào phân vùng EFI của ổ đĩa và được kiểm tra.
+e369b38f	Nếu ở đó đã có OpenCore cũ thì sẽ sao lưu trước.
+0d5b9f7c	Các tệp của Windows (EFI/Microsoft) không bị đụng tới, và USB vẫn giữ nguyên.
+9a5d10e1	OpenCore tự thêm mình vào danh sách khởi động của BIOS trong lần đầu khởi động từ ổ đĩa.
+3d04584d	Quét lại
+38d96da6	Đang quét…
+ffedb1c8	Sao chép báo cáo
+b3eb37ac	Thoát
+a4fe6526	Ngôn ngữ
+36ecb4f8	Bàn phím
+a1c5ae7b	Vấn đề
+9d60841e	Kiểm tra
+c939327c	Tốt
+d8da2c49	Lưu ý
+879349f6	Sửa ngay
+e6de681a	Thêm vào danh sách sửa
+befbd50c	Mở hướng dẫn
+c1ebc781	Cần chú ý
+a92f0449	Đang hoạt động
+7d9ff1cb	Ghi chú và tùy chọn
+3dc9f569	Thử nghiệm
+0d8bb923	Không có trong danh sách? Tìm ở đây
+923b8ebd	Gõ điều đang xảy ra, một từ trong thông báo lỗi, hoặc chọn một nhóm.
+e3497929	Ví dụ: màn hình đen, EXITBS, Bluetooth
+668813fc	Không tìm thấy gì. Hãy thử từ ngắn hơn.
+15af50a0	Laptop
+9bd88f24	Máy bàn
+4b1f31b1	Các bản sửa đã chọn
+84bc866d	Chưa chọn bản sửa nào. Hãy chọn từ kết quả hoặc hướng dẫn.
+5844b1db	Xem lại các bản sửa đã chọn ({1})
+1a1d092e	Vấn đề tìm thấy trong EFI này
+13c714d4	Không tìm thấy vấn đề nào trong EFI này.
+b68f0845	Nếu để trống layout, sẽ dùng layout đã có trong EFI của bạn, hoặc chế độ chung nếu chưa có.
+eaa8d8e1	Máy bạn muốn sửa không khởi động được? Cắm ổ đĩa hoặc USB khởi động của nó vào đây rồi chọn EFI của nó trong danh sách. Các bản sửa phụ thuộc phần cứng, như đồ họa, được tính cho máy đang chạy HackFix, nên đừng dùng cho máy khác.
+6725e7bb	Hệ thống
+a29e9b81	HackFix đã kiểm tra máy của bạn và biết từng bộ phận cần gì. Mọi thay đổi đều được sao lưu trước.
+adf1e326	Không tìm thấy vấn đề
+58b2fe12	{1} điều cần xem
+e564ee9e	1 điều cần xem
+e6cc5c19	Bản sửa khởi động (EFI)
+bb29fb37	Chúng được ghi vào phân vùng EFI và có hiệu lực sau khi khởi động lại. Hãy để sẵn một USB khởi động dùng được.
+4204b067	Mở EFI
+ed077f3d	Đang mở
+49df61fb	máy đã khởi động từ đây
+e6a22175	Không tìm thấy phân vùng EFI
+7d020407	Cập nhật các kext đã biết lên bản mới nhất
+b1e0d22f	Các lỗi của config.plist mà mọi thay đổi đều sửa luôn
+6c8d4e43	Các vấn đề bạn phải tự giải quyết trước
+330c32c4	Xem trước thay đổi
+85045ccc	Áp dụng thay đổi
+6eb4bc42	Những gì sẽ thay đổi
+abc7e989	Tệp
+78aa4421	Không có gì để thay đổi
+5474eef8	Chờ một chút…
+1e7d5ae2	Xong. Hãy khởi động lại để dùng các thay đổi. Nếu có gì trục trặc, khôi phục bản sao lưu ngay tại đây.
+11a6767d	Xong
+f75282ff	Xong. Hãy đăng xuất rồi đăng nhập lại để có hiệu lực.
+e36aaea5	Xong. Hãy khởi động lại ngay để macOS tạo lại các thiết lập.
+3334fee2	Bản sao lưu
+a76e13b9	Khôi phục
+8652b557	Muốn khôi phục bản sao lưu, trước hết hãy mở đúng phân vùng EFI đó.
+e442a674	Hoàn tác thay đổi hệ thống
+a8283ade	Hoàn tác
+4fd00b75	Chip âm thanh
+a5119091	Layout
+7ca41615	Chọn…
+bebeadfe	Đã sao chép báo cáo. Trong đó không có số sê-ri.
+565339bc	OK
+1405adf9	HackFix đã thoát. Bạn có thể đóng trang này.
+0ecda042	Lựa chọn của bạn
+7296ad85	Đúng những lựa chọn đã hiện khi tạo EFI. Đổi điều bạn muốn, rồi xem trước.
+7b0bd218	Cài đặt nâng cao
+13001175	Bật
+ca7981b4	Tắt
+1095e75c	Hỏi AI
+ce66d9a0	HackFix viết một tin nhắn gồm phần cứng của bạn, mọi thứ nó đã thêm và chỗ bạn đang bị kẹt. Gửi cho Claude hoặc mô hình khác, nó sẽ làm tiếp từ đó. Tin nhắn không có số sê-ri và không có tên bạn.
+ce7eae1a	Bạn đang kẹt ở đâu?
+9d61c41d	Mô tả chính xác điều xảy ra và dòng chữ cuối cùng trên màn hình
+cfa86831	Viết tin nhắn
+27f8268c	Tin nhắn đã sẵn sàng. Sao chép rồi gửi, kèm ảnh chụp màn hình nếu có.
+e21f935f	Sao chép
+68e43d55	Đã sao chép. Dán vào khung trò chuyện.
+3f871485	Mở Claude
+01e9fe3c	Nếu câu trả lời có phần bắt đầu bằng HACKFIX, hãy dán câu trả lời vào đây
+0387ca24	Đọc các thay đổi
+ab18ae91	Các thay đổi hiện ở đây. Hãy xem lại trước khi áp dụng.
+9d79712e	Máy sẽ hỏi mật khẩu của bạn để đọc EFI và viết tin nhắn đầy đủ.
+b1e7cd4a	Chuyển EFI vào ổ đĩa
+340e0cf3	Ổ đĩa
+1d606e50	EFI này nằm trên USB. Hãy chuyển nó vào ổ đĩa trong để máy khởi động không cần USB. Những gì sẽ diễn ra:
+e117a999	Xong. Khởi động lại, rút USB, mở menu khởi động và chọn ổ đĩa. Sau lần đầu, OpenCore tự có trong danh sách. Nếu không thấy, hoặc vào thẳng Windows, hãy quay lại Windows, mở HackFix và bấm “Bị kẹt?”.
+9b35e032	HackFix không chạy. Hãy mở lại.
+e899e0a5	Bạn có máy tính Apple thật? Windows và Linux trên đó, và quay lại macOS
+1758aa9f	Xong. Các thay đổi đã ở trên USB; hãy thử khởi động từ đó.
+8c45a486	Điều khoản sử dụng
+3b83b75b	Hãy đọc một lần trước khi bắt đầu. HackFix không kiểm tra và không thay đổi gì cho đến khi bạn đồng ý.
+b722f987	Tôi đã đọc và đồng ý với các điều khoản
+cd9fb68c	Vào HackFix
+494f0b08	Dành cho chuyên gia
+b65800cf	Từng lựa chọn và từng bản sửa riêng lẻ, cho người hiểu rõ mình đang làm gì. Bạn không cần phần này để máy chạy được.
+0f3a05f1	Cái gì không hoạt động?
+b6e05e4b	Bấm vào điều bạn thấy. HackFix thử cách hợp với máy của bạn, và cách tiếp theo nếu chưa được.
+ad906d7d	Kiểm tra những điều này trước
+2def5bb6	Dòng chữ cuối trên màn hình có một trong những từ này không?
+763650c3	Để HackFix thử một cách
+76900f1b	Quay lại
+522d9f57	Phát âm thanh thử
+c3fb2fec	HackFix đã thay đổi một thứ trong EFI
+69efc91d	HackFix đã thử một cách và nó đang có hiệu lực
+85d38806	Ngắt USB an toàn, khởi động lại và khởi động từ nó. Nếu vẫn còn vấn đề, quay lại đây và bấm “Vẫn chưa được”.
+0bf97eb0	Khởi động lại rồi xem. Khi bạn mở lại HackFix, nó sẽ hỏi vấn đề đã hết chưa.
+f0c4f666	Xem ngay đi. Đã được chưa?
+a64d06bd	Được rồi
+f18a3e8f	Vẫn chưa được, thử cách tiếp theo
+fc94cd7f	Vẫn chưa được, thử cách tiếp theo (còn {1})
+b987d029	Lần trước chúng ta đã thử một cách cho “{1}”. Đã được chưa?
+45989de4	Chi tiết
+b98538fb	Không còn cách có sẵn nào
+ea34b052	Thử lại tất cả từ đầu
+04425a5a	Viết tin nhắn cho AI
+c1628643	Hoàn tác thay đổi gần nhất
+d9d895f7	Đã hoàn tác thay đổi gần nhất. Hãy khởi động lại.
+aed67af2	Tốt. Giữ lại thay đổi.
+19766ed6	Hủy
+26a52cb7	Bước {1}/{2}
+6bf4675e	Thử bản sửa này
+5c94fc64	Danh sách giải pháp cập nhật ngày {1}
+afcc9b46	Đã có HackFix mới hơn ({1})
+a661fde2	Đã hủy. Không có gì thay đổi.
+b2f2595c	Không mở được phân vùng EFI.
+df70473a	Phân vùng này không có OpenCore. Hãy thử phân vùng khác.
+11959faf	Phân vùng EFI không đủ chỗ. Không có gì thay đổi.
+0055b848	EFI đã bị thay đổi bên ngoài HackFix. Hãy mở lại.
+2a62775b	Phân vùng này thiếu tệp của OpenCore (OpenCore.efi hoặc BOOTx64.efi).
+e0f36bfd	Có trục trặc và các tệp gốc đã được đặt lại như cũ.
+78e367c2	Bản sao lưu này giống hệt cái đang dùng.
+13530a62	Bản sao lưu này thuộc về phân vùng EFI khác.
+32c301b2	Một tệp tải về không qua được kiểm tra và đã bị loại. Hãy thử lại.
+d2d2ec67	Không có internet, mà bản sửa này cần tải về.
+c3a2646d	Khởi động và cài đặt
+34e108c0	Màn hình
+bc1b8890	Âm thanh
+a2776d5f	Bàn phím và bàn di chuột
+d7015ba1	Điện và nhiệt
+d466bcf5	Ngủ
+1744b964	Mạng
+26d8951c	USB và ổ đĩa
+eea6fa4b	Ứng dụng và hệ thống
+bc1d5dea	Bên cạnh Windows
+775ba637	Sửa tất cả ({1})
+d621d619	“Sửa tất cả” sẽ sửa cái này
+c27789cf	Đang chờ khởi động lại
+e70f1ec3	Khởi động lại để hoàn tất
+01d8a5af	Các thay đổi đã được ghi và có hiệu lực sau khi khởi động lại. Sau đó mở lại HackFix, nó sẽ kiểm tra máy thêm một lần.
+1246fc93	Đã sửa
+d96729fe	Không cần thay đổi gì.
+73d6a573	Khởi động lại để dùng các thay đổi. Nếu có gì trục trặc, bấm “Hoàn tác thay đổi gần nhất”.
+4e55ecd1	macOS đã khởi động từ USB
+ea3b6ebb	Không có USB thì máy này không khởi động được macOS. Hãy chuyển vào ổ đĩa ({1}) để máy tự khởi động. Các tệp của Windows không bị đụng tới, và USB vẫn giữ nguyên để phòng khi cần.
+0011db2a	Chuyển vào ổ đĩa
+bb2db4db	Đã cài. Hãy khởi động lại để driver đồ họa hoạt động.
+5ac7c4c7	Máy của bạn
+1c917afc	Chỗ cho macOS
+3f3f044a	USB
+84ce5d81	BIOS
+569ca49f	Cài đặt
+f5b47a24	Sau khi cài
+32216945	Bị kẹt?
+794ac081	Cắm USB khởi động vào máy này rồi bấm vào điều đã xảy ra.
+364b5c4f	HackFix không liên quan đến Apple. Giấy phép của macOS chỉ cho phép dùng trên phần cứng Apple; quyết định là của bạn. Ứng dụng chỉ ghi vào USB bạn chọn và không thay đổi gì trong Windows trừ khi bạn bấm nút để làm việc đó.
+25b987e4	Đang đọc phần cứng của bạn…
+6e60dc6d	Tốt nhất cho máy này
+cfb8b2b8	Kết luận về máy của bạn
+d6e6cdd8	Trang dự án
+83b79414	Đọc thêm
+f791f05a	Đồ họa chạy bằng driver thử nghiệm
+c521a077	HackFix nhận ra từng bộ phận trong máy và tự cấp driver cho từng cái. Bạn không phải chọn gì.
+74e492d5	Trước khi bắt đầu
+82cd8a1b	Những điều nên biết
+91739458	Tất cả bộ phận và driver của chúng ({1})
+0a2fed88	Sẽ hoạt động
+fb7099ad	Kiểm tra lại
+ada46f22	Phần còn lại đã sẵn sàng
+0ea59770	Làm thế nào?
+74e6353c	Tắt ngay
+6f680c4f	Nếu bạn đã đồng ý với câu hỏi của Windows thì đã sửa xong. Hãy khởi động lại.
+5cc3deb4	Nếu bạn đã đồng ý với câu hỏi của Windows thì giờ nó đã tắt.
+7984adea	Mở cài đặt BitLocker
+063ae24a	Chỉnh đồng hồ
+2778db74	Mở Quản lý đĩa
+21337c1c	Mọi lựa chọn ở đây đều đổi lại được. Bản cho Mac cũng hiện đúng những lựa chọn này.
+da2dcfb4	Phiên bản macOS
+91f28645	Tốt nhất cho bạn
+8513528f	Sẽ không hoạt động
+78bb971c	Mọi thứ đều được hỗ trợ
+88d7de5c	1 điều cần chú ý
+638bf5db	{1} điều cần chú ý
+cf0163d4	Đưa mọi thứ về cài đặt tốt nhất
+6cd984a2	Bạn đã đổi các lựa chọn trong “Dành cho chuyên gia”.
+b67f6b69	Các tệp khởi động (EFI)
+67e00f07	Chỉ tạo EFI
+d836c4f9	Sẵn sàng cho macOS {1}
+e9a6aad3	Mọi thứ đã được thêm cho máy của bạn
+4976b1b8	Chuẩn bị USB
+d87c610e	Cắm USB từ 4 GB trở lên rồi bấm nút. HackFix chuẩn bị các tệp khởi động đúng cho phần cứng của bạn, tải macOS thẳng từ Apple (khoảng 800 MB) và chép tất cả. Các tệp sẵn có trên USB vẫn còn.
+a35c1d8b	Chuẩn bị mọi thứ cho tôi
+723be831	Đang chờ USB…
+a5fcf859	Sẽ dùng USB này
+8f1810a5	Có hơn một USB. Hãy chọn một cái.
+3619c6c8	Định dạng
+e0071dc6	USB này phải được định dạng trước, và việc đó xóa mọi thứ trên nó.
+b5275bb4	Windows mở cửa sổ định dạng của nó. Chọn FAT32 rồi bấm “Bắt đầu”. Xong thì đóng lại, ứng dụng sẽ tự làm tiếp.
+eab3112f	USB này lớn hơn 32 GB nên Windows không định dạng được theo cách cần thiết. Dễ nhất là dùng USB 32 GB trở xuống. Hoặc dùng Rufus: ở Boot selection chọn Non bootable, ở File system chọn Large FAT32, rồi bấm Start (việc này xóa USB).
+de82b7c1	Chỉ chép EFI vào USB
+a5c64cbf	USB đã sẵn sàng
+4cd25cd4	Trong đó có các tệp khởi động, macOS, bản HackFix cho Mac và hướng dẫn. Cứ để cắm như vậy.
+ff2560f2	Lưu hướng dẫn cho điện thoại
+c19e495c	Từ đây bạn sẽ rời khỏi Windows, nên hãy giữ hướng dẫn bên mình: lưu lại và gửi vào điện thoại.
+24fc0764	Phím vào BIOS
+75b11f3e	Phím menu khởi động
+1ff57a29	Tiếp
+db379caf	Sửa EFI trên USB
+9a5db134	Các thay đổi được ghi thẳng vào USB, và bản sao lưu được giữ trên máy này.
+81f383c6	Cắm USB có EFI rồi bấm “Mở EFI”.
+82e0cb43	Không tìm thấy USB có OpenCore
+a1e98300	EFI này được tạo cho máy khác. Các bản sửa phụ thuộc phần cứng làm từ đây sẽ không hợp với nó.
+45d43534	Gõ một từ trong dòng chữ cuối trên màn hình, hoặc điều đang xảy ra.
+a3e0a5dc	macOS mới nhất cho máy Mac này
+bf7d830b	Đang có: macOS {1}
+a4028074	Máy Mac này đã có phiên bản mới nhất
+4723c629	Đang hỏi Apple về bản phát hành chính xác…
+2c579ba0	Đang chạy: {1}
+70ddfe44	Ổ đĩa này không có phân vùng macOS. Mục “Quay lại macOS” bên dưới chỉ cách lấy lại qua internet.
+c9db81bd	Trên ổ đĩa của máy Mac này
+aed6b7aa	macOS
+d598026a	Windows
+4828e602	Linux
+4549d6ec	Chỗ chưa dùng
+1468f40a	Một hệ thống trong ứng dụng
+35d23afa	{1} trống
+eba13ad0	Bộ khởi động của Linux
+48951459	Tệp khởi động của Linux
+c3812fc4	Gỡ bỏ
+219b4933	Trả cho macOS
+fb0d95c2	Bạn muốn làm gì?
+76e4730b	Cài Windows
+195fefeb	Cài Linux
+56669a0a	Gỡ Windows
+eab15c3d	Gỡ Linux
+248c83cc	Quay lại macOS, hoặc lấy phiên bản mới nhất
+14298ae7	Dùng được trên máy Mac này
+ad3d782b	Dùng được, nhưng cần lưu ý
+c551c456	Chỉ bên trong macOS, không cài song song
+a4e5e61d	Hiện chưa thể
+d2d6de1a	Lưu ý
+51d7fc56	Nên biết trước khi bắt đầu
+1de3df70	Các bước
+bcc3fdb9	Trang chính thức
+f7ed9d4e	Lưu các bước thành tệp
+edef7b6a	Gửi vào điện thoại; máy Mac này sẽ bận trong lúc bạn làm theo.
+44fc24dc	Mở Trợ lý Boot Camp
+72ba567f	Mở Tiện ích ổ đĩa
+1ecd5714	Mở Ổ đĩa khởi động
+6ed29f4a	Mở Cập nhật phần mềm
+c73ed300	Mở trình cài đặt
+ee964622	Mở trình cài đặt Asahi
+3d0395b7	Chuẩn bị USB Linux
+f4556310	Tạo USB macOS
+3273c402	Tải về
+20436ed3	Không có Linux trên ổ đĩa của máy Mac này.
+201b12c6	Không tìm thấy Windows trên ổ đĩa của máy Mac này.
+5cbd3a14	Những thứ này bị xóa vĩnh viễn
+75a263b0	{1} trở về macOS. Bản thân macOS và các tệp của bạn ở đó không bị đụng tới.
+f7db86cd	{1} được giải phóng, nhưng có phân vùng khác nằm giữa chúng và macOS nên chúng không tự nhập vào.
+6bf293ea	Các tệp khởi động nhỏ của Linux được gỡ khỏi phân vùng EFI chung, sau khi đã lưu một bản sao.
+3a3edc31	Tôi đã có bản sao lưu, và tôi biết mọi thứ trên Linux sẽ bị xóa
+ca1520bd	Đây là tính năng mới, đến nay chỉ thử trên ổ đĩa mô phỏng. Đừng bắt đầu khi chưa có bản sao lưu.
+1dfc82a6	Máy Mac này mặc định khởi động hệ thống khác. Mở Ổ đĩa khởi động, chọn Macintosh HD, rồi quay lại đây và bấm “Quét lại”.
+de7e8d5c	Máy Mac này đang dùng pin. Hãy cắm sạc trước.
+c2fee27e	Chọn USB
+d4e4143c	Không tìm thấy USB. Cắm một cái rồi bấm “Tìm lại”.
+d36feef0	Tìm lại
+fca1a5ad	trống hoặc không có tên
+a174e857	Tôi biết mọi thứ trên USB sẽ bị xóa
+57882ac4	Xóa USB và chuẩn bị
+03510c13	{1}: khoảng {2}, từ Apple vào thư mục Ứng dụng.
+a78d81d0	Đã gỡ Linux
+15cbe0e3	macOS lấy lại được {1}.
+dfb36602	Chỗ trống đã về macOS
+11528956	Trình cài đặt nằm trong Ứng dụng.
+3961b9ec	USB macOS đã sẵn sàng. Cắm vào máy Mac bạn muốn cài. Chip Apple: giữ nút nguồn rồi chọn nó. Intel: giữ Option (Alt) khi khởi động rồi chọn nó; từ đời 2018 trở đi, trước hết hãy cho phép khởi động từ bên ngoài trong “Tiện ích bảo mật khởi động”.
+2a00ebb0	USB {1} đã sẵn sàng và đã được kiểm tra. Sang bước tiếp theo.
+671e58e6	Tải macOS trước (bước ở trên).
+15c5c6cd	Máy tính này không phải của Apple. Máy Apple của bạn là loại nào?
+e4cfbe4c	Menu Apple > Giới thiệu về máy Mac này. Nếu ghi “Chip” là chip Apple; nếu ghi “Bộ xử lý” là Intel.
+af033024	Chip Apple (từ cuối 2020)
+1dc07a0f	Intel, 2018 đến 2020
+b01a4a13	Intel, trước 2018
+a11a6633	Trên chính máy Mac đó, mở bản HackFix cho Mac; nó làm các bước này giúp bạn.
+4790d6a0	Đến trang Hackintosh
+6f2aa648	HackFix không liên quan đến Apple, Microsoft hay Asahi Linux. Phân vùng cho Windows do chương trình của Apple tạo, còn Linux trên máy Mac chip Apple do chương trình chính thức của Asahi cài. Bản thân HackFix chỉ xóa phân vùng Linux, và chỉ sau khi bạn đồng ý.
+17e462ed	HackFix là gì
+a40e433b	HackFix là chương trình miễn phí và độc lập. Nó không thuộc về Apple, Microsoft, OpenCore, Asahi Linux hay công ty nào khác, và không bên nào trong số đó đã xem xét hay phê duyệt nó. Tên và nhãn hiệu thuộc về chủ sở hữu của chúng. Bạn được dùng và chuyển cho người khác miễn phí, miễn là không sửa đổi.
+e56f03ac	macOS và giấy phép của Apple
+c681c42e	Giấy phép của Apple chỉ cho phép cài macOS trên máy tính Apple. HackFix không chứa tệp macOS nào; nó tải từ máy chủ của Apple khi bạn yêu cầu. Cài macOS trên máy khác là quyết định và trách nhiệm của riêng bạn, vì vậy hãy tìm hiểu luật nơi bạn sống.
+703e5c7d	Không bảo hành
+09a1a9f6	Chương trình được cung cấp nguyên trạng. Nó có thể không chạy trên máy của bạn, và một bước sai có thể khiến máy không khởi động được hoặc mất tệp. Trong phạm vi pháp luật cho phép, những người làm ra nó không chịu trách nhiệm về tệp bị mất, hư hỏng hay tổn thất nào khác do sử dụng.
+81e44126	Sao lưu trước
+8af9d528	Trước khi thay đổi bất cứ gì, hãy chép các tệp quan trọng sang ổ đĩa khác và có sẵn cách khôi phục hệ thống. HackFix sao lưu các tệp khởi động trước khi sửa, nhưng không sao lưu tệp riêng của bạn.
+2ecf8975	Những việc xóa dữ liệu
+bf390adf	Chuẩn bị USB, định dạng, chia ổ đĩa và gỡ một hệ thống đều xóa dữ liệu vĩnh viễn. Hãy kiểm tra tên ổ đĩa hoặc phân vùng trước khi đồng ý, vì những gì đã xóa không lấy lại được.
+c59824a5	Những phần còn thử nghiệm
+8e34848d	Những gì ghi “Thử nghiệm” có thể không chạy hoặc gây vấn đề mới. Đừng thử trên máy bạn dùng cho việc quan trọng.
+bd8901cd	Chương trình của người khác
+8e637145	HackFix tải các chương trình như OpenCore, driver, macOS và Ubuntu từ nơi phát hành chúng, và mở các chương trình như Boot Camp và Asahi. Mỗi cái có giấy phép và điều khoản riêng, và chính bạn là người đồng ý với chúng.
+5b7021bf	Chỉ trên máy của chính bạn
+3bbf90f7	Hãy dùng trên máy của bạn, hoặc máy mà chủ đã đồng ý. Đừng dùng để vượt qua khóa như Khóa kích hoạt hay mật khẩu BIOS, hoặc với số sê-ri của người khác.
+2d90c27c	Bảo hành của máy bạn
+0beb0d79	Thay đổi cài đặt BIOS hoặc hệ thống có thể ảnh hưởng đến bảo hành của máy. Nếu bảo hành quan trọng với bạn, hãy hỏi nhà sản xuất trước.
+d2a7115d	Quyền riêng tư của bạn
+16c64fea	Mọi kiểm tra diễn ra trên máy của bạn. Không có tài khoản, không theo dõi, và kết quả không được gửi cho ai. Chương trình lên mạng để tải thứ bạn yêu cầu và tìm giải pháp, phiên bản mới; các trang đó thấy địa chỉ IP của bạn, như với mọi lần tải. Tin nhắn cho AI được viết khi bạn yêu cầu, và chính bạn là người gửi.
+269416dd	Sự đồng ý của bạn
+13ff9c2f	Khi bấm “Vào HackFix”, bạn xác nhận đã đọc và đồng ý với các điều khoản này. Nếu không đồng ý, hãy thoát và xóa chương trình. Nếu bạn chưa đủ tuổi để tự đồng ý, hãy nhờ cha mẹ hoặc người giám hộ đọc và đồng ý. Nếu điều khoản thay đổi, chương trình sẽ hỏi lại. Nếu các ngôn ngữ khác nhau, bản tiếng Anh được áp dụng.
+06657cc0	Vẫn đang chuẩn bị trong Windows
+376b938d	Máy không khởi động từ USB
+f5738538	Menu OpenCore không có hoặc bị thiếu
+aac8e3d3	Dừng ở chữ hoặc logo Apple khi khởi động
+21e3bb70	Máy cứ tự khởi động lại
+f766c211	Vấn đề bên trong trình cài đặt macOS
+8400b1a3	Sau khi cài, Windows hoặc menu bị trục trặc
+4cf6bb6f	macOS chạy nhưng có thứ không hoạt động
+cc728431	Điều khác
+3d3bcc37	Câu trả lời này không có thay đổi nào. Cần có phần bắt đầu bằng HACKFIX và kết thúc bằng END; hãy bảo AI viết phần đó.
+179c4ba1	Dòng không nhận ra và đã bỏ qua: {1}
+208efc3b	Câu trả lời có phần HACKFIX, nhưng không nhận ra thay đổi nào trong đó.
+5523b596	Mọi bản sửa có sẵn cho chế độ ngủ đã được đặt. Phần còn lại thường là các cổng USB, cần một bản đồ mà chỉ bạn làm được, một lần duy nhất: mở công cụ USBToolBox trong Windows, lần lượt cắm USB vào từng cổng, và nó cho bạn UTBMap.kext. Đặt nó vào EFI/OC/Kexts, mở HackFix và trong “Dành cho chuyên gia” chọn “Đăng ký các kext bạn tự thêm”. Công cụ: github.com/USBToolBox/tool
+9fe82572	Vào thẳng Windows, hoặc máy không thấy USB
+c4a73d7b	Tắt máy hoàn toàn (giữ Shift khi chọn Tắt máy), rồi bật máy và bấm liên tục phím menu khởi động.
+e4d0a22f	Chọn ổ có ghi UEFI.
+991856e7	Không có trong danh sách? Thử cổng USB khác ngay trên máy, không qua hub, và kiểm tra Secure Boot đã tắt trong BIOS.
+5d73ab84	Điều này do cài đặt BIOS, không phải do EFI. Quay lại bước BIOS và kiểm tra từng dòng.
+289e9413	Menu hiện ra nhưng thiếu macOS hoặc ổ đĩa
+2bf8a272	Bấm phím cách trong menu; một số mục bị ẩn.
+8f4bf1e3	Dừng ở nhiều dòng chữ hoặc ở logo Apple
+2c40393e	Trước hết hãy chờ 10 phút. Dừng lâu là bình thường, nhất là lần đầu.
+161f67ca	Không phải cái nào trong số này
+395dc357	Màn hình chuyển đen và đen luôn
+141d21a1	Với màn hình ngoài, thử cáp hoặc cổng khác (DisplayPort thay vì HDMI).
+e55ebadc	Với laptop, tăng độ sáng và nhìn kỹ: có thể vẫn có hình nhưng rất tối.
+86f8a160	Biển cấm 🚫
+e7b2b650	Cắm USB sang cổng USB khác. Tốt nhất là USB 2.0 (cổng màu đen).
+6244eca3	Khi cài, máy khởi động lại 3 đến 4 lần, điều đó bình thường. Mỗi lần hãy khởi động từ USB và chọn macOS Installer.
+31ad83f1	Trình cài đặt không thấy ổ đĩa
+6f5c2b19	Trong Tiện ích ổ đĩa, chọn “Xem > Hiển thị tất cả thiết bị”.
+eb4955a3	Trong BIOS, chế độ ổ đĩa phải là AHCI, không phải RAID, VMD hay Optane.
+8af1caeb	Trình cài đặt báo không có kết nối
+e91a5394	Wi-Fi không chạy trong lúc cài. Dùng cáp mạng, hoặc iPhone nối USB có bật Điểm truy cập cá nhân.
+179cdc05	Nếu đã nối mạng mà vẫn hiện, thì đồng hồ sai. Mở Terminal từ menu “Tiện ích” và gõ: sntp -sS time.apple.com
+9cd20b8d	Nếu chính card mạng không chạy, bộ chuyển USB Ethernet (AX88179 hoặc RTL8153) không cần driver.
+0c08def0	Không có âm thanh
+52f1aae9	Mở “Cài đặt hệ thống > Âm thanh” và kiểm tra đã chọn loa và không tắt tiếng.
+aa402617	Chip âm thanh của bạn hiện chưa có driver chạy được. Âm thanh USB và Bluetooth chạy ngay mà không cần driver.
+0ea777c5	Micro hoặc giắc tai nghe không hoạt động
+a072b8ea	Micro của laptop đời mới thường không có driver macOS. Micro USB hoặc tai nghe Bluetooth sẽ giải quyết.
+c3df7dd1	Độ sáng không thay đổi
+c51640bd	Bàn phím hoặc bàn di chuột không hoạt động
+44196e34	Cắm bàn phím và chuột USB để dùng tạm cho đến khi giải quyết xong.
+d953d158	Vừa ngủ đã thức dậy
+e26b19d8	Không bao giờ ngủ, hoặc vẫn nóng khi ngủ
+b98a8642	Đóng các ứng dụng, rút mọi thứ khỏi USB rồi chọn “Ngủ” từ menu Apple. Nếu giờ máy ngủ được, nguyên nhân là một ứng dụng hoặc thiết bị USB.
+b7b2d65d	Khởi động lại hoặc tắt máy khi đang ngủ
+17075752	Màn hình vẫn đen sau khi ngủ
+74df5a38	Mọi thứ đều chậm và không có hiệu ứng trong suốt
+4c997c4d	Nghĩa là driver đồ họa không chạy. Để sẵn USB khởi động: nếu màn hình đen sau khi thử, khởi động từ đó và bấm “Hoàn tác thay đổi gần nhất”.
+6cbda02b	Wi-Fi không hoạt động
+3fa93de0	Với card Intel, mở ứng dụng HeliPort; nó hiện các mạng.
+93be547d	Card không phải Intel hay Broadcom thì không có driver. Dùng card Intel, cáp, hoặc mạng của điện thoại qua USB.
+0005089c	Bluetooth không hoạt động
+a2cad501	Tắt máy, rút điện một phút rồi bật lại. Nếu vẫn không được, có lẽ card không có driver, và một bộ chuyển Bluetooth USB giá rẻ sẽ giải quyết.
+52a8f0cb	Một cổng USB không hoạt động
+22e59fea	App Store hoặc iMessage không cho đăng nhập
+a49b0fe8	Những thứ này đang giữ máy thức, hãy đóng chúng: {1}
+42aaa10b	Cắm USB khởi động vào máy này rồi thử lại.
+d52c3455	Có hơn một USB chứa OpenCore đang cắm. Chỉ để lại USB khởi động.
+1cc48a6b	Không rõ máy đã khởi động từ phân vùng EFI nào. Hãy tự mở nó trong “Dành cho chuyên gia”.
+16bdbafd	Mọi cách tôi có cho việc này đã được thử. Hãy viết tin nhắn cho AI bên dưới: trong đó có mọi chi tiết về máy và mọi thứ đã thử.
+dd41f0fd	Trước khi quay về ban đầu
+ca3a4522	Không có bản sao lưu nào của EFI này.
+861686ad	Không rõ ổ đĩa nào là đúng. Hãy tự chuyển trong “Dành cho chuyên gia”.
+7eab17a3	Đang tải OpenCore {1}
+d4bce923	OpenCore {1} chính thức với các driver {2}, OpenRuntime và ResetNvramEntry
+a5f976b3	Đời Mac: {1}
+ea3a22af	Không đọc được các bảng ACPI của máy này, và EFI làm ra khi thiếu chúng có thể không khởi động được. Đóng ứng dụng rồi mở lại.
+ddf57234	thiết bị EC với tên mà macOS tìm
+266fa235	nguồn điện cho cổng USB
+5eb67394	các nhân bộ xử lý được liệt kê theo cách macOS đọc
+6034a2a4	quản lý điện của bộ xử lý
+044fe6ea	đồng hồ hệ thống mà macOS cần
+917245b1	NVRAM chạy được trên bo mạch Intel dòng 300
+de820536	điều khiển độ sáng
+614d875b	đánh thức bàn di chuột I2C như Windows
+bf410f41	bộ máy quản lý mà đồ họa Intel cần
+98d94f75	Những thứ thiết yếu
+e0bb5a27	Chạy đồ họa Intel Xe (WhateverXe)
+0979022a	Cổng USB trước khi lập bản đồ
+b5a682a9	Đăng ký các kext bạn tự thêm
+5722cd65	Mọi kext trong thư mục Kexts đã được đăng ký
+ecf64836	{1}: Info.plist của nó bị thiếu hoặc hỏng
+4f1ffaae	Đăng ký {1}
+c8f86959	không chạy cùng {1} được
+0faf665a	bản đồ cổng thật đã có
+6d02a542	Chặn kernel panic của MacPro7,1 trên AMD
+5318ca32	Bản sửa này chỉ dành cho bộ xử lý AMD
+e54269d5	Thêm {1}
+29426799	xung đột với VirtualSMC
+f961bb4d	xung đột với driver âm thanh khác
+d20c9305	không được dùng trên macOS 12 trở lên; nó làm hỏng Bluetooth
+981c3d9d	BrcmPatchRAM3 thay thế nó
+79da0170	BrcmFirmwareData thay thế nó
+aa920e56	đang dùng AirportItlwm
+e0b460ee	xung đột với itlwm
+7950ba55	chỉ dành cho laptop và gây rắc rối trên máy bàn
+28bdd87e	chỉ dành cho bộ xử lý Intel
+6ea1cbac	RealtekCardReader thay thế nó
+d9aaafc7	Các kext xung đột với nhau
+5d856963	Thiếu một kext thiết yếu
+23a27058	Lilu và VirtualSMC phải có mặt và được bật; thiếu chúng macOS không khởi động, hoặc phần lớn plug-in không chạy.
+5687b508	Kext trong thư mục mà chưa đăng ký
+be125ff3	Chúng nằm trong EFI/OC/Kexts, nhưng OpenCore không nạp: {1}. Nếu bạn đã thêm chúng, hãy đăng ký.
+dab271cc	Lilu quá cũ so với macOS 26
+07297f9d	Bạn đang có {1}.{2}.{3}; cần 1.7.1 trở lên, nếu không mọi plug-in dựa vào nó đều không chạy.
+a5d93e27	XhciPortLimit đang bật
+cfc2b0f8	Từ macOS 11.3, tùy chọn này gây khởi động lại liên tục và lỗi USB. Hãy tắt và dùng bản đồ cổng.
+6b6037c9	Đồ họa đang bị giữ ở chế độ an toàn
+1ca928b0	Một tham số khởi động tắt tăng tốc đồ họa. Nó chỉ dùng để chẩn đoán.
+f16c6631	Một card được hỗ trợ đang bị ẩn
+972d4f24	{1} ({2}) được hỗ trợ, nhưng -wegnoegpu đang ẩn nó. Bỏ tham số đó để dùng card.
+a6a5a635	Đời Mac này cũ hơn hệ thống
+bbfa19aa	{1} dừng ở macOS {2}, nên bản cập nhật sẽ không hiện. Hãy chọn đời mới hơn với số sê-ri mới theo hướng dẫn, hoặc dùng bản sửa này.
+5c9d275e	Bản cập nhật có thể không hiện
+0d21b2b6	Từ 14.4, {1} cần RestrictEvents và phải tắt SecureBootModel mới được mời cập nhật.
+4f5c87de	Số sê-ri vẫn là số mẫu
+7ad8448d	iMessage, FaceTime và iCloud sẽ không chạy. Hãy tạo số của riêng bạn theo hướng dẫn; HackFix không tạo số sê-ri.
+dacdfd3e	ROM vẫn là giá trị mẫu
+4ad8b5b8	Đặt địa chỉ MAC của card mạng vào đó để dùng iMessage.
+3bae8b76	Cài đặt SMBIOS mới làm một nửa
+fead9bf9	UpdateSMBIOSMode = Custom cũng cần CustomSMBIOSGuid.
+e91dac97	Laptop đang giả làm máy Mac để bàn
+eec67405	{1} có thể làm quản lý điện kém đi. Hướng dẫn có đời hợp nhất với bộ xử lý của bạn.
+dc54a402	Bảo vệ toàn vẹn hệ thống bị tắt một phần
+50248927	Giá trị 0x{1}. Bình thường nếu bạn dùng OpenCore Legacy Patcher; nếu không, 00000000 an toàn hơn.
+78dd1dbb	OpenCore không hiện đủ các ổ đĩa
+b9042cbc	Nếu menu khởi động thiếu ổ đĩa hoặc USB, bản sửa này hiện tất cả.
+c5f16448	OpenRuntime.efi chưa được bật
+21c7b612	Thiếu nó phần lớn máy không khởi động được. Hãy thêm bản đi cùng phiên bản OpenCore của bạn.
+bd21e52e	Không có driver HFS+
+5553c9b1	Thiếu nó bạn không khởi động được USB cài macOS.
+4a746338	Có hơn một SSDT-PNLF
+016e09d8	Chỉ bật một cái, nếu không điều khiển độ sáng có thể không chạy.
+d660d21a	Bảo vệ khỏi panic khi ngủ đang tắt
+6ea451a2	Hãy bật nếu có kernel panic khi ngủ hoặc tắt máy.
+b21640b0	Số nhân bị sai
+cb468f07	Các bản vá ghi {1}; bộ xử lý có {2}.
+f178b8d5	Kext trong thư mục mà không có trong danh sách
+d0e2c4da	Các tệp có đó, nhưng OpenCore không nạp.
+86f25b06	{1} đã có và đang bật
+5717167f	{1} đã có
+6c558d5c	Bật {1}
+066237c9	Tắt {1}: tệp của nó bị thiếu hoặc hỏng
+3a26c68d	Tắt {1} bị trùng
+f651e7bb	Xếp các kext theo thứ tự phụ thuộc
+076137a2	Tắt {1}: thiếu tệp của nó
+09590ba8	config.plist không có mục {1}
+eba19b6c	Thiếu driver {1}
+2a0d3bdc	Tắt {1}: {2}
+031afa7f	Thiết lập tăng tốc đồ họa Intel
+2c4ee104	Ẩn card đồ họa không được hỗ trợ
+e7c28da6	Chạy card AMD bằng ID được hỗ trợ
+0d0e8d3f	Sửa màn hình đen trên card AMD Navi
+b0572119	Đưa màn hình trở lại sau khi ngủ (Intel)
+2c0d0547	Sửa độ sáng bị kẹt hoặc màn hình tối (Intel thế hệ 7 đến 10)
+e2b914fb	Cho phép 4K trên đồ họa Intel
+f806b35f	Chặn kernel panic với màn hình laptop 4K (Intel)
+1473d859	Thiết lập đồ họa Ice Lake
+b65d54bb	Khắc phục bộ nhớ đồ họa ít trong BIOS (Intel)
+79e613e2	Không tìm thấy GPU Intel trong máy này
+97c77fea	Thoát chế độ an toàn của đồ họa
+e1933c5d	Bật điều khiển độ sáng
+09f88ba2	Bật phím chỉnh độ sáng
+015a118d	Bật âm thanh
+bf147788	Chọn chip âm thanh và layout trước
+cb54e92f	Đưa âm thanh trở lại trên macOS 26
+4d26e33f	Bản sửa này chỉ dành cho macOS 26
+5f0f4848	xung đột với SimpleHDA
+02eb5526	chế độ chung không cần nó
+b059a534	Hiện pin
+c374183f	Đây là máy bàn, không có pin
+f8921439	Bạn đang dùng FakeSMC; hãy tự thay bằng VirtualSMC trước
+4ae40e3f	Bàn phím và bàn di chuột PS/2
+3e53716b	Bàn di chuột I2C
+33577fdd	Bàn di chuột ELAN (I2C)
+9eb99949	Bàn di chuột Synaptics (I2C)
+b275c64e	VoodooRMI thay thế nó
+976bda79	Bàn di chuột Synaptics (SMBus), như ThinkPad
+1b2677ed	Intel Ethernet
+804852b2	Intel I210/I211/I350 Ethernet
+0e0faa23	Intel I225/I226 Ethernet
+6f60b24f	Intel 10Gb Ethernet
+48f4f4f1	Realtek Ethernet
+264b0ddb	Realtek 2.5Gb/5Gb Ethernet
+fea69af1	Atheros/Killer Ethernet
+e4d00c6d	Aquantia 10Gb Ethernet
+c5a66efc	Đánh dấu Ethernet là tích hợp sẵn
+66a67943	Wi-Fi Intel
+fc69d140	Wi-Fi Broadcom
+422c56f6	Bluetooth Intel
+9504ec96	không được dùng trên macOS 12 trở lên
+2a7dd00a	Bluetooth Broadcom
+dbcf478f	Chặn việc thức dậy ngay sau khi ngủ
+940f2b99	Điện năng và độ ổn định của NVMe
+5f035d31	Bật TRIM trên SSD SATA
+6885e1a9	Khởi động nhanh hơn với SSD
+d4d9ef0c	Bỏ qua TRIM khi khởi động
+43a187a8	Hiện ổ SATA bị thiếu
+32bea704	Đầu đọc thẻ Realtek
+07194024	Đầu đọc thẻ SDHC
+36a06a12	Tắt XhciPortLimit
+beec36d8	Làm hiện các bản cập nhật macOS
+98e1e21f	Ẩn cảnh báo bộ nhớ (MacPro7,1)
+5a4d30d3	Tên thật của bộ xử lý trong Giới thiệu về máy Mac này
+e680a166	Sidecar và AirPlay trên đời cũ
+8ae8471c	Hỗ trợ CPU không có AVX2 (macOS 13 trở lên)
+64a63ca0	Số đo nhiệt độ và quạt
+addaa524	Điện năng và nhiệt độ Ryzen
+d47737aa	Cập nhật các bản vá bộ xử lý AMD
+fb8c2e93	Đồng bộ đồng hồ của CPU
+d0d32b5f	Quản lý điện của CPU Intel
+ba5ab00f	Bật NVRAM trên bo mạch Intel dòng 300
+931df092	Chặn BIOS tự đặt lại
+21e782e2	Chặn kernel panic khi ngủ hoặc tắt máy
+74749c21	Tắt các kext xung đột
+43cdcfde	Hiện mọi ổ đĩa trong menu khởi động
+d4df8a24	Tắt Vault
+2ecbdaca	Tắt SecureBootModel
+3007a1d6	Vượt qua PCI configuration
+eff669e9	Cho USB chạy trong lúc khởi động
+51446948	Ẩn danh tính Mac với Windows
+0fda0726	Danh tính Mac chỉ hiện cho macOS
+de0da6c3	Màn hình khởi động sạch
+772dc6ec	Hiện chữ khi khởi động để tìm lỗi
+401b3160	Cập nhật kext
+d71eb898	Sửa config.plist
+3d8c3b5a	SimpleBCM đã bao gồm nó
+de1ac0e4	Ngừng chặn IOSkywalkFamily
+1d446a54	Firmware này không dùng phương thức mà bản sửa thay đổi, hoặc bản sửa đã có sẵn
+cce86efd	Đổi tên {1} thành XPRW
+5f613aec	Không biết số nhân của bộ xử lý
+59d38cf0	Bản vá AMD mới: {1}, số nhân {2}
+b2977e46	Cập nhật {1} từ {2} lên {3}
+e8771073	Mọi kext đã biết đều mới nhất
+f497419b	macOS không có driver cho GPU Intel này
+3aa54e38	Đồ họa {1} không được hỗ trợ trên macOS này. Hãy dùng phiên bản cũ hơn hoặc OpenCore Legacy Patcher
+4e1527b0	Thế hệ này phải thiết lập bằng tay theo hướng dẫn
+7672bef0	Thuộc tính của {1}: {2}
+2eccc026	Không card nào ở đây cần thay đổi này
+ef22ecc7	Không biết vị trí của card trên bo mạch nên không ghi được
+9fbf10aa	Không có card nào để ẩn
+58c6a2c0	Cách khác: trên ổ đĩa Windows (chỉ khi bạn quen dùng lệnh)
+6608216a	Không đọc được chúng từ Windows, và thiếu chúng thì không tạo được EFI đúng. Đóng ứng dụng rồi mở lại.
+d78f5a73	Bảng ACPI
+787aef1e	Chế độ khởi động
+b72833c8	Windows chạy ở chế độ UEFI.
+d86e513b	Windows được cài ở chế độ Legacy cũ. OpenCore cần UEFI. Muốn cài trên cùng ổ đĩa, hãy chuyển đổi trước; tệp của bạn vẫn còn.
+fdae5050	Hãy sao lưu các tệp quan trọng trước.
+bc83e9e2	Mở Command Prompt với quyền quản trị và kiểm tra ổ đĩa có chuyển đổi được không:
+1762b453	Nếu báo Validation completed successfully thì chuyển đổi:
+c80834be	Vào BIOS ({1}), đặt chế độ khởi động là UEFI và tắt CSM.
+5604a42d	Mã hóa BitLocker
+b0bac2ea	Ổ đĩa Windows đang được mã hóa. Thay đổi BIOS có thể khiến Windows hỏi một khóa dài, và thiếu nó thì tệp của bạn bị khóa.
+ffa12270	Mở hướng dẫn bên dưới và chụp ảnh hoặc ghi lại khóa khôi phục của bạn.
+4316fdcc	Mở Command Prompt với quyền quản trị, tắt mã hóa và chờ cho xong (có thể mất một giờ hoặc hơn):
+c35fc8ef	Lệnh này cho xem tiến độ. Tiếp tục khi nó báo 0%:
+c1fc792d	Đang tắt.
+97c7c1a0	Không đọc được trạng thái. Trong Cài đặt Windows, tìm “Mã hóa thiết bị” hoặc BitLocker, và tắt nếu đang bật.
+c1dc83ab	Đang bật. Khi đó Windows chỉ tắt một nửa, làm rối Wi-Fi, Bluetooth và ổ đĩa dùng chung khi bạn chuyển sang macOS.
+861c6ea0	Mở Command Prompt với quyền quản trị và gõ:
+259538c8	Đang bật. Phải tắt trong BIOS thì OpenCore mới khởi động được. Hãy tắt BitLocker trước.
+f21b4b9b	Bộ điều khiển ổ đĩa đang ở chế độ RAID hoặc VMD, macOS không thấy được. Chuyển sang AHCI theo thứ tự này để Windows vẫn khởi động được:
+844c28c5	Chế độ ổ đĩa
+02837433	Khởi động lại vào BIOS ({1}) và đặt SATA Mode là AHCI, hoặc tắt Intel VMD / RST.
+202af21f	Windows khởi động ở chế độ an toàn. Mở Command Prompt với quyền quản trị, gõ dòng này rồi khởi động lại:
+c3963aed	Bộ nhớ
+ceb5cecb	{1} GB. macOS cần ít nhất 4.
+dae9985e	{1} GB. Chạy được, nhưng 8 trở lên thoải mái hơn nhiều.
+0bb669e7	{1} GB.
+7ee2c945	Có ổ đĩa thứ hai ngoài ổ Windows ({1}, {2} GB). Đó là chỗ dễ và an toàn nhất cho macOS.
+4aba6d5d	Không đọc được các ổ đĩa. Cần ít nhất {1} GB.
+dd4e42f0	Ổ Windows chỉ còn trống {1} GB, mà macOS cần ít nhất {2}. Hãy giải phóng chỗ hoặc thêm ổ đĩa.
+bf1f752a	Ổ Windows có chỗ, nhưng phân vùng EFI của nó là {1} MB mà macOS cần 200. Các bước nới rộng nằm trong “macOS bên cạnh Windows”.
+567f4eae	Ổ Windows có chỗ (trống {1} GB).
+7a5ab307	macOS bên cạnh Windows
+ad428611	Bạn có ổ đĩa thứ hai, nên macOS dùng riêng ổ đó và Windows không bị đụng tới.
+709d371e	Chuyển hết những gì quan trọng khỏi {1} ({2} GB); nó sẽ bị xóa sạch.
+acd994e0	Khi cài, trong Tiện ích ổ đĩa hãy chọn ổ này theo tên và dung lượng rồi Xóa: APFS, lược đồ Bản đồ phân vùng GUID.
+d774855a	Nếu sợ xóa nhầm ổ, hãy tháo ổ Windows ra cho đến khi cài xong.
+d7a2f48b	Hai hệ thống sẽ dùng chung một ổ đĩa. Làm các bước này trong Windows trước khi cài, và trước hết chép các tệp quan trọng sang ổ ngoài.
+15eb1a78	Dễ và an toàn nhất là cho macOS một ổ đĩa riêng. Dùng chung ổ Windows cần những lệnh khó, vì phân vùng EFI của nó là {1} MB mà macOS đòi 200.
+26d7570b	Thêm ổ đĩa thứ hai ({1} GB trở lên, tốt nhất là SSD). Nếu trong máy không còn chỗ, SSD ngoài dùng cáp USB 3 cũng được.
+7fdfef35	Khi cài, trong Tiện ích ổ đĩa hãy chọn ổ này theo tên và dung lượng rồi Xóa: APFS, lược đồ Bản đồ phân vùng GUID. Đừng đụng vào ổ Windows.
+8679f6e0	Trước hết chép các tệp quan trọng sang ổ ngoài.
+1740f3f6	Ổ này là MBR. Hãy chuyển sang GPT trước (xem “Chế độ khởi động” trong phần kiểm tra máy).
+df27e328	Mở Quản lý đĩa (Windows + X).
+aed9fb96	Bấm chuột phải vào C:, chọn “Thu nhỏ Ổ đĩa” và gõ dung lượng cho macOS theo MB ({1} GB = {2}). 100 GB trở lên thì tốt hơn.
+b7e9cd74	Tạo phân vùng EFI lớn hơn trong chỗ vừa giải phóng. Mở Command Prompt với quyền quản trị và gõ từng dòng này:
+41d092a0	Chuyển các tệp khởi động của Windows sang phân vùng mới:
+cf8900f7	Kiểm tra dòng device giờ đã ghi partition=S:
+3ffbda3c	Khởi động lại. Nếu Windows vào bình thường, chỉ xóa cái cũ (loại Hệ thống), vì có hai cái sẽ gây rắc rối. X là số của nó trong danh sách; kiểm tra dung lượng hai lần. Đây là bước rủi ro nhất: nếu không chắc, hãy để nguyên và hỏi người biết.
+7cc57234	Trong Quản lý đĩa, bấm chuột phải vào chỗ trống và tạo một ổ đơn giản mới. Chọn exFAT và đặt tên là MAC để dễ nhận ra khi cài.
+f2319f28	Khi cài, trong Tiện ích ổ đĩa chỉ chọn MAC nằm dưới ổ đĩa rồi Xóa thành APFS. Đừng bao giờ xóa cả ổ đĩa; làm vậy sẽ mất Windows.
+5414bb97	Nếu sau này đồng hồ sai khi chuyển hệ thống, hãy quay lại đây để sửa.
+893c2e9b	Sau khi cài, mỗi lần khởi động menu OpenCore đưa ra macOS và Windows. Nếu Windows tự vào, hãy đặt OpenCore đầu tiên trong thứ tự khởi động của BIOS.
+ff7b4836	Cài đặt BIOS
+57e7bd17	Bật máy và bấm liên tục {1}. Tên gọi khác nhau tùy máy; mục nào không thấy thì bỏ qua.
+32978681	Tắt: Secure Boot
+f03be50f	Tắt: Fast Boot
+aefea563	Tắt: CSM hoặc Legacy Boot, và chỉ dùng UEFI
+ce2d16b4	Tắt: IOMMU
+04935d65	Tắt: VT-d (để bật nếu card mạng của bạn là Aquantia)
+1c1e84de	Tắt: CFG Lock, nếu có
+7d6b61b6	Tắt: Intel SGX và Platform Trust
+246a9189	Bật: Above 4G Decoding và Resizable BAR
+6cf6513e	Bật: Above 4G Decoding, và tắt Resizable BAR
+7bb4ae2f	Đặt SATA Mode là AHCI{1}
+b567e490	Đặt DVMT Pre-Allocated là 64MB trở lên, nếu có
+a1274ff4	Trên máy Acer: đặt Supervisor Password trước để đổi được Secure Boot, và bật F12 Boot Menu
+15a2cc8e	Lưu và thoát (thường là F10).
+d1fced39	Cài macOS
+4b21ced2	Từ đây bạn ở ngoài Windows. Mở trang này trên điện thoại hoặc chụp lại: hướng dẫn y hệt nằm trên USB với tên HackFix-Guide.html.
+873a02ef	Cắm cáp mạng, hoặc iPhone chia sẻ mạng qua USB. Trình cài đặt tải khoảng 13 GB từ Apple.
+e56233af	Để USB cắm sẵn, bật máy và bấm liên tục {1}, rồi chọn USB (mục có ghi UEFI).
+4be9a122	Menu OpenCore hiện ra. Chọn macOS Base System, hoặc mục kết thúc bằng (dmg).
+52308657	Rất nhiều chữ hiện ra. Điều đó bình thường và có thể mất 10 phút. Nếu dừng lâu hơn, hãy chụp màn hình, quay lại Windows, mở HackFix và bấm “Bị kẹt?”.
+3698d8dc	Mở Tiện ích ổ đĩa, chọn “Xem > Hiển thị tất cả thiết bị”, và chuẩn bị chỗ như mô tả trong “macOS bên cạnh Windows”. Xong thì đóng lại.
+71d296fd	Chọn “Cài đặt lại macOS {1}” rồi tiếp tục.
+a5ba56bd	Máy khởi động lại 3 đến 4 lần. Mỗi lần hãy khởi động từ USB và chọn macOS Installer; khi mục đó biến mất, chọn tên ổ macOS của bạn.
+4639b486	Trong lần khởi động đầu, bỏ qua bước Apple ID và làm sau.
+1faab4bf	Bản HackFix cho Mac đang chờ trên USB. Từ bên trong macOS, nó sẽ làm tiếp.
+5eca8d31	Mở USB trong Finder, bấm đúp HackFix-Mac.zip, chuyển HackFix vào Ứng dụng rồi mở.
+67eb9793	Nó báo rằng máy đã khởi động từ USB. Bấm “Chuyển vào ổ đĩa” để từ đó máy khởi động không cần USB. Giữ USB để phòng khi cần.
+bc67c1ba	Bấm “Sửa tất cả” nếu có. Nếu có thứ không hoạt động (âm thanh, độ sáng, bàn di chuột), bấm vào nó trong danh sách và ứng dụng thử lần lượt từng cách.
+19a41535	Tùy chọn: nếu một cổng USB chậm hoặc không chạy, hãy lập bản đồ cổng bằng USBToolBox trong Windows. Nó tạo ra UTBMap.kext: đặt vào EFI/OC/Kexts trên USB, mở HackFix và trong “Dành cho chuyên gia” chọn “Đăng ký các kext bạn tự thêm”.
+a9ae1868	iMessage và FaceTime cần số sê-ri của riêng bạn. HackFix không tạo số đó; hướng dẫn chỉ cách làm.
+ba9a21bc	Để dùng Wi-Fi, cài HeliPort trên máy Mac; nó liệt kê các mạng.
+3862f3e9	Trên AMD, hãy cập nhật các bản vá AMD từ ứng dụng trước mỗi lần cập nhật lớn của macOS.
+9a9fe7ad	(làm “Chế độ ổ đĩa” trong phần kiểm tra máy trước, nếu không Windows sẽ không khởi động)
+06edbbc5	Đang có việc khác chạy; hãy chờ hoặc hủy nó
+d353a99e	Đã hủy
+880f1532	xung đột với {1}
+2304b103	Driver mới cho các bộ phận của máy này
+6e39c2be	Không có driver mới nào cho máy này
+d37d536f	{1} phải chạy trước đã. Hãy thêm nó vào EFI rồi khởi động lại.
+a1a0fe1f	Driver này chưa hỗ trợ phiên bản macOS của bạn ({1}).
+48c71a5d	Hãy cập nhật macOS trước: mở “Cài đặt hệ thống > Cài đặt chung > Cập nhật phần mềm”. Driver cần {1} trở lên, còn đây là {2}.
+53c252fd	Đang tải: {1}
+6d5ff054	Đang cài. macOS sẽ hỏi mật khẩu của bạn.
+b93a0d64	Các điều khoản đã thay đổi. Hãy mở lại trang và đọc.
+363b09e5	Không có ngôn ngữ này
+19573d0d	Chạm để bấm
+a46e8f8d	Dùng F1 đến F12 làm phím chức năng chuẩn
+b4ea1135	Cuộn giống Windows
+0e47ee7f	Lặp chữ khi giữ phím
+3fe63e78	Khởi động lại âm thanh
+0e5923b2	Khởi động lại Bluetooth
+3e94be7c	Chỉnh đồng hồ theo internet
+7a4e51f8	Xóa bộ nhớ đệm DNS
+fc445a85	Tạo lại chỉ mục Spotlight
+42e9f498	Đặt lại các giao diện mạng
+0bca1f16	Sửa cài đặt ngủ
+24dcb0c4	Không cần đổi cài đặt ngủ nào
+20b8da4d	macOS này không có Trợ lý Boot Camp
+de190415	Tải macOS trước
+0887d93e	Dự án đó chỉ dành cho chip Apple
+9b7cde9a	Chưa cài được Linux trên máy Mac này ({1}). Dự án Asahi Linux đang làm, chưa có ngày cụ thể.
+0d8f9410	Cập nhật macOS trước: cần 13.5 trở lên.
+4d4d2132	Cắm sạc trước. Nếu hết pin giữa chừng, máy Mac có thể không khởi động được.
+0ea17e53	Máy Mac này vẫn mặc định khởi động Linux. Trước hết đặt macOS làm ổ đĩa khởi động, rồi gỡ Linux.
+fdcca4e6	Các phân vùng đã thay đổi sau khi kiểm tra. Hãy quét lại.
+6bb34835	Không có chỗ trống cạnh macOS
+90d0d892	Apple không cung cấp trình cài đặt đầy đủ cho máy Mac này ở đây. Dùng Cập nhật phần mềm, hoặc cách thứ hai bên dưới các bước, cách đó lấy đúng phiên bản thẳng từ Apple.
+39a2ea8e	Vẫn đang chờ Apple cho biết phiên bản mới nhất. Kiểm tra kết nối và thử lại sau một phút.
+d632d3de	macOS cần {1} GB trống để tải về
+fa2b933a	Đang tải macOS {1} {2} từ Apple
+3332dd07	Đã tải xong, nhưng trình cài đặt không có trong Ứng dụng. Hãy lấy macOS {1} từ App Store.
+961993ae	USB quá nhỏ. Cần {1} GB trở lên.
+77ad1c6d	Máy Mac chip Apple không khởi động được Linux từ USB. Hãy dùng trình cài đặt Asahi.
+e976eee1	Đang tìm phiên bản mới nhất
+8026fd5d	Đang tải {1}
+efc9ae05	Việc tải cần {1} GB trống trên máy Mac này
+bee5febc	Đang kiểm tra tệp tải về
+6a0b48d2	Tệp tải về bị hỏng và đã bị xóa. Hãy thử lại.
+690a0e4a	Windows và Linux trên {1}
+fc9ef1e0	Đây không phải máy tính Apple
+6170f1c5	Không đọc được các phân vùng của ổ đĩa, nên sẽ không đụng tới thứ gì
+1f7d7da4	Không có Linux trên ổ đĩa của máy Mac này
+6cc2f8ca	Không đặt được macOS làm hệ thống khởi động. Nếu máy Mac không tự vào, giữ Option khi khởi động, chọn Macintosh HD, rồi chọn nó trong “Cài đặt hệ thống > Cài đặt chung > Ổ đĩa khởi động”.
+fe5ab9c5	Các tệp khởi động nhỏ của Linux vẫn ở trên phân vùng EFI. Chúng vô hại, nhưng EFI Boot có thể vẫn hiện trong menu Option.
+80a35ed1	Đang gỡ {1}
+67992b11	Phân vùng {1} được giữ lại, vì có thể nó không chỉ thuộc về Linux.
+150998a3	Đang trả chỗ cho macOS. Máy Mac có thể đứng một lúc; cứ để yên.
+b7d61952	Chỗ đã trống, nhưng macOS không lấy được. Khởi động lại, mở HackFix và bấm “Trả cho macOS”. Nếu lại bị, hãy chạy Sơ cứu trên ổ đĩa của máy Mac từ “Khôi phục > Tiện ích ổ đĩa” rồi thử lại. ({1})
+1c68fffe	Đã dừng ở {1} vì ổ đĩa không như dự kiến. Bản thân macOS không bị đụng tới. Hãy quét lại.
+379b34d1	các tệp khởi động của Linux
+b6064b51	bộ khởi động của Linux
+7d2a2845	USB đã bị rút hoặc thay đổi. Hãy cắm lại và chọn lại.
+46c07e9b	macOS mới nhất cho máy Mac này
+68fbd55f	Trước hết sao lưu tệp của bạn sang ổ ngoài. Trên macOS: “Cài đặt hệ thống > Cài đặt chung > Time Machine”.
+24242baa	Cài Windows
+7f6a7440	Trên máy Mac chip Apple không cài Windows song song với macOS được; không có cách nào. Cách dùng được: Windows 11 bên trong macOS, trong một ứng dụng, như một cửa sổ bình thường.
+a4c82fb7	Game nặng và game có chống gian lận hầu như không chạy
+b997af4e	Cần ít nhất 8 GB bộ nhớ (16 thì tốt hơn) và 64 GB trống
+897916af	Giấy phép Windows bạn tự mua từ Microsoft
+7b84224f	Máy Mac này có {1} GB bộ nhớ, nên hãy đóng các ứng dụng khác khi Windows chạy
+0d6d6f6a	Tải VMware Fusion từ VMware. Nó miễn phí, và có thể yêu cầu bạn tạo tài khoản.
+fc2864d6	Cài và mở, rồi bấm + và “Mới”.
+0c0a8b6b	Chọn “Tải Windows từ Microsoft”. Ứng dụng tự tải đúng bản Windows 11.
+2d185868	Làm theo các bước cho đến khi Windows mở ra. Nếu báo không có internet, chọn “Máy ảo > Cài VMware Tools”.
+1c9c989f	Các ứng dụng khác làm việc tương tự
+f2f2df80	Parallels Desktop: trả phí, và dễ nhất.
+d0253494	UTM: miễn phí, nhưng đồ họa chậm hơn.
+9834d75e	Cài bên cạnh macOS bằng chương trình của chính Apple (Trợ lý Boot Camp). Bạn chọn hệ thống khi máy Mac khởi động.
+456e48e3	Apple chỉ hỗ trợ Windows 10. Windows 11 không được hỗ trợ trên máy Mac Intel.
+295e82c2	Hỗ trợ thông thường cho Windows 10 đã hết; bản cập nhật bảo mật mở rộng cho người dùng cá nhân kéo dài đến tháng 10/2027
+e7ea1d82	Cần ít nhất 64 GB trống, 128 thì tốt hơn
+307b057a	Touch ID và một số cử chỉ trackpad không chạy trong Windows
+108bb335	Máy Mac này đã có Windows
+88937b0f	Trên ổ đĩa có Linux. Khi còn Linux, Boot Camp từ chối làm việc, nên hãy gỡ nó trước.
+c060ab7e	Chỉ còn trống {1} GB. Hãy dọn cho được ít nhất 75.
+9c04b67b	Tải Windows 10 từ Microsoft: chọn Windows 10, ngôn ngữ, rồi 64-bit Download.
+5025f918	Mở Trợ lý Boot Camp (trong “Ứng dụng > Tiện ích”) và chọn tệp Windows bạn đã tải.
+45ffb2e4	Kéo vạch giữa macOS và Windows để đặt dung lượng cho Windows. Sau này không tăng được nữa, nên hãy chọn kỹ. Bấm “Cài đặt”.
+becd7e8a	Máy Mac khởi động lại vào phần cài Windows. Nếu không có khóa, bấm “Tôi không có khóa sản phẩm”. Nếu hỏi phân vùng, chỉ chọn cái tên BOOTCAMP.
+792660ba	Khi Windows mở ra, cửa sổ Boot Camp hiện lên. Bấm “Cài đặt”: đó là driver của Apple cho âm thanh, Wi-Fi và bàn phím.
+42b67742	Muốn chọn hệ thống, giữ Option (Alt) khi máy Mac khởi động.
+e916a688	Cài Linux
+05912fae	Máy Mac này đã có Linux
+c8472305	Cài bên cạnh macOS bằng trình cài đặt chính thức của dự án Asahi Linux. macOS vẫn còn, và phải còn.
+59e90b03	Chạy trên M1, M2 và M3 (trừ Mac Studio có M3 Ultra). M4 trở lên: chưa được.
+91762b5c	Touch ID không chạy, và màn hình ngoài qua USB-C vẫn đang được phát triển
+2acdcfab	macOS phải còn trống 38 GB, ngoài phần bạn cho Linux
+22cbfb41	Trên M3 đồ họa chưa được tăng tốc, nên chậm
+ab1071d8	Chỉ còn trống {1} GB. Hãy dọn cho được ít nhất 70.
+25923786	Mở trình cài đặt Asahi. Nó chạy trong cửa sổ Terminal và hỏi mật khẩu của máy Mac này (khi gõ không hiện gì).
+5de8cea9	Nó hỏi muốn làm gì: gõ r rồi bấm Enter để thu nhỏ macOS lấy chỗ, rồi gõ dung lượng macOS giữ lại.
+660236de	Sau đó chọn f để cài vào chỗ trống, chọn Fedora Asahi Remix và một cái tên.
+607f745d	Cuối cùng nó tắt máy Mac. Hãy đọc chữ trên màn hình, và chờ 25 giây khi máy đang tắt.
+d3ae8318	Bấm và giữ nút nguồn cho đến khi hiện dòng đang tải tùy chọn khởi động, chọn hệ thống mới và làm theo chỉ dẫn.
+b766de7d	Muốn quay lại macOS, giữ nút nguồn và chọn Macintosh HD.
+5f06d427	Ubuntu bên cạnh macOS. HackFix tải đúng bản cho máy Mac này và chuẩn bị USB; bạn chọn dung lượng.
+74e05237	Máy Mac này có chip T2, nên dùng Ubuntu của dự án t2linux. Với bản thường, bàn phím và trackpad không chạy.
+997a9e9b	Ngủ và Bluetooth chỉ chạy trên một số đời máy
+06f3d8b7	Wi-Fi cần thêm một bước sau khi cài (xem bên dưới)
+80c7417b	Trên nhiều máy Mac, khi cài cần cáp mạng hoặc điện thoại nối USB để có internet
+bd4236fd	Các đời 2016 và 2017 có trục trặc về âm thanh và ngủ
+0ddae4e5	Với {1} GB bộ nhớ, Ubuntu sẽ chậm
+2b4c4473	Chỉ còn trống {1} GB. Hãy dọn cho được ít nhất 50.
+74ca9e99	Chuẩn bị USB từ 8 GB trở lên. Mọi thứ trên đó sẽ bị xóa.
+d4db6b19	Lấy chỗ: mở Tiện ích ổ đĩa, chọn ổ đĩa của máy Mac, bấm “Phân vùng”, rồi +, và nếu được hỏi hãy chọn “Thêm phân vùng” (không phải “Thêm ổ đĩa”). Đặt tên LINUX, định dạng ExFAT, và chọn dung lượng (40 GB trở lên).
+b6b2bb32	Cho phép khởi động từ USB: tắt máy, rồi bật máy và giữ Command-R. Trong menu: “Tiện ích > Tiện ích bảo mật khởi động”. Chọn “Không bảo mật” và cho phép khởi động từ thiết bị ngoài.
+f1108dec	Cắm USB và khởi động lại, giữ Option (Alt). Chọn EFI Boot màu cam; nếu có hai cái thì chọn cái bên phải.
+9a015cf2	Bắt đầu cài Ubuntu. Nếu nó đề nghị phần mềm của bên thứ ba, hãy đánh dấu.
+c68f7f20	Bước quan trọng nhất: khi hỏi cài thế nào, chọn cài thủ công. Đừng bao giờ chọn xóa ổ đĩa; việc đó xóa mất macOS.
+0a842e50	Chọn phân vùng bạn đã tạo (nhận ra bằng dung lượng và loại exfat), bấm “Thay đổi”, đặt Ext4 và điểm gắn kết /. Để nguyên phần còn lại và đi tiếp.
+05b7809f	Wi-Fi: khi Ubuntu đã chạy, mở Terminal, gõ dòng này rồi khởi động lại.
+ce739266	Muốn chọn hệ thống, giữ Option (Alt) khi máy Mac khởi động. Macintosh HD là macOS, EFI Boot là Linux.
+cb6f71f6	Gỡ Windows
+326a9e4f	Ở đây Windows là một tệp trong ứng dụng, nên gỡ rất dễ và không đụng tới macOS.
+e6dd1d96	Chép các tệp bạn cần từ Windows sang macOS.
+aa273612	Tắt Windows từ bên trong nó.
+3a371325	VMware Fusion: trong “Cửa sổ > Thư viện máy ảo”, bấm chuột phải vào Windows, rồi “Xóa”, rồi “Chuyển vào Thùng rác”.
+077bc6ea	Parallels: trong Trung tâm điều khiển, bấm chuột phải vào Windows, rồi “Gỡ bỏ”, rồi “Chuyển vào Thùng rác”. UTM: bấm chuột phải rồi xóa.
+b1f2c166	Đổ Thùng rác để lấy lại chỗ. Nếu cũng không cần ứng dụng đó nữa, kéo nó từ Ứng dụng vào Thùng rác.
+270fa19d	Chương trình của chính Apple gỡ nó và trả chỗ cho macOS. Mọi thứ trên Windows bị xóa.
+57d09c16	Có cả Linux. Hãy gỡ nó trước, vì khi còn Linux chương trình của Apple từ chối làm việc.
+baa40cf4	Bạn đang ở trong Windows. Chép tệp của bạn sang ổ ngoài, khởi động lại và giữ Option (Alt), rồi chọn Macintosh HD.
+2a5cc4ac	Chép các tệp bạn cần từ Windows.
+2608cee4	Mở Trợ lý Boot Camp (trong “Ứng dụng > Tiện ích”).
+33b906d6	Bấm “Tiếp tục”. Nếu có các lựa chọn, chỉ đánh dấu “Gỡ Windows 10 hoặc phiên bản mới hơn”.
+5bf78334	Bấm “Khôi phục” và chờ đến khi xong. Đừng tắt máy Mac.
+7a6aac96	Nếu Trợ lý Boot Camp từ chối
+7498c7b9	Hãy chắc chắn bạn có bản sao lưu. Apple chỉ khuyên dùng chương trình của họ, nên chỉ dùng cách này khi chương trình đó từ chối.
+a001495a	Mở Tiện ích ổ đĩa, chọn ổ đĩa của máy Mac ở bên trái, rồi bấm “Phân vùng”.
+01e675eb	Chọn BOOTCAMP trong vòng tròn, bấm −, rồi “Áp dụng”. Đừng đụng vào phân vùng nào khác.
+b92e7cd3	Gỡ Linux
+f6a80abc	HackFix chỉ gỡ các phân vùng Linux và trả chỗ của chúng cho macOS. macOS và tệp của bạn ở đó không bị đụng tới; mọi thứ trên Linux bị xóa.
+6cd9bbc6	Việc này làm từ macOS: khởi động lại và giữ Option (Alt), chọn Macintosh HD, rồi mở bản HackFix cho Mac.
+d4ca7db9	Đặt macOS làm mặc định: “Cài đặt hệ thống > Cài đặt chung > Ổ đĩa khởi động”, rồi chọn Macintosh HD.
+f5fc0a56	Cắm sạc, mở HackFix và bấm “Gỡ Linux”.
+e885d643	Chờ đến khi nó báo xong. Máy Mac có thể đứng một lúc khi macOS nới rộng; điều đó bình thường.
+59cb5d6b	Bật lại bảo vệ: bật máy và giữ Command-R, rồi “Tiện ích > Tiện ích bảo mật khởi động > Bảo mật đầy đủ”.
+22aebb60	Làm bằng tay trong Terminal (chỉ khi bạn quen dùng lệnh)
+0754ad5d	Xem các phân vùng. Phân vùng của Linux có tên Linux Filesystem.
+6482f768	Cho từng phân vùng Linux, thay diskXsY bằng số của nó.
+84b0a9a7	Phân vùng Apple_APFS nhỏ của Linux (khoảng 2,5 GB), rồi phân vùng EFI ngay sau nó bằng lệnh ở trên.
+bcdf9cd1	Đừng bao giờ đụng vào Apple_APFS_ISC, Apple_APFS_Recovery hay phân vùng lớn. Thiếu chúng máy Mac không khởi động được.
+1b585e8f	Đừng đụng vào phân vùng EFI đầu tiên hay phân vùng Apple_APFS.
+41f8ae6f	Trả lại chỗ, dùng số của phân vùng Apple_APFS lớn.
+c88c54a2	Quay lại macOS, với phiên bản mới nhất
+d9d6ec50	Với cách thứ hai bên dưới, chính Apple chọn phiên bản hợp với máy Mac này.
+242f587d	Phiên bản cuối cùng Apple làm cho máy Mac này: {1}. Đời này không có bản nào mới hơn.
+e9386b03	Phiên bản cuối cùng cho máy Mac Intel: {1}. Các bản sau chỉ dành cho chip Apple.
+e3c7a787	Phiên bản mới nhất cho máy Mac này: {1}.
+8bb7ba71	Phiên bản cuối cùng cho máy Mac Intel là macOS 26 Tahoe, và các đời cũ dừng sớm hơn. Cách thứ hai bên dưới tự chọn đúng bản.
+bb0422c7	Nếu macOS vẫn chạy và bạn chỉ muốn phiên bản mới nhất: “Cài đặt hệ thống > Cài đặt chung > Cập nhật phần mềm”. Tệp và ứng dụng vẫn còn.
+960fcc58	Để có trình cài đặt đầy đủ: trên máy Mac, HackFix tải nó từ Apple vào Ứng dụng.
+ca29f7e5	Mở nó và bấm “Tiếp tục”. Nó cài đè lên cái đang có mà không xóa tệp của bạn.
+127ef673	Hoặc tạo USB macOS (32 GB) cho máy Mac không khởi động được, hoặc để cài sạch.
+fd4a4243	macOS mất rồi hoặc không khởi động?
+129afd37	Tắt máy. Giữ nút nguồn cho đến khi hiện dòng đang tải tùy chọn khởi động, rồi chọn “Tùy chọn” và “Tiếp tục”.
+f077f904	Nối Wi-Fi, chọn “Cài đặt lại macOS” và làm theo các bước. Tệp của bạn vẫn còn trừ khi bạn xóa ổ đĩa.
+7cc48634	Nếu màn hình đó không hiện ra chút nào, cần một máy Mac khác và cáp USB-C để cứu máy (trước tiên là hồi sinh; nếu không được thì khôi phục, việc này xóa hết).
+b2152689	Cắm sạc. Bật máy Mac và giữ Option-Command-R cho đến khi hiện quả địa cầu. Trên bàn phím Windows: Alt-Windows-R.
+7aef9233	Chọn Wi-Fi của bạn và gõ mật khẩu. Apple tải phiên bản mới nhất hợp với máy Mac này.
+3173cc6f	Để xóa sạch mọi thứ (cả Windows và Linux): “Tiện ích ổ đĩa > Xem > Hiển thị tất cả thiết bị”, chọn dòng trên cùng, bấm “Xóa”: tên Macintosh HD, định dạng APFS, lược đồ Bản đồ phân vùng GUID.
+027df4b1	Đóng Tiện ích ổ đĩa, chọn “Cài đặt lại macOS” và làm theo các bước. Giữ máy Mac có mạng.
+6644e1ce	Nếu nó cài phiên bản cũ hơn, hãy nâng cấp bằng Cập nhật phần mềm khi máy đã chạy.
+80bb572b	Trước khi xóa ổ đĩa, hãy chắc là bạn biết Apple ID và mật khẩu của nó; máy Mac có thể hỏi.
+ddd5a39e	Bạn đang ở trong Windows. Chép tệp của bạn sang ổ ngoài.
+b81fc5a7	macOS sẽ hỏi mật khẩu của bạn
+438ca130	USB quá nhỏ
+2400753b	Đang ghi USB
+4c56c5f2	Đã hủy. USB phải làm lại từ đầu.
+cb741089	Đang kiểm tra USB
+20ea0a0d	USB trả về dữ liệu sai. Hãy thử cái khác.
+a543bf0b	Trình cài đặt không có chữ ký của Apple hoặc bị thiếu. Xóa nó khỏi Ứng dụng rồi tải lại.
+9318e9ce	Đang chuẩn bị USB
+792e0d13	Đang chép macOS vào USB. Mất từ 10 đến 40 phút.
+67764bb0	boot-args sẽ thành: {1}
+071501db	Trước khi khôi phục {1}
+09bae7ac	Trước khi chuyển EFI vào ổ đĩa này
+6496059e	Hãy đồng ý với điều khoản sử dụng trước
+baec6010	Mở EFI trước, để các thay đổi có chỗ ghi vào
+9df05828	Hiện chữ khi khởi động
+aaced6b4	Để bật cho đến khi máy ổn định: nếu máy dừng, chữ trên màn hình cho biết lý do.
+1c07427e	Menu chọn hệ thống
+7632e691	Menu để bạn chọn macOS hoặc Windows mỗi lần máy khởi động.
+1745303b	Chờ đến khi tôi chọn
+225abfbe	Chờ 5 giây
+e5c4e3fa	Chờ 10 giây
+f4278253	Chờ 30 giây
+32ffabea	Ẩn (giữ Option khi khởi động để hiện)
+e05bea4b	Ngôn ngữ của trình cài đặt
+071aeae4	Bạn có thể đổi trong macOS bất cứ lúc nào.
+e1253073	Layout âm thanh
+42c59402	Nếu không có tiếng, hoặc thiếu micro hay tai nghe, hãy thử số khác ở đây.
+08d51bd1	Windows thấy danh tính thật của máy
+0bb6b6dd	Nếu không, Windows khởi động từ menu OpenCore thấy một máy Mac và có thể đòi kích hoạt lại.
+b89e0747	Tắt card đồ họa rời trong macOS
+2b987753	Tiết kiệm pin và giảm nhiệt khi card không có driver. Windows không bị ảnh hưởng.
+9939b762	Đời Mac
+a67ae0ce	Đời gần nhất đã được chọn sẵn. Nếu bạn đổi sau khi đã tạo số sê-ri, hãy tạo số mới cho đời mới.
+d8128693	Cài đặt màn hình Intel
+25e457fd	Nếu màn hình vẫn đen hoặc HDMI không chạy, hãy thử cài đặt khác (ig-platform-id).
+18be27d6	BIOS cấp cho đồ họa Intel dưới 96 MB
+1c052a69	Để bật nếu bạn không đổi được DVMT Pre-Allocated. Nếu đã đặt 96 MB trở lên trong BIOS thì tắt đi.
+7df9391a	Màn hình laptop tắt khi macOS tiếp quản (Intel thế hệ 11)
+dc0a18eb	Chỉ thử khi màn hình tắt sau phần chữ khởi động.
+275655b9	Đăng ký OpenCore vào danh sách khởi động của BIOS
+3c4b06b4	Có ích khi EFI đã ở ổ đĩa trong: OpenCore vẫn đứng đầu dù Windows đổi thứ tự. Trên USB thì để tắt.
+120a8dde	Hiện các mục phụ trong menu chọn
+9747d572	Như Khôi phục và đặt lại NVRAM. Khi tắt, bấm phím cách để thấy chúng.
+700dea72	Nếu khởi động dừng ở EB|#LOG:EXITBS:START, hãy thử giá trị kia.
+0c27973a	Cũng chỗ dừng đó; bo mạch từ 2020 trở đi thường cần tắt.
+632e6cca	Cần trên bo mạch Z390 trở lên.
+f684dabd	Cho máy cũ (trước 2018). Ngược với RebuildAppleMemoryMap.
+0e4e6213	Cho máy mới hơn (từ 2018).
+c282b4f4	Đi cùng RebuildAppleMemoryMap.
+6a121bd6	Chỉ tắt nếu CFG Lock đã tắt trong BIOS.
+b9bd923d	Bỏ qua VT-d. Card mạng Aquantia và một số I225 cần tắt cái này.
+e2599552	Nếu BIOS tự đặt lại sau khi dùng macOS.
+b55779d3	Chỉ cho macOS 10.15 trở về trước; phải tắt trên các bản sau.
+63b4d412	Nếu bàn phím hoặc USB biến mất trong lúc khởi động.
+57e73a67	Cho máy HP có ổ đĩa không hiện trong menu chọn.
+ed88672f	Tham số khởi động bổ sung
+82cbfa6e	Cách nhau bằng dấu cách. Tham số do các tùy chọn khác quản lý không được hiện.
+01e01d0f	Quá nhiều tham số khởi động
+e4ff713d	Tham số này không được chấp nhận ở đây: {1}
+cc31939d	{1}: không có giá trị này: {2}
+b8d31e85	bật
+b4dc66dd	tắt
+43f37f77	cho laptop
+920ee1b3	có màn hình
+60159207	không có màn hình
+4bc9b527	Đây là bộ xử lý ARM (Snapdragon). macOS chỉ chạy trên bộ xử lý Intel và AMD, hoặc của chính Apple.
+8b79fa97	Bo mạch Threadripper cần bản đồ bộ nhớ (MMIO) làm bằng tay theo hướng dẫn.
+8ea9227e	Bộ xử lý này cũ hơn mức các bản vá AMD hỗ trợ.
+e0fba78f	Bộ xử lý này không được hỗ trợ.
+cd96ab96	Đã có người chạy macOS trên bộ xử lý Core Ultra máy bàn, nhưng cần một card được hỗ trợ như RX 6600, và chưa có công thức vững chắc nào để ứng dụng này dựa vào.
+1e3afbd2	Một vài người đã khởi động được macOS trên bộ xử lý Core Ultra, nhưng chưa có cách nào đủ tin cậy.
+a6fb6ba3	Đồ họa của các bộ xử lý Core Ultra mới nhất (Lunar Lake và Panther Lake) hoàn toàn không có driver macOS, kể cả bản thử.
+b77223e8	Bộ xử lý máy trạm và máy chủ (X79/X99/X299) cần thêm các bước trong hướng dẫn.
+b6d39710	Bộ xử lý này cũ và máy của nó thường không có UEFI, thứ mà ứng dụng này cần.
+c12773bc	macOS không chạy trên loại bộ xử lý này (như Atom và phần lớn Celeron N, Pentium N).
+54aac653	Bộ xử lý
+337253f2	Wi-Fi
+8bb29098	Bluetooth
+681e1209	Ethernet
+517832ef	Bàn phím và bàn di chuột
+a69c4dec	Lưu trữ
+ba7af0b7	Vân tay
+bd32a7df	{1} cần {2} trở lên.
+ccd90e20	macOS 13 trở lên cần AVX2, mà bộ xử lý này không có. Bản cuối cùng hợp với nó là macOS 12.
+52d74a50	Chạy với các bản vá AMD, được thêm sẵn cho bạn. Docker, máy ảo và một số ứng dụng Adobe sẽ không chạy.
+d79d91ef	Apple chưa bao giờ dùng bộ xử lý này, nên macOS sẽ thấy nó như bộ xử lý được hỗ trợ gần nhất.
+72e8712a	Được hỗ trợ.
+bcef8319	Không card đồ họa nào ở đây có driver trong phiên bản này.
+acb33d04	Card của bạn chạy qua dự án thử nghiệm {1}, dự án này chỉ hỗ trợ từ {2} đến {3}.
+299b073b	Một card như RX 580 hoặc RX 6600 sẽ giải quyết.
+4f041677	Card cần ID khác, và không biết vị trí của nó trên bo mạch.
+24374dd4	Nó sẽ được trình bày bằng ID của một card được hỗ trợ cùng họ.
+eacec510	Apple đã bỏ driver của nó trong macOS 13; nó chạy bằng driver Kaby Lake. Nhiều người dùng cách này, nhưng một bản cập nhật lớn có thể làm hỏng.
+f5c13b33	Được hỗ trợ với tăng tốc đầy đủ; các cài đặt được ghi sẵn cho bạn.
+bf3b71f1	Được hỗ trợ. Có thêm cài đặt chống màn hình đen.
+9263f118	Được Apple hỗ trợ sẵn.
+8873cc6e	Phiên bản này không có driver cho nó. Cắm màn hình vào card kia, và nếu khởi động bị kẹt ở nó thì tắt nó trong BIOS.
+35e23dd5	Nó không chạy trong phiên bản này, nên chỉ bị tắt trong macOS. Windows không bị ảnh hưởng.
+2e830f14	Nó không chạy trong macOS và vẫn hao pin. Nếu BIOS tắt được nó (iGPU only hoặc UMA), hãy làm vậy khi dùng macOS.
+b5bcd4d3	Cổng HDMI nối vào nó sẽ không chạy trong macOS.
+31ae1bbc	Không tìm thấy chip âm thanh quen thuộc. Âm thanh USB, Bluetooth và của màn hình vẫn chạy.
+a1d70ff9	AppleALC không có chip này. Âm thanh USB và Bluetooth vẫn chạy.
+4918dbb4	Apple đã bỏ driver âm thanh khỏi macOS 26. SimpleHDA được thêm để đưa nó trở lại; dự án còn mới và có thể không chạy ở mọi máy.
+a08d7ab3	Chạy qua AppleALC. Có thể bạn phải thử hơn một số layout.
+8dd99690	Chạy qua itlwm và ứng dụng HeliPort; trên macOS 26 kết quả không đồng đều. AirDrop sẽ không chạy.
+2a36a8ab	Chạy qua itlwm; bạn chọn mạng trong ứng dụng HeliPort. AirDrop sẽ không chạy.
+0030590e	Apple đã bỏ nó trong macOS 14. SimpleBCM được thêm; đây là dự án còn mới.
+eef21827	Được hỗ trợ, thường có cả AirDrop.
+9816e67a	Card này không có driver macOS ổn định. Hãy thay bằng card Intel, hoặc dùng cáp hay mạng điện thoại qua USB.
+21269768	{1} được thêm vào.
+e5e58490	Dùng driver của chính Apple; VT-d phải bật trong BIOS.
+0f36f996	HackFix không biết card mạng này.
+e8e242b2	Việc cài cần có mạng. Hãy chuẩn bị bộ chuyển USB Ethernet hoặc mạng điện thoại qua USB.
+244a3f5b	Wi-Fi không chạy trong lúc cài, mà việc cài cần có mạng. Hãy chuẩn bị bộ chuyển USB Ethernet, hoặc iPhone chia sẻ mạng qua USB.
+6e9ef898	Các kext firmware của nó được thêm vào.
+37ba5363	BrcmPatchRAM được thêm vào.
+33838722	Bàn phím dùng VoodooPS2 và bàn di chuột dùng VoodooI2C. Lần đầu hãy để sẵn chuột USB.
+89183f05	Qua VoodooPS2. Lần đầu hãy để sẵn chuột và bàn phím USB.
+2db4ed23	Đầu đọc vân tay không chạy trong macOS.
+0152fd69	Ổ đĩa này được biết là làm macOS bị sập. Hãy cài trên ổ khác, hoặc thay nó.
+d40397e7	macOS không thấy ổ đĩa ở chế độ này. Phải chuyển sang AHCI trong BIOS; hướng dẫn ở đây chỉ cách chuẩn bị Windows trước.
+91b9ff1b	Không phiên bản macOS nào hợp với máy này ở trạng thái hiện tại.
+414b117c	Đây là phiên bản mà phần lớn phần cứng của bạn chạy được, và nó vẫn còn mới. macOS 26 mới hơn, nhưng Apple đã bỏ driver âm thanh của nó và chỉ có một tiện ích còn mới đưa trở lại.
+b5c1fa28	Đây là phiên bản duy nhất driver đồ họa hỗ trợ.
+bb61d756	macOS mới nhất chạy trên Intel và AMD, và hỗ trợ các phần thiết yếu của máy này.
+d049a988	Phiên bản cuối cùng chạy trên bộ xử lý của bạn, vì các bản sau cần AVX2.
+932e4fb5	Phiên bản cuối cùng có driver cho đồ họa của bạn.
+adfa5f87	Máy chủ của Apple trả lời với mã {1}. Hãy thử lại sau ít phút.
+43e122c4	Một phần của bản tải macOS bị hỏng. Hãy tải lại.
+826c2a39	Bản tải macOS lớn hơn mức đáng lẽ. Hãy tải lại.
+7e5c6767	Đang kiểm tra {1}
+ca2e819b	Đang hỏi máy chủ của Apple về {1}
+d5e72f6e	Đang tải {1} từ Apple
+ff9bd036	Bản sửa này dựa vào WhateverGreen, thứ không chạy cùng {1} được
+4dfbd4e3	Bản sửa này chỉ dành cho đồ họa Intel thế hệ 11 đến 14
+6667b2a8	WhateverXe hỗ trợ từ macOS 11 đến macOS 26
+25f46c86	xung đột với WhateverXe
+1c45810a	SIP: mở phần mà driver cần ({1})
+3b64047b	Được, với driver thử nghiệm
+dffd56b2	Phiên bản gợi ý: {1}.
+ed41e14e	Hãy cài trên ổ đĩa khác hoặc bên cạnh Windows, và đừng dựa vào nó cho việc quan trọng.
+17f6ee60	Card: {1} ({2})
+82123609	Muốn chạy macOS trên laptop, hãy tìm bộ xử lý Intel thế hệ 6 đến 10 có đồ họa tích hợp.
+a4294b66	Máy của bạn vẫn như cũ: ứng dụng không thay đổi gì.
+103e7e97	Không cài được macOS trên máy này
+aa4d75de	Được, nhưng phải làm bằng tay và không dùng ứng dụng này
+6e18542a	Chưa thể
+13565eea	Bộ xử lý chạy được với macOS, nhưng đồ họa ({1}) không có driver.
+3613f9c5	Bộ xử lý chạy được với macOS, nhưng không nhận ra card đồ họa nào.
+d7668f80	Không có phiên bản macOS nào chạy được cả bộ xử lý lẫn đồ họa ({1}).
+9d7e1e29	Được, với card đồ họa khác
+a6ac96a3	Một card như RX 580 hoặc RX 6600 sẽ giải quyết. Hãy lắp vào rồi kiểm tra lại.
+fb9408a3	Nếu máy quá nhỏ để lắp card thì không cài được macOS.
+0e1e1665	Không có phiên bản macOS nào chạy được cả bộ xử lý lẫn đồ họa ({1}), và đồ họa của laptop không thay được.
+f094ce5f	được Apple hỗ trợ
+35ef46e2	có driver thử nghiệm ({1})
+4865a08a	Phải đổi một cài đặt BIOS trước
+b9074ca6	Đồ họa của bộ xử lý ({1}) không có driver macOS, và hiện màn hình đang nối vào nó. Card kia của bạn ({2}) {3}.
+f246d558	Vào BIOS và tìm Discrete GPU only, dGPU Mode, MUX hoặc Discrete Graphics. Chọn nó, rồi mở ứng dụng và kiểm tra lại.
+706efb82	Nếu đã chọn mà vẫn thấy thông báo này, hãy tìm thêm cài đặt tắt đồ họa của bộ xử lý (Integrated Graphics).
+ea2b099f	Nếu máy của bạn không có cài đặt đó thì không cài được macOS.
+63ff3f4a	Không nhận ra card đồ họa nào.
+49c67146	Đồ họa này ({1}) không có driver trong bất kỳ phiên bản macOS nào, của Apple hay dự án bên ngoài. Thiếu driver, macOS quá chậm để dùng, và đồ họa của laptop không thay được.
+dfcb7c16	Pin
+60320c98	Đây là máy Mac chip Apple thật
+0959f13b	HackFix dành cho PC chạy macOS, nên ở đây không có gì để sửa. Bạn vẫn có thể mở EFI trên ổ đĩa hoặc USB của máy khác.
+35f65e53	Đã có driver mới cho một bộ phận của máy này: {1}
+63f2673e	Không phát hiện OpenCore
+7315022a	Các bản sửa EFI chỉ chạy với OpenCore. Nếu bạn đang dùng nó, hãy bật ExposeSensitiveData trong Misc › Security. Nếu dùng Clover, hãy cân nhắc chuyển sang OpenCore.
+d6a28535	OpenCore quá cũ so với macOS 26
+bd4b805b	Cần bản 1.0.5 trở lên thì kext mới được nạp. Hãy cập nhật OpenCore theo hướng dẫn, vì cấu trúc của config.plist thay đổi.
+f465adf4	Đã phát hiện OpenCore
+cc1dfb05	macOS 26 là bản chính thức cuối cùng cho Intel và AMD
+86305de7	Apple đã bỏ Intel trong macOS 27 và OpenCore không hỗ trợ bản đó. Một dự án thử nghiệm tên Liberator đã khởi động được nó trên một máy bàn và chưa thử trên laptop, nên đừng dùng trên máy chính của bạn.
+ae3d026c	Đời Mac đã chọn cũ hơn hệ thống
+18988b6d	{1} dừng ở macOS {2}, nên bản cập nhật không tự hiện. Bản sửa này làm chúng hiện ra mà không đổi đời máy.
+bb8a0f81	Bản cập nhật có thể không hiện trong Cài đặt
+06d12a27	Từ macOS 14.4 đời này cần thêm một cài đặt. Bỏ qua nếu bản cập nhật vẫn hiện.
+d52ade64	Thông báo “Memory modules misconfigured”
+09b8afec	Nó hiện trên mọi PC giả làm MacPro7,1 và vô hại. Bản sửa này ẩn nó đi.
+5077dde0	Nguyên nhân có khả năng là driver Wi-Fi.
+666db81a	Nguyên nhân có khả năng là driver Bluetooth. Hãy cập nhật kext; nếu vẫn còn thì tắt IntelBTPatcher.
+2c740f7b	Nguyên nhân có khả năng là ổ NVMe. NVMeFix có ích, nhưng Samsung PM981, PM991 và Micron 2200S cần được thay.
+36e7d10d	Nguyên nhân có khả năng là driver bàn di chuột hoặc bàn phím.
+3b9197f9	Nguyên nhân có khả năng là driver âm thanh.
+c34c536e	Nguyên nhân có khả năng là driver đồ họa AMD. Lilu và WhateverGreen mới hơn sửa được kernel panic của macOS 26.
+a9cba115	Nguyên nhân có khả năng là thiết lập đồ họa Intel.
+ff18b916	Nó xảy ra khi máy đang đi ngủ. Bản sửa này chặn panic; bản đồ USB loại bỏ nguyên nhân.
+441297d9	Nguyên nhân có khả năng là USB. Hãy lập bản đồ cổng.
+ee882a9b	Đồng hồ của các nhân bộ xử lý bị lệch nhau.
+100b02d4	Nguyên nhân là quản lý điện của CPU: CFG Lock đang bật, hoặc đang dùng một kext cũ.
+e4c1c627	Hệ thống bị treo cho đến khi bị dừng, thường do ổ đĩa hoặc card đồ họa.
+6bf72444	Cập nhật kext thường có ích.
+8a1f18dd	Kernel panic trong 14 ngày qua: {1}
+0b789aee	Không đọc được nhiệt độ và tốc độ AMD
+9d82ffe8	Bản sửa này thêm các kext Ryzen. Máy ảo, Docker và một số ứng dụng Adobe không chạy trên AMD, và điều đó không sửa được.
+4695b8ed	Không đọc được nhiệt độ và quạt
+573aec50	Tùy chọn, cho các ứng dụng như iStat hoặc Stats.
+930d51c5	Quản lý điện của CPU đang tắt
+2398e651	Bộ xử lý có thể đứng ở một tốc độ. Trên Haswell trở lên, bản sửa này thêm SSDT-PLUG. Bộ xử lý cũ hơn cần ssdtPRGen.
+09a23f5f	Khi khởi động hiện chữ gỡ lỗi
+6e7de5bd	Đây là chế độ chẩn đoán. Hãy tắt khi máy đã ổn định.
+d5b851fa	Hãy xem nó trong Giám sát hoạt động.
+cbeecb14	Điều này xảy ra khi máy nóng hoặc một kext bị kẹt. Vệ sinh quạt và cập nhật kext.
+eb1ba222	Bình thường sau khi cài hoặc cập nhật; nó tự hết.
+3a6797f8	Điều này xảy ra khi thiếu tăng tốc đồ họa.
+b583bad7	Một tiến trình đang dùng nhiều CPU
+5729af2b	Tăng tốc đồ họa đang chạy
+4f047293	Thiếu mảnh cuối của driver đồ họa
+d2df94a5	Phần trong EFI đang chạy; còn thiếu phần bên trong macOS. Nút này tải nó từ trang dự án WhateverXe (khoảng 95 MB), kiểm tra rồi cài. Sau đó hãy khởi động lại. Bạn có thể gỡ bất cứ lúc nào trong “Hoàn tác thay đổi hệ thống”.
+71435c71	Đồ họa Intel Xe cần driver thử nghiệm
+5b27bd1d	Card cần driver thử nghiệm: {1}
+bf82d811	Card AMD cần ID khác
+c3b312c4	Nó thuộc một họ được hỗ trợ nhưng có ID khác. Bản sửa này trình bày nó bằng ID được hỗ trợ.
+4f986f77	Không có tăng tốc đồ họa
+a3d024b1	Màn hình làm việc sẽ chậm và không có hiệu ứng trong suốt. Bản sửa này ghi các cài đặt {1} cho GPU của bạn ({2}). Nếu sau đó màn hình đen, hãy khởi động từ USB và khôi phục bản sao lưu.
+eba2d3d5	Card được hỗ trợ nhưng không được tăng tốc
+9995b7c7	Kiểm tra đã có WhateverGreen, và trong BIOS CSM đã tắt, Above 4G Decoding đã bật.
+76bb8fb6	macOS này đã bỏ driver cho card của bạn
+d719b66d	Cách an toàn nhất là dùng macOS cũ hơn. OpenCore Legacy Patcher khôi phục nhiều driver, nhưng không chính thức hỗ trợ Hackintosh, cần tắt một phần SIP, và phải chạy lại sau mỗi bản cập nhật. Hãy xem trên trang của nó có hỗ trợ phiên bản của bạn không.
+63ac301c	Không có card đồ họa được hỗ trợ
+05353a26	macOS này không có driver cho card của bạn. Trên máy bàn, một card như RX 580 hoặc RX 6600 chạy ngay. Trên laptop không có giải pháp chính thức.
+59040cbf	Đồ họa Skylake chạy bằng cách đi vòng
+a8926415	Apple đã bỏ nó trong macOS 13, và nó chạy như thể là Kaby Lake. Một bản cập nhật lớn có thể làm hỏng.
+56e86801	Nó hao pin và sinh nhiệt. Cổng HDMI nối vào nó sẽ không chạy trong macOS.
+7258b011	Một card đồ họa vẫn bật nhưng không dùng được
+b331be82	{1} ({2}) không có driver trong macOS này.
+1545bd24	Bản sửa này chỉ ẩn nó với macOS; Windows không bị ảnh hưởng.
+85c19902	Độ sáng và âm lượng của màn hình ngoài
+1f527046	macOS không tự điều khiển được những thứ này. Ứng dụng miễn phí MonitorControl nối các phím trên bàn phím với chúng.
+43e9f6a2	Điều khiển độ sáng đang chạy
+a110d5a4	Độ sáng đang chờ driver đồ họa
+7411c3be	Đã có SSDT-PNLF. Điều khiển bắt đầu chạy khi driver đồ họa chạy.
+70366770	Độ sáng đã được khai báo nhưng không hoạt động
+88a42632	Đã có SSDT-PNLF, nên nguyên nhân có khả năng là thiết lập đồ họa. Nếu tăng tốc đang chạy, hãy thử bản sửa này.
+97f7b42d	Thiếu điều khiển độ sáng
+96c64e46	Bản sửa này thêm SSDT-PNLF và WhateverGreen.
+b641b7b6	Phím chỉnh độ sáng cần trợ giúp
+af249ee5	Bỏ qua nếu phím chỉnh độ sáng của bạn chạy. Nếu không, BrightnessKeys sửa được trên phần lớn laptop.
+980acc3b	Đã phát hiện âm thanh tích hợp
+2f5808f3	Nếu mất tiếng sau khi dùng Windows, hãy tắt Windows trong khi giữ Shift, rồi khởi động macOS.
+8a922e0d	macOS 26 không còn kèm driver âm thanh
+b33de4b3	Bản sửa này thêm SimpleHDA, một dự án còn mới đưa driver trở lại khi khởi động mà không đụng tới tệp hệ thống. Nếu vẫn không có tiếng, bấm “Không có âm thanh” và ứng dụng thử cài đặt khác.
+612aa297	Laptop này dùng Intel Smart Sound, micro tích hợp của nó không có driver macOS, nên có lẽ bạn sẽ cần micro ngoài.
+bc0e88dd	Có loa, thiếu micro
+54f01ee5	Thường là chip âm thanh cần cài đặt khác. Bấm “Micro hoặc giắc tai nghe không hoạt động”, và ứng dụng thử lần lượt.
+91af91a0	Không có âm thanh tích hợp
+707f5ce2	Bản sửa này thêm AppleALC với cài đặt gần với máy của bạn nhất. Nếu vẫn không có tiếng, bấm “Không có âm thanh” và ứng dụng thử cái khác.
+f880e425	Không phát hiện pin
+9ebfc86f	Bản sửa này thêm SMCBatteryManager và ECEnabler. Bỏ qua nếu pin đã tháo hoặc hỏng.
+0e1212f6	Số lần sạc: {1}.
+162979fc	Tình trạng pin: {1}%.
+7009d217	Chính viên pin đã bị chai.
+56a76ccd	Đã phát hiện pin
+b6ef32a9	Chưa nạp driver bàn phím laptop
+c9a6eb82	Nếu bàn phím của máy không gõ được, bản sửa này thêm VoodooPS2. Bỏ qua nếu vẫn gõ được.
+b459073f	Đã nạp driver bàn phím
+b28d699d	Thiết bị cảm ứng {1} không có driver
+bc0abf21	Nếu các cử chỉ trên bàn di chuột chạy được thì có lẽ đây là màn hình cảm ứng. Nếu không, bản sửa này thêm driver của nó. Một số máy còn cần SSDT-GPIO trong hướng dẫn.
+a14ecc4a	Đã nạp driver bàn di chuột
+c37aef06	Không rõ loại bàn di chuột
+18d113de	Phần lớn laptop cũ chạy với VoodooPS2. Nếu là ThinkPad, xem bản sửa SMBus trong hướng dẫn triệu chứng.
+e6f966d7	Chạm để bấm đang tắt
+c69b3a7b	Vì vậy chạm hai lần trên bàn di chuột không mở được gì.
+30558d26	macOS không có driver cho nó, và không có cách sửa.
+60f96ede	Đúng đời Goodix này có một dự án thử nghiệm, NativeTouchID.
+1f9fe788	Đầu đọc vân tay
+6d3f0187	Không phát hiện camera
+413e85b5	Phần lớn camera laptop là USB và tự chạy. Nếu của bạn không có, thường do bản đồ cổng USB chưa đủ hoặc công tắc camera đang tắt.
+f2313816	Card mạng Aquantia
+35da206d	Loại AQC-107 và AQC-113 dùng driver của chính Apple. Nếu của bạn không chạy, bản sửa này bật hỗ trợ; VT-d phải bật trong BIOS.
+36027d3c	HackFix không biết card mạng này
+50129e7c	{1} ({2}). Hãy tìm driver của nó trong hướng dẫn. Bộ chuyển USB Ethernet chạy không cần driver.
+9d3f4dbf	Ethernet không có driver
+25ddde05	Bản sửa này thêm {1} cho {2}.
+63bec17c	Giao diện mạng en0 không phải tích hợp sẵn
+e02177e6	Điều này chặn App Store, iMessage và FaceTime. Bản sửa này đánh dấu card Ethernet của bạn. Nếu chính thứ tự bị sai, hãy đặt lại các giao diện từ hướng dẫn triệu chứng.
+fc2c4679	Đã nạp driver Wi-Fi Intel
+eeb4a692	Wi-Fi Intel không có driver
+f222179e	Bản sửa này thêm itlwm. Sau đó cài HeliPort để chọn mạng. Trên macOS 26 kết quả không đồng đều, và AirDrop sẽ không chạy.
+b9e4d3cc	Wi-Fi Broadcom đã được thiết lập
+9c9fc877	Wi-Fi Broadcom đã bị bỏ trong macOS 14
+3e16b31c	Bỏ qua nếu máy bạn vẫn dùng được, chẳng hạn nhờ OpenCore Legacy Patcher. Nếu không, bản sửa này thêm SimpleBCM, một dự án còn mới giúp nó chạy mà không đụng tới tệp hệ thống.
+c90ddb81	Card được hỗ trợ. Nếu không chạy, bản sửa này thêm AirportBrcmFixup.
+448cc015	Wi-Fi Realtek này có driver thử nghiệm
+21922ce6	Dự án Feixiao hỗ trợ họ này và được cài bằng tay từ trang của nó. Thay bằng card Intel thì an toàn hơn.
+03fd19d7	Dự án AirPort_RTW89 hỗ trợ card này, có AirDrop trên một số đời. Đây là bản xem trước và được cài bằng tay từ trang của nó.
+28ea3a0d	Hãy thay bằng card Intel, hoặc dùng Ethernet hay mạng điện thoại qua USB.
+d376e164	Card Atheros cũ chạy được đến macOS 10.15.
+ebe204a1	Card Wi-Fi này không có driver macOS
+9dbca101	Bluetooth đang chạy
+a91e3b5e	macOS 26 còn cần -ibtcompatbeta, bản sửa này sẽ thêm vào.
+507f4517	Bản thân mô-đun Bluetooth không hiện trên USB, nên nếu bản sửa không giúp được thì cổng của nó bị thiếu trong bản đồ USB.
+ece79048	Bluetooth không chạy
+cb4bc6af	Bản sửa này thêm kext firmware của Intel và BlueToolFixup.
+41c9d6d2	Bluetooth Broadcom không chạy
+a933000a	Bản sửa này thêm BrcmPatchRAM và các kext đi cùng.
+1a2ca174	Bluetooth này không có driver macOS
+31e4a3e4	Dùng card khác hoặc bộ chuyển nêu trong hướng dẫn.
+849d0db5	Không phát hiện Bluetooth
+dfebd401	Nếu máy này có Bluetooth, có lẽ cổng USB của nó bị thiếu trong bản đồ cổng.
+d68d711f	Cài đặt ngủ có thể đánh thức máy
+3d67862c	Cài đặt: {1}. Bản sửa này tắt chúng; bạn có thể hoàn tác.
+6ad48aee	Cài đặt ngủ có vẻ ổn
+bbc9f53c	Ứng dụng đang chặn chế độ ngủ
+edf4c3d4	Nếu máy thức dậy vài giây sau khi ngủ, bản sửa này hợp với firmware này.
+b6acfb73	Lý do thức dậy gần đây
+9e91000d	XHC hoặc EHC nghĩa là một thiết bị USB đã đánh thức máy; bản đồ cổng USB sẽ sửa được.
+0c0f11b1	Ổ đĩa báo rằng nó sắp hỏng
+0096ddb8	Hãy chép ngay các tệp quan trọng sang ổ khác và thay ổ này.
+d1ba2188	Chỉ còn trống {1} GB
+9d00f7f9	Điều này làm hệ thống chậm và chặn cập nhật. Hãy dọn chỗ trong “Cài đặt › Cài đặt chung › Dung lượng”.
+c845a862	Quá nhiều cổng USB
+fa97341a	Có {1} cổng trên một bộ điều khiển; macOS cho phép 15. Điều này thường làm hỏng chế độ ngủ và Bluetooth. Lập bản đồ cần cắm vào từng cổng: dùng USBToolBox trên Windows.
+ad38a7a6	Cổng USB có thể sạc chậm
+a729dcdf	Tùy chọn: nếu điện thoại sạc chậm hoặc USB bị ngắt, bản sửa này cho macOS biết các cổng cấp được bao nhiêu điện.
+a8b87969	TRIM đang tắt trên SSD SATA
+6582e92a	Thiếu nó ổ đĩa chậm dần theo thời gian. Bản sửa này bật nó lên.
+a2b327d5	Lưu trữ đang ở chế độ RAID hoặc VMD
+91faaa97	macOS không thấy các ổ đĩa phía sau. Hãy chuyển sang AHCI trong BIOS. Nếu trên đó có Windows, hãy chuẩn bị Windows trước, nếu không nó sẽ không khởi động được nữa.
+9fe37b21	Ổ NVMe Samsung
+2f16dfb0	Một số đời OEM (PM981, PM991) gây kernel panic. Nếu bạn gặp, bản sửa này thêm NVMeFix; nếu vẫn còn, hãy thay ổ.
+66efadd6	Tiết kiệm điện NVMe
+2f7d1b62	Tùy chọn: NVMeFix giảm nhiệt và điện tiêu thụ.
+187f0bbb	Đầu đọc thẻ không có driver
+5aea9483	Nếu bạn dùng thẻ SD, bản sửa này thêm driver Realtek.
+961ee367	USB phải là FAT32. Hãy định dạng trước bằng nút bên cạnh.
+7639ff59	USB không đủ chỗ: cần {1} MB
+8a85e4f8	Đang chép tệp vào USB
+27a67c07	USB đã có sẵn thư mục EFI; giờ nó có tên {1}
+13a38907	EFI đã ở trên USB
+2cf51b36	Trình cài đặt macOS đã ở trên USB
+cafc2b34	USB này chưa được cắm
+150884bf	USB phải là FAT32. Hãy định dạng trước.
+ecc62f11	USB quá nhỏ. Hãy dùng cái từ 4 GB trở lên.
+9ecd77cc	Tạo EFI trước
+f7ef00d6	Việc tải bị dừng do kết nối. Hãy kiểm tra và thử lại. ({1})
+2219bd71	macOS {1} trên {2}
+64a1c9ce	Bật chữ khi khởi động bằng bản sửa này và chụp lại những dòng cuối trước khi dừng.
+4868b919	Tìm ở đây một từ trong dòng cuối, như EXITBS, PCI hoặc Waiting for root device.
+0f5cddff	Máy không khởi động? Cắm ổ đĩa hoặc USB khởi động của nó vào một máy Mac đang chạy và mở EFI đó ở đây.
+76d6c43f	Kẹt ở logo Apple mà không rõ lý do
+9f659e53	Điều này do cài đặt Booter hoặc bản vá bộ xử lý, trước khi macOS bắt đầu.
+f4eeee35	Intel: bật AppleXcpmCfgLock, hoặc tắt CFG Lock trong BIOS.
+1820f37d	Bo mạch từ 2020 trở đi: tắt SetupVirtualMap. Cũ hơn: để bật.
+19870532	AMD: cập nhật các bản vá và kiểm tra số nhân. Bản sửa AMD ở đây dùng số nhân của máy đang chạy HackFix.
+e57b6abd	Kẹt ở EB|#LOG:EXITBS:START
+e6f79b09	Cập nhật BIOS, bật Above 4G Decoding và tắt CSM.
+51fa5d96	Nếu không có tùy chọn Above 4G, hãy dùng bản sửa này. Đừng bao giờ dùng cả hai cùng lúc.
+8344c364	Bo mạch Intel dòng 300 trở lên cần SSDT-AWAC; laptop cũ cần SSDT-HPET từ công cụ SSDTTime.
+d39e8663	Kẹt ở PCI configuration begin, RTC, HPET hoặc previous shutdown cause
+c1025ee0	Từ USB: thử cổng USB 2.0, rồi cổng khác, và bật XHCI Handoff trong BIOS.
+649b6077	Từ ổ SATA: đặt lưu trữ là AHCI, và nếu bộ điều khiển không được hỗ trợ thì dùng bản sửa SATA.
+f927b232	Từ NVMe: Samsung PM981, PM991 và Micron 2200S không chạy.
+070f0d21	Biển cấm hoặc Waiting for root device
+413ba4e2	AMD RX 5000 hoặc 6000: dùng bản sửa Navi.
+63621d99	Intel: dùng bản sửa tăng tốc Intel. Nếu BIOS cấp cho GPU dưới 64 MB và không đổi được, thêm bản sửa DVMT.
+d73fc77a	Máy bàn: thử ngõ ra hình khác, và nối màn hình vào card chứ không phải bo mạch chủ.
+04d8ac88	Card NVIDIA từ dòng GTX 900 trở đi không có driver chính thức.
+b034229d	Màn hình đen sau gIOScreenLockState hoặc trước cửa sổ đăng nhập
+0e8dee9c	Trên nhiều máy, nhất là Dell, HP, X99, X299 và AMD, nguyên nhân là đồng hồ CPU không đồng bộ.
+5ed94113	Đứng máy ngay trước hoặc sau cửa sổ đăng nhập
+5bb3784d	Đời Mac trong config.plist cũ hơn hệ thống. Tốt nhất là dùng đời mới hơn với số sê-ri mới, theo hướng dẫn.
+a351ae9c	macOS 26 hỗ trợ MacBookPro16,1, 16,2 và 16,4, iMac20 và MacPro7,1.
+7b4ca7e0	"This version of Mac OS X is not supported"
+603199e8	Bản sửa này làm OpenCore hiện mọi ổ đĩa.
+24f2ac37	Bấm phím cách trong menu để hiện Khôi phục và các công cụ ẩn.
+2f656d67	USB cài đặt cần có HfsPlus.efi.
+111bb814	Menu khởi động trống hoặc thiếu một ổ đĩa
+07663c85	no vault provided: tắt Vault.
+3e5929f8	Security Violation: tắt SecureBootModel, và bật lại khi máy đã khởi động được.
+07c89ee5	“no vault provided” hoặc “Security Violation”
+b08caf5c	Từ macOS 11.3, XhciPortLimit phải tắt và dùng bản đồ cổng thay vào.
+483f81ac	Khởi động lại ở AppleUSBHostPort::createDevice
+ac1b026e	macOS không ghi được vào NVRAM. Trên bo mạch Intel dòng 300 thật (Z390, B360, H310, H370, Q370), bản sửa này giải quyết được.
+ea7eef31	Hãy chờ nửa giờ trước đã; đôi khi nó tự xong.
+c5e521fe	Trình cài đặt đứng ở còn 2 phút
+3021ea75	Bạn cần mạng dây hoặc mạng điện thoại qua USB, cùng kext Ethernet trong EFI.
+668dc5d5	Chỉnh đồng hồ trong Terminal: sntp -sS time.apple.com
+45d98254	“Không thể liên hệ với máy chủ khôi phục”
+867a19ee	Chọn “Xem”, rồi “Hiển thị tất cả thiết bị”, và xóa cả ổ đĩa, không phải phân vùng. Mọi thứ trên đó sẽ mất.
+1b96b1da	Nếu không có trong danh sách: đổi RAID, VMD hoặc Optane thành AHCI trong BIOS.
+d98be318	Nếu ổ SATA vẫn không hiện, hãy thử bản sửa SATA.
+df1b8616	Tiện ích ổ đĩa không xóa được ổ hoặc không thấy ổ
+5facce2b	macOS ghi vào bộ nhớ CMOS theo cách mà một số bo mạch từ chối.
+8e041dbe	Nếu bản sửa không giúp được, hãy thay pin bo mạch, hoặc dùng RTCMemoryFixup theo hướng dẫn.
+40651768	BIOS tự đặt lại hoặc vào chế độ an toàn
+dc3dccaf	Nhiều ổ đĩa, nhất là Samsung, mất nhiều thời gian để làm xong TRIM mỗi lần khởi động.
+edd43cf4	Bản sửa này bỏ qua bước đó. Nhược điểm là chỗ đã giải phóng không được dọn khi khởi động, nên về lâu dài một ổ hợp hơn như WD sẽ tốt hơn.
+cd7c7a64	Khởi động rất chậm dù có SSD
+0e042c43	Hãy cập nhật kext và OpenCore trước khi cập nhật macOS, không phải sau.
+3a18e688	Mở EFI của nó từ USB khởi động hoặc từ máy Mac khác, và cập nhật kext từ đây.
+628f6150	AMD: các bản cập nhật lớn cần bản vá mới.
+9d1cd005	Không khởi động được sau khi cập nhật macOS
+f50400a1	Bộ xử lý Intel trước Haswell cần CryptexFixup, và OpenCore Legacy Patcher cho đồ họa.
+b951c91b	Bộ xử lý cũ không có AVX2 trên macOS 13 trở lên
+a5b38944	Intel: thử bản sửa này.
+a948fc21	AMD: thử DisplayPort thay vì HDMI, và cập nhật WhateverGreen.
+098a1b32	Màn hình đen sau khi ngủ
+2840889f	Áp dụng bản sửa độ sáng trước. Nếu không giúp được và bạn có Intel thế hệ 7 đến 10, hãy thử cái thứ hai.
+8fcaf001	Độ sáng kẹt ở mức tối đa, hoặc có hình nhưng rất tối
+c9235dfd	Laptop có hai GPU: ngõ ra nối vào chip NVIDIA không chạy được trong macOS. Hãy thử USB-C hoặc dock.
+14a16e95	Intel: mỗi cổng cần một bản vá đầu nối trong framebuffer, tìm bằng cách thử theo hướng dẫn.
+d4244092	Màn hình ngoài không chạy qua HDMI hoặc DisplayPort
+bb916779	Hãy thử bản sửa này, và cáp DisplayPort nếu có.
+a3f06b68	Đặt bộ nhớ đồ họa (DVMT) là 64 MB trong BIOS.
+8a5ad0c6	Không có 4K hoặc 60 Hz trên đồ họa Intel
+d0c2b340	Driver Intel đọc sai tốc độ kết nối của màn hình. Bản sửa này chỉnh lại.
+3a3b4271	Laptop có màn hình 4K bị panic hoặc đen màn hình
+f90604e6	Cần thêm ba cài đặt để tránh panic do xung CD.
+31ae31e9	Bộ xử lý Intel thế hệ 10 Ice Lake (G4 hoặc G7)
+85fae7c8	macOS chỉ tinh chỉnh chữ cho màn hình Retina. Ứng dụng BetterDisplay mở các chế độ HiDPI cho màn hình thường.
+d6562a07	Chữ bị mờ trên màn hình 1080p hoặc 1440p
+da450141	Apple chưa bao giờ làm driver cho chúng. Dự án WhateverXe chạy được một số (Tiger, Alder và Raptor Lake) ở mức thử nghiệm và cần bản cập nhật mới nhất của phiên bản macOS bạn dùng.
+81785588	Trên máy bàn, một card AMD được hỗ trợ sẽ an toàn hơn. Trên laptop, hãy đọc các lỗi đã biết của dự án trước.
+246eb4a9	Intel thế hệ 11 trở lên (Iris Xe hoặc UHD 7xx)
+752b4729	GTX 600 và 700 (Kepler): đến macOS 11, sau đó dùng OpenCore Legacy Patcher.
+0fb7b6a3	GTX 900 và 1000: đến macOS 10.13. RTX: không có driver chính thức.
+66fe63c0	Trên máy bàn hãy dùng card AMD; trên laptop hãy ẩn chip đó đi.
+b918c414	Card đồ họa NVIDIA
+ad001ff0	Từ macOS 11, video có bảo vệ trong Safari cần card AMD được hỗ trợ. Chỉ có đồ họa Intel thì không phát được.
+e39b5fb2	Dùng Chrome hoặc Firefox; chúng phát được ở độ phân giải thấp hơn.
+23eef0d6	Apple TV hoặc Netflix đen màn hình trong Safari
+170e40f7	Tăng tốc đồ họa đang tắt. Xem kết quả quét ở trên.
+19964a15	Nếu bạn có đồ họa Intel, hãy dùng bản sửa này.
+eb0a464b	macOS 26: dùng bản sửa thứ hai (SimpleHDA). Bản cũ hơn: cái đầu tiên.
+afc07cc6	Thử từng số layout cho chip âm thanh của bạn, mỗi lần đều khởi động lại.
+4ccfb2c6	Nếu lần trước máy chạy Windows, hãy tắt hẳn Windows trong khi giữ Shift.
+4150efcf	Hoàn toàn không có tiếng
+5b775eff	Hay gặp với Realtek ALC255, ALC256, ALC295 và loại khác, thường sau khi ngủ.
+ef957738	Thử layout khác trước. Nếu không được, ALCPlugFix hoặc ComboJack gửi cho chip các lệnh còn thiếu.
+0cfd1a2a	Tai nghe bị xì hoặc không có tiếng
+7c0641ec	Trên laptop từ khoảng 2019, micro nối vào Intel Smart Sound, thứ không có driver macOS.
+8da51e3b	Hãy dùng tai nghe có micro hoặc micro USB. Trường hợp này không sửa được bằng phần mềm.
+f94a9b75	Trên máy cũ hơn thường là do số layout.
+cd8a5cb1	Micro tích hợp không hoạt động
+b4468a6e	AMD: tự chạy khi đã có AppleALC hoặc SimpleHDA.
+5772c5fe	Intel: loại đầu nối trong framebuffer phải là HDMI (00080000).
+5467ad76	Không có tiếng qua HDMI hoặc DisplayPort
+f52376a0	Thường do đồng hồ của các nhân bộ xử lý. Hay gặp trên AMD, X99 và X299.
+4fd7708e	Cũng thử tắt XMP trong BIOS để kiểm tra.
+99e8b98a	Tiếng bị rè hoặc ngắt quãng
+66c0abf6	Cắm bàn phím USB rồi áp dụng bản sửa này.
+827ad4a7	Bàn phím laptop không gõ được
+09837359	Một số máy Dell không bao giờ gửi tín hiệu nhả phím. Hướng dẫn có tệp SSDT-KEY-DELL-WN09 cho việc này.
+e888ca0c	Một phím cứ tự lặp (Dell)
+66344fc1	Phím chỉnh độ sáng: BrightnessKeys.
+f2dbc074	Để dùng F1 đến F12 không cần Fn, áp dụng bản sửa thứ hai rồi đăng xuất.
+3459ef06	Với các phím còn lại, ASUS cần AsusSMC và Lenovo cần YogaSMC.
+da22d369	F1 đến F12, phím độ sáng và âm lượng
+4c507d8c	“Cài đặt › Bàn phím › Phím tắt bàn phím › Phím bổ trợ”, rồi hoán đổi chúng cho từng bàn phím.
+226c40f5	Command và Option bị đổi chỗ
+237a2790	macOS lại mở menu chọn dấu. Bản sửa này đưa việc lặp phím trở lại sau khi bạn đăng xuất.
+b44cc12e	Giữ phím không lặp lại chữ
+26a4fd4a	Phần lớn ThinkPad từ T440 đến khoảng 2020 dùng SMBus.
+3b4a166f	Áp dụng bản sửa này; nếu bàn di chuột ngừng chạy, hãy khôi phục bản sao lưu.
+ee5003da	Bàn di chuột ThinkPad hoặc Synaptics chạy kém hoặc không có cử chỉ
+9a90e6dc	Chọn một bản sửa theo loại: Synaptics, ELAN hoặc I2C chung. Phần quét gợi ý cái đúng.
+4575a74f	Nếu không giúp được, máy của bạn cần SSDT-GPIO hoặc SSDT-XOSI trong hướng dẫn.
+30e4802c	Bàn di chuột đời mới hoàn toàn không chạy
+87e68ce9	Bản sửa này làm nó chạy như Windows sau khi bạn đăng xuất.
+d1fb236f	Cuộn bị ngược chiều
+597eb63c	Mở khóa khuôn mặt Windows Hello không có giải pháp trên macOS.
+0dcc07c9	Đầu đọc vân tay không có driver, trừ Goodix 27C6:533C qua một dự án thử nghiệm.
+e8eddd86	Mở khóa bằng vân tay hoặc khuôn mặt
+8c0ddfee	Bản sửa này dùng được cho phần lớn laptop. Máy cũ cần bản vá pin DSDT theo hướng dẫn.
+26bf23f7	Không thấy pin hoặc mức pin không bao giờ đổi
+0e56e682	Nguyên nhân lớn nhất là chip NVIDIA vẫn bật. Bản sửa này ẩn nó đi.
+cda880c2	NVMeFix và các cài đặt ngủ cũng có ích.
+cc74262a	Pin mau hết hoặc máy nóng
+12181f90	macOS 12.2 trở về trước với Haswell trở lên: dùng bản sửa này.
+54b00fc9	Đời Mac phải gần với bộ xử lý của bạn. Sau đó CPUFriend tinh chỉnh tốc độ.
+7936fa02	Bộ xử lý đứng ở một tốc độ
+52a91247	Bản sửa này chọn đúng loại: Intel, Dell hoặc AMD.
+1d10a2c8	Ứng dụng xem nhiệt độ và quạt không hiện gì
+2559a45a	Thường do USB vẫn còn điện. Cách chữa là SSDT FixShutdown, chỉnh theo tên bộ điều khiển USB của bạn.
+cabf703f	Trên ASUS và bo mạch khác, thử bật ErP hoặc tắt đánh thức qua USB trong BIOS.
+b5dfd700	Máy khởi động lại thay vì tắt
+9162e604	Bản sửa đầu chạy được nếu firmware có GPRW hoặc UPRW; HackFix kiểm tra giúp bạn.
+9d01ba91	Sau đó lập bản đồ các cổng USB, và rút đầu thu của chuột để thử.
+fd66e779	Ngủ rồi thức dậy ngay
+96e4eb37	Cách chữa thật sự là bản đồ USB. Cho đến khi bạn lập xong, bản sửa này ngăn panic.
+6900e91d	Ổ Samsung PM981 gây ra cùng triệu chứng.
+9d3f1bb9	Kernel panic hoặc khởi động lại khi đang ngủ
+b9b4d4ea	Xem “Ứng dụng đang chặn chế độ ngủ” trong kết quả ở trên.
+d62940ab	Chia sẻ tệp, máy in và phương tiện sẽ chặn chế độ ngủ.
+373de9f0	Không bao giờ tự ngủ
+8cf549bc	Lập bản đồ cổng USB, rồi áp dụng bản sửa nguồn điện của cổng.
+7f69099b	“Ổ đĩa không được đẩy ra đúng cách”, hoặc mất camera sau khi ngủ
+ba823223	Giao diện en0 phải là tích hợp sẵn. Bản sửa đầu làm việc đó.
+ebd0c30f	Nếu đánh số bị sai (không có en0), hãy đặt lại các giao diện rồi khởi động lại. Các cài đặt Wi-Fi và VPN đã lưu sẽ bị xóa.
+5bf31f0c	Số sê-ri phải là của riêng bạn, không bao giờ là của người khác.
+7dc8b1d2	App Store, iMessage hoặc FaceTime không cho đăng nhập
+4e6cc7c9	Card Intel dùng itlwm không hỗ trợ chúng. ForbiddenItlwm thêm AirDrop ở mức thử nghiệm, và tác giả cảnh báo nó có thể khiến máy không khởi động được, nên hãy để sẵn USB khởi động.
+ea73895f	Đến macOS 13, card Broadcom là lựa chọn đáng tin. Từ macOS 14, chúng cần SimpleBCM hoặc OpenCore Legacy Patcher.
+0ed7939d	AirDrop và Handoff không hoạt động
+6eb10186	Một số loại Realtek có driver của cộng đồng; hãy xem phiên bản macOS của bạn trên trang của nó. Không có AirDrop.
+6651edfa	Đơn giản hơn: Ethernet, mạng điện thoại qua USB, hoặc một router du lịch nhỏ nối Ethernet.
+96db78f7	Bộ chuyển Wi-Fi USB
+bef428ab	Cài HeliPort mới nhất và chắc chắn itlwm và AirportItlwm không cùng bật.
+878265ec	Dùng WPA2 trên router và thử mạng 5 GHz.
+1b5124b9	Wi-Fi Intel bị rớt hoặc chậm
+0ef8f7f3	Hãy khởi động lại nó trước.
+3b753db8	Rồi dùng bản sửa cho card của bạn, và kiểm tra cổng Bluetooth trong bản đồ USB là Internal (255).
+8772c2c5	Bluetooth có hiện nhưng không bật được, hoặc biến mất sau khi ngủ
+9279a120	Trên macOS 13 trở lên, bản sửa này thêm AppleIGC.
+b85515d9	Trên macOS 12 trở về trước, dùng device-id F2150000 theo hướng dẫn.
+95d4e5fd	Intel I225-V trên bo mạch Z490 trở lên
+cda90acf	Hãy thử xóa bộ nhớ đệm DNS.
+d2733c64	Trang web không mở dù internet vẫn chạy
+d25b7b46	Lập bản đồ cổng bằng USBToolBox trên Windows: cắm một USB 2 và một USB 3 vào từng cổng.
+e16de39b	Mỗi cổng USB 3 tính là hai, và giới hạn là 15 cho mỗi bộ điều khiển.
+a0bb2037	“Cổng USB trước khi lập bản đồ” cho chúng chạy tạm, đủ để cài. Khi đã có UTBMap.kext, đặt nó vào EFI/OC/Kexts và chọn “Đăng ký các kext bạn tự thêm”.
+5658ff6b	Một cổng USB bị chết hoặc chậm
+f3e45b99	Bản sửa này cho macOS biết các cổng cấp được bao nhiêu điện.
+adaed82a	iPhone hoặc iPad sạc chậm, hoặc thiết bị USB bị ngắt
+7beecc54	Realtek: bản sửa đầu. Đầu đọc Intel SDHC thường: cái thứ hai.
+4d95c70d	RTS5228 và RTS5261 chưa được hỗ trợ.
+64d53a30	Đầu đọc thẻ nhớ không hoạt động
+47344809	Hãy cắm trước khi bật máy. Muốn cắm nóng cần một SSDT viết riêng cho đúng máy của bạn.
+aa4d1c7e	Thunderbolt hoặc dock không được nhận khi máy đang chạy
+3d663a51	Trục trặc đã biết: Samsung PM981 và PM991, Micron 2200S, Intel 600p, SK hynix PC711 trước macOS 26, và Intel Optane.
+21f5b914	NVMeFix đôi khi có ích; thay ổ đĩa là cách dứt điểm.
+f740a1c7	Samsung 970 EVO Plus cần firmware mới nhất.
+4c0088e4	Treo máy hoặc kernel panic với ổ NVMe
+7ec898d1	Nó hiện với đời MacPro7,1 và vô hại. Bản sửa này ẩn nó đi.
+a40396d0	Chỉ là hình thức; bản sửa này hiện tên thật.
+7c3228ed	Giới thiệu về máy Mac này hiện sai hoặc không rõ bộ xử lý
+8336fa04	Từ macOS 14.4, các đời có chip T2 và các đời không được hỗ trợ cần bản sửa này.
+cd939531	Bản cập nhật macOS không hiện ra
+ead71bc9	Docker, Parallels và VMware cần bộ xử lý Intel. VirtualBox 6 chạy trên các hệ thống cũ.
+4a6eda55	Một số ứng dụng Adobe có cách khắc phục của cộng đồng trong hướng dẫn.
+98916c89	Ứng dụng bị sập trên bộ xử lý AMD
+46f47478	Các đời cũ cần FeatureUnlock, và một card Wi-Fi hỗ trợ AirDrop.
+b6440d3e	Không có Sidecar hoặc AirPlay tới máy Mac
+bc6cf3bb	Bản sửa này tạo lại chỉ mục, sẽ mất một lúc.
+27c63c6f	Spotlight không tìm thấy tệp
+62743b6c	Cần card Broadcom do Apple làm và iMessage chạy được.
+41c0e58d	Mở khóa bằng Apple Watch
+fcca1edc	Trong Windows, mở cmd với quyền quản trị và chạy:
+d96c1901	Trong macOS, bản sửa này chỉnh đồng hồ ngay.
+b8b21a72	Đồng hồ sai sau khi chuyển sang Windows
+f070c621	Bản sửa này chỉ cho macOS thấy danh tính Mac. Quan trọng nhất trên Dell và Sony VAIO.
+79c8d4b2	Windows mất kích hoạt hoặc tưởng PC là máy Mac
+519ac4c7	Hãy khởi động nó từ menu khởi động của BIOS (F9 hoặc F12) để chắc rằng nó vẫn tốt.
+0acd1932	Màn hình xanh: thường do một SSDT không kiểm tra macOS. Mọi tệp ACPI HackFix thêm đều có phần kiểm tra đó.
+93fc8cde	Windows không khởi động được từ OpenCore
+519a9db9	Windows lại tự đưa mình lên đầu. Trong BIOS, chuyển OpenCore về trên cùng.
+c7591457	LauncherOption = Full trong OpenCore đăng ký nó với BIOS và ngăn việc này.
+87f06238	macOS không khởi động được nữa sau khi cập nhật Windows
+565bb76f	Đời này nạp bộ báo lỗi Intel của Apple, thứ làm sập máy AMD từ macOS 12 trở đi.
+2d515d43	Bản sửa này không cho nó chạy mà không cần đổi đời máy.
+313d2b0f	Kernel panic trên AMD với đời MacPro7,1 (AppleIntelMCEReporter)
+0cf2cf42	Cài phần còn lại của driver đồ họa (WhateverXe-Graphics)
+323ac530	Màn hình chậm cho đến bước này, điều đó bình thường. Mở “Cài đặt hệ thống > Cài đặt chung > Cập nhật phần mềm” và cập nhật macOS lên bản phát hành mới nhất của cùng phiên bản.
+db22a002	Mở HackFix trên máy Mac và bấm nút cạnh “Thiếu mảnh cuối của driver đồ họa”. Nó tải phần còn lại từ trang dự án, kiểm tra rồi cài. Sau đó khởi động lại.
+2eb16ef0	Đừng chuyển sang phiên bản macOS mới cho đến khi HackFix hoặc trang dự án nói đã được hỗ trợ.
+544e4761	Nếu thấy DVMT Pre-Allocated, hãy đặt là 96MB trở lên. Nếu không có cũng không sao; ứng dụng đã tính đến điều đó.
+cdce7305	Apple không viết driver cho nó, nhưng dự án WhateverXe chạy được với tăng tốc đầy đủ. Đây là thử nghiệm: thỉnh thoảng có thể đen màn hình hoặc đứng máy, video có bảo vệ như Netflix hoặc Apple TV có thể không phát, và chế độ ngủ không đáng tin. HackFix đặt driver của nó vào EFI của bạn và, sau khi cài, thêm mảnh cuối từ bên trong macOS.
+f8309381	Màn hình chậm cho đến khi bạn cài Radeonized. Hãy làm theo đúng thứ tự trên trang của nó, vì cần một tệp lấy từ chính máy của bạn.
+06cf8758	Nếu sau đó máy không khởi động, bấm phím cách trong menu OpenCore và mở Khôi phục, nó khởi động không cần driver này.
+3dd5d2ce	Nếu máy có card đồ họa thứ hai, hãy chuyển sang chỉ dùng đồ họa của bộ xử lý (gọi là iGPU only, Eco hoặc UMA). Nếu không, driver này không tới được màn hình laptop. Trên máy ASUS, công tắc nằm trong Armoury Crate ở Windows.
+2182a5cc	Apple không viết driver cho nó, nhưng dự án Radeonized chạy được với tăng tốc đầy đủ trên nhiều laptop. Đây là thử nghiệm: chỉ màn hình của máy chạy, màn hình HDMI và USB-C thì không, chế độ ngủ không đáng tin, và bạn cài bằng tay sau macOS.
+c6b140ca	Màn hình chậm cho đến khi bạn cài nullarc. Hãy đọc hết trang cài đặt của nó trước, và để sẵn USB khởi động.
+4209bdac	Apple không viết driver cho nó. Một dự án tên nullarc chạy được với tăng tốc, nhưng là bản alpha mới thử trên một máy, chỉ trên macOS 26. Màn hình ngoài không chạy, và cài nó làm giảm bảo vệ của hệ thống. Chỉ thử nếu bạn thích thử nghiệm và không phụ thuộc vào máy này.
+34ac4850	Màn hình chậm cho đến khi bạn thêm NootedRed. Hãy tải từ trang của nó, và đọc điều khoản cùng các phiên bản macOS mà nó hỗ trợ.
+7941a4f1	Đặt NootedRed.kext vào EFI/OC/Kexts, mở HackFix và chọn bản sửa “Đăng ký các kext bạn tự thêm”.
+f0b2b1a5	Apple không viết driver cho nó, nhưng dự án NootedRed chạy được đồ họa Vega tích hợp. Đây là thử nghiệm và có thể đứng máy. Nó có giấy phép riêng, nên ứng dụng này không tải và không sửa nó: bạn lấy từ trang của nó sau khi đọc điều khoản, và ứng dụng chuẩn bị phần còn lại của EFI.
+31b7f47e	Màn hình chậm cho đến khi bạn cài driver NullMoth. Tải ứng dụng 1401 cho Mac từ trang của nó; nó chỉnh EFI, cài driver và tạo bản sao lưu.
+0b8fa86d	Cả Apple lẫn NVIDIA đều không có driver cho nó, nhưng dự án NullMoth chạy được card GTX 16 và RTX. Đây là thử nghiệm: phần lớn được thử trên RTX 5060 máy bàn, và trên laptop điều khiển độ sáng có thể không chạy. Bạn cài nó từ bên trong macOS.
+d8234a1e	Đồ họa Core Ultra có một driver còn đang thử, WTLIntelGfx. Nó đã chạy trên vài laptop và vẫn còn bị sập. Có hy vọng khi nó ổn định.
+e9ee2b00	Radeon 740M có driver đang được phát triển (nullarc), nhưng chưa ai xác nhận trên chip này.

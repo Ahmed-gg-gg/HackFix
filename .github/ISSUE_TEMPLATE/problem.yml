@@ -1,0 +1,30 @@
+name: Something does not work / مشكلة
+description: Tell us what happened. English or Arabic, both are fine.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not attach your EFI folder, `config.plist` or a backup: they hold the serial number of your computer.
+        ماترفعش فولدر الـ EFI ولا `config.plist` ولا نسخة احتياطية، لأن فيهم سيريال جهازك.
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Which edition? / أنهي نسخة؟
+      options: [Windows, Mac or Hackintosh / ماك أو هاكنتوش, A real Apple computer / جهاز Apple أصلي]
+    validations: {required: true}
+  - type: input
+    id: machine
+    attributes:
+      label: Computer model / موديل الجهاز
+      placeholder: Dell Latitude 7490
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you press, and what happened? / دوست على إيه، وحصل إيه؟
+    validations: {required: true}
+  - type: textarea
+    id: report
+    attributes:
+      label: The message from "Ask an AI" / الرسالة من «اسأل الذكاء الاصطناعي»
+      description: It lists your hardware and holds no serial numbers. / فيها مواصفات جهازك ومفيهاش سيريالات.

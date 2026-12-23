@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>HackFix</title>
+<style>/*CSS*/
+.wrap{max-width:1180px;margin:auto;padding:24px max(4vw,16px) 120px;display:grid;grid-template-columns:232px minmax(0,1fr);gap:40px;align-items:start}
+nav ol{list-style:none;margin:0;padding:0;position:sticky;top:20px}
+nav button{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:center;width:100%;text-align:start;border-color:transparent;background:transparent;padding:8px 10px;font-weight:600}
+nav i{font-style:normal;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--line);font-size:14px}
+nav button[aria-current]{background:var(--zone)}nav button[aria-current] i{background:#1240e0;border-color:#1240e0;color:#fff}
+nav .did i{border-color:var(--ok);color:var(--ok)}
+nav .stuck{margin-top:14px;border:1px solid var(--line)}
+#step h2{font-size:30px;line-height:1.25;margin:0 0 8px;text-wrap:balance}#step>p{color:var(--mute);margin:0 0 18px;max-width:68ch}
+.best{background:#1240e0;color:#fff;border-radius:12px;padding:22px 24px;margin:0 0 24px}.best small{font-size:14px;opacity:.92}.best strong{display:block;font-size:34px;line-height:1.2;margin:2px 0 8px}.best p{margin:0;max-width:60ch}
+.best[data-tier=try],.best[data-tier=bios],.best[data-tier=card]{background:#854800}.best[data-tier=hand],.best[data-tier=wait]{background:#38435f}.best[data-tier=no]{background:#b3131a}
+.best ul{margin:12px 0 0;padding-inline-start:22px;max-width:62ch}.best li{padding:2px 0}.best a{color:#fff;display:inline-block;margin-top:12px;font-weight:600;overflow-wrap:anywhere}
+.vers{display:grid;gap:10px;margin:0 0 24px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
+.ver{align-content:start;display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:4px 14px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:12px 16px;cursor:pointer}
+.ver:has(:checked){border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}.ver[data-no]{cursor:default;color:var(--mute)}
+.ver input{width:20px;height:20px;accent-color:#1240e0;margin:0}.ver b{font-size:18px}.ver small{color:var(--mute);font-size:14px;grid-column:2}
+.ver .tag{color:var(--ok);margin:0}
+.next{margin-top:32px;padding-top:18px;border-top:1px solid var(--line)}
+ol.how{padding-inline-start:26px;max-width:72ch}ol.how li{padding:8px 0 8px 4px}
+.stick{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.stick input{width:20px;height:20px;accent-color:#1240e0}
+.keys{display:flex;gap:24px;flex-wrap:wrap;margin:0 0 18px}.keys div{background:var(--zone);border-radius:10px;padding:12px 18px}.keys b{display:block;font-size:24px;direction:ltr}
+footer{color:var(--mute);font-size:14px;margin-top:40px;max-width:72ch}
+.item .area{font-weight:600}
+@media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);gap:20px}nav{overflow-x:auto;margin-inline:-16px;padding-inline:16px}nav ol{display:flex;gap:6px;position:static}nav li{flex:none}nav button{white-space:nowrap;grid-template-columns:30px auto}nav .stuck{margin-top:0}.best strong{font-size:28px}}
+</style>
+</head>
+<body>
+<header><h1>HackFix</h1><p id="machine"></p><select id="lang"></select><button id="quit"></button></header>
+<div class="wrap">
+ <nav><ol id="steps"></ol></nav>
+ <main style="padding:0;margin:0;max-width:none">
+  <div id="step" tabindex="-1"></div>
+  <div id="stuck" hidden>
+   <section id="help"></section>
+   <section id="ai"></section>
+  </div>
+  <div id="tools" hidden>
+   <section id="guide"><h3 id="symH"></h3><p id="symP"></p><input type="search" id="q" autocomplete="off"><div class="row cats" id="cats"></div><div id="sym"></div></section>
+   <button id="go" hidden></button>
+   <section class="efi" id="efi" hidden></section>
+  </div>
+  <footer id="foot"></footer>
+ </main>
+</div>
+<div id="msg" role="status" hidden><span></span><button></button></div>
+<script>{
+/*JS*/
+Object.assign(S,{
+ st:[['جهازك','مكان ماك','الفلاشة','الـ BIOS','التسطيب','بعد التسطيب'],['Your machine','Room for macOS','USB drive','BIOS','Install','After installing']],
+ stuck:['وقفت؟','Stuck?'],stuckT:['وصّل فلاشة الإقلاع في الجهاز ده، ودوس على اللي حصل معاك.','Plug the boot drive into this machine and press what happened.'],
+ foot:['HackFix مش تابع لـ Apple. رخصة macOS بتسمح بيه على أجهزة Apple بس، والقرار ليك. التطبيق بيكتب على الفلاشة اللي تختارها بس، ومش بيغيّر حاجة في الويندوز غير اللي تدوس عليه بنفسك.','HackFix is not affiliated with Apple. The macOS licence allows it on Apple hardware only; the decision is yours. The app writes only to the USB drive you choose and changes nothing in Windows unless you press the button for it.'],
+ reading:['بقرا مواصفات جهازك…','Reading your hardware…'],
+ best:['الأنسب لجهازك','Best for this machine'],verdict:['نتيجة فحص جهازك','The verdict on your machine'],proj:['صفحة المشروع','Project page'],more:['اقرا أكتر','Read more'],trial:['كارت الشاشة بتعريف تجريبي','Graphics through an experimental driver'],
+ autoT:['HackFix عرف كل قطعة في جهازك، وهيحط لكل واحدة تعريفها لوحده. مش محتاج تختار حاجة.','HackFix knows every part of your machine and gives each one its driver by itself. There is nothing for you to choose.'],
+ before:['قبل ما تبدأ','Before you start'],lim:['حاجات لازم تعرفها','Things to know'],parts:['كل القطع وتعريفاتها ({1})','All parts and their drivers ({1})'],
+ fixs:['هيشتغل','Will work'],again:['افحص تاني','Check again'],allset:['الباقي جاهز','The rest is ready'],how:['إزاي؟','How?'],
+ offF:['اقفله دلوقتي','Turn it off now'],clockD:['لو وافقت على رسالة الويندوز يبقى اتظبطت. اعمل إعادة تشغيل.','If you agreed to the Windows prompt, it is fixed. Restart.'],offFd:['لو وافقت على رسالة الويندوز يبقى اتقفل.','If you agreed to the Windows prompt, it is off now.'],openB:['افتح إعدادات BitLocker','Open BitLocker settings'],clockB:['اظبط الساعة','Fix the clock'],disks:['افتح Disk Management','Open Disk Management'],
+ h2:['للمحترفين','For experts'],later:['مفيش اختيار هنا نهائي. نفس الاختيارات هتلاقيها في نسخة الماك.','No choice here is final. The Mac edition shows the same ones.'],
+ mac:['نسخة ماك','macOS version'],rec:['الأنسب ليك','Best for you'],noway:['مش هتنفع','Will not work'],warn0:['كل حاجة مدعومة','Everything supported'],warn1:['حاجة واحدة محتاجة انتباه','1 thing needs attention'],warnN:['{1} حاجات محتاجة انتباه','{1} things need attention'],reset:['رجّع كل الاختيارات للأنسب','Reset everything to the best settings'],changed:['انت غيّرت الاختيارات دي من «للمحترفين».','You changed the choices under For experts.'],
+ h3:['ملفات الإقلاع (EFI)','The boot files (EFI)'],build:['ابني الـ EFI بس','Build the EFI only'],built:['جاهز لـ macOS {1}','Ready for macOS {1}'],added:['كل حاجة اتضافت لجهازك','Everything that was added for your machine'],
+ h4:['جهّز الفلاشة','Prepare the USB drive'],h4T:['وصّل فلاشة 4 جيجا أو أكتر، ودوس الزرار. HackFix هيجهّز ملفات الإقلاع على مواصفات جهازك، وينزّل ماك من Apple نفسها (حوالي 800 ميجا)، وينسخ كل حاجة. ملفاتك اللي على الفلاشة مش بتتمسح.','Plug in a drive of 4 GB or more and press the button. HackFix prepares the boot files for your exact hardware, downloads macOS from Apple itself (about 800 MB) and copies everything. Files already on the drive stay.'],
+ go1:['جهّزلي كل حاجة','Prepare everything for me'],nousb:['مستني توصّل فلاشة…','Waiting for a USB drive…'],use:['هنستخدم الفلاشة دي','This drive will be used'],pickU:['فيه أكتر من فلاشة. اختار واحدة.','There is more than one drive. Choose one.'],
+ format:['افرمتها','Format it'],formatN:['الفلاشة دي لازم تتفرمت الأول، وده بيمسح كل اللي عليها.','This drive has to be formatted first, which erases everything on it.'],formatT:['هيفتح شباك الفورمات بتاع الويندوز. اختار FAT32 ودوس Start، وبعد ما يخلص اقفله، والتطبيق هيكمّل لوحده.','Windows opens its format window. Choose FAT32 and press Start. Close it when it is done, and the app goes on by itself.'],
+ big:['الفلاشة دي أكبر من 32 جيجا، والويندوز مش بيفرمتها بالشكل المطلوب. الأسهل فلاشة 32 جيجا أو أصغر. أو نزّل برنامج Rufus: في Boot selection اختار Non bootable، وفي File system اختار Large FAT32، ودوس Start (بيمسح كل اللي عليها).','This drive is over 32 GB, and Windows cannot format it the way it has to be. A drive of 32 GB or less is easiest. Or get Rufus: under Boot selection choose Non bootable, under File system choose Large FAT32, and press Start (this erases the drive).'],
+ only:['انسخ الـ EFI بس على الفلاشة','Copy only the EFI to the drive'],
+ wrote:['الفلاشة جاهزة','The drive is ready'],wroteT:['عليها ملفات الإقلاع وماك ونسخة الماك من HackFix والدليل. سيبها في الجهاز.','It holds the boot files, macOS, the Mac edition of HackFix and the guide. Leave it plugged in.'],
+ save:['احفظ الدليل على موبايلك','Save the guide for your phone'],saveT:['من هنا هتخرج من الويندوز، فخلي الدليل معاك: احفظه وابعته لموبايلك.','You leave Windows from here, so keep the guide with you: save it and send it to your phone.'],
+ key1:['زرار الـ BIOS','BIOS key'],key2:['زرار قايمة الإقلاع','Boot menu key'],next:['التالي','Next'],
+ efi:['عدّل الـ EFI اللي على الفلاشة','Change the EFI on the drive'],efiT:['التعديل بيتكتب على الفلاشة على طول، ومعاه نسخة احتياطية محفوظة على جهازك.','Changes are written straight to the drive, with a backup kept on this PC.'],other:['وصّل الفلاشة اللي عليها الـ EFI ودوس «افتح الـ EFI».','Connect the drive that holds the EFI and press Open EFI.'],none:['مفيش فلاشة عليها OpenCore','No drive with OpenCore found'],booted:['',''],
+ differ:['الـ EFI ده معمول لجهاز تاني. الإصلاحات اللي بتعتمد على نوع الجهاز مش هتنفع له من هنا.','This EFI was built for another machine. Fixes that depend on the hardware will not suit it from here.'],
+ symP:['اكتب كلمة من آخر كلام ظهر على الشاشة، أو اللي بيحصل.','Type a word from the last text on the screen, or what happens.'],
+});
+let at=+(sessionStorage.at||0),C={macos:'',options:{}},V=null,U=null,stick='',look=0;const seen=new Set();
+const cur=()=>D.versions.find(v=>v.id===C.macos),secs=id=>V.guide.find(s=>s.id===id);
+const lvl={ok:'ok',fix:'ok',try:'warn',warn:'warn',bad:'bad'};
+const steps=l=>`<ol class="how">${l.map(s=>`<li>${h(m(s.t))}${s.win?`<div class="row" style="margin-top:8px"><button data-win="${s.win}">${t(s.win==='disks'?'disks':'clockB')}</button></div>`:s.code?/^https:/.test(s.code)?`<br><a href="${h(s.code)}" target="_blank" rel="noreferrer">${h(s.code)}</a>`:`<pre>${h(s.code)}</pre>`:''}</li>`).join('')}</ol>`;
+const act1=p=>p.status!=='warn'?'':p.id==='faststart'?`<button data-win="faststart" class="go">${t('offF')}</button>`:p.id==='bitlocker'?`<button data-win="bitlocker">${t('openB')}</button>`:'';
+const part=p=>`<div class="item"><span class="lvl ${lvl[p.status]}">${p.status==='fix'?t('fixs'):p.status==='try'?t('test'):t(p.status)}</span><div><b>${h(m(p.area))}${p.name?` · <bdi>${h(p.name)}</bdi>`:''}</b><p>${h(m(p.text))}</p>${p.steps&&p.id!=='faststart'?more('p-'+p.id,t('how'),steps(p.steps)):''}${link(p.link)}</div><div>${act1(p)}</div></div>`;
+const chapter=(s,k='h2')=>`<${k}>${h(m(s.title))}</${k}><p>${h(m(s.text))}</p>${steps(s.steps)}${link(s.link)}`;
+const nextBtn=()=>`<div class="next"><button class="go big" data-go="${at+1}">${t('next')}: ${tl('st')[at+1]}</button></div>`;
+const fat=s=>/^fat32$/i.test(s.fs),gb=s=>Math.round(s.size/1e9);
+const sticks=()=>!U?.length?`<p class="note">${t('nousb')}</p>`:(U.filter(fat).length>1?`<p>${t('pickU')}</p>`:'')+U.map(s=>`<div class="stick"><input type="radio" name="usb" id="u${s.id[0]}" value="${s.id}" ${s.id===stick?'checked':''} ${fat(s)?'':'disabled'}><label for="u${s.id[0]}"><b dir="ltr">${h(s.id)} ${h(s.label||s.name)}</b> <small><bdi>${gb(s)} GB</bdi>${s.id===stick?' · '+t('use'):''}</small></label>${fat(s)?'<span></span>':gb(s)>33?`<a href="https://rufus.ie" target="_blank" rel="noreferrer">Rufus</a>`:`<button data-format="${s.id}">${t('format')}</button>`}</div>${fat(s)?'':`<p>${t(gb(s)>33?'big':'formatN')}</p>`}`).join('');
+const added=r=>more('added',`${t('added')} (${r.added.length})`,ul(r.added));
+const keysHTML=()=>`<div class="keys"><div>${t('key1')}<b>${h(D.keys[0])}</b></div><div>${t('key2')}<b>${h(D.keys[1])}</b></div></div>`;
+const views=[
+()=>{const x=D.verdict,mine=D.best&&C.macos!==D.best&&cur(),box=`<div class="best" data-tier="${x.tier}"><small>${t(x.tier==='ok'?'best':'verdict')}</small><strong>${h(m(x.title))}</strong><p>${h(m(x.why))}</p>${x.tips?ul(x.tips):''}${x.link?`<a href="${h(x.link)}" target="_blank" rel="noreferrer">${t(x.tier==='try'||x.tier==='wait'?'proj':'more')}</a>`:''}</div>`;
+ const v=cur()||D.versions.find(v=>!v.blocked)||D.versions[0],P=v.parts,re=`<div class="row"><button id="rescan">${t('again')}</button></div>`;if(!D.best)return box+re+more('why',t('parts',P.length),P.map(part).join(''));
+ const todo=D.preflight.filter(p=>p.status!=='ok'),ok=D.preflight.filter(p=>p.status==='ok'),lim=P.filter(p=>p.status==='warn'||p.status==='bad'),fine=P.filter(p=>!lim.includes(p));
+ return `${box}${mine?`<p class="note">macOS ${v.id} · ${t('changed')}</p>`:''}<p class="note">${t('autoT')}</p>
+ ${todo.length?`<h3>${t('before')}</h3>${todo.map(part).join('')}`:''}${lim.length?`<h3>${t('lim')}</h3>${lim.map(part).join('')}`:''}
+ ${more('okp',t('parts',fine.length+ok.length),[...fine,...ok].map(part).join(''))}${re}${nextBtn()}`},
+()=>{const s=secs('dual');return `<h2>${h(m(s.title))}</h2><p>${h(m(s.text))}</p>${steps(s.steps)}${s.hard?more('hard',h(m(V.hardWay)),steps(s.hard)):''}${link(s.link)}${nextBtn()}`},
+()=>{const w=J&&!J.running&&J.kind==='write'&&J.result,busy=J?.running;return `<h2>${t('h4')}</h2>${w?`<div class="card"><h3 class="ok">${t('wrote')}</h3><p>${t('wroteT')}</p>${added(w.built)}</div>${nextBtn()}`:`<p>${t('h4T')}</p>${busy?bar():`${sticks()}<div class="row" style="margin-top:18px"><button id="write" class="go big" ${stick?'':'disabled'}>${t('go1')}</button></div>`}`}`},
+()=>`${chapter(secs('bios')).replace('</h2>','</h2>'+keysHTML())}<p class="note">${t('saveT')}</p><div class="row"><button id="save" class="go">${t('save')}</button></div>${nextBtn()}`,
+()=>`${chapter(secs('install')).replace('</h2>','</h2>'+keysHTML())}${nextBtn()}`,
+()=>chapter(secs('after')),
+];
+const expert=()=>`<h2>${t('h2')}</h2><p>${t('proT')}</p><p class="note">${t('later')}</p><h3>${t('mac')}</h3><div class="vers" role="radiogroup" aria-label="${t('mac')}">${D.versions.map(v=>{const w=v.parts.filter(p=>p.status==='warn').length,b=v.parts.find(p=>p.status==='bad');return `<label class="ver" ${v.blocked?'data-no':''}><input type="radio" name="mac" value="${v.id}" ${v.id===C.macos?'checked':''} ${v.blocked?'disabled':''}><b><bdi>macOS ${v.id} ${v.name}</bdi></b>${v.id===D.best?`<span class="tag">${t('rec')}</span>`:'<span></span>'}<small>${v.blocked?t('noway')+': '+h(m(b.text)):(v.parts.some(p=>p.status==='try')?t('trial')+'. ':'')+(w>1?t('warnN',w):t('warn'+w))}</small></label>`}).join('')}</div>${optsHTML(V.options.map(o=>({...o,value:V.defaults[o.id]??o.value})),Object.fromEntries(V.options.map(o=>[o.id,o.value])))}<div class="row"><button id="reset">${t('reset')}</button></div>
+ <h3>${t('h3')}</h3>${J?.running?bar():`<div class="row"><button id="build">${t('build')}</button>${stick&&D.built?`<button id="writeE">${t('only')} (${h(stick)})</button>`:''}</div>`}${D.built&&!J?.running?`<p class="ok">${t('built',D.built.macos)}</p>${added(D.built)}`:''}`;
+function draw(){$('#quit').textContent=t('quit');
+ $('#foot').innerHTML=`<a href="/mac${h(location.hash)}">${t('apple')}</a><br>`+h(t('foot'))+(D?.know?`<br>${h(t('know',D.know))}`:'')+(D?.newer?` · <a href="${h(D.get)}" target="_blank" rel="noreferrer">${h(t('newApp',D.newer))}</a>`:'')+termsFoot();
+ if(!D){$('#step').innerHTML=`<h2>${t('reading')}</h2>`;return}
+ $('#machine').innerHTML=[D.machine,t(D.laptop?'book':'desk'),D.cpu,D.ram?D.ram+' GB':'',D.windows].filter(Boolean).map(x=>`<bdi>${h(x)}</bdi>`).join(' · ');
+ seen.add(at);const w=J?.kind==='write'&&J.result,n=Math.max(...[...seen].filter(x=>x<8));
+ $('#steps').innerHTML=tl('st').map((s,i)=>`<li><button data-go="${i}" ${at===i?'aria-current="step"':''} class="${(i===2?w:i<n)&&at!==i?'did':''}" ${!D.best&&i?'disabled':''}><i>${i+1}</i>${s}</button></li>`).join('')+`<li><button class="stuck" data-go="9" ${at===9?'aria-current="step"':''}><i>?</i>${t('stuck')}</button></li>`+(D.best?`<li><button data-go="8" ${at===8?'aria-current="step"':''}><i>⚙</i>${t('pro')}</button></li>`:'');
+ $('#stuck').hidden=at!==9;$('#tools').hidden=at!==8;
+ if(at===9){$('#step').innerHTML=`<h2>${t('stuck')}</h2>${D.best?`<p>${t('stuckT')}</p>`:''}`;$('#help').hidden=!D.best;helpDraw();aiDraw()}
+ else if(!V&&at)$('#step').innerHTML=`<p>${t('busy')}</p>`;
+ else if(at===8){$('#step').innerHTML=expert();guide();efi();if(O?.record&&O.record.machine!==D.machine)$('#efi').insertAdjacentHTML('afterbegin',`<p class="warn">${t('differ')}</p>`)}
+ else $('#step').innerHTML=views[at]()}
+async function go(i){at=i;sessionStorage.at=i;if(i===2||i===8)await usb();if(i>=8)({parts:P,backups:B}=await api('efi'));draw();scrollTo(0,0);$('#step').focus({preventScroll:true});spy()}
+async function usb(){U=(await api('pc/usb',{})).sticks;const good=U.filter(fat);if(!good.some(s=>s.id===stick))stick=good.length===1?good[0].id:''}
+// Notices a drive being plugged in or formatted, so there is nothing to press.
+function spy(){clearTimeout(look);if(at!==2||document.hidden)return;look=setTimeout(async()=>{if(at===2&&!J?.running&&!(J?.kind==='write'&&J.result)){const was=JSON.stringify(U);await usb().catch(()=>{});if(was!==JSON.stringify(U))keep(draw)}spy()},2500)}
+document.addEventListener('visibilitychange',spy);
+async function options(){V=await api('pc/options',C);C.options=V.saved}
+async function showEFI(){await go(8)}
+function onOpt(id,v,el){if(el.closest('#efi')){const o=O.options.find(o=>o.id===id);if(o.value===v)delete chg[id];else chg[id]=v;plan=null;keep(efi);return}
+ const was=C.options[id];C.options[id]=v;run(null,async()=>{try{await options()}catch(e){if(was===undefined)delete C.options[id];else C.options[id]=was;throw e}finally{keep(draw)}})}
+async function finished(j,old){if(j.result&&!old){D.built=j.kind==='build'?j.result:j.result.built;if(j.kind==='write')D.pending=null}draw()}
+async function start(again){D=await api(again?'pc/rescan':'pc/scan',{});D.windows=D.windows||'Windows';const c=D.found?.[0];if(c&&D.codecs.some(x=>x.id===c))codec=c;C=D.saved;C.options||={};if(D.best&&C.macos)await options();if(!D.best&&at<8)at=0;if(D.pending&&!again)at=9;if(at)await go(at);else draw();watch(true)}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.go)run(null,()=>go(+d.go));
+ else if(b.id==='rescan')run(b,()=>start(true));
+ else if(b.id==='reset')run(b,async()=>{C={macos:D.best,options:{}};await options();draw()});
+ else if(b.id==='build')run(b,async()=>{await api('pc/build',{});await watch()});
+ else if(d.format)run(b,async()=>{await api('pc/format',{dev:d.format});say(t('formatT'))});
+ else if(d.win)run(b,async()=>{await api('pc/windows',{dev:d.win});if(d.win==='faststart')say(t('offFd'));else if(d.win==='clock')say(t('clockD'))});
+ else if(b.id==='write'||b.id==='writeE')run(b,async()=>{await api('pc/write',{dev:stick,all:b.id==='write'});await watch()});
+ else if(b.id==='save')run(b,async()=>{const r=await api('pc/guide',{}),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([r.html],{type:'text/html'}));a.download='HackFix-Guide.html';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1e4)})});
+document.addEventListener('change',e=>{const x=e.target;
+ if(x.name==='mac'){C.macos=x.value;run(null,async()=>{await options();draw();document.querySelector('[name=mac]:checked')?.focus({preventScroll:true})})}
+ else if(x.name==='usb'){stick=x.value;keep(draw)}});
+// A real Mac needs no EFI; its page is about other systems.
+begin(async()=>{if(!location.search&&(await api('mac/who',{})).real)return location.replace('/mac'+location.hash);await start()});
+}</script>
+</body>
+</html>

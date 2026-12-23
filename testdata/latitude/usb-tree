@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>IORegistryEntryChildren</key>
+	<array>
+		<dict>
+			<key>USB Product Name</key>
+			<string>5880</string>
+			<key>idProduct</key>
+			<integer>22578</integer>
+			<key>idVendor</key>
+			<integer>2652</integer>
+		</dict>
+		<dict>
+			<key>USB Product Name</key>
+			<string>BCM20702A0</string>
+			<key>idProduct</key>
+			<integer>8559</integer>
+			<key>idVendor</key>
+			<integer>2652</integer>
+		</dict>
+	</array>
+</dict>
+</plist>

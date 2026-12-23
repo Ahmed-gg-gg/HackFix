@@ -1,0 +1,1399 @@
+5ae42dfa	EFI/OC ve EFI/BOOT/BOOTx64.efi diskteki EFI bölümüne kopyalanır ve doğrulanır.
+e369b38f	Orada eski bir OpenCore varsa önce yedeklenir.
+0d5b9f7c	Windows dosyalarına (EFI/Microsoft) dokunulmaz, USB bellek de olduğu gibi kalır.
+9a5d10e1	OpenCore, diskten ilk açılışta kendini BIOS önyükleme listesine ekler.
+3d04584d	Yeniden tara
+38d96da6	Taranıyor…
+ffedb1c8	Raporu kopyala
+b3eb37ac	Çık
+a4fe6526	Dil
+36ecb4f8	Klavye
+a1c5ae7b	Sorun
+9d60841e	Kontrol et
+c939327c	İyi
+d8da2c49	Not
+879349f6	Şimdi düzelt
+e6de681a	Düzeltmelere ekle
+befbd50c	Kılavuzu aç
+c1ebc781	İlgilenmen gerekiyor
+a92f0449	Çalışıyor
+7d9ff1cb	Notlar ve seçenekler
+3dc9f569	Deneysel
+0d8bb923	Listede yok mu? Ara
+923b8ebd	Ne olduğunu, hata mesajından bir kelimeyi yaz ya da bir kategori seç.
+e3497929	Örneğin: siyah ekran, EXITBS, Bluetooth
+668813fc	Bir şey bulunamadı. Daha kısa bir kelime dene.
+15af50a0	Dizüstü
+9bd88f24	Masaüstü
+4b1f31b1	Seçilen düzeltmeler
+84bc866d	Henüz düzeltme seçilmedi. Sonuçlardan veya kılavuzdan seç.
+5844b1db	Seçilen düzeltmeleri gözden geçir ({1})
+1a1d092e	Bu EFI'de bulunan sorunlar
+13c714d4	Bu EFI'de sorun bulunmadı.
+b68f0845	layout'u boş bırakırsan EFI'de zaten olan kullanılır, yoksa genel mod kullanılır.
+eaa8d8e1	Düzeltmek istediğin bilgisayar açılmıyor mu? Diskini veya önyükleme USB belleğini buraya tak ve listeden onun EFI'sini seç. Ekran kartı gibi donanıma bağlı düzeltmeler HackFix'in çalıştığı bilgisayara göre hesaplanır, bu yüzden onları başka bir bilgisayarda kullanma.
+6725e7bb	Sistem
+a29e9b81	HackFix bilgisayarını kontrol etti ve her parçanın neye ihtiyacı olduğunu biliyor. Her değişiklikten önce yedek alınır.
+adf1e326	Sorun bulunmadı
+58b2fe12	Bakılacak {1} şey var
+e564ee9e	Bakılacak 1 şey var
+e6cc5c19	Önyükleme düzeltmeleri (EFI)
+bb29fb37	Bunlar EFI bölümüne yazılır ve yeniden başlatınca devreye girer. Çalışan bir önyükleme USB belleğini hazırda tut.
+4204b067	EFI'yi aç
+ed077f3d	Açık
+49df61fb	bilgisayar buradan başladı
+e6a22175	EFI bölümü bulunamadı
+7d020407	Bilinen kext'leri en son sürüme güncelle
+b1e0d22f	config.plist'te her değişiklikle birlikte düzelen sorunlar
+6c8d4e43	Önce elle çözmen gereken sorunlar
+330c32c4	Değişiklikleri gözden geçir
+85045ccc	Değişiklikleri uygula
+6eb4bc42	Neler değişecek
+abc7e989	Dosyalar
+78aa4421	Değiştirilecek bir şey yok
+5474eef8	Bir saniye…
+1e7d5ae2	Bitti. Değişikliklerin işlemesi için yeniden başlat. Bir şey ters giderse yedeği buradan geri yükle.
+11a6767d	Bitti
+f75282ff	Bitti. Etkili olması için oturumu kapatıp yeniden aç.
+e36aaea5	Bitti. macOS'in ayarlarını yeniden oluşturması için şimdi yeniden başlat.
+3334fee2	Yedekler
+a76e13b9	Geri yükle
+8652b557	Bir yedeği geri yüklemek için önce aynı EFI bölümünü aç.
+e442a674	Sistem değişikliklerini geri al
+a8283ade	Geri al
+4fd00b75	Ses yongası
+a5119091	Layout
+7ca41615	Seç…
+bebeadfe	Rapor kopyalandı. İçinde seri numarası yok.
+565339bc	Tamam
+1405adf9	HackFix kapandı. Bu sayfayı kapatabilirsin.
+0ecda042	Seçimlerin
+7296ad85	EFI oluşturulurken gösterilenlerle aynı seçenekler. İstediğini değiştir, sonra değişiklikleri gözden geçir.
+7b0bd218	Gelişmiş ayarlar
+13001175	Açık
+ca7981b4	Kapalı
+1095e75c	Yapay zekâya sor
+ce66d9a0	HackFix bir mesaj yazar: donanımın, eklediği her şey ve nerede takıldığın. Bunu Claude'a veya başka bir modele gönder, kaldığın yerden devam etsin. Mesajda seri numarası ve adın yok.
+ce7eae1a	Nerede takıldın?
+9d61c41d	Tam olarak ne olduğunu ve ekrandaki son yazıyı anlat
+cfa86831	Mesajı yaz
+27f8268c	Mesaj hazır. Kopyala ve gönder, varsa ekranın fotoğrafını da ekle.
+e21f935f	Kopyala
+68e43d55	Kopyalandı. Sohbete yapıştır.
+3f871485	Claude'u aç
+01e9fe3c	Yanıtta HACKFIX ile başlayan bir bölüm varsa yanıtı buraya yapıştır
+0387ca24	Değişiklikleri oku
+ab18ae91	Değişiklikler burada gösterilir. Uygulamadan önce kontrol et.
+9d79712e	EFI'yi okuyup eksiksiz mesajı yazabilmek için parolanı ister.
+b1e7cd4a	EFI'yi diske taşı
+340e0cf3	Disk
+1d606e50	Bu EFI bir USB bellekte. Bilgisayarın onsuz açılması için dahili diske taşı. Şunlar olur:
+e117a999	Bitti. Yeniden başlat, USB belleği çıkar, önyükleme menüsünü aç ve diski seç. İlk seferden sonra OpenCore listede kendiliğinden görünür. Görünmezse veya doğrudan Windows açılırsa Windows'a dön, HackFix'i aç ve “Takıldın mı?” düğmesine bas.
+9b35e032	HackFix çalışmıyor. Yeniden aç.
+e899e0a5	Gerçek bir Apple bilgisayarın mı var? Üzerinde Windows ve Linux, macOS'e dönüş
+1758aa9f	Bitti. Değişiklikler USB bellekte; şimdi ondan başlatmayı dene.
+8c45a486	Kullanım koşulları
+3b83b75b	Başlamadan önce bunları bir kez oku. Sen kabul edene kadar HackFix hiçbir şeyi kontrol etmez ve değiştirmez.
+b722f987	Koşulları okudum ve kabul ediyorum
+cd9fb68c	HackFix'e gir
+494f0b08	Uzmanlar için
+b65800cf	Her seçenek ve her düzeltme tek tek, ne yaptığını bilenler için. Bilgisayarının çalışması için buna ihtiyacın yok.
+0f3a05f1	Ne çalışmıyor?
+b6e05e4b	Gördüğün şeye bas. HackFix bilgisayarına uyan çözümü dener, işe yaramazsa sıradakini.
+ad906d7d	Önce bunu kontrol et
+2def5bb6	Ekrandaki son yazıda bunlardan biri var mı?
+763650c3	HackFix bir çözüm denesin
+76900f1b	Geri
+522d9f57	Deneme sesi çal
+c3fb2fec	HackFix, EFI'de bir şey değiştirdi
+69efc91d	HackFix bir çözüm denedi ve çözüm şimdiden etkin
+85d38806	USB belleği güvenle çıkar, yeniden başlat ve ondan aç. Sorun sürüyorsa buraya dönüp “Hâlâ çalışmıyor” düğmesine bas.
+0bf97eb0	Yeniden başlat ve bak. HackFix'i yeniden açtığında sorunun geçip geçmediğini sorar.
+f0c4f666	Şimdi bak. Düzeldi mi?
+a64d06bd	Çalıştı
+f18a3e8f	Hâlâ çalışmıyor, sıradakini dene
+fc94cd7f	Hâlâ çalışmıyor, sıradakini dene ({1} kaldı)
+b987d029	Geçen sefer “{1}” için bir çözüm denedik. Düzeldi mi?
+45989de4	Ayrıntılar
+b98538fb	Başka hazır çözüm yok
+ea34b052	Hepsini baştan dene
+04425a5a	Yapay zekâ için mesaj yaz
+c1628643	Son değişikliği geri al
+d9d895f7	Son değişiklik geri alındı. Yeniden başlat.
+aed67af2	Harika. Değişiklik kalıyor.
+19766ed6	Vazgeç
+26a52cb7	Adım {1} / {2}
+6bf4675e	Bu düzeltmeyi dene
+5c94fc64	Çözüm listesi {1} tarihinde güncellendi
+afcc9b46	Daha yeni bir HackFix var ({1})
+a661fde2	Vazgeçildi. Hiçbir şey değişmedi.
+b2f2595c	EFI bölümü açılamadı.
+df70473a	Bu bölümde OpenCore yok. Başka birini dene.
+11959faf	EFI bölümünde yeterli yer yok. Hiçbir şey değişmedi.
+0055b848	EFI, HackFix dışında değiştirilmiş. Yeniden aç.
+2a62775b	Bu bölümde OpenCore dosyaları (OpenCore.efi veya BOOTx64.efi) eksik.
+e0f36bfd	Bir şey ters gitti, asıl dosyalar yerine kondu.
+78e367c2	Bu yedek, kurulu olanla aynı.
+13530a62	Bu yedek başka bir EFI bölümüne ait.
+32c301b2	Bir indirme denetimi geçemedi ve reddedildi. Yeniden dene.
+d2d2ec67	İnternet bağlantısı yok ve bu düzeltme indirme gerektiriyor.
+c3a2646d	Önyükleme ve kurulum
+34e108c0	Ekran
+bc1b8890	Ses
+a2776d5f	Klavye ve dokunmatik yüzey
+d7015ba1	Güç ve ısı
+d466bcf5	Uyku
+1744b964	Ağ
+26d8951c	USB ve diskler
+eea6fa4b	Uygulamalar ve sistem
+bc1d5dea	Windows ile birlikte
+775ba637	Her şeyi düzelt ({1})
+d621d619	“Her şeyi düzelt” ile düzelir
+c27789cf	Yeniden başlatma bekleniyor
+e70f1ec3	Bitirmek için yeniden başlat
+01d8a5af	Değişiklikler yazıldı ve yeniden başlatınca devreye girecek. Sonra HackFix'i yeniden aç, bilgisayarı bir daha kontrol eder.
+1246fc93	Düzeltildi
+d96729fe	Değişmesi gereken bir şey yok.
+73d6a573	Değişikliklerin işlemesi için yeniden başlat. Bir şey ters giderse “Son değişikliği geri al” düğmesine bas.
+4e55ecd1	macOS USB bellekten başladı
+ea3b6ebb	Bu bilgisayar USB bellek olmadan macOS'i başlatamaz. Kendi kendine açılması için onu diske ({1}) taşı. Windows dosyalarına dokunulmaz, USB bellek de acil durumlar için olduğu gibi kalır.
+0011db2a	Diske taşı
+bb2db4db	Kuruldu. Grafik sürücüsünün çalışması için yeniden başlat.
+5ac7c4c7	Bilgisayarın
+1c917afc	macOS için yer
+3f3f044a	USB bellek
+84ce5d81	BIOS
+569ca49f	Kurulum
+f5b47a24	Kurulumdan sonra
+32216945	Takıldın mı?
+794ac081	Önyükleme USB belleğini bu bilgisayara tak, sonra ne olduysa ona bas.
+364b5c4f	HackFix'in Apple ile bağlantısı yoktur. macOS lisansı yalnızca Apple donanımında kullanıma izin verir; karar senin. Uygulama yalnızca seçtiğin USB belleğe yazar ve sen bunun için bir düğmeye basmadıkça Windows'u değiştirmez.
+25b987e4	Donanımın okunuyor…
+6e60dc6d	Bu bilgisayar için en iyisi
+cfb8b2b8	Bilgisayarın için sonuç
+d6e6cdd8	Proje sayfası
+83b79414	Daha fazla bilgi
+f791f05a	Deneysel sürücüyle çalışan ekran kartı
+c521a077	HackFix bilgisayarındaki her parçayı tanır ve sürücüsünü kendi ayarlar. Seçmen gereken bir şey yok.
+74e492d5	Başlamadan önce
+82cd8a1b	Bilmen gerekenler
+91739458	Bütün parçalar ve sürücüleri ({1})
+0a2fed88	Çalışacak
+fb7099ad	Yeniden kontrol et
+ada46f22	Geri kalanı hazır
+0ea59770	Nasıl?
+74e6353c	Şimdi kapat
+6f680c4f	Windows'un sorusunu kabul ettiysen düzeldi. Yeniden başlat.
+5cc3deb4	Windows'un sorusunu kabul ettiysen artık kapalı.
+7984adea	BitLocker ayarlarını aç
+063ae24a	Saati düzelt
+2778db74	Disk Yönetimi'ni aç
+21337c1c	Buradaki her seçimi sonradan değiştirebilirsin. Mac sürümü de aynı seçenekleri gösterir.
+da2dcfb4	macOS sürümü
+91f28645	Sana en uygunu
+8513528f	Çalışmayacak
+78bb971c	Her şey destekleniyor
+88d7de5c	1 şeyle ilgilenmen gerekiyor
+638bf5db	{1} şeyle ilgilenmen gerekiyor
+cf0163d4	Her şeyi en iyi ayarlara döndür
+6cd984a2	“Uzmanlar için” bölümünde seçimleri değiştirdin.
+b67f6b69	Önyükleme dosyaları (EFI)
+67e00f07	Yalnızca EFI'yi oluştur
+d836c4f9	macOS {1} için hazır
+e9a6aad3	Bilgisayarın için eklenen her şey
+4976b1b8	USB belleği hazırla
+d87c610e	4 GB veya daha büyük bir USB bellek tak, sonra düğmeye bas. HackFix tam senin donanımın için önyükleme dosyalarını hazırlar, macOS'i doğrudan Apple'dan indirir (yaklaşık 800 MB) ve hepsini kopyalar. USB bellekteki dosyalar kalır.
+a35c1d8b	Her şeyi benim için hazırla
+723be831	USB bellek bekleniyor…
+a5fcf859	Bu USB bellek kullanılacak
+8f1810a5	Birden fazla USB bellek var. Birini seç.
+3619c6c8	Biçimlendir
+e0071dc6	Bu USB belleğin önce biçimlendirilmesi gerekiyor, bu da üzerindeki her şeyi siler.
+b5275bb4	Windows kendi biçimlendirme penceresini açar. FAT32'yi seçip “Başlat”a bas. Bitince kapat, uygulama kendi devam eder.
+eab3112f	Bu USB bellek 32 GB'tan büyük ve Windows onu gereken biçimde biçimlendiremez. En kolayı 32 GB veya daha küçük bir USB bellek kullanmak. Ya da Rufus kullan: Boot selection için Non bootable, File system için Large FAT32 seç, sonra Start'a bas (bu, USB belleği siler).
+de82b7c1	USB belleğe yalnızca EFI'yi kopyala
+a5c64cbf	USB bellek hazır
+4cd25cd4	Üzerinde önyükleme dosyaları, macOS, HackFix'in Mac sürümü ve kılavuz var. Takılı bırak.
+ff2560f2	Kılavuzu telefonum için kaydet
+c19e495c	Buradan sonra Windows'un dışındasın, kılavuzu yanına al: kaydet ve telefonuna gönder.
+24fc0764	BIOS tuşu
+75b11f3e	Önyükleme menüsü tuşu
+1ff57a29	İleri
+db379caf	USB bellekteki EFI'yi değiştir
+9a5db134	Değişiklikler doğrudan USB belleğe yazılır, yedeği bu bilgisayarda kalır.
+81f383c6	EFI'li USB belleği tak, sonra “EFI'yi aç” düğmesine bas.
+82e0cb43	OpenCore'lu USB bellek bulunamadı
+a1e98300	Bu EFI başka bir bilgisayar için yapılmış. Donanıma bağlı düzeltmeleri buradan uygulamak ona uymaz.
+45d43534	Ekrandaki son yazıdan bir kelime ya da ne olduğunu yaz.
+a3e0a5dc	Bu Mac için en yeni macOS
+bf7d830b	Şu an üzerinde: macOS {1}
+a4028074	Bu Mac en yeni sürümde
+4723c629	Tam sürüm Apple'a soruluyor…
+2c579ba0	Şu an çalışan: {1}
+70ddfe44	Bu diskte macOS bölümü yok. Aşağıdaki “macOS'e dön” bölümü internet üzerinden nasıl geri getirileceğini gösterir.
+c9db81bd	Bu Mac'in diskinde
+aed6b7aa	macOS
+d598026a	Windows
+4828e602	Linux
+4549d6ec	Kullanılmayan alan
+1468f40a	Bir uygulamanın içindeki sistem
+35d23afa	{1} boş
+eba13ad0	Linux önyükleyicisi
+48951459	Linux önyükleme dosyaları
+c3812fc4	Sil
+219b4933	macOS'e ver
+fb0d95c2	Ne yapmak istiyorsun?
+76e4730b	Windows kur
+195fefeb	Linux kur
+56669a0a	Windows'u sil
+eab15c3d	Linux'u sil
+248c83cc	macOS'e dön veya en son sürümü al
+14298ae7	Bu Mac'te çalışır
+ad3d782b	Çalışır, ama şunları bil
+c551c456	Yan yana değil, yalnızca macOS'in içinde
+a4e5e61d	Şu an mümkün değil
+d2d6de1a	Dikkat et
+51d7fc56	Başlamadan önce bilmekte fayda var
+1de3df70	Adımlar
+bcc3fdb9	Resmî sayfa
+f7ed9d4e	Adımları dosya olarak kaydet
+edef7b6a	Bunu telefonuna gönder; adımları uygularken bu Mac meşgul olacak.
+44fc24dc	Boot Camp Yardımcısı'nı aç
+72ba567f	Disk İzlencesi'ni aç
+1ecd5714	Başlangıç Diski'ni aç
+6ed29f4a	Yazılım Güncelleme'yi aç
+c73ed300	Yükleyiciyi aç
+ee964622	Asahi yükleyicisini aç
+3d0395b7	Linux USB belleğini hazırla
+f4556310	macOS USB belleği yap
+3273c402	İndir
+20436ed3	Bu Mac'in diskinde Linux yok.
+201b12c6	Bu Mac'in diskinde Windows bulunamadı.
+5cbd3a14	Bunlar kalıcı olarak silinecek
+75a263b0	{1} macOS'e geri döner. macOS'in kendisine ve dosyalarına dokunulmaz.
+f7db86cd	{1} boşalır, ama macOS ile arasında başka bir bölüm var, bu yüzden kendiliğinden birleşmez.
+6bf293ea	Linux'un küçük önyükleme dosyaları ortak EFI bölümünden kaldırılır, önce bir kopyası saklanır.
+3a3edc31	Yedeğim var ve Linux'taki her şeyin silineceğini biliyorum
+ca1520bd	Bu yeni bir özellik ve şimdiye kadar yalnızca benzetim disklerinde denendi. Yedeğin olmadan başlama.
+1dfc82a6	Bu Mac varsayılan olarak başka bir sistemi başlatıyor. Başlangıç Diski'ni aç, Macintosh HD'yi seç, buraya dönüp “Yeniden tara” düğmesine bas.
+de7e8d5c	Bu Mac pille çalışıyor. Önce şarj aletini tak.
+c2fee27e	USB belleği seç
+d4e4143c	USB bellek bulunamadı. Bir tane tak, sonra “Yeniden ara” düğmesine bas.
+d36feef0	Yeniden ara
+fca1a5ad	boş veya adsız
+a174e857	USB bellekteki her şeyin silineceğini biliyorum
+57882ac4	USB belleği sil ve hazırla
+03510c13	{1}: yaklaşık {2}, Apple'dan Uygulamalar klasörüne.
+a78d81d0	Linux silindi
+15cbe0e3	macOS {1} geri aldı.
+dfb36602	Alan macOS'e verildi
+11528956	Yükleyici Uygulamalar klasöründe.
+3961b9ec	macOS USB belleği hazır. Kurmak istediğin Mac'e tak. Apple çipi: güç düğmesini basılı tut, sonra onu seç. Intel: açılışta Option (Alt) tuşunu basılı tut, sonra onu seç; 2018 ve sonrası modellerde önce “Başlangıç Güvenliği İzlencesi”nde harici diskten başlatmaya izin ver.
+2a00ebb0	{1} USB belleği hazır ve doğrulandı. Sıradaki adıma geç.
+671e58e6	Önce macOS'i indir (yukarıdaki adım).
+15c5c6cd	Bu bilgisayar Apple yapımı değil. Senin Apple bilgisayarın hangisi?
+e4cfbe4c	Apple menüsü > Bu Mac Hakkında. “Çip” yazıyorsa Apple çipi, “İşlemci” yazıyorsa Intel.
+af033024	Apple çipi (2020 sonundan itibaren)
+1dc07a0f	Intel, 2018–2020
+b01a4a13	Intel, 2018'den önce
+a11a6633	O Mac'te HackFix'in Mac sürümünü aç; bu adımları senin yerine yapar.
+4790d6a0	Hackintosh sayfasına git
+6f2aa648	HackFix'in Apple, Microsoft veya Asahi Linux ile bağlantısı yoktur. Windows'un bölümünü Apple'ın programı oluşturur, Apple çipli Mac'lerde Linux'u Asahi'nin resmî programı kurar. HackFix'in kendisi yalnızca Linux bölümlerini, o da sen kabul ettikten sonra siler.
+17e462ed	HackFix nedir
+a40e433b	HackFix ücretsiz ve bağımsız bir programdır. Apple, Microsoft, OpenCore, Asahi Linux veya başka bir şirkete ait değildir; hiçbiri onu incelemedi ya da onaylamadı. Adlar ve ticari markalar sahiplerine aittir. Ücretsiz kullanabilir ve değiştirmeden başkalarına verebilirsin.
+e56f03ac	macOS ve Apple'ın lisansı
+c681c42e	Apple'ın lisansı macOS'in yalnızca Apple bilgisayarlara kurulmasına izin verir. HackFix'in içinde macOS dosyası yoktur; sen isteyince Apple'ın sunucularından indirir. Başka bir bilgisayara macOS kurmak senin kararın ve sorumluluğundur, yaşadığın yerdeki yasayı öğren.
+703e5c7d	Garanti yok
+09a1a9f6	Program olduğu gibi verilir. Bilgisayarında çalışmayabilir, yanlış bir adım bilgisayarın açılmamasına veya dosya kaybına yol açabilir. Yasanın izin verdiği ölçüde, yapanlar kullanımından doğan dosya kaybından, hasardan veya başka bir zarardan sorumlu değildir.
+81e44126	Önce yedek al
+8af9d528	Bir şeyi değiştirmeden önce önemli dosyalarını başka bir diske kopyala ve sistemini geri getirmenin bir yolunu hazırla. HackFix, önyükleme dosyalarını değiştirmeden önce yedekler, ama senin dosyalarını yedeklemez.
+2ecf8975	Veri silen işlemler
+bf390adf	USB bellek hazırlamak, biçimlendirmek, diski bölmek ve bir sistemi silmek verileri kalıcı olarak siler. Kabul etmeden önce diskin veya bölümün adını kontrol et, çünkü silinen geri gelmez.
+c59824a5	Hâlâ deneysel olan bölümler
+8e34848d	“Deneysel” işaretli şeyler çalışmayabilir veya yeni sorunlar çıkarabilir. Önemli bir iş için güvendiğin bilgisayarda bunları deneme.
+bd8901cd	Başkalarının programları
+8e637145	HackFix; OpenCore, sürücüler, macOS ve Ubuntu gibi programları yayımlayanlardan indirir, Boot Camp ve Asahi gibi programları açar. Her birinin kendi lisansı ve koşulları vardır ve onları kabul eden sensin.
+5b7021bf	Yalnızca kendi bilgisayarların
+3bbf90f7	Onu kendine ait veya sahibinin izin verdiği bir bilgisayarda kullan. Etkinleştirme Kilidi veya BIOS parolası gibi bir kilidi aşmak için ya da başkasına ait bir seri numarasıyla kullanma.
+2d90c27c	Bilgisayarının garantisi
+0beb0d79	BIOS ayarlarını veya sistemi değiştirmek bilgisayarının garantisini etkileyebilir. Garanti senin için önemliyse önce üreticiye sor.
+d2a7115d	Gizliliğin
+16c64fea	Bütün kontroller senin bilgisayarında yapılır. Hesap yok, izleme yok ve sonuçlar kimseye gönderilmez. Program, istediğin şeyleri indirmek ve yeni çözümlerle sürümleri aramak için internete çıkar; bu siteler her indirmede olduğu gibi IP adresini görür. Yapay zekâ mesajı sen isteyince yazılır ve onu kendin gönderirsin.
+269416dd	Onayın
+13ff9c2f	“HackFix'e gir” düğmesine bastığında bu koşulları okuduğunu ve kabul ettiğini belirtirsin. Kabul etmiyorsan programı kapat ve sil. Kendi başına kabul etmek için yaşın küçükse annen, baban veya vasin okuyup kabul etsin. Koşullar değişirse program yeniden sorar. Çeviriler arasında fark varsa İngilizce metin geçerlidir.
+06657cc0	Hâlâ Windows'ta hazırlanıyorum
+376b938d	Bilgisayar USB bellekten açılmıyor
+f5738538	OpenCore menüsü yok veya eksik
+aac8e3d3	Açılışta yazıda ya da Apple logosunda duruyor
+21e3bb70	Kendi kendine sürekli yeniden başlıyor
+f766c211	macOS yükleyicisinin içinde bir sorun
+8400b1a3	Kurulumdan sonra Windows veya menü bozuk
+4cf6bb6f	macOS çalışıyor ama bir şey çalışmıyor
+cc728431	Başka bir şey
+3d3bcc37	Bu yanıtta değişiklik yok. HACKFIX ile başlayıp END ile biten bölüm gerekiyor; yapay zekâdan onu yazmasını iste.
+179c4ba1	Anlaşılmayan ve atlanan satır: {1}
+208efc3b	Yanıtta HACKFIX bölümü var ama içinde tanınan bir değişiklik yok.
+5523b596	Hazır uyku düzeltmelerinin hepsi yerinde. Geriye genelde USB portları kalır; onlar için yalnızca senin, bir kez yapabileceğin bir harita gerekir: Windows'ta USBToolBox aracını aç, her porta sırayla bir USB bellek tak, sana UTBMap.kext verir. Onu EFI/OC/Kexts içine koy, HackFix'i aç ve “Uzmanlar için” bölümünden “Kendi eklediğin kext'leri kaydet”i seç. Araç: github.com/USBToolBox/tool
+9fe82572	Doğrudan Windows açılıyor veya bilgisayar USB belleği görmüyor
+c4a73d7b	Tam kapat (Kapat'ı seçerken Shift'i basılı tut), sonra önyükleme menüsü tuşuna art arda basarak aç.
+e4d0a22f	Başında UEFI yazan sürücüyü seç.
+991856e7	Yok mu? Bir çoklayıcı değil, bilgisayarın üzerindeki başka bir USB portunu dene ve BIOS'ta Secure Boot'un kapalı olduğundan emin ol.
+5d73ab84	Bu, EFI ile değil BIOS ayarlarıyla ilgili. BIOS adımına dön ve satır satır kontrol et.
+289e9413	Menü geliyor ama macOS veya disk yok
+2bf8a272	Menüde boşluk tuşuna bas; bazı girişler gizlidir.
+8f4bf1e3	Uzun bir yazıda veya Apple logosunda duruyor
+2c40393e	Önce 10 dakika bekle. Uzun duraklamalar normaldir, özellikle ilk seferde.
+161f67ca	Bunların hiçbiri
+395dc357	Ekran kararıyor ve siyah kalıyor
+141d21a1	Harici ekranda başka bir kablo veya giriş dene (HDMI yerine DisplayPort).
+e55ebadc	Dizüstünde parlaklığı aç ve dikkatle bak: görüntü olabilir ama çok karanlıktır.
+86f8a160	Yasak işareti 🚫
+e7b2b650	USB belleği başka bir USB portuna tak. En iyisi USB 2.0'dır (siyah olanlar).
+6244eca3	Kurulum sırasında bilgisayar 3-4 kez yeniden başlar, bu normaldir. Her seferinde USB bellekten aç ve macOS Installer'ı seç.
+31ad83f1	Yükleyici diski görmüyor
+6f5c2b19	Disk İzlencesi'nde “Görüntü > Tüm Aygıtları Göster”i seç.
+eb4955a3	BIOS'ta disk modu RAID, VMD veya Optane değil AHCI olmalı.
+8af1caeb	Yükleyici bağlantı olmadığını söylüyor
+e91a5394	Kurulum sırasında Wi-Fi çalışmaz. Ağ kablosu ya da USB ile bağlı, Kişisel Erişim Noktası açık bir iPhone kullan.
+179cdc05	Bağlıysan ve yine de çıkıyorsa saat yanlıştır. “İzlenceler” menüsünden Terminal'i aç ve yaz: sntp -sS time.apple.com
+9cd20b8d	Ağ kartının kendisi çalışmıyorsa USB Ethernet adaptörü (AX88179 veya RTL8153) sürücü istemez.
+0c08def0	Ses yok
+52f1aae9	“Sistem Ayarları > Ses”i aç, hoparlörün seçili olduğundan ve sesin kapalı olmadığından emin ol.
+aa402617	Ses yongan için henüz çalışan bir sürücü yok. USB ve Bluetooth ses, sürücü olmadan hemen çalışır.
+0ea777c5	Mikrofon veya kulaklık girişi çalışmıyor
+a072b8ea	Yeni dizüstülerin mikrofonunun çoğu zaman macOS sürücüsü yoktur. USB mikrofon veya Bluetooth kulaklık çözer.
+c3df7dd1	Parlaklık değişmiyor
+c51640bd	Klavye veya dokunmatik yüzey çalışmıyor
+44196e34	Çözülene kadar bir USB klavye ve fare takıp devam et.
+d953d158	Uykuya geçer geçmez uyanıyor
+e26b19d8	Hiç uyumuyor veya uykudayken sıcak kalıyor
+b98a8642	Uygulamalarını kapat, USB'deki her şeyi çıkar ve Apple menüsünden “Uyku”yu seç. Şimdi uyuyorsa sebep bir uygulama veya USB aygıtıdır.
+b7b2d65d	Uykudayken yeniden başlıyor veya kapanıyor
+17075752	Uykudan sonra ekran siyah kalıyor
+74df5a38	Her şey yavaş ve saydamlık yok
+4c997c4d	Bu, grafik sürücüsünün çalışmadığı anlamına gelir. Önyükleme USB belleğini hazırda tut: denemeden sonra ekran kararırsa ondan başlat ve “Son değişikliği geri al” düğmesine bas.
+6cbda02b	Wi-Fi çalışmıyor
+3fa93de0	Intel kartta HeliPort uygulamasını aç; ağları o gösterir.
+93be547d	Ne Intel ne Broadcom olan bir kartın sürücüsü yoktur. Intel kart, kablo veya telefonunun USB ile internet paylaşımını kullan.
+0005089c	Bluetooth çalışmıyor
+a2cad501	Bilgisayarı kapat, fişi bir dakika çek ve yeniden aç. Hâlâ yoksa kartın büyük olasılıkla sürücüsü yoktur ve ucuz bir USB Bluetooth adaptörü çözer.
+52a8f0cb	Bir USB portu çalışmıyor
+22e59fea	App Store veya iMessage oturum açtırmıyor
+a49b0fe8	Şu an bilgisayarı uyanık tutan bu, kapat: {1}
+42aaa10b	Önyükleme USB belleğini bu bilgisayara tak ve yeniden dene.
+d52c3455	OpenCore'lu birden fazla USB bellek takılı. Yalnızca önyüklemede kullandığını bırak.
+1cc48a6b	Bilgisayarın hangi EFI bölümünden başladığı belli değil. “Uzmanlar için” bölümünden kendin aç.
+16bdbafd	Bunun için bildiğim bütün çözümler denendi. Aşağıdan yapay zekâ için mesajı yaz: içinde bilgisayarının her ayrıntısı ve denenenler var.
+dd41f0fd	Başa dönmeden önce
+ca3a4522	Bu EFI için yedek yok.
+861686ad	Doğru diskin hangisi olduğu belli değil. “Uzmanlar için” bölümünden kendin taşı.
+7eab17a3	OpenCore {1} indiriliyor
+d4bce923	Resmî OpenCore {1}; {2}, OpenRuntime ve ResetNvramEntry sürücüleriyle
+a5f976b3	Mac modeli: {1}
+ea3a22af	Bu bilgisayarın ACPI tabloları okunamadı ve onlarsız bir EFI açılmayabilir. Uygulamayı kapatıp yeniden aç.
+ddf57234	macOS'in aradığı adla bir EC aygıtı
+266fa235	USB portlarının gücü
+5eb67394	macOS'in okuduğu biçimde işlemci çekirdekleri
+6034a2a4	işlemci güç yönetimi
+044fe6ea	macOS'in ihtiyaç duyduğu sistem saati
+917245b1	Intel 300 serisi anakartlarda çalışan NVRAM
+de820536	parlaklık kontrolü
+614d875b	I2C dokunmatik yüzeyi Windows gibi açar
+bf410f41	Intel grafiğin ihtiyaç duyduğu yönetim motoru
+98d94f75	Temel parçalar
+e0bb5a27	Intel Xe grafiği çalıştır (WhateverXe)
+0979022a	Harita yapılmadan önce USB portları
+b5a682a9	Kendi eklediğin kext'leri kaydet
+5722cd65	Kexts klasöründeki bütün kext'ler zaten kayıtlı
+ecf64836	{1}: Info.plist dosyası eksik veya bozuk
+4f1ffaae	{1} kaydet
+c8f86959	{1} ile birlikte çalışamaz
+0faf665a	son port haritası zaten yerinde
+6d02a542	AMD'de MacPro7,1 çekirdek çökmelerini önle
+5318ca32	Bu düzeltme yalnızca AMD işlemciler için
+e54269d5	{1} ekle
+29426799	VirtualSMC ile çakışıyor
+f961bb4d	başka bir ses sürücüsüyle çakışıyor
+d20c9305	macOS 12 ve sonrasında kullanılmamalı; Bluetooth'u bozar
+981c3d9d	yerini BrcmPatchRAM3 aldı
+79da0170	yerini BrcmFirmwareData aldı
+aa920e56	AirportItlwm kullanılıyor
+e0b460ee	itlwm ile çakışıyor
+7950ba55	yalnızca dizüstüler için, masaüstünde sorun çıkarır
+28bdd87e	yalnızca Intel işlemciler için
+6ea1cbac	yerini RealtekCardReader aldı
+d9aaafc7	Birbiriyle çakışan kext'ler
+5d856963	Gerekli bir kext eksik
+23a27058	Lilu ve VirtualSMC bulunmalı ve etkin olmalı; onlarsız macOS açılmaz veya eklentilerin çoğu çalışmaz.
+5687b508	Klasörde olup kayıtlı olmayan kext'ler
+be125ff3	EFI/OC/Kexts içindeler ama OpenCore onları yüklemiyor: {1}. Sen eklediysen kaydet.
+dab271cc	Lilu, macOS 26 için fazla eski
+07297f9d	Sendeki {1}.{2}.{3}; 1.7.1 veya sonrası gerekir, yoksa ona bağlı bütün eklentiler durur.
+a5d93e27	XhciPortLimit açık
+cfc2b0f8	macOS 11.3'ten beri bu seçenek yeniden başlatma döngülerine ve USB sorunlarına yol açar. Kapat ve port haritası kullan.
+6b6037c9	Grafik güvenli modda takılı
+1ca928b0	Bir önyükleme argümanı hızlandırmayı kapatıyor. Yalnızca tanılama içindir.
+f16c6631	Desteklenen bir kart gizlenmiş
+972d4f24	{1} ({2}) destekleniyor ama -wegnoegpu onu gizliyor. Kartı kullanmak için o argümanı kaldır.
+a6a5a635	Bu Mac modeli sistemden eski
+bbfa19aa	{1} yalnızca macOS {2} sürümüne kadar destekler, bu yüzden güncellemeler görünmez. Kılavuzdan daha yeni bir model ve yeni bir seri numarası seç ya da bu düzeltmeyi kullan.
+5c9d275e	Güncellemeler görünmeyebilir
+0d21b2b6	14.4'ten beri {1} güncelleme almak için RestrictEvents ister ve SecureBootModel kapalı olmalıdır.
+4f5c87de	Seri numarası hâlâ örnekteki numara
+7ad8448d	iMessage, FaceTime ve iCloud çalışmaz. Kılavuzla kendi numaranı oluştur; HackFix seri numarası üretmez.
+dacdfd3e	ROM hâlâ örnek değerde
+4ad8b5b8	iMessage için ona ağ kartının MAC adresini yaz.
+3bae8b76	SMBIOS ayarı yarım kalmış
+fead9bf9	UpdateSMBIOSMode = Custom, CustomSMBIOSGuid'i de gerektirir.
+e91dac97	Dizüstü kendini masaüstü Mac gibi gösteriyor
+eec67405	{1} güç yönetimini etkileyebilir. İşlemcine en uygun model kılavuzda.
+dc54a402	Sistem Bütünlüğü Koruması kısmen kapalı
+50248927	Değer 0x{1}. OpenCore Legacy Patcher kullanıyorsan normaldir; yoksa 00000000 daha güvenlidir.
+78dd1dbb	OpenCore bütün diskleri göstermiyor
+b9042cbc	Önyükleme menüsünde bir disk veya USB bellek eksikse bu düzeltme hepsini gösterir.
+c5f16448	OpenRuntime.efi etkin değil
+21c7b612	Onsuz çoğu bilgisayar açılmaz. Kendi OpenCore sürümünden olanı ekle.
+bd21e52e	HFS+ sürücüsü yok
+5553c9b1	Onsuz macOS kurulum USB belleği başlatılamaz.
+4a746338	Birden fazla SSDT-PNLF
+016e09d8	Yalnızca birini etkin bırak, yoksa parlaklık kontrolü çalışmayabilir.
+d660d21a	Uyku çökmesi koruması kapalı
+6ea451a2	Uyku veya kapanışta çekirdek çökmesi oluyorsa aç.
+b21640b0	Yanlış çekirdek sayısı
+cb468f07	Yamalarda {1} yazıyor; işlemcide {2} var.
+f178b8d5	Klasörde olup listede olmayan kext'ler
+d0e2c4da	Dosyalar orada ama OpenCore onları yüklemiyor.
+86f25b06	{1} zaten var ve etkin
+5717167f	{1} zaten var
+6c558d5c	{1} etkinleştir
+066237c9	{1} devre dışı bırak: dosyaları eksik veya bozuk
+3a26c68d	Yinelenen {1} devre dışı bırak
+f651e7bb	Kext'leri bağımlılık sırasına koy
+076137a2	{1} devre dışı bırak: dosya eksik
+09590ba8	config.plist içinde {1} bölümü yok
+eba19b6c	{1} sürücüsü eksik
+2a0d3bdc	{1} devre dışı bırak: {2}
+031afa7f	Intel grafik hızlandırmasını ayarla
+2c4ee104	Desteklenmeyen ekran kartını gizle
+e7c28da6	AMD kartını desteklenen bir kimlikle çalıştır
+0d0e8d3f	AMD Navi kartlarda siyah ekranı düzelt
+b0572119	Uykudan sonra ekranı geri getir (Intel)
+2c0d0547	Sabit parlaklığı veya karanlık ekranı düzelt (Intel 7-10. nesil)
+e2b914fb	Intel grafikte 4K'ya izin ver
+f806b35f	4K dizüstü ekranda çekirdek çökmelerini önle (Intel)
+1473d859	Ice Lake grafiğini ayarla
+b65d54bb	BIOS'taki az görüntü belleğini aş (Intel)
+79e613e2	Bu bilgisayarda Intel GPU bulunamadı
+97c77fea	Grafik güvenli modundan çık
+e1933c5d	Parlaklık kontrolünü aç
+09f88ba2	Parlaklık tuşlarını aç
+015a118d	Sesi aç
+bf147788	Önce ses yongasını ve layout'u seç
+cb54e92f	macOS 26'da sesi geri getir
+4d26e33f	Bu düzeltme yalnızca macOS 26 için
+5f0f4848	SimpleHDA ile çakışıyor
+02eb5526	genel mod buna ihtiyaç duymaz
+b059a534	Pili göster
+c374183f	Bu bir masaüstü, pili yok
+f8921439	FakeSMC kullanıyorsun; önce onu elle VirtualSMC ile değiştir
+4ae40e3f	PS/2 klavye ve dokunmatik yüzey
+3e53716b	I2C dokunmatik yüzey
+33577fdd	ELAN dokunmatik yüzey (I2C)
+9eb99949	Synaptics dokunmatik yüzey (I2C)
+b275c64e	yerini VoodooRMI aldı
+976bda79	Synaptics dokunmatik yüzey (SMBus), ThinkPad gibi
+1b2677ed	Intel Ethernet
+804852b2	Intel I210/I211/I350 Ethernet
+0e0faa23	Intel I225/I226 Ethernet
+6f60b24f	Intel 10Gb Ethernet
+48f4f4f1	Realtek Ethernet
+264b0ddb	Realtek 2.5Gb/5Gb Ethernet
+fea69af1	Atheros/Killer Ethernet
+e4d00c6d	Aquantia 10Gb Ethernet
+c5a66efc	Ethernet'i yerleşik olarak işaretle
+66a67943	Intel Wi-Fi
+fc69d140	Broadcom Wi-Fi
+422c56f6	Intel Bluetooth
+9504ec96	macOS 12 ve sonrasında kullanılmamalı
+2a7dd00a	Broadcom Bluetooth
+dbcf478f	Uykudan hemen sonra uyanmayı önle
+940f2b99	NVMe güç ve kararlılık
+5f035d31	SATA SSD'de TRIM'i aç
+6885e1a9	SSD'den açılışı hızlandır
+d4d9ef0c	Açılışta TRIM'i atla
+43a187a8	Görünmeyen SATA diski göster
+32bea704	Realtek kart okuyucu
+07194024	SDHC kart okuyucu
+36a06a12	XhciPortLimit'i kapat
+beec36d8	macOS güncellemelerinin görünmesini sağla
+98e1e21f	Bellek uyarısını gizle (MacPro7,1)
+5a4d30d3	Bu Mac Hakkında'da gerçek işlemci adı
+e680a166	Eski modellerde Sidecar ve AirPlay
+8ae8471c	AVX2'siz işlemciyi destekle (macOS 13 ve sonrası)
+64a63ca0	Sıcaklık ve fan değerleri
+addaa524	Ryzen güç ve sıcaklık
+d47737aa	AMD işlemci yamalarını güncelle
+fb8c2e93	İşlemci saatini eşitle
+d0d32b5f	Intel işlemci güç yönetimi
+ba5ab00f	Intel 300 serisi anakartlarda NVRAM'i aç
+931df092	BIOS'un kendini sıfırlamasını önle
+21e782e2	Uyku veya kapanışta çekirdek çökmelerini önle
+74749c21	Çakışan kext'leri devre dışı bırak
+43cdcfde	Önyükleme menüsünde bütün diskleri göster
+d4df8a24	Vault'u kapat
+2ecbdaca	SecureBootModel'i kapat
+3007a1d6	PCI configuration'ı geç
+eff669e9	Açılışta USB'nin çalışmasını sağla
+51446948	Mac kimliğini Windows'tan gizle
+0fda0726	Mac kimliği yalnızca macOS'e gösterilir
+de0da6c3	Temiz açılış ekranı
+772dc6ec	Arızayı bulmak için açılış yazısını göster
+401b3160	Kext'leri güncelle
+d71eb898	config.plist'i onar
+3d8c3b5a	SimpleBCM bunu zaten içeriyor
+de1ac0e4	IOSkywalkFamily'yi engellemeyi bırak
+1d446a54	Bu ürün yazılımında düzeltmenin değiştirdiği yöntem yok ya da düzeltme zaten yerinde
+cce86efd	{1} adını XPRW yap
+5f613aec	İşlemcinin çekirdek sayısı bilinmiyor
+59d38cf0	Yeni AMD yamaları: {1}, çekirdek sayısı {2}
+b2977e46	{1} güncelle: {2} → {3}
+e8771073	Bilinen bütün kext'ler güncel
+f497419b	macOS'te bu Intel GPU için sürücü yok
+3aa54e38	{1} grafik bu macOS'te desteklenmiyor. Daha eski bir sürüm veya OpenCore Legacy Patcher kullan
+4e1527b0	Bu nesil kılavuzla elle ayarlanmalı
+7672bef0	{1} için özellikler: {2}
+2eccc026	Buradaki hiçbir kartın bu değişikliğe ihtiyacı yok
+ef22ecc7	Kartın yuvası bilinmiyor, bu yüzden yazılamıyor
+9fbf10aa	Gizlenecek kart yok
+58c6a2c0	Başka bir yol: Windows diskine (yalnızca komutlarla rahatsan)
+6608216a	Windows'tan okunamadılar ve onlarsız doğru bir EFI yapılamaz. Uygulamayı kapatıp yeniden aç.
+d78f5a73	ACPI tabloları
+787aef1e	Önyükleme modu
+b72833c8	Windows UEFI modunda çalışıyor.
+d86e513b	Windows eski Legacy modunda kurulu. OpenCore için UEFI gerekir. Aynı diske kurmak için önce dönüştür; dosyaların kalır.
+fdae5050	Önce önemli dosyalarını yedekle.
+bc83e9e2	Komut İstemi'ni yönetici olarak aç ve diskin dönüştürülüp dönüştürülemeyeceğine bak:
+1762b453	Validation completed successfully yazarsa dönüştür:
+c80834be	BIOS'a ({1}) gir, önyükleme modunu UEFI yap ve CSM'yi kapat.
+5604a42d	BitLocker şifrelemesi
+b0bac2ea	Windows diski şifreli. BIOS değişince Windows uzun bir anahtar isteyebilir ve o olmadan dosyaların kilitli kalır.
+ffa12270	Aşağıdaki kılavuzu aç, kurtarma anahtarının fotoğrafını çek veya yaz.
+4316fdcc	Komut İstemi'ni yönetici olarak aç, şifrelemeyi kapat ve bitmesini bekle (bir saat veya daha uzun sürebilir):
+c35fc8ef	Bu, ilerlemeyi gösterir. %0 yazınca devam et:
+c1fc792d	Kapalı.
+97c7c1a0	Durumu okunamadı. Windows ayarlarında “Cihaz şifrelemesi” veya BitLocker ara, açıksa kapat.
+c1dc83ab	Açık. Bu yüzden Windows yarım kapanır; bu da macOS'e geçince Wi-Fi'yi, Bluetooth'u ve ortak diskleri bozar.
+861c6ea0	Komut İstemi'ni yönetici olarak aç ve yaz:
+259538c8	Açık. OpenCore'un açılması için BIOS'ta kapalı olmalı. Önce BitLocker'ı kapat.
+f21b4b9b	Disk denetleyicisi RAID veya VMD modunda ve macOS onu göremez. Windows'un açılmaya devam etmesi için şu sırayla AHCI'ye geç:
+844c28c5	Disk modu
+02837433	Yeniden başlatıp BIOS'a ({1}) gir, SATA Mode'u AHCI yap veya Intel VMD / RST'yi kapat.
+202af21f	Windows güvenli modda açılır. Komut İstemi'ni yönetici olarak aç, şunları yaz ve yeniden başlat:
+c3963aed	Bellek
+ceb5cecb	{1} GB. macOS en az 4 ister.
+dae9985e	{1} GB. Çalışır ama 8 veya üstü çok daha rahattır.
+0bb669e7	{1} GB.
+7ee2c945	Windows diskinden başka ikinci bir disk var ({1}, {2} GB). macOS için en kolay ve en güvenli yer burası.
+4aba6d5d	Diskler okunamadı. En az {1} GB gerekir.
+dd4e42f0	Windows diskinde yalnızca {1} GB boş ve macOS en az {2} ister. Yer aç veya bir disk ekle.
+bf1f752a	Windows diskinde yer var ama EFI bölümü {1} MB ve macOS 200 ister. Büyütme adımları “Windows'un yanında macOS” bölümünde.
+567f4eae	Windows diskinde yer var ({1} GB boş).
+7a5ab307	Windows'un yanında macOS
+ad428611	İkinci bir diskin var, macOS onu tek başına kullanır ve Windows'a dokunulmaz.
+709d371e	{1} ({2} GB) üzerindeki önemli her şeyi taşı; tamamen silinecek.
+acd994e0	Kurulumda Disk İzlencesi'nde bu diski adından ve boyutundan seç ve sil: APFS, şema GUID Bölüntü Haritası.
+d774855a	Yanlış diski silmekten çekiniyorsan kurulum bitene kadar Windows diskini çıkar.
+d7a2f48b	İki sistem tek diski paylaşacak. Bu adımları kurulumdan önce Windows'ta yap ve önce önemli dosyalarını harici diske kopyala.
+15eb1a78	En kolay ve en güvenlisi macOS'e ayrı bir disk vermektir. Windows diskini paylaşmak zor komutlar ister, çünkü EFI bölümü {1} MB ve macOS 200 ister.
+26d7570b	İkinci bir disk ekle ({1} GB veya üstü, tercihen SSD). İçeride yer yoksa USB 3 kablolu harici SSD de olur.
+7fdfef35	Kurulumda Disk İzlencesi'nde bu diski adından ve boyutundan seç ve sil: APFS, şema GUID Bölüntü Haritası. Windows diskine dokunma.
+8679f6e0	Önce önemli dosyalarını harici diske kopyala.
+1740f3f6	Bu disk MBR. Önce GPT'ye dönüştür (bilgisayar kontrolündeki “Önyükleme modu”na bak).
+df27e328	Disk Yönetimi'ni aç (Windows + X).
+aed9fb96	C: üzerine sağ tıkla, “Birimi Küçült”ü seç ve macOS için alanı MB olarak yaz ({1} GB = {2}). 100 GB veya üstü daha iyidir.
+b7e9cd74	Boşalttığın alanda daha büyük bir EFI bölümü oluştur. Komut İstemi'ni yönetici olarak aç ve şu satırları tek tek yaz:
+41d092a0	Windows'un önyükleme dosyalarını yeni bölüme taşı:
+cf8900f7	device satırında artık partition=S: yazdığını kontrol et
+3ffbda3c	Yeniden başlat. Windows normal açılırsa yalnızca eskisini (türü Sistem) sil, çünkü iki tane olması sorun çıkarır. X onun listedeki numarası; boyutunu iki kez kontrol et. En riskli adım bu: emin değilsen bırak ve bilen birine sor.
+7cc57234	Disk Yönetimi'nde boş alana sağ tıkla ve yeni bir basit birim oluştur. Kurulumda tanımak için exFAT seç ve adını MAC koy.
+f2319f28	Kurulumda Disk İzlencesi'nde diskin altındaki yalnızca MAC'i seç ve APFS olarak sil. Diskin tamamını asla silme; bu Windows'u siler.
+5414bb97	Sonradan sistem değiştirince saat kayarsa buraya dönüp düzelt.
+893c2e9b	Kurulumdan sonra OpenCore menüsü her açılışta macOS ve Windows'u gösterir. Doğrudan Windows açılırsa BIOS önyükleme sırasında OpenCore'u ilk sıraya koy.
+ff7b4836	BIOS ayarları
+57e7bd17	{1} tuşuna art arda basarak bilgisayarı aç. Adlar bilgisayara göre değişir; bulamadığını atla.
+32978681	Kapat: Secure Boot
+f03be50f	Kapat: Fast Boot
+aefea563	Kapat: CSM veya Legacy Boot, yalnızca UEFI kullan
+ce2d16b4	Kapat: IOMMU
+04935d65	Kapat: VT-d (ağ kartın Aquantia ise açık bırak)
+1c1e84de	Kapat: varsa CFG Lock
+7d6b61b6	Kapat: Intel SGX ve Platform Trust
+246a9189	Aç: Above 4G Decoding ve Resizable BAR
+6cf6513e	Aç: Above 4G Decoding, Resizable BAR'ı kapat
+7bb4ae2f	SATA Mode'u AHCI yap{1}
+b567e490	Varsa DVMT Pre-Allocated'ı 64MB veya üstü yap
+a1274ff4	Acer'da: Secure Boot'u değiştirebilmek için önce bir Supervisor Password belirle ve F12 Boot Menu'yü aç
+15a2cc8e	Kaydet ve çık (genelde F10).
+d1fced39	macOS kurulumu
+4b21ced2	Buradan sonra Windows'un dışındasın. Bu sayfayı telefonunda tut veya fotoğrafını çek: aynı kılavuz USB bellekte HackFix-Guide.html adıyla duruyor.
+873a02ef	Ağ kablosu ya da USB ile internet paylaşan bir iPhone tak. Yükleyici Apple'dan yaklaşık 13 GB indirir.
+e56233af	USB bellek takılıyken {1} tuşuna art arda basarak bilgisayarı aç ve USB belleği (UEFI yazan giriş) seç.
+4be9a122	OpenCore menüsü gelir. macOS Base System'i veya (dmg) ile biten girişi seç.
+52308657	Çok yazı akar. Normaldir ve 10 dakika sürebilir. Daha uzun durursa ekranın fotoğrafını çek, Windows'a dön, HackFix'i aç ve “Takıldın mı?” düğmesine bas.
+3698d8dc	Disk İzlencesi'ni aç, “Görüntü > Tüm Aygıtları Göster”i seç ve alanı “Windows'un yanında macOS” bölümünde anlatıldığı gibi hazırla. Sonra kapat.
+71d296fd	“macOS {1} Sürümünü Yeniden Yükle”yi seç ve devam et.
+a5ba56bd	Bilgisayar 3-4 kez yeniden başlar. Her seferinde USB bellekten aç ve macOS Installer'ı seç; kaybolunca macOS diskinin adını seç.
+4639b486	İlk açılışta Apple ID adımını atla, sonra yaparsın.
+1faab4bf	HackFix'in Mac sürümü USB bellekte seni bekliyor. macOS'in içinde işi o sürdürür.
+5eca8d31	USB belleği Finder'da aç, HackFix-Mac.zip'e çift tıkla, HackFix'i Uygulamalar klasörüne taşı ve aç.
+67eb9793	Bilgisayarın USB bellekten başladığını söyler. Bundan sonra onsuz açılması için “Diske taşı” düğmesine bas. USB belleği acil durumlar için sakla.
+bc67c1ba	Görünürse “Her şeyi düzelt” düğmesine bas. Bir şey çalışmıyorsa (ses, parlaklık, dokunmatik yüzey) listeden ona bas, uygulama çözümleri sırayla dener.
+19a41535	İsteğe bağlı: bir USB portu yavaşsa veya çalışmıyorsa Windows'ta USBToolBox ile port haritası yap. Sana UTBMap.kext verir: onu USB belleğin EFI/OC/Kexts klasörüne koy, HackFix'i aç ve “Uzmanlar için” bölümünden “Kendi eklediğin kext'leri kaydet”i seç.
+a9ae1868	iMessage ve FaceTime sana özel bir seri numarası ister. HackFix bunu üretmez; nasıl yapılacağını kılavuz gösterir.
+ba9a21bc	Wi-Fi için Mac'e HeliPort kur; ağları gösterir.
+3862f3e9	AMD'de her büyük macOS güncellemesinden önce AMD yamalarını uygulamadan güncelle.
+9a9fe7ad	(önce bilgisayar kontrolündeki “Disk modu”nu yap, yoksa Windows açılmaz)
+06edbbc5	Başka bir iş sürüyor; bekle veya vazgeç
+d353a99e	Vazgeçildi
+880f1532	{1} ile çakışıyor
+2304b103	Bu bilgisayarın parçaları için yeni sürücüler
+6e39c2be	Bu bilgisayar için yeni sürücü yok
+d37d536f	Önce {1} çalışıyor olmalı. Onu EFI'ye ekle ve yeniden başlat.
+a1a0fe1f	Bu sürücü senin macOS sürümünü ({1}) henüz desteklemiyor.
+48c71a5d	Önce macOS'i güncelle: “Sistem Ayarları > Genel > Yazılım Güncelleme”yi aç. Sürücü {1} veya sonrasını ister, sendeki {2}.
+53c252fd	İndiriliyor: {1}
+6d5ff054	Kuruluyor. macOS parolanı isteyecek.
+b93a0d64	Koşullar değişti. Sayfayı yeniden aç ve oku.
+363b09e5	Bu dil yok
+19573d0d	Dokunarak tıkla
+a46e8f8d	F1-F12'yi standart işlev tuşları olarak kullan
+b4ea1135	Windows gibi kaydır
+0e47ee7f	Tuşa basılı tutunca harfi yinele
+3fe63e78	Sesi yeniden başlat
+0e5923b2	Bluetooth'u yeniden başlat
+3e94be7c	Saati internetten ayarla
+7a4e51f8	DNS önbelleğini temizle
+fc445a85	Spotlight dizinini yeniden oluştur
+42e9f498	Ağ arayüzlerini sıfırla
+0bca1f16	Uyku ayarlarını düzelt
+24dcb0c4	Değişmesi gereken uyku ayarı yok
+20b8da4d	Bu macOS'te Boot Camp Yardımcısı yok
+de190415	Önce macOS'i indir
+0887d93e	Bu proje yalnızca Apple çipi içindir
+9b7cde9a	Bu Mac'e ({1}) henüz Linux kurulamıyor. Asahi Linux projesi üzerinde çalışıyor, belli bir tarih yok.
+0d8f9410	Önce macOS'i güncelle: 13.5 veya sonrası gerekir.
+4d4d2132	Önce şarj aletini tak. İş ortasında pil biterse Mac açılmayabilir.
+0ea17e53	Bu Mac varsayılan olarak hâlâ Linux'u başlatıyor. macOS'i başlangıç diski yap, sonra Linux'u sil.
+fdcca4e6	Kontrolden sonra bölümler değişti. Yeniden tara.
+6bb34835	macOS'in yanında boş alan yok
+90d0d892	Apple burada bu Mac için tam yükleyici sunmuyor. Yazılım Güncelleme'yi veya adımların altındaki ikinci yolu kullan; doğru sürümü doğrudan Apple'dan alır.
+39a2ea8e	Apple'ın en yeni sürümü bildirmesi bekleniyor. Bağlantını kontrol et ve bir dakika sonra yeniden dene.
+d632d3de	macOS'i indirmek için {1} GB boş alan gerekir
+fa2b933a	Apple'dan macOS {1} {2} indiriliyor
+3332dd07	İndirme bitti ama yükleyici Uygulamalar klasöründe değil. macOS {1} sürümünü App Store'dan al.
+961993ae	USB bellek çok küçük. {1} GB veya üstü gerekir.
+77ad1c6d	Apple çipli Mac, Linux'u USB bellekten başlatamaz. Asahi yükleyicisini kullan.
+e976eee1	En yeni sürüm aranıyor
+8026fd5d	{1} indiriliyor
+efc9ae05	İndirmek için bu Mac'te {1} GB boş alan gerekir
+bee5febc	İndirilen dosya denetleniyor
+6a0b48d2	İndirilen dosya bozuktu ve silindi. Yeniden dene.
+690a0e4a	{1} üzerinde Windows ve Linux
+fc9ef1e0	Bu bir Apple bilgisayarı değil
+6170f1c5	Diskin bölümleri okunamadı, bu yüzden hiçbir şeye dokunulmayacak
+1f7d7da4	Bu Mac'in diskinde Linux yok
+6cc2f8ca	macOS başlangıç sistemi yapılamadı. Mac onu kendi başlatmazsa açılışta Option tuşunu basılı tut, Macintosh HD'yi seç, sonra “Sistem Ayarları > Genel > Başlangıç Diski”nden seç.
+fe5ab9c5	Linux'un küçük önyükleme dosyaları EFI bölümünde kalıyor. Zararsızdırlar ama EFI Boot, Option menüsünde görünmeye devam edebilir.
+80a35ed1	{1} siliniyor
+67992b11	{1} bölümü yalnızca Linux'a ait olmayabilir, bu yüzden kalıyor.
+150998a3	Alan macOS'e veriliyor. Mac bir süre donabilir; dokunma.
+b7d61952	Alan boş ama macOS alamadı. Yeniden başlat, HackFix'i aç ve “macOS'e ver” düğmesine bas. Yine olursa “Kurtarma > Disk İzlencesi”nden Mac'in diskinde İlk Yardım'ı çalıştır ve yeniden dene. ({1})
+1c68fffe	Disk beklenenden farklı olduğu için {1} üzerinde duruldu. macOS'in kendisine dokunulmadı. Yeniden tara.
+379b34d1	Linux önyükleme dosyaları
+b6064b51	Linux önyükleyicisi
+7d2a2845	USB bellek çıkarıldı veya değişti. Yeniden tak ve tekrar seç.
+46c07e9b	bu Mac için en yeni macOS
+68fbd55f	Önce dosyalarını harici diske kopyala. macOS'te: “Sistem Ayarları > Genel > Time Machine”.
+24242baa	Windows kurulumu
+7f6a7440	Apple çipli Mac'te Windows'u macOS'in yanına kurmanın hiçbir yolu yok. Çalışan yol: macOS'in içindeki bir uygulamada, normal bir pencere gibi Windows 11.
+a4c82fb7	Ağır oyunlar ve hile korumalı oyunlar neredeyse hiç çalışmaz
+b997af4e	En az 8 GB bellek (16 daha iyi) ve 64 GB boş alan
+897916af	Windows lisansını Microsoft'tan kendin alırsın
+7b84224f	Bu Mac'te {1} GB bellek var, Windows çalışırken diğer uygulamaları kapat
+0d6d6f6a	VMware Fusion'ı VMware'den indir. Ücretsizdir ama hesap açmanı isteyebilir.
+fc2864d6	Kur ve aç, sonra + düğmesine ve “Yeni”ye bas.
+0c0a8b6b	“Windows'u Microsoft'tan al”ı seç. Doğru Windows 11'i kendi indirir.
+2d185868	Windows açılana kadar adımları izle. İnternet yok derse “Sanal Makine > VMware Tools'u Yükle”yi seç.
+1c9c989f	Aynı işi yapan başka uygulamalar
+f2f2df80	Parallels Desktop: ücretli ve en kolayı.
+d0253494	UTM: ücretsiz, grafikleri daha yavaş.
+9834d75e	Apple'ın kendi programıyla (Boot Camp Yardımcısı) macOS'in yanına kurulur. Mac açılırken sistemi seçersin.
+456e48e3	Apple yalnızca Windows 10'u destekler. Windows 11, Intel Mac'te desteklenmez.
+295e82c2	Windows 10'un normal desteği bitti; bireyler için genişletilmiş güvenlik güncellemeleri Ekim 2027'ye kadar sürüyor
+e7ea1d82	En az 64 GB boş alan, 128 daha iyi
+307b057a	Touch ID ve bazı izleme dörtgeni hareketleri Windows'ta çalışmaz
+108bb335	Bu Mac'te zaten Windows var
+88937b0f	Diskte Linux var. O varken Boot Camp çalışmayı reddeder, önce onu sil.
+c060ab7e	Yalnızca {1} GB boş. En az 75 GB aç.
+9c04b67b	Windows 10'u Microsoft'tan indir: Windows 10'u, dili, sonra 64-bit Download'u seç.
+5025f918	Boot Camp Yardımcısı'nı (Uygulamalar > İzlenceler) aç ve indirdiğin Windows dosyasını seç.
+45ffb2e4	Windows'un boyutunu belirlemek için macOS ile Windows arasındaki çizgiyi sürükle. Sonradan büyütemezsin, şimdi iyi seç. “Yükle”ye bas.
+becd7e8a	Mac, Windows kurulumuna yeniden başlar. Anahtarın yoksa “Ürün anahtarım yok”a bas. Bölüm sorarsa yalnızca adı BOOTCAMP olanı seç.
+792660ba	Windows açılınca Boot Camp penceresi gelir. “Yükle”ye bas: bunlar Apple'ın ses, Wi-Fi ve klavye sürücüleri.
+42b67742	Sistemi seçmek için Mac açılırken Option (Alt) tuşunu basılı tut.
+e916a688	Linux kurulumu
+05912fae	Bu Mac'te zaten Linux var
+c8472305	Asahi Linux projesinin resmî yükleyicisiyle macOS'in yanına kurulur. macOS kalır ve kalmalıdır.
+59e90b03	M1, M2 ve M3'te çalışır (M3 Ultra'lı Mac Studio hariç). M4 ve sonrası: henüz değil.
+91762b5c	Touch ID çalışmaz, USB-C harici ekranlar hâlâ geliştiriliyor
+2acdcfab	Linux'a verdiğin alandan ayrı olarak macOS'te 38 GB boş kalmalı
+22cbfb41	M3'te grafik henüz hızlandırılmıyor, bu yüzden yavaş
+ab1071d8	Yalnızca {1} GB boş. En az 70 GB aç.
+25923786	Asahi yükleyicisini aç. Bir Terminal penceresinde çalışır ve bu Mac'in parolasını ister (yazarken bir şey görünmez).
+5de8cea9	Ne yapacağını sorar: macOS'i küçültüp yer açmak için r yazıp Enter'a bas, sonra macOS'te kalacak boyutu yaz.
+660236de	Sonra boş alana kurmak için f'yi seç, Fedora Asahi Remix'i ve bir ad seç.
+607f745d	Sonunda Mac'i kapatır. Ekrandaki yazıyı oku ve Mac kapalıyken 25 saniye bekle.
+d3ae8318	Başlangıç seçenekleri yükleniyor yazısı görünene kadar güç düğmesini basılı tut, yeni sistemi seç ve yönergeleri izle.
+b766de7d	macOS'e dönmek için güç düğmesini basılı tut ve Macintosh HD'yi seç.
+5f06d427	macOS'in yanında Ubuntu. HackFix bu Mac'e uygun sürümü indirir ve USB belleği hazırlar; alanı sen seçersin.
+74e05237	Bu Mac'te T2 çipi var, bu yüzden t2linux projesinin Ubuntu'su kullanılır. Normal sürümde klavye ve izleme dörtgeni çalışmaz.
+997a9e9b	Uyku ve Bluetooth yalnızca bazı modellerde çalışır
+06f3d8b7	Wi-Fi kurulumdan sonra bir adım ister (aşağıya bak)
+80c7417b	Birçok Mac kurulum sırasında internet için kablo veya telefonun USB paylaşımını ister
+bd4236fd	2016 ve 2017 modellerinde ses ve uyku sorunları var
+0ddae4e5	{1} GB bellekle Ubuntu yavaş olur
+2b4c4473	Yalnızca {1} GB boş. En az 50 GB aç.
+74ca9e99	8 GB veya daha büyük bir USB bellek hazırla. Üzerindeki her şey silinir.
+d4db6b19	Yer aç: Disk İzlencesi'ni aç, Mac'in diskini seç, “Bölüntüle”ye, sonra + düğmesine bas ve sorarsa “Bölüntü Ekle”yi seç (“Disk Bölümü Ekle” değil). Adını LINUX koy, biçimi ExFAT olsun ve boyutu seç (40 GB veya üstü).
+b6b2bb32	USB bellekten başlatmaya izin ver: kapat, Command-R basılıyken aç. Menüden: “İzlenceler > Başlangıç Güvenliği İzlencesi”. “Güvenlik Yok”u ve harici ortamdan başlatmaya izin vermeyi seç.
+f1108dec	USB belleği tak ve Option (Alt) basılıyken yeniden başlat. Turuncu EFI Boot'u seç; iki tane varsa sağdakini.
+9a015cf2	Ubuntu kurulumunu başlat. Üçüncü taraf yazılım önerirse işaretle.
+c68f7f20	En önemli adım: nasıl kurulacağını sorunca elle kurulumu seç. Diski silmeyi asla seçme; bu macOS'i siler.
+0a842e50	Oluşturduğun bölümü seç (boyutundan ve exfat türünden tanırsın), “Değiştir”e bas, Ext4 ve bağlama noktası / yap. Geri kalanına dokunma ve devam et.
+05b7809f	Wi-Fi: Ubuntu çalışınca Terminal'i aç, bu satırı yaz ve yeniden başlat.
+ce739266	Sistemi seçmek için Mac açılırken Option (Alt) tuşunu basılı tut. Macintosh HD macOS'tir, EFI Boot Linux'tur.
+cb6f71f6	Windows'u silme
+326a9e4f	Burada Windows bir uygulamanın içindeki bir dosyadır; silmesi kolaydır ve macOS'e dokunmaz.
+e6dd1d96	İhtiyacın olan dosyaları Windows'tan macOS'e kopyala.
+aa273612	Windows'u kendi içinden kapat.
+3a371325	VMware Fusion: “Pencere > Sanal Makine Arşivi”nde Windows'a sağ tıkla, “Sil”, sonra “Çöp Sepetine Taşı”.
+077bc6ea	Parallels: Denetim Merkezi'nde Windows'a sağ tıkla, “Kaldır”, sonra “Çöp Sepetine Taşı”. UTM: sağ tıkla ve sil.
+b1f2c166	Alanı geri almak için Çöp Sepeti'ni boşalt. Uygulamaya da ihtiyacın yoksa onu Uygulamalar'dan Çöp Sepeti'ne sürükle.
+270fa19d	Apple'ın kendi programı onu siler ve alanı macOS'e geri verir. Windows'taki her şey silinir.
+57d09c16	Linux da var. Önce onu sil, çünkü o varken Apple'ın programı çalışmayı reddeder.
+baa40cf4	Şu an Windows'un içindesin. Dosyalarını harici diske kopyala, Option (Alt) basılıyken yeniden başlat ve Macintosh HD'yi seç.
+2a5cc4ac	İhtiyacın olan dosyaları Windows'tan kopyala.
+2608cee4	Boot Camp Yardımcısı'nı (Uygulamalar > İzlenceler) aç.
+33b906d6	“Sürdür”e bas. Seçenek gösterirse yalnızca “Windows 10 veya sonraki sürümü sil”i işaretle.
+5bf78334	“Geri Yükle”ye bas ve bitene kadar bekle. Mac'i kapatma.
+7a6aac96	Boot Camp Yardımcısı reddederse
+7498c7b9	Yedeğin olduğundan emin ol. Apple yalnızca kendi programını önerir, bunu ancak o reddederse kullan.
+a001495a	Disk İzlencesi'ni aç, solda Mac'in diskini seç ve “Bölüntüle”ye bas.
+01e675eb	Dairede BOOTCAMP'i seç, − düğmesine, sonra “Uygula”ya bas. Diğer bölümlere dokunma.
+b92e7cd3	Linux'u silme
+f6a80abc	HackFix yalnızca Linux bölümlerini siler ve alanı macOS'e geri verir. macOS'e ve dosyalarına dokunulmaz; Linux'taki her şey silinir.
+6cd9bbc6	Bu, macOS'ten yapılır: Option (Alt) basılıyken yeniden başlat, Macintosh HD'yi seç ve HackFix'in Mac sürümünü aç.
+d4ca7db9	macOS'i varsayılan yap: “Sistem Ayarları > Genel > Başlangıç Diski”, sonra Macintosh HD'yi seç.
+f5fc0a56	Şarj aletini tak, HackFix'i aç ve “Linux'u sil” düğmesine bas.
+e885d643	Bittiğini söyleyene kadar bekle. macOS büyürken Mac bir süre donabilir; bu normaldir.
+59cb5d6b	Korumayı geri aç: Command-R basılıyken aç, sonra “İzlenceler > Başlangıç Güvenliği İzlencesi > Tam Güvenlik”.
+22aebb60	Terminal'de elle (yalnızca komutlarla rahatsan)
+0754ad5d	Bölümlere bak. Linux'unkilerin adı Linux Filesystem'dir.
+6482f768	Her Linux bölümü için, diskXsY yerine numarasını yazarak.
+84b0a9a7	Linux'un küçük Apple_APFS bölümü (yaklaşık 2,5 GB), sonra hemen ardındaki EFI bölümü yukarıdaki komutla.
+bcdf9cd1	Apple_APFS_ISC'ye, Apple_APFS_Recovery'ye ve büyük bölüme asla dokunma. Onlarsız Mac açılmaz.
+1b585e8f	İlk EFI bölümüne ve Apple_APFS'ye dokunma.
+41f8ae6f	Büyük Apple_APFS bölümünün numarasıyla alanı geri ver.
+c88c54a2	macOS'e dönüş, en yeni sürümle
+d9d6ec50	Aşağıdaki ikinci yolda Apple bu Mac için doğru sürümü kendi seçer.
+242f587d	Apple'ın bu Mac için yaptığı son sürüm: {1}. Bu modele daha yenisi yok.
+e9386b03	Intel Mac'ler için son sürüm: {1}. Sonrakiler yalnızca Apple çipi için.
+e3c7a787	Bu Mac için en yeni sürüm: {1}.
+8bb7ba71	Intel Mac'ler için son sürüm macOS 26 Tahoe'dur ve eski modeller daha önce durur. Aşağıdaki ikinci yol doğru olanı kendi seçer.
+bb0422c7	macOS çalışıyor ve yalnızca en yeni sürümü istiyorsan: “Sistem Ayarları > Genel > Yazılım Güncelleme”. Dosyaların ve uygulamaların kalır.
+960fcc58	Tam yükleyici için: HackFix, Mac'te onu Apple'dan Uygulamalar klasörüne indirir.
+ca29f7e5	Aç ve “Sürdür”e bas. Üzerine kurar, dosyalarını silmez.
+127ef673	Ya da açılmayan bir Mac veya temiz kurulum için macOS USB belleği (32 GB) yap.
+fd4a4243	macOS gitti veya açılmıyor mu?
+129afd37	Kapat. Başlangıç seçenekleri yükleniyor yazısı görünene kadar güç düğmesini basılı tut, sonra “Seçenekler”i ve “Sürdür”ü seç.
+f077f904	Wi-Fi'ye bağlan, “macOS'i Yeniden Yükle”yi seç ve adımları izle. Diski silmezsen dosyaların kalır.
+7cc48634	Bu ekran hiç gelmiyorsa geri yüklemek için başka bir Mac ve USB-C kablosu gerekir (önce canlandırma, olmazsa her şeyi silen geri yükleme).
+b2152689	Şarj aletini tak. Dünya simgesi görünene kadar Option-Command-R basılıyken Mac'i aç. Windows klavyesinde Alt-Windows-R'dir.
+7aef9233	Wi-Fi ağını seç ve parolasını yaz. Apple bu Mac'e uyan en yeni sürümü indirir.
+3173cc6f	Her şeyi (Windows ve Linux dahil) silmek için: “Disk İzlencesi > Görüntü > Tüm Aygıtları Göster”, en üst satırı seç, “Sil”e bas: ad Macintosh HD, biçim APFS, şema GUID Bölüntü Haritası.
+027df4b1	Disk İzlencesi'ni kapat, “macOS'i Yeniden Yükle”yi seç ve adımları izle. Mac internete bağlı kalsın.
+6644e1ce	Eski bir sürüm kurarsa çalıştıktan sonra Yazılım Güncelleme'den yükselt.
+80bb572b	Diski silmeden önce Apple ID'ni ve parolasını bildiğinden emin ol; Mac isteyebilir.
+ddd5a39e	Şu an Windows'un içindesin. Dosyalarını harici diske kopyala.
+b81fc5a7	macOS parolanı isteyecek
+438ca130	USB bellek çok küçük
+2400753b	USB belleğe yazılıyor
+4c56c5f2	Vazgeçildi. USB belleğin yeniden yapılması gerekiyor.
+cb741089	USB bellek denetleniyor
+20ea0a0d	USB bellek yanlış veri döndürdü. Başka birini dene.
+a543bf0b	Yükleyici Apple imzalı değil veya eksik. Uygulamalar'dan sil ve yeniden indir.
+9318e9ce	USB bellek hazırlanıyor
+792e0d13	macOS USB belleğe kopyalanıyor. 10 ile 40 dakika sürer.
+67764bb0	boot-args şöyle olur: {1}
+071501db	{1} geri yüklenmeden önce
+09bae7ac	EFI bu diske taşınmadan önce
+6496059e	Önce kullanım koşullarını kabul et
+baec6010	Değişikliklerin yazılacağı yer olsun diye önce EFI'yi aç
+9df05828	Açılış yazısını göster
+aaced6b4	Bilgisayar kararlı olana kadar açık bırak: durursa ekrandaki yazı nedenini söyler.
+1c07427e	Sistem seçme menüsü
+7632e691	Her açılışta macOS veya Windows'u seçtiğin menü.
+1745303b	Ben seçene kadar bekle
+225abfbe	5 saniye bekle
+e5c4e3fa	10 saniye bekle
+f4278253	30 saniye bekle
+32ffabea	Gizli (göstermek için açılışta Option'ı basılı tut)
+e05bea4b	Yükleyici dili
+071aeae4	Sonradan macOS'in içinden istediğin zaman değiştirebilirsin.
+e1253073	Ses layout'u
+42c59402	Ses, mikrofon veya kulaklık yoksa buradan başka bir numara dene.
+08d51bd1	Windows bilgisayarının gerçek kimliğini görür
+0bb6b6dd	Bu olmadan OpenCore menüsünden açılan Windows bir Mac görür ve yeniden etkinleştirme isteyebilir.
+b89e0747	macOS'te ek ekran kartını kapat
+2b987753	Kartın sürücüsü yoksa pil ve ısıdan kazandırır. Windows etkilenmez.
+9939b762	Mac modeli
+a67ae0ce	En yakını senin için seçildi. Seri numarası oluşturduktan sonra değiştirirsen yeni model için yenisini oluştur.
+d8128693	Intel ekran ayarı
+25e457fd	Ekran kararırsa veya HDMI çalışmazsa başka bir ayar dene (ig-platform-id).
+18be27d6	BIOS, Intel grafiğe 96 MB'tan az veriyor
+1c052a69	DVMT Pre-Allocated'ı değiştiremediysen açık bırak. BIOS'ta 96 MB veya üstü yaptıysan kapat.
+7df9391a	macOS devralınca dizüstü ekranı kararıyor (Intel 11. nesil)
+dc0a18eb	Yalnızca ekran açılış yazısından sonra kararıyorsa dene.
+275655b9	OpenCore'u BIOS önyükleme listesine kaydet
+3c4b06b4	EFI dahili diskteyken işe yarar: Windows sırayı değiştirse bile OpenCore ilk kalır. USB bellekte kapalı bırak.
+120a8dde	Seçim menüsünde ek girişleri göster
+9747d572	Kurtarma ve NVRAM sıfırlama gibi. Kapalıyken görmek için boşluk tuşuna bas.
+700dea72	Açılış EB|#LOG:EXITBS:START yazısında duruyorsa başka bir değer dene.
+0c27973a	Aynı duraklama; 2020 ve sonrası anakartlarda genelde kapalı olmalı.
+632e6cca	Z390 ve sonrası anakartlarda gerekir.
+f684dabd	Eski bilgisayarlar için (2018 öncesi). RebuildAppleMemoryMap'in tersi.
+0e4e6213	Daha yeni bilgisayarlar için (2018 ve sonrası).
+c282b4f4	RebuildAppleMemoryMap ile birlikte kullanılır.
+6a121bd6	Yalnızca CFG Lock BIOS'ta devre dışıysa kapat.
+b9bd923d	VT-d'yi atlar. Aquantia ve bazı I225 kartlarda kapalı olmalı.
+e2599552	macOS kullandıktan sonra BIOS kendini sıfırlıyorsa.
+b55779d3	Yalnızca macOS 10.15 ve öncesi için; daha yenilerinde kapalı olmalı.
+63b4d412	Klavye veya USB bellek açılış sırasında kayboluyorsa.
+57e73a67	Diskleri seçim menüsünde çıkmayan HP bilgisayarlar için.
+ed88672f	Ek önyükleme argümanları
+82cbfa6e	Boşlukla ayır. Başka seçeneklerin yönettiği argümanlar gösterilmez.
+01e01d0f	Çok fazla önyükleme argümanı
+e4ff713d	Bu argüman burada kabul edilmiyor: {1}
+cc31939d	{1}: böyle bir değer yok: {2}
+b8d31e85	açık
+b4dc66dd	kapalı
+43f37f77	dizüstü için
+920ee1b3	ekranla
+60159207	ekransız
+4bc9b527	Bu bir ARM işlemci (Snapdragon). macOS yalnızca Intel ve AMD işlemcilerde veya Apple'ın kendi işlemcilerinde çalışır.
+8b79fa97	Threadripper anakartlar, kılavuzla elle yapılan bir bellek haritası (MMIO) ister.
+8ea9227e	Bu işlemci AMD yamalarının desteklediklerinden eski.
+e0fba78f	Bu işlemci desteklenmiyor.
+cd96ab96	Masaüstü Core Ultra işlemcilerde macOS çalıştıranlar oldu ama RX 6600 gibi desteklenen bir kart gerekir ve uygulamanın kurabileceği kanıtlanmış bir tarif henüz yok.
+1e3afbd2	Birkaç kişi Core Ultra işlemcilerde macOS başlattı ama uygulamanın kullanabileceği kadar kanıtlanmış bir yol henüz yok.
+a6fb6ba3	En yeni Core Ultra işlemcilerin (Lunar Lake ve Panther Lake) grafiği için deneme sürümü bile olsa hiç macOS sürücüsü yok.
+b77223e8	İş istasyonu ve sunucu işlemcileri (X79/X99/X299) kılavuzdaki ek adımları ister.
+b6d39710	Bu işlemci eski ve bu bilgisayarlarda genelde uygulamanın gerektirdiği UEFI yoktur.
+c12773bc	macOS bu tür işlemcilerde çalışmaz (Atom ile Celeron N ve Pentium N modellerinin çoğu gibi).
+54aac653	İşlemci
+337253f2	Wi-Fi
+8bb29098	Bluetooth
+681e1209	Ethernet
+517832ef	Klavye ve dokunmatik yüzey
+a69c4dec	Depolama
+ba7af0b7	Parmak izi
+bd32a7df	{1} için {2} veya sonrası gerekir.
+ccd90e20	macOS 13 ve sonrası AVX2 ister, bu işlemcide yok. Uyan son sürüm macOS 12.
+52d74a50	Otomatik eklenen AMD yamalarıyla çalışır. Docker, sanal makineler ve bazı Adobe uygulamaları çalışmaz.
+d79d91ef	Apple bu işlemciyi hiç kullanmadı, bu yüzden macOS'e desteklenen en yakın işlemci olarak gösterilir.
+72e8712a	Destekleniyor.
+bcef8319	Buradaki hiçbir ekran kartının bu sürümde sürücüsü yok.
+acb33d04	Kartın, yalnızca {2} ile {3} arasını destekleyen {1} adlı deneysel projeyle çalışıyor.
+299b073b	RX 580 veya RX 6600 gibi bir kart bunu çözer.
+4f041677	Kartın başka bir kimliğe ihtiyacı var ve yuvası bilinmiyor.
+24374dd4	Aynı aileden desteklenen bir kartın kimliğiyle gösterilir.
+eacec510	Apple sürücüsünü macOS 13'te kaldırdı; Kaby Lake sürücüsüyle çalışır. Bu yaygındır ama büyük bir güncelleme bozabilir.
+f5c13b33	Tam hızlandırmayla destekleniyor; ayarları senin için yazılır.
+bf3b71f1	Destekleniyor. Siyah ekranı önleyen ayar eklenir.
+9263f118	Apple tarafından kutudan çıktığı gibi destekleniyor.
+8873cc6e	Bu sürümde sürücüsü yok. Ekranı diğer karta bağla; açılış bunda takılırsa BIOS'ta kapat.
+35e23dd5	Bu sürümde çalışmaz, bu yüzden yalnızca macOS'te kapatılır. Windows etkilenmez.
+2e830f14	macOS'te çalışmaz ve pil harcamaya devam eder. BIOS'un kapatabiliyorsa (iGPU only veya UMA) macOS kullanırken öyle yap.
+b5bcd4d3	Ona bağlı HDMI girişi macOS'te çalışmaz.
+31ae1bbc	Bilinen bir ses yongası bulunamadı. USB, Bluetooth ve monitör sesi çalışır.
+a1d70ff9	AppleALC'de bu yonga yok. USB ve Bluetooth ses çalışır.
+4918dbb4	Apple ses sürücüsünü macOS 26'dan kaldırdı. Geri getirmek için SimpleHDA eklenir; proje yeni ve her yerde çalışmayabilir.
+a08d7ab3	AppleALC ile çalışır. Birkaç layout numarası denemen gerekebilir.
+8dd99690	itlwm ve HeliPort uygulamasıyla çalışır; macOS 26'da sonuçlar değişken. AirDrop çalışmaz.
+2a36a8ab	itlwm ile çalışır; ağları HeliPort uygulamasından seçersin. AirDrop çalışmaz.
+0030590e	Apple macOS 14'te kaldırdı. SimpleBCM eklenir; yeni bir projedir.
+eef21827	Destekleniyor, genelde AirDrop da çalışır.
+9816e67a	Bu kartın kararlı bir macOS sürücüsü yok. Intel kartla değiştir ya da kablo veya telefonun USB paylaşımını kullan.
+21269768	{1} eklenir.
+e5e58490	Apple'ın kendi sürücüsüyle çalışır; BIOS'ta VT-d açık olmalı.
+0f36f996	HackFix bu ağ kartını tanımıyor.
+e8e242b2	Kurulum internet ister. USB Ethernet adaptörü veya telefonun USB paylaşımını hazırla.
+244a3f5b	Kurulumda Wi-Fi çalışmaz ama internet gerekir. USB Ethernet adaptörü ya da USB ile internet paylaşan bir iPhone hazırla.
+6e9ef898	Ürün yazılımı kext'leri eklenir.
+37ba5363	BrcmPatchRAM eklenir.
+33838722	Klavye VoodooPS2 ile, dokunmatik yüzey VoodooI2C ile çalışır. İlk sefer için USB fare hazırda tut.
+89183f05	VoodooPS2 ile. İlk sefer için USB fare ve klavye hazırda tut.
+2db4ed23	Parmak izi okuyucu macOS'te çalışmaz.
+0152fd69	Bu diskin macOS'i çökerttiği biliniyor. Başka bir diske kur veya değiştir.
+d40397e7	macOS bu modda diskleri göremez. BIOS'ta AHCI'ye geçmeli; buradaki kılavuz önce Windows'u nasıl hazırlayacağını gösterir.
+91b9ff1b	Bu bilgisayara şu anki hâliyle uyan bir macOS sürümü yok.
+414b117c	Donanımının çoğu bu sürümde çalışıyor ve sürüm hâlâ güncel. macOS 26 daha yeni ama Apple ses sürücüsünü çıkardı, onu yalnızca yeni bir eklenti geri getirir.
+b5c1fa28	Grafik sürücüsünün desteklediği tek sürüm.
+bb61d756	Intel ve AMD'de çalışan en yeni macOS ve bu bilgisayarın ana parçalarını destekliyor.
+d049a988	İşlemcinle çalışan son sürüm, çünkü sonrakiler AVX2 ister.
+932e4fb5	Grafiğin için sürücüsü olan son sürüm.
+adfa5f87	Apple'ın sunucusu {1} kodunu döndürdü. Biraz sonra yeniden dene.
+43e122c4	macOS indirmesinin bir bölümü bozuk. Yeniden indir.
+826c2a39	macOS indirmesi olması gerekenden büyük. Yeniden indir.
+7e5c6767	{1} denetleniyor
+ca2e819b	{1} Apple'ın sunucusuna soruluyor
+d5e72f6e	{1} Apple'dan indiriliyor
+ff9bd036	Bu düzeltme WhateverGreen'e bağlı ve o, {1} ile birlikte çalışamaz
+4dfbd4e3	Bu düzeltme yalnızca Intel 11-14. nesil grafik için
+6667b2a8	WhateverXe, macOS 11 ile macOS 26 arasını destekler
+25f46c86	WhateverXe ile çakışıyor
+1c45810a	SIP: sürücünün ihtiyaç duyduğu bölümü aç ({1})
+3b64047b	Deneysel bir sürücüyle mümkün
+dffd56b2	Önerilen sürüm: {1}.
+ed41e14e	Başka bir diske veya Windows'un yanına kur ve önemli işler için ona güvenme.
+17f6ee60	Kart: {1} ({2})
+82123609	Dizüstünde macOS için dahili grafikli Intel 6-10. nesil bir işlemci ara.
+a4294b66	Bilgisayarın olduğu gibi: uygulama hiçbir şeyi değiştirmedi.
+103e7e97	Bu bilgisayara macOS kurulamaz
+aa4d75de	Mümkün, ama elle ve bu uygulama olmadan
+6e18542a	Henüz mümkün değil
+13565eea	İşlemci macOS ile çalışır ama grafiğin ({1}) sürücüsü yok.
+3613f9c5	İşlemci macOS ile çalışır ama tanınan bir ekran kartı bulunamadı.
+d7668f80	Hiçbir macOS sürümü hem bu işlemciyle hem de grafikle ({1}) çalışmıyor.
+9d7e1e29	Başka bir ekran kartıyla mümkün
+a6ac96a3	RX 580 veya RX 6600 gibi bir kart bunu çözer. Tak, sonra yeniden kontrol et.
+fb9408a3	Kasa bir kart için çok küçükse macOS kurulamaz.
+0e1e1665	Hiçbir macOS sürümü hem bu işlemciyle hem de grafikle ({1}) çalışmıyor ve dizüstünün grafiği değiştirilemez.
+f094ce5f	Apple tarafından destekleniyor
+35ef46e2	deneysel bir sürücüyle ({1}) çalışıyor
+4865a08a	Önce bir BIOS ayarı değişmeli
+b9074ca6	İşlemcinin grafiğinin ({1}) macOS sürücüsü yok ve ekran şu an ona bağlı. Diğer kartın ({2}) {3}.
+f246d558	BIOS'a gir ve Discrete GPU only, dGPU Mode, MUX veya Discrete Graphics ara. Onu seç, sonra uygulamayı açıp yeniden kontrol et.
+706efb82	Seçtiysen ve bu mesaj sürüyorsa işlemcinin grafiğini (Integrated Graphics) kapatan ayarı da ara.
+ea2b099f	Bilgisayarında bu ayar yoksa macOS kurulamaz.
+63ff3f4a	Tanınan bir ekran kartı bulunamadı.
+49c67146	Bu grafiğin ({1}) ne Apple'dan ne de dış projelerden, hiçbir macOS sürümünde sürücüsü yok. Sürücüsüz macOS kullanılamayacak kadar yavaştır ve dizüstünün grafiği değiştirilemez.
+dfcb7c16	Pil
+60320c98	Bu, Apple çipli gerçek bir Mac
+0959f13b	HackFix, macOS çalıştıran PC'ler içindir, burada düzeltilecek bir şey yok. Yine de başka bir bilgisayarın diskindeki veya USB belleğindeki EFI'yi açabilirsin.
+35f65e53	Bu bilgisayarın bir parçası için yeni sürücü çıktı: {1}
+63f2673e	OpenCore algılanmadı
+7315022a	EFI düzeltmeleri yalnızca OpenCore ile çalışır. Kullanıyorsan Misc › Security içinde ExposeSensitiveData'yı aç. Clover kullanıyorsan OpenCore'a geçmeyi düşün.
+d6a28535	OpenCore, macOS 26 için fazla eski
+bd4b805b	Kext'lerin yüklenmesi için 1.0.5 veya sonrası gerekir. config.plist'in yapısı değiştiği için OpenCore'un kendisini kılavuzla güncelle.
+f465adf4	OpenCore algılandı
+cc1dfb05	macOS 26, Intel ve AMD için son resmî sürüm
+86305de7	Apple macOS 27'de Intel'i bıraktı, OpenCore da desteklemiyor. Liberator adlı deneysel bir proje onu masaüstünde başlattı ama dizüstünde denenmedi, ana bilgisayarına kurma.
+ae3d026c	Seçilen Mac modeli sistemden eski
+18988b6d	{1} yalnızca macOS {2} sürümüne kadar destekler, bu yüzden güncellemeler kendiliğinden görünmez. Bu düzeltme modeli değiştirmeden görünmelerini sağlar.
+bb8a0f81	Güncellemeler Ayarlar'da görünmeyebilir
+06d12a27	macOS 14.4'ten beri bu model ek bir ayar ister. Güncellemeler görünüyorsa atla.
+d52ade64	“Memory modules misconfigured” mesajı
+09b8afec	Kendini MacPro7,1 olarak gösteren her bilgisayarda çıkar ve zararsızdır. Bu düzeltme gizler.
+5077dde0	Muhtemel sebep Wi-Fi sürücüsü.
+666db81a	Muhtemel sebep Bluetooth sürücüsü. Kext'leri güncelle; sürerse IntelBTPatcher'ı devre dışı bırak.
+2c740f7b	Muhtemel sebep NVMe disk. NVMeFix yardımcı olur ama Samsung PM981, PM991 ve Micron 2200S değiştirilmeli.
+36e7d10d	Muhtemel sebep dokunmatik yüzey veya klavye sürücüsü.
+3b9197f9	Muhtemel sebep ses sürücüsü.
+c34c536e	Muhtemel sebep AMD grafik sürücüsü. Yeni Lilu ve WhateverGreen, macOS 26 çekirdek çökmelerini giderir.
+a9cba115	Muhtemel sebep Intel grafiğinin ayarı.
+ff18b916	Uykuya geçerken oluyor. Bu düzeltme çökmeyi önler; USB haritası sebebi giderir.
+441297d9	Muhtemel sebep USB. Port haritası yap.
+ee882a9b	İşlemci çekirdeklerinin saatleri uyumsuz.
+100b02d4	Sebep işlemci güç yönetimi: CFG Lock açık veya eski bir kext kullanılıyor.
+e4c1c627	Sistem durdurulana kadar dondu, genelde bir disk veya ekran kartı yüzünden.
+6bf72444	Kext'leri güncellemek çoğu zaman yardımcı olur.
+8a1f18dd	Son 14 gündeki çekirdek çökmeleri: {1}
+0b789aee	AMD sıcaklığı ve frekansı okunamıyor
+9d82ffe8	Bu düzeltme Ryzen kext'lerini ekler. Sanal makineler, Docker ve bazı Adobe uygulamaları AMD'de çalışmaz ve bunun çözümü yok.
+4695b8ed	Sıcaklıklar ve fanlar okunamıyor
+573aec50	İsteğe bağlı; iStat veya Stats gibi uygulamalar için.
+930d51c5	İşlemci güç yönetimi kapalı
+2398e651	İşlemci tek bir frekansta kalabilir. Haswell ve sonrasında bu düzeltme SSDT-PLUG ekler. Daha eski işlemciler ssdtPRGen ister.
+09a23f5f	Açılışta hata ayıklama yazısı görünüyor
+6e7de5bd	Bu bir tanılama modu. Bilgisayar kararlı olunca kapat.
+d5b851fa	Etkinlik Monitörü'nde bak.
+cbeecb14	Bilgisayar sıcakken veya bir kext takılınca olur. Fanları temizle ve kext'leri güncelle.
+eb1ba222	Kurulum veya güncellemeden sonra normaldir; kendiliğinden biter.
+3a6797f8	Grafik hızlandırması yokken olur.
+b583bad7	Bir süreç işlemciyi çok kullanıyor
+5729af2b	Grafik hızlandırması çalışıyor
+4f047293	Grafik sürücüsünün son parçası eksik
+d2df94a5	EFI kısmı çalışıyor; macOS'in içindeki kısım eksik. Bu düğme onu WhateverXe projesinin sayfasından indirir (yaklaşık 95 MB), denetler ve kurar. Sonra yeniden başlat. “Sistem değişikliklerini geri al” bölümünden istediğin zaman kaldırabilirsin.
+71435c71	Intel Xe grafik deneysel bir sürücü istiyor
+5b27bd1d	Kart deneysel bir sürücü istiyor: {1}
+bf82d811	AMD kart başka bir kimlik istiyor
+c3b312c4	Desteklenen bir aileden ama kimliği farklı. Bu düzeltme onu desteklenen kimlikle gösterir.
+4f986f77	Grafik hızlandırması yok
+a3d024b1	Masaüstü yavaş olur ve saydamlık olmaz. Bu düzeltme GPU'n ({2}) için {1} ayarlarını yazar. Sonradan ekran kararırsa USB bellekten başlat ve yedeği geri yükle.
+eba2d3d5	Kart destekleniyor ama hızlandırma yok
+9995b7c7	WhateverGreen'in bulunduğunu, BIOS'ta CSM'nin kapalı ve Above 4G Decoding'in açık olduğunu kontrol et.
+76bb8fb6	Bu macOS kartının sürücüsünü kaldırdı
+d719b66d	En güvenlisi daha eski bir macOS. OpenCore Legacy Patcher birçok sürücüyü geri getirir ama Hackintosh'u resmen desteklemez, SIP'in kısmen kapanmasını ister ve her güncellemeden sonra yeniden çalıştırılır. Sayfasından sürümünü destekleyip desteklemediğine bak.
+63ac301c	Desteklenen ekran kartı yok
+05353a26	Bu macOS'te kartının sürücüsü yok. Masaüstünde RX 580 veya RX 6600 gibi bir kart hemen çalışır. Dizüstünde resmî bir çözüm yok.
+59040cbf	Skylake grafik dolaylı bir yolla çalışıyor
+a8926415	Apple macOS 13'te kaldırdı, bu yüzden Kaby Lake gibi çalışıyor. Büyük bir güncelleme bozabilir.
+56e86801	Pil harcar ve ısınır. Ona bağlı HDMI girişi macOS'te çalışmaz.
+7258b011	Kullanılamayan bir ekran kartı açık
+b331be82	{1} ({2}) için bu macOS'te sürücü yok.
+1545bd24	Bu düzeltme onu yalnızca macOS'ten gizler; Windows etkilenmez.
+85c19902	Harici ekranın parlaklığı ve ses düzeyi
+1f527046	macOS bunları kendi kontrol edemez. Ücretsiz MonitorControl uygulaması klavyedeki tuşları onlara bağlar.
+43e9f6a2	Parlaklık kontrolü çalışıyor
+a110d5a4	Parlaklık grafik sürücüsünü bekliyor
+7411c3be	SSDT-PNLF var. Grafik sürücüsü çalışınca kontrol de çalışır.
+70366770	Parlaklık tanımlı ama çalışmıyor
+88a42632	SSDT-PNLF var, yani sebep muhtemelen grafik ayarı. Hızlandırma çalışıyorsa bu düzeltmeyi dene.
+97f7b42d	Parlaklık kontrolü yok
+96c64e46	Bu düzeltme SSDT-PNLF ve WhateverGreen ekler.
+b641b7b6	Parlaklık tuşlarına yardım gerekiyor
+af249ee5	Parlaklık tuşların çalışıyorsa atla. Çalışmıyorsa çoğu dizüstünde BrightnessKeys çözer.
+980acc3b	Yerleşik ses algılandı
+2f5808f3	Windows'tan sonra ses yoksa Windows'u Shift basılıyken kapat, sonra macOS'i başlat.
+8a922e0d	macOS 26'da artık ses sürücüsü yok
+b33de4b3	Bu düzeltme SimpleHDA ekler: sistem dosyalarına dokunmadan sürücüyü açılışta geri getiren yeni bir proje. Hâlâ ses yoksa “Ses yok”a bas, uygulama başka bir ayar dener.
+612aa297	Bu dizüstü Intel Smart Sound kullanıyor ve dahili mikrofonunun macOS sürücüsü yok, bu yüzden muhtemelen harici mikrofon gerekir.
+bc0e88dd	Hoparlör var, mikrofon yok
+54f01ee5	Ses yongası genelde başka bir ayar ister. “Mikrofon veya kulaklık girişi çalışmıyor”a bas, uygulama sırayla dener.
+91af91a0	Yerleşik ses yok
+707f5ce2	Bu düzeltme bilgisayarına en yakın ayarla AppleALC ekler. Hâlâ ses yoksa “Ses yok”a bas, uygulama başkasını dener.
+f880e425	Pil algılanmadı
+9ebfc86f	Bu düzeltme SMCBatteryManager ve ECEnabler ekler. Pil çıkarılmışsa veya bozuksa aldırma.
+0e1212f6	Şarj döngüsü: {1}.
+162979fc	Pil sağlığı: %{1}.
+7009d217	Pilin kendisi yıpranmış.
+56a76ccd	Pil algılandı
+b6ef32a9	Dizüstü klavye sürücüsü yüklü değil
+c9a6eb82	Dahili klavye yazmıyorsa bu düzeltme VoodooPS2 ekler. Yazıyorsa atla.
+b459073f	Klavye sürücüsü yüklendi
+b28d699d	{1} dokunmatik aygıtının sürücüsü yok
+bc0abf21	Dokunmatik yüzey hareketlerin çalışıyorsa bu büyük olasılıkla dokunmatik ekrandır. Çalışmıyorsa bu düzeltme sürücüsünü ekler. Bazı bilgisayarlar kılavuzdaki SSDT-GPIO'yu da ister.
+a14ecc4a	Dokunmatik yüzey sürücüsü yüklendi
+c37aef06	Bilinmeyen dokunmatik yüzey türü
+18d113de	Eski dizüstülerin çoğu VoodooPS2 ile çalışır. ThinkPad ise belirti kılavuzundaki SMBus düzeltmesine bak.
+e6f966d7	Dokunarak tıklama kapalı
+c69b3a7b	Bu yüzden dokunmatik yüzeye çift dokunmak bir şey açmaz.
+30558d26	macOS'te sürücüsü yok ve çözümü de yok.
+60f96ede	Bu Goodix modeli için NativeTouchID adlı deneysel bir proje var.
+1f9fe788	Parmak izi okuyucu
+6d3f0187	Kamera algılanmadı
+413e85b5	Dizüstü kameralarının çoğu USB'dir ve kendiliğinden çalışır. Seninki yoksa sebep genelde eksik bir USB port haritası veya kapalı kamera düğmesidir.
+f2313816	Aquantia ağ kartı
+35da206d	AQC-107 ve AQC-113 Apple'ın kendi sürücüsüyle çalışır. Seninki çalışmıyorsa bu düzeltme desteği açar; BIOS'ta VT-d açık olmalı.
+36027d3c	HackFix'in tanımadığı ağ kartı
+50129e7c	{1} ({2}). Sürücüsünü kılavuzda ara. USB Ethernet adaptörü sürücüsüz çalışır.
+9d3f4dbf	Ethernet'in sürücüsü yok
+25ddde05	Bu düzeltme {2} için {1} ekler.
+63bec17c	en0 ağ arayüzü yerleşik değil
+e02177e6	Bu; App Store, iMessage ve FaceTime'ı bozar. Bu düzeltme Ethernet kartını işaretler. Sıranın kendisi yanlışsa arayüzleri belirti kılavuzundan sıfırla.
+fc2c4679	Intel Wi-Fi sürücüsü yüklendi
+eeb4a692	Intel Wi-Fi'nin sürücüsü yok
+f222179e	Bu düzeltme itlwm ekler. Sonra ağ seçmek için HeliPort'u kur. macOS 26'da sonuçlar değişken, AirDrop çalışmaz.
+b9e4d3cc	Broadcom Wi-Fi ayarlandı
+9c9fc877	Broadcom Wi-Fi macOS 14'te kaldırıldı
+3e16b31c	Sende çalışıyorsa, örneğin OpenCore Legacy Patcher ile, atla. Yoksa bu düzeltme SimpleBCM ekler: sistem dosyalarına dokunmadan çalıştıran yeni bir proje.
+c90ddb81	Kart destekleniyor. Çalışmıyorsa bu düzeltme AirportBrcmFixup ekler.
+448cc015	Bu Realtek Wi-Fi'nin deneysel bir sürücüsü var
+21922ce6	Feixiao projesi bu aileyi destekler ve sayfasından elle kurulur. Intel kartla değiştirmek daha güvenlidir.
+03fd19d7	AirPort_RTW89 projesi bu kartı destekler, bazı modellerde AirDrop ile. Önizleme sürümüdür ve sayfasından elle kurulur.
+28ea3a0d	Intel kartla değiştir ya da Ethernet veya telefonun USB paylaşımını kullan.
+d376e164	Eski Atheros kartlar macOS 10.15'e kadar çalıştı.
+ebe204a1	Bu Wi-Fi kartının macOS sürücüsü yok
+9dbca101	Bluetooth çalışıyor
+a91e3b5e	macOS 26 ayrıca -ibtcompatbeta ister, bu düzeltme onu ekler.
+507f4517	Bluetooth modülünün kendisi USB'de görünmüyor, yani düzeltme işe yaramazsa USB haritanda onun portu eksiktir.
+ece79048	Bluetooth çalışmıyor
+cb4bc6af	Bu düzeltme Intel ürün yazılımı kext'ini ve BlueToolFixup'ı ekler.
+41c9d6d2	Broadcom Bluetooth çalışmıyor
+a933000a	Bu düzeltme BrcmPatchRAM'i ve eşlikçilerini ekler.
+1a2ca174	Bu Bluetooth'un macOS sürücüsü yok
+31e4a3e4	Başka bir kart veya kılavuzdaki bir adaptörü kullan.
+849d0db5	Bluetooth algılanmadı
+dfebd401	Bu bilgisayarda Bluetooth varsa port haritasında büyük olasılıkla onun USB portu eksik.
+d68d711f	Uyku ayarları bilgisayarı uyandırabilir
+3d67862c	Ayarlar: {1}. Bu düzeltme onları kapatır; geri alabilirsin.
+6ad48aee	Uyku ayarları iyi görünüyor
+bbc9f53c	Şu an uykuyu engelleyen uygulamalar
+edf4c3d4	Bilgisayar uyuduktan saniyeler sonra uyanıyorsa bu düzeltme bu ürün yazılımına uyar.
+b6acfb73	Son uyanma sebepleri
+9e91000d	XHC veya EHC, onu bir USB aygıtının uyandırdığı anlamına gelir; USB port haritası çözer.
+0c0f11b1	Disk arızalanmakta olduğunu bildiriyor
+0096ddb8	Önemli dosyalarını hemen başka bir diske kopyala ve bu diski değiştir.
+d1ba2188	Yalnızca {1} GB boş
+9d00f7f9	Bu, sistemi yavaşlatır ve güncellemeleri engeller. “Ayarlar › Genel › Saklama Alanı”ndan yer aç.
+c845a862	Çok fazla USB portu
+fa97341a	Tek denetleyicide {1} port var; macOS 15'e izin verir. Bu çoğu zaman uykuyu ve Bluetooth'u bozar. Harita her porta bir şey takmayı gerektirir: Windows'ta USBToolBox kullan.
+ad38a7a6	USB portları yavaş şarj edebilir
+a729dcdf	İsteğe bağlı: telefonlar yavaş şarj oluyorsa veya USB bellekler kopuyorsa bu düzeltme portların ne kadar güç verebildiğini macOS'e bildirir.
+a8b87969	SATA SSD'de TRIM kapalı
+6582e92a	Onsuz disk zamanla yavaşlar. Bu düzeltme açar.
+a2b327d5	Depolama RAID veya VMD modunda
+91faaa97	macOS onun arkasındaki diskleri göremez. BIOS'ta AHCI'ye geç. Üzerinde Windows varsa önce onu hazırla, yoksa açılmaz.
+9fe37b21	Samsung NVMe disk
+2f16dfb0	Bazı OEM modeller (PM981, PM991) çekirdek çökmesine yol açar. Oluyorsa bu düzeltme NVMeFix ekler; sürerse diski değiştir.
+66efadd6	NVMe güç tasarrufu
+2f7d1b62	İsteğe bağlı: NVMeFix ısıyı ve pil kullanımını azaltır.
+187f0bbb	Kart okuyucunun sürücüsü yok
+5aea9483	SD kart kullanıyorsan bu düzeltme Realtek sürücüsünü ekler.
+961ee367	USB bellek FAT32 olmalı. Önce yanındaki düğmeyle biçimlendir.
+7639ff59	USB bellekte yeterli yer yok: {1} MB gerekir
+8a85e4f8	Dosyalar USB belleğe kopyalanıyor
+27a67c07	USB bellekte eski bir EFI klasörü vardı; adı artık {1}
+13a38907	EFI USB bellekte
+2cf51b36	macOS yükleyicisi USB bellekte
+cafc2b34	Bu USB bellek takılı değil
+150884bf	USB bellek FAT32 olmalı. Önce biçimlendir.
+ecc62f11	USB bellek çok küçük. 4 GB veya daha büyüğünü kullan.
+9ecd77cc	Önce EFI'yi oluştur
+f7ef00d6	İndirme bağlantı yüzünden durdu. Kontrol et ve yeniden dene. ({1})
+2219bd71	{2} üzerinde macOS {1}
+64a1c9ce	Bu düzeltmeyle açılış yazısını aç ve durmadan önceki son satırların fotoğrafını çek.
+4868b919	Burada EXITBS, PCI veya Waiting for root device gibi son satırdan bir kelime ara.
+0f5cddff	Bilgisayar açılmıyor mu? Diskini veya önyükleme USB belleğini çalışan bir Mac'e tak ve o EFI'yi burada aç.
+76d6c43f	Sebep göstermeden Apple logosunda duruyor
+9f659e53	Bu, macOS başlamadan önceki Booter ayarları veya işlemci yamalarıyla ilgilidir.
+f4eeee35	Intel: AppleXcpmCfgLock'u aç veya BIOS'ta CFG Lock'u kapat.
+1820f37d	2020 ve sonrası anakartlar: SetupVirtualMap'i kapat. Eski anakartlar: açık bırak.
+19870532	AMD: yamaları güncelle ve çekirdek sayısını kontrol et. Buradaki AMD düzeltmesi HackFix'in çalıştığı bilgisayarın çekirdek sayısını kullanır.
+e57b6abd	EB|#LOG:EXITBS:START yazısında duruyor
+e6f79b09	BIOS'u güncelle, Above 4G Decoding'i aç ve CSM'yi kapat.
+51fa5d96	Above 4G seçeneği yoksa bu düzeltmeyi kullan. İkisini asla birlikte kullanma.
+8344c364	Intel 300 serisi ve sonrası anakartlar SSDT-AWAC ister; eski dizüstüler SSDTTime aracından SSDT-HPET ister.
+d39e8663	PCI configuration begin, RTC, HPET veya previous shutdown cause yazısında duruyor
+c1025ee0	USB bellekten: USB 2.0 portunu, sonra başka birini dene ve BIOS'ta XHCI Handoff'u aç.
+649b6077	SATA diskten: depolamayı AHCI yap, denetleyici desteklenmiyorsa SATA düzeltmesini kullan.
+f927b232	NVMe'den: Samsung PM981 ve PM991 ile Micron 2200S çalışmaz.
+070f0d21	Yasak işareti veya Waiting for root device
+413ba4e2	AMD RX 5000 veya 6000: Navi düzeltmesini kullan.
+63621d99	Intel: Intel hızlandırma düzeltmesini kullan. BIOS, GPU'ya 64 MB'tan az veriyorsa ve değişmiyorsa DVMT düzeltmesini de ekle.
+d73fc77a	Masaüstü: başka bir görüntü çıkışı dene ve ekranı anakarta değil ekran kartına bağla.
+04d8ac88	GTX 900 serisi ve sonrası NVIDIA kartların resmî sürücüsü yok.
+b034229d	gIOScreenLockState'ten sonra veya giriş penceresinden önce siyah ekran
+0e8dee9c	Birçok bilgisayarda, özellikle Dell, HP, X99, X299 ve AMD'de sebep işlemci saatlerinin uyumsuzluğudur.
+5ed94113	Giriş penceresinden hemen önce veya sonra donuyor
+5bb3784d	config.plist'teki Mac modeli sistemden eski. En iyisi kılavuzla daha yeni bir model ve yeni bir seri numarası kullanmak.
+a351ae9c	macOS 26; MacBookPro16,1, 16,2 ve 16,4, iMac20 ve MacPro7,1 modellerini destekler.
+7b4ca7e0	"This version of Mac OS X is not supported"
+603199e8	Bu düzeltmeyle OpenCore bütün diskleri gösterir.
+24f2ac37	Kurtarma'yı ve gizli araçları göstermek için menüde boşluk tuşuna bas.
+2f656d67	Kurulum USB bellekleri HfsPlus.efi ister.
+111bb814	Önyükleme menüsü boş veya bir disk eksik
+07663c85	no vault provided: Vault'u kapat.
+3e5929f8	Security Violation: SecureBootModel'i kapat, bilgisayar açılınca yeniden aç.
+07c89ee5	“no vault provided” veya “Security Violation”
+b08caf5c	macOS 11.3'ten beri XhciPortLimit kapalı olmalı, yerine port haritası kullanılmalı.
+483f81ac	AppleUSBHostPort::createDevice'da yeniden başlıyor
+ac1b026e	macOS NVRAM'e yazamıyor. Gerçek Intel 300 serisi anakartlarda (Z390, B360, H310, H370, Q370) bu düzeltme çözer.
+ea7eef31	Önce yarım saat bekle; bazen kendiliğinden biter.
+c5e521fe	Yükleyici 2 dakika kaldı yazısında duruyor
+3021ea75	Kablolu internet veya telefonun USB paylaşımı ve EFI'de bir Ethernet kext'i gerekir.
+668dc5d5	Saati Terminal'de ayarla: sntp -sS time.apple.com
+45d98254	“Kurtarma sunucusuyla iletişim kurulamadı”
+867a19ee	“Görüntü”yü, “Tüm Aygıtları Göster”i seç, sonra bölümü değil diskin tamamını sil. Üzerindeki her şey gider.
+1b96b1da	Görünmüyorsa: BIOS'ta RAID, VMD veya Optane'i AHCI yap.
+d98be318	SATA disk hâlâ yoksa SATA düzeltmesini dene.
+df1b8616	Disk İzlencesi diski silemiyor veya görmüyor
+5facce2b	macOS, CMOS belleğine bazı anakartların kabul etmediği bir biçimde yazar.
+8e041dbe	Düzeltme işe yaramazsa anakart pilini değiştir veya kılavuzdaki RTCMemoryFixup'ı kullan.
+40651768	BIOS kendini sıfırlıyor veya güvenli modda açılıyor
+dc3dccaf	Birçok disk, özellikle Samsung, her açılışta TRIM'i bitirmek için uzun süre harcar.
+edd43cf4	Bu düzeltme o geçişi atlar. Eksisi, boşalan alanın açılışta temizlenmemesidir; uzun vadede WD gibi daha uygun bir disk daha iyidir.
+cd7c7a64	SSD'den çok yavaş açılıyor
+0e042c43	Kext'leri ve OpenCore'u güncellemeden sonra değil önce güncelle.
+3a18e688	EFI'sini önyükleme USB belleğinden veya başka bir Mac'ten aç ve kext'leri buradan güncelle.
+628f6150	AMD: büyük güncellemeler yeni yamalar ister.
+9d1cd005	macOS güncellemesinden sonra açılmıyor
+f50400a1	Haswell'den eski Intel işlemciler CryptexFixup, grafikleri de OpenCore Legacy Patcher ister.
+b951c91b	macOS 13 veya sonrasında AVX2'siz eski işlemci
+a5b38944	Intel: bu düzeltmeyi dene.
+a948fc21	AMD: HDMI yerine DisplayPort dene ve WhateverGreen'i güncelle.
+098a1b32	Uykudan sonra siyah ekran
+2840889f	Önce parlaklık düzeltmesini uygula. İşe yaramazsa ve Intel 7-10. nesilsen ikincisini dene.
+8fcaf001	Parlaklık en yüksekte takılı veya görüntü var ama çok karanlık
+c9235dfd	İki GPU'lu dizüstü: NVIDIA yongasına bağlı çıkış macOS'te çalışamaz. USB-C veya yuva dene.
+14a16e95	Intel: her giriş, kılavuzla denenen bir framebuffer bağlayıcı yaması ister.
+d4244092	Harici ekran HDMI veya DisplayPort'ta çalışmıyor
+bb916779	Bu düzeltmeyi ve mümkünse DisplayPort kablosu dene.
+a3f06b68	BIOS'ta görüntü belleğini (DVMT) 64 MB yap.
+8a5ad0c6	Intel grafikte 4K veya 60 Hz yok
+d0c2b340	Intel sürücüsü ekranın bağlantı hızını yanlış okur. Bu düzeltme düzeltir.
+3a3b4271	4K ekranlı dizüstünde çekirdek çökmesi veya karanlık ekran
+f90604e6	CD saatinin yol açtığı çekirdek çökmesini önlemek için üç ek ayar ister.
+31ae31e9	Intel 10. nesil Ice Lake işlemci (G4 veya G7)
+85fae7c8	macOS yazıyı yalnızca Retina ekranlara göre ayarlar. BetterDisplay uygulaması normal ekranlarda HiDPI modlarını açar.
+d6562a07	1080p veya 1440p ekranda yazılar bulanık
+da450141	Apple bunlar için hiç sürücü yapmadı. WhateverXe projesi bazılarını (Tiger, Alder ve Raptor Lake) deneysel olarak çalıştırır ve macOS sürümünün en son güncellemesini ister.
+81785588	Masaüstünde desteklenen bir AMD kart daha güvenlidir. Dizüstünde önce projenin bilinen sorunlarını oku.
+246eb4a9	Intel 11. nesil veya sonrası (Iris Xe veya UHD 7xx)
+752b4729	GTX 600 ve 700 (Kepler): macOS 11'e kadar, sonra OpenCore Legacy Patcher ile.
+0fb7b6a3	GTX 900 ve 1000: macOS 10.13'e kadar. RTX: resmî sürücü yok.
+66fe63c0	Masaüstünde AMD kart kullan; dizüstünde yongayı gizle.
+b918c414	NVIDIA ekran kartları
+ad001ff0	macOS 11'den beri Safari'de korumalı video desteklenen bir AMD kart ister. Tek başına Intel grafik oynatamaz.
+e39b5fb2	Chrome veya Firefox kullan; daha düşük çözünürlükte oynatırlar.
+23eef0d6	Apple TV veya Netflix Safari'de siyah
+170e40f7	Grafik hızlandırması kapalı. Yukarıdaki tarama sonucuna bak.
+19964a15	Intel grafiğin varsa bu düzeltmeyi kullan.
+eb0a464b	macOS 26: ikinci düzeltme (SimpleHDA). Daha eski sürümler: ilki.
+afc07cc6	Ses yongan için her layout numarasını, her seferinde yeniden başlatarak dene.
+4ccfb2c6	En son Windows kullandıysan onu Shift basılıyken tamamen kapat.
+4150efcf	Hiç ses yok
+5b775eff	Realtek ALC255, ALC256, ALC295 ve başkalarında, genelde uykudan sonra sık görülür.
+ef957738	Önce başka bir layout dene. Olmazsa ALCPlugFix veya ComboJack yongaya eksik komutları gönderir.
+0cfd1a2a	Kulaklıkta gürültü var veya ses yok
+7c0641ec	2019 ve sonrası dizüstülerde mikrofon, macOS sürücüsü olmayan Intel Smart Sound'a bağlıdır.
+8da51e3b	Mikrofonlu kulaklık veya USB mikrofon kullan. Bunun yazılımla çözümü yok.
+f94a9b75	Eski bilgisayarlarda sebep çoğu zaman layout numarasıdır.
+cd8a5cb1	Dahili mikrofon çalışmıyor
+b4468a6e	AMD: AppleALC veya SimpleHDA kuruluysa kendiliğinden çalışır.
+5772c5fe	Intel: framebuffer'daki giriş türü HDMI (00080000) olmalı.
+5467ad76	HDMI veya DisplayPort'tan ses yok
+f52376a0	Sebep çoğu zaman işlemci çekirdeklerinin saatidir. AMD, X99 ve X299'da sık görülür.
+4fd7708e	Deneme olarak BIOS'ta XMP'yi de kapat.
+99e8b98a	Ses çatırdıyor veya kesiliyor
+66c0abf6	Bir USB klavye tak, sonra bu düzeltmeyi uygula.
+827ad4a7	Dizüstü klavyesi yazmıyor
+09837359	Bazı Dell'ler tuşun bırakıldığı sinyalini hiç göndermez. Kılavuzda bunun için SSDT-KEY-DELL-WN09 dosyası var.
+e888ca0c	Bir tuş kendi kendine yineleniyor (Dell)
+66344fc1	Parlaklık tuşları: BrightnessKeys.
+f2dbc074	F1-F12'yi Fn olmadan kullanmak için ikinci düzeltmeyi uygula ve oturumu kapat.
+3459ef06	Diğer tuşlar için ASUS'ta AsusSMC, Lenovo'da YogaSMC gerekir.
+da22d369	F1-F12, parlaklık ve ses tuşları
+4c507d8c	“Ayarlar › Klavye › Klavye Kestirmeleri › Niteleme Tuşları”, sonra her klavye için yerlerini değiştir.
+226c40f5	Command ve Option yer değiştirmiş
+237a2790	macOS bunun yerine aksan menüsünü açar. Bu düzeltme oturumu kapatınca yinelemeyi geri getirir.
+b44cc12e	Tuşa basılı tutunca yinelenmiyor
+26a4fd4a	T440'tan 2020 dolaylarına kadar çoğu ThinkPad SMBus kullanır.
+3b4a166f	Bu düzeltmeyi uygula; dokunmatik yüzey durursa yedeği geri yükle.
+ee5003da	ThinkPad veya Synaptics dokunmatik yüzey kötü çalışıyor veya hareketler yok
+9a90e6dc	Türe göre düzeltmeyi seç: Synaptics, ELAN veya genel I2C. Tarama doğru olanı önerir.
+4575a74f	İşe yaramazsa bilgisayarın kılavuzdaki SSDT-GPIO'yu veya SSDT-XOSI'yi ister.
+30e4802c	Yeni tip dokunmatik yüzey hiç çalışmıyor
+87e68ce9	Oturumu kapatınca bu düzeltme onu Windows gibi yapar.
+d1fb236f	Kaydırma ters yönde
+597eb63c	Windows Hello yüz tanımanın macOS'te çözümü yok.
+0dcc07c9	Parmak izi okuyucuların sürücüsü yok; deneysel projesi olan Goodix 27C6:533C hariç.
+e8eddd86	Parmak iziyle veya yüzle kilit açma
+8c0ddfee	Bu düzeltme çoğu dizüstünde işe yarar. Eskiler kılavuzdaki DSDT pil yamasını ister.
+26bf23f7	Pil görünmüyor veya düzeyi hiç değişmiyor
+0e56e682	En büyük sebep açık kalan NVIDIA yongasıdır. Bu düzeltme onu gizler.
+cda880c2	NVMeFix ve uyku ayarları da yardımcı olur.
+cc74262a	Pil çabuk bitiyor veya bilgisayar ısınıyor
+12181f90	Haswell ve sonrasında macOS 12.2 ve öncesi: bu düzeltmeyi kullan.
+54b00fc9	Mac modeli işlemcine yakın olmalı. Sonrasında frekansları CPUFriend ayarlar.
+7936fa02	İşlemci tek bir frekansta kalıyor
+52a91247	Bu düzeltme doğru olanı seçer: Intel, Dell veya AMD.
+1d10a2c8	Sıcaklık ve fan uygulamaları hiçbir şey göstermiyor
+2559a45a	Sık sebep USB'nin elektrikli kalmasıdır. USB denetleyicinin adına göre düzenlenmiş FixShutdown SSDT çözer.
+cabf703f	ASUS ve başkalarında BIOS'ta ErP'yi açmayı veya USB ile uyandırmayı kapatmayı dene.
+b5dfd700	Bilgisayar kapanmak yerine yeniden başlıyor
+9162e604	İlk düzeltme, ürün yazılımında GPRW veya UPRW varsa işe yarar; HackFix senin için kontrol eder.
+9d01ba91	Sonra USB port haritası yap ve deneme olarak fare alıcısını çıkar.
+fd66e779	Uyuyor ve hemen uyanıyor
+96e4eb37	Asıl çözüm USB haritasıdır. Yapana kadar bu düzeltme çekirdek çökmesini önler.
+6900e91d	Samsung PM981 diskler aynı belirtiyi verir.
+9d3f1bb9	Uykuda çekirdek çökmesi veya yeniden başlama
+b9b4d4ea	Yukarıdaki sonuçlarda “Şu an uykuyu engelleyen uygulamalar”a bak.
+d62940ab	Dosya, yazıcı ve medya paylaşımı uykuyu engeller.
+373de9f0	Kendiliğinden hiç uyumuyor
+8cf549bc	USB port haritası yap, sonra port gücü düzeltmesini uygula.
+7f69099b	“Disk Düzgün Çıkarılmadı” veya kamera uykudan sonra kayboluyor
+ba823223	en0 arayüzü yerleşik olmalı. İlk düzeltme bunu yapar.
+ebd0c30f	Numaralama yanlışsa (en0 yoksa) arayüzleri sıfırla ve yeniden başlat. Kayıtlı Wi-Fi ve VPN ayarları silinir.
+5bf31f0c	Seri numarası yalnızca sana ait olmalı, asla başkasının değil.
+7dc8b1d2	App Store, iMessage veya FaceTime oturum açtırmıyor
+4e6cc7c9	itlwm ile çalışan Intel kartlar bunları desteklemez. ForbiddenItlwm, AirDrop'u deneysel olarak ekler ve yazarı bilgisayarın açılmayabileceği konusunda uyarır; önyükleme USB belleğini hazırda tut.
+ea73895f	macOS 13'e kadar Broadcom kartlar en güvenilir seçimdi. macOS 14'ten beri SimpleBCM veya OpenCore Legacy Patcher isterler.
+0ed7939d	AirDrop ve Handoff çalışmıyor
+6eb10186	Bazı Realtek modellerinin topluluk sürücüsü var; sayfasında macOS sürümüne bak. AirDrop yok.
+6651edfa	Daha kolayı: Ethernet, telefonun USB paylaşımı veya Ethernet ile bağlanan küçük bir seyahat yönlendiricisi.
+96db78f7	USB Wi-Fi adaptörleri
+bef428ab	En son HeliPort'u kur ve itlwm ile AirportItlwm'nin aynı anda etkin olmadığından emin ol.
+878265ec	Yönlendiricide WPA2 kullan ve 5 GHz ağı dene.
+1b5124b9	Intel Wi-Fi kopuyor veya yavaş
+0ef8f7f3	Önce onu yeniden başlat.
+3b753db8	Sonra kartına uyan düzeltmeyi kullan ve USB haritasında Bluetooth portunun Internal (255) olduğunu kontrol et.
+8772c2c5	Bluetooth görünüyor ama açılmıyor veya uykudan sonra kayboluyor
+9279a120	macOS 13 ve sonrasında bu düzeltme AppleIGC ekler.
+b85515d9	macOS 12 ve öncesinde kılavuzdaki device-id F2150000'i kullan.
+95d4e5fd	Z490 ve sonrası anakartlarda Intel I225-V
+cda90acf	DNS önbelleğini temizlemeyi dene.
+d2733c64	İnternet var ama siteler açılmıyor
+d25b7b46	Windows'ta USBToolBox ile port haritası yap: her porta bir USB 2 ve bir USB 3 bellek tak.
+e16de39b	Her USB 3 portu iki sayılır ve sınır denetleyici başına 15'tir.
+a0bb2037	“Harita yapılmadan önce USB portları” onları şimdilik çalıştırır, kurulum için yeter. UTBMap.kext elde edince EFI/OC/Kexts içine koy ve “Kendi eklediğin kext'leri kaydet”i seç.
+5658ff6b	Bir USB portu çalışmıyor veya yavaş
+f3e45b99	Bu düzeltme portların ne kadar güç verebildiğini macOS'e bildirir.
+adaed82a	iPhone veya iPad yavaş şarj oluyor ya da USB aygıtları kopuyor
+7beecc54	Realtek: ilk düzeltme. Normal bir Intel SDHC okuyucu: ikincisi.
+4d95c70d	RTS5228 ve RTS5261 henüz desteklenmiyor.
+64d53a30	Kart okuyucu çalışmıyor
+47344809	Açılıştan önce tak. Çalışırken takabilmek, bilgisayarına özel yazılmış bir SSDT ister.
+aa4d1c7e	Bilgisayar açıkken Thunderbolt veya yuva görünmüyor
+3d663a51	Bilinen sorunlar: Samsung PM981 ve PM991, Micron 2200S, Intel 600p, macOS 26 öncesinde SK hynix PC711 ve Intel Optane.
+21f5b914	NVMeFix bazen yardımcı olur; kesin çözüm diski değiştirmektir.
+f740a1c7	Samsung 970 EVO Plus en son ürün yazılımını ister.
+4c0088e4	NVMe diskte donma veya çekirdek çökmesi
+7ec898d1	MacPro7,1 modeliyle çıkar ve zararsızdır. Bu düzeltme gizler.
+a40396d0	Yalnızca görünüşle ilgilidir; bu düzeltme gerçek adı gösterir.
+7c3228ed	Bu Mac Hakkında yanlış veya bilinmeyen işlemci gösteriyor
+8336fa04	macOS 14.4'ten beri T2 çipli modeller ve desteklenmeyen modeller bu düzeltmeyi ister.
+cd939531	macOS güncellemeleri görünmüyor
+ead71bc9	Docker, Parallels ve VMware Intel işlemci ister. VirtualBox 6 eski sistemlerde çalışır.
+4a6eda55	Bazı Adobe uygulamaları için kılavuzda topluluk çözümleri var.
+98916c89	Uygulamalar AMD işlemcide çöküyor
+46f47478	Eski modeller FeatureUnlock ve AirDrop destekli bir Wi-Fi kartı ister.
+b6440d3e	Sidecar veya Mac'e AirPlay yok
+bc6cf3bb	Bu düzeltme dizini yeniden oluşturur; biraz sürer.
+27c63c6f	Spotlight dosya bulmuyor
+62743b6c	Apple yapımı Broadcom kart ve çalışan iMessage gerekir.
+41c0e58d	Apple Watch ile kilit açma
+fcca1edc	Windows'ta cmd'yi yönetici olarak aç ve çalıştır:
+d96c1901	macOS'te bu düzeltme saati şimdi ayarlar.
+b8b21a72	Windows'a geçince saat yanlış
+f070c621	Bu düzeltme Mac kimliğini yalnızca macOS'e gösterir. En çok Dell ve Sony VAIO'da önemlidir.
+79c8d4b2	Windows etkinleştirmesini kaybediyor veya bilgisayarı Mac sanıyor
+519ac4c7	Kendisinin sağlam olduğundan emin olmak için onu BIOS önyükleme menüsünden (F9 veya F12) başlat.
+0acd1932	Mavi ekran: genelde macOS olup olmadığını denetlemeyen bir SSDT. HackFix'in eklediği her ACPI dosyasında bu denetim vardır.
+93fc8cde	Windows, OpenCore'dan açılmıyor
+519a9db9	Windows yine kendini başa koymuş. BIOS'ta OpenCore'u en üste al.
+c7591457	OpenCore'daki LauncherOption = Full onu BIOS'a kaydeder ve bunu önler.
+87f06238	Windows güncellemesinden sonra macOS açılmıyor
+565bb76f	Bu model, Apple'ın Intel hata raporlayıcısını yükler; o da macOS 12'den beri AMD bilgisayarları çökertir.
+2d515d43	Bu düzeltme modeli değiştirmeden onun başlamasını engeller.
+313d2b0f	AMD'de MacPro7,1 modeliyle çekirdek çökmesi (AppleIntelMCEReporter)
+0cf2cf42	Grafik sürücüsünün kalanını kur (WhateverXe-Graphics)
+323ac530	Bu adıma kadar ekran yavaştır, normaldir. “Sistem Ayarları > Genel > Yazılım Güncelleme”yi aç ve macOS'i aynı sürümün en son yayınına güncelle.
+db22a002	Mac'te HackFix'i aç ve “Grafik sürücüsünün son parçası eksik” yanındaki düğmeye bas. Kalanını projenin sayfasından indirir, denetler ve kurar. Sonra yeniden başlat.
+2eb16ef0	HackFix veya projenin sayfası desteklendiğini söyleyene kadar yeni bir macOS sürümüne geçme.
+544e4761	DVMT Pre-Allocated'ı bulursan 96MB veya üstü yap. Yoksa sorun değil; uygulama bunu hesaba katar.
+cdce7305	Apple bunun için sürücü yapmadı ama WhateverXe projesi onu tam hızlandırmayla çalıştırır. Deneyseldir: ara sıra siyah ekran veya donma olabilir, Netflix veya Apple TV gibi korumalı videolar oynamayabilir ve uyku güvenilir değildir. HackFix sürücüsünü EFI'ne koyar, kurulumdan sonra son parçayı macOS'in içinden ekler.
+f8309381	Radeonized'ı kurana kadar ekran yavaştır. Sayfasını sırayla izle, çünkü kendi bilgisayarından alınan bir dosya ister.
+06cf8758	Bilgisayar sonradan açılmazsa OpenCore menüsünde boşluk tuşuna bas ve Kurtarma'yı aç; o bu sürücü olmadan çalışır.
+3dd5d2ce	Bilgisayarda ikinci bir ekran kartı varsa yalnızca işlemcinin grafiğine geç (adı iGPU only, Eco veya UMA). Yoksa bu sürücü dizüstünün ekranına ulaşamaz. ASUS'ta düğme Windows'taki Armoury Crate içindedir.
+2182a5cc	Apple bunun için sürücü yapmadı ama Radeonized projesi onu birkaç dizüstünde tam hızlandırmayla çalıştırır. Deneyseldir: yalnızca dahili ekran çalışır, HDMI ve USB-C ekranlar çalışmaz, uyku güvenilir değildir ve onu macOS'ten sonra elle kurarsın.
+c6b140ca	nullarc'ı kurana kadar ekran yavaştır. Önce kurulum sayfasının tamamını oku ve önyükleme USB belleğini hazırda tut.
+4209bdac	Apple bunun için sürücü yapmadı. nullarc adlı bir proje onu hızlandırmayla çalıştırır ama tek bir bilgisayarda ve yalnızca macOS 26'da denenmiş bir alfa sürümüdür. Harici ekranlar çalışmaz ve kurmak sistemin korumasını azaltır. Yalnızca denemeyi seviyorsan ve bu bilgisayara bağımlı değilsen dene.
+34ac4850	NootedRed'i ekleyene kadar ekran yavaştır. Onu sayfasından indir, koşullarını ve hangi macOS sürümlerini desteklediğini oku.
+7941a4f1	NootedRed.kext'i EFI/OC/Kexts içine koy, HackFix'i aç ve “Kendi eklediğin kext'leri kaydet” düzeltmesini seç.
+f0b2b1a5	Apple bunun için sürücü yapmadı ama NootedRed projesi yerleşik Vega grafiği çalıştırır. Deneyseldir ve donabilir. Kendi lisansı vardır, bu yüzden uygulama onu indirmez ve değiştirmez: koşullarını okuduktan sonra sayfasından sen alırsın, EFI'nin kalanını uygulama hazırlar.
+31b7f47e	NullMoth sürücüsünü kurana kadar ekran yavaştır. Sayfasından Mac için 1401 uygulamasını indir; EFI'yi ayarlar, sürücüyü kurar ve yedek alır.
+0b8fa86d	Ne Apple'ın ne NVIDIA'nın bunun için sürücüsü var ama NullMoth projesi GTX 16 ve RTX kartları çalıştırır. Deneyseldir: çoğu test masaüstü RTX 5060 ile yapıldı ve dizüstünde parlaklık çalışmayabilir. Onu macOS'in içinden sen kurarsın.
+d8234a1e	Core Ultra grafik için hâlâ denenen bir sürücü var: WTLIntelGfx. Birkaç dizüstünde çalıştı ama hâlâ çöküyor. Kararlı olunca umut var.
+e9ee2b00	Radeon 740M için geliştirilmekte olan bir sürücü var (nullarc) ama bu yongada henüz kimse doğrulamadı.

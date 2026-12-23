@@ -1,0 +1,4 @@
+hw.physicalcpu: 2
+hw.optional.avx2_0: 1
+machdep.xcpm.mode: 1
+kern.hv_vmm_present: 0

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>HackFix</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<header><h1>HackFix</h1><p id="machine"></p><select id="lang"></select><button id="report"></button><button id="quit"></button></header>
+<main>
+ <div class="top">
+  <div><h2 id="head"></h2><p id="lead"></p><div class="row"><button class="go big" id="all" hidden></button><button id="scan"></button></div></div>
+  <div><svg id="book" viewBox="0 0 460 320" role="img" aria-label="laptop">
+   <rect class="shell" x="70" y="10" width="320" height="180" rx="10"/><rect class="part" data-a="Display" x="84" y="24" width="292" height="100" rx="4"/><text x="230" y="80" data-t="Display"></text>
+   <rect class="part" data-a="System" x="84" y="134" width="140" height="42" rx="4"/><text x="154" y="160" data-t="System"></text>
+   <rect class="part" data-a="Sleep" x="236" y="134" width="140" height="42" rx="4"/><text x="306" y="160" data-t="Sleep"></text>
+   <path class="shell" d="M70 194H390L446 300Q448 310 438 310H22Q12 310 14 300Z"/>
+   <path class="part" data-a="Input" d="M92 204H368L386 240H74Z"/><text x="230" y="227" data-t="Input"></text>
+   <path class="part" data-a="Audio" d="M70 248H142L132 298H44Z"/><text x="98" y="278" data-t="Audio"></text>
+   <path class="part" data-a="Battery" d="M150 248H228V298H140Z"/><text x="186" y="278" data-t="Battery"></text>
+   <path class="part" data-a="Network" d="M236 248H310L320 298H236Z"/><text x="277" y="278" data-t="Network"></text>
+   <path class="part" data-a="USB & storage" d="M318 248H390L416 298H328Z"/><text x="363" y="278" data-t="USB & storage">USB</text>
+  </svg>
+  <svg id="desk" viewBox="0 0 460 320" role="img" aria-label="desktop computer" hidden>
+   <rect class="shell" x="14" y="10" width="280" height="186" rx="10"/><rect class="part" data-a="Display" x="26" y="22" width="256" height="104" rx="4"/><text x="154" y="80" data-t="Display"></text>
+   <rect class="part" data-a="Sleep" x="26" y="136" width="256" height="48" rx="4"/><text x="154" y="165" data-t="Sleep"></text>
+   <path class="shell" d="M130 196V226H100H208H178V196"/>
+   <path class="part" data-a="Input" d="M40 244H224L240 304H24Z"/><text x="132" y="279" data-t="Input"></text>
+   <rect class="part" data-a="Audio" x="250" y="236" width="62" height="70" rx="6"/><text x="281" y="276" data-t="Audio"></text>
+   <rect class="shell" x="322" y="10" width="126" height="296" rx="10"/><rect class="part" data-a="System" x="334" y="22" width="102" height="96" rx="4"/><text x="385" y="75" data-t="System"></text>
+   <rect class="part" data-a="Network" x="334" y="128" width="102" height="78" rx="4"/><text x="385" y="172" data-t="Network"></text>
+   <rect class="part" data-a="USB & storage" x="334" y="216" width="102" height="78" rx="4"/><text x="385" y="260" data-t="USB & storage">USB</text>
+  </svg></div>
+ </div>
+ <div id="home"></div>
+ <div id="prog"></div>
+ <div id="easy"></div>
+ <section id="help"></section>
+ <section id="ai"></section>
+ <div id="undo"></div>
+ <details class="more" id="pro" data-d="pro"><summary id="proH"></summary><p id="proP"></p>
+  <div id="list"></div>
+  <section id="guide"><h3 id="symH"></h3><p id="symP"></p><input type="search" id="q" autocomplete="off"><div class="row cats" id="cats"></div><div id="sym"></div></section>
+  <button id="go" hidden></button>
+  <section class="efi" id="efi" hidden></section>
+ </details>
+ <div id="foot"></div>
+</main>
+<div id="msg" role="status" hidden><span></span><button></button></div>
+<script>{
+/*JS*/
+Object.assign(S,{
+ all:['صلّح كل حاجة ({1})','Fix everything ({1})'],allT:['ده هيتصلّح مع «صلّح كل حاجة»','Fixed by Fix everything'],
+ waitR:['مستني إعادة التشغيل','Waiting for a restart'],resH:['فاضل إعادة التشغيل','Restart to finish'],resT:['التعديلات اتكتبت، وهتشتغل لما تعمل إعادة تشغيل. افتح HackFix بعدها عشان يفحص تاني.','The changes are written and take effect after a restart. Open HackFix again afterwards and it checks the machine once more.'],
+ did:['اتصلّح','Fixed'],nothing:['مفيش حاجة محتاجة تتغير.','Nothing needs changing.'],re:['اعمل إعادة تشغيل عشان التعديلات تشتغل. لو حصلت مشكلة دوس «رجّع آخر تعديل».','Restart to use the changes. If something goes wrong, press Undo the last change.'],
+ homeH:['ماك شغال من الفلاشة','macOS started from the USB drive'],homeT:['لو شيلت الفلاشة الجهاز مش هيفتح ماك. انقله للهارد ({1}) عشان يقوم من غيرها. ملفات الويندوز مش بتتلمس، والفلاشة بتفضل زي ما هي للطوارئ.','Without the drive this machine cannot start macOS. Move it to the disk ({1}) so it starts on its own. The Windows files are not touched, and the drive stays as it is for emergencies.'],homeB:['انقله للهارد','Move it to the disk'],
+ pkg:['اتركّب. اعمل إعادة تشغيل عشان تعريف الشاشة يشتغل.','Installed. Restart so the graphics driver takes over.'],
+});
+const autos=()=>[...new Set(D.findings.filter(f=>f.auto&&(f.level==='bad'||f.level==='warn')).map(f=>f.fix))];
+function draw(){for(const k of ['report','quit','scan','lead'])$('#'+k).textContent=t(k);$('#proH').textContent=t('pro');$('#proP').textContent=t('proT');
+ if(!D){$('#head').textContent=t('scanning');return}
+ $('#machine').innerHTML=[D.machine||D.model,t(D.laptop?'book':'desk'),D.cpu,'macOS '+D.macos].filter(Boolean).map(x=>`<bdi>${h(x)}</bdi>`).join(' · ');
+ $('#book').toggleAttribute('hidden',!D.laptop);$('#desk').toggleAttribute('hidden',D.laptop);
+ const F=D.findings,N=F.filter(f=>f.level==='bad'||f.level==='warn'),I=F.filter(f=>f.level==='info'),K=F.filter(f=>f.level==='ok'),A=autos();
+ $('#head').textContent=N.length>1?t('count',N.length):N.length?t('one'):t('clean');$('#all').hidden=!A.length||D.restart;$('#all').textContent=t('all',A.length);
+ const rank={ok:1,info:1,warn:2,bad:3};
+ for(const p of document.querySelectorAll('.part')){const x=F.filter(f=>f.area.en===p.dataset.a).sort((a,b)=>rank[b.level]-rank[a.level])[0];p.setAttribute('class','part '+(x?x.level==='info'?'ok':x.level:''));if(p.dataset.a!=='USB & storage')p.nextElementSibling.textContent=x&&p.dataset.a!=='Input'?m(x.area):p.dataset.a==='Input'?t('inp'):G[p.dataset.a]?tx(G[p.dataset.a]):t('sys')}
+ const bad=[...N.filter(f=>f.level==='bad'),...N.filter(f=>f.level==='warn')];
+ $('#home').innerHTML=(D.restart?`<div class="card"><h3>${t('resH')}</h3><p>${t('resT')}</p></div>`:'')+(D.stick?`<div class="card"><h3>${t('homeH')}</h3><p>${h(t('homeT',D.stick.to.disk))}</p><button class="go" id="homeGo">${t('homeB')}</button></div>`:'');
+ $('#prog').innerHTML=bar();
+ $('#easy').innerHTML=(bad.length?`<h3>${t('needs')}</h3>${bad.map(f=>item(f,true)).join('')}`:'')+(K.length?more('good',`${t('good')} (${K.length})`,K.map(f=>item(f,true)).join('')):'');
+ $('#list').innerHTML=(N.length?`<h3>${t('needs')}</h3>`:'')+bad.map(f=>item(f)).join('')+(I.length?more('notes',`${t('notes')} (${I.length})`,I.map(f=>item(f)).join('')):'');guide();
+ $('#undo').innerHTML=D.undo.length?`<h3>${t('undo')}</h3>`+D.undo.map(u=>`<div class="item"><span></span><b>${h(m(D.fixes[u].title))}</b><button data-undo="${h(u)}">${t('undoB')}</button></div>`).join(''):'';
+ $('#foot').innerHTML=`<a href="/mac${h(location.hash)}">${t('apple')}</a><br>`+h(t('know',D.know))+(D.newer?` · <a href="${h(D.get)}" target="_blank" rel="noreferrer">${h(t('newApp',D.newer))}</a>`:'')+termsFoot();
+ helpDraw();efi();aiDraw()}
+// A changed option waits for the preview, like a chosen fix.
+function onOpt(id,v){const o=O.options.find(o=>o.id===id);if(o.value===v)delete chg[id];else chg[id]=v;plan=null;keep(efi)}
+async function showEFI(){$('#pro').open=true}
+async function scan(){D=await api('scan',{});({parts:P,backups:B}=await api('efi'));const c=D.found?.[0];if(!codec&&c&&D.codecs.some(x=>x.id===c))codec=c;draw()}
+async function finished(j,old){if(j.kind==='package'&&j.result&&!old){await scan();say(t('pkg'))}else draw()}
+async function repair(ids){const r=await api('fixall',{ids});await fresh();await scan();say(r.did.length?t('did')+': '+[...new Set(r.did.map(m))].slice(0,4).join(lang.sep)+(r.did.length>4?'…':'')+'. '+(r.restart?t('re'):''):t('nothing'))}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.id==='all')run(b,()=>repair([]));
+ else if(b.dataset.one)run(b,()=>repair([b.dataset.one]));
+ else if(b.id==='homeGo')run(b,async()=>{await api('home',{});await scan();say(t('mvDone'))})});
+// A real Mac has nothing to repair here; its page is about other systems.
+begin(async()=>{if(!location.search&&(await api('mac/who',{})).real)return location.replace('/mac'+location.hash);await scan();watch(true)});
+}</script>
+</body>
+</html>

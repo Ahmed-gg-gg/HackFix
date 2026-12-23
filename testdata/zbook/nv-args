@@ -1,0 +1,1 @@
+boot-args	-v keepsyms=1 debug=0x100

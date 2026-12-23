@@ -1,0 +1,1399 @@
+5ae42dfa	EFI/OC and EFI/BOOT/BOOTx64.efi are copied to the EFI partition of the disk and checked.
+e369b38f	An older OpenCore there is backed up first.
+0d5b9f7c	The Windows files (EFI/Microsoft) are not touched, and the USB drive stays as it is.
+9a5d10e1	OpenCore adds itself to the BIOS boot list the first time you start from the disk.
+3d04584d	Scan again
+38d96da6	Scanning…
+ffedb1c8	Copy report
+b3eb37ac	Quit
+a4fe6526	Language
+36ecb4f8	Input
+a1c5ae7b	Problem
+9d60841e	Check
+c939327c	Good
+d8da2c49	Note
+879349f6	Fix now
+e6de681a	Add to fixes
+befbd50c	Open guide
+c1ebc781	Needs attention
+a92f0449	Working
+7d9ff1cb	Notes and options
+3dc9f569	Experimental
+0d8bb923	Not listed? Look it up
+923b8ebd	Type what happens, a word from the error message, or pick a category.
+e3497929	For example: black screen, EXITBS, Bluetooth
+668813fc	Nothing found. Try a shorter word.
+15af50a0	Laptop
+9bd88f24	Desktop
+4b1f31b1	Chosen fixes
+84bc866d	No fixes chosen yet. Pick them from the results or the guide.
+5844b1db	Review chosen fixes ({1})
+1a1d092e	Problems found inside this EFI
+13c714d4	No problems found inside this EFI.
+b68f0845	If you leave the layout empty, it uses the one already in your EFI, or its generic mode if there is none.
+eaa8d8e1	Is the machine you want to fix not starting? Connect its disk or boot USB here and choose its EFI from the list. Fixes that depend on hardware, such as graphics, are worked out for the machine HackFix is running on, so don't use those for a different one.
+6725e7bb	System
+a29e9b81	HackFix has checked your machine and knows what each part needs. Every change is backed up first.
+adf1e326	No problems found
+58b2fe12	{1} things to look at
+e564ee9e	1 thing to look at
+e6cc5c19	Boot fixes (EFI)
+bb29fb37	These are written to the EFI partition and take effect after a restart. Keep a working boot USB at hand.
+4204b067	Open EFI
+ed077f3d	Open
+49df61fb	booted from this one
+e6a22175	No EFI partition found
+7d020407	Update known kexts to the latest version
+b1e0d22f	config.plist problems that any change will also repair
+6c8d4e43	Problems you must solve by hand first
+330c32c4	Preview changes
+85045ccc	Apply changes
+6eb4bc42	What will change
+abc7e989	Files
+78aa4421	Nothing to change
+5474eef8	Working…
+1e7d5ae2	Done. Restart to use the changes. If something goes wrong, restore the backup from here.
+11a6767d	Done
+f75282ff	Done. Log out and back in for it to take effect.
+e36aaea5	Done. Restart now so macOS can rebuild the settings.
+3334fee2	Backups
+a76e13b9	Restore
+8652b557	Open the same EFI partition first to restore a backup.
+e442a674	Undo system changes
+a8283ade	Undo
+4fd00b75	Audio codec
+a5119091	Layout
+7ca41615	Choose…
+bebeadfe	Report copied. It contains no serial numbers.
+565339bc	OK
+1405adf9	HackFix has quit. You can close this page.
+0ecda042	Your choices
+7296ad85	The same choices shown while building the EFI. Change what you like, then preview.
+7b0bd218	Advanced settings
+13001175	On
+ca7981b4	Off
+1095e75c	Ask an AI
+ce66d9a0	HackFix writes a message with your hardware, everything it added, and where you are stuck. Send it to Claude or any other model and it takes over from there. The message holds no serial numbers and no name.
+ce7eae1a	Where are you stuck?
+9d61c41d	Describe exactly what happens and the last text on the screen
+cfa86831	Write the message
+27f8268c	The message is ready. Copy and send it, with a photo of the screen if you have one.
+e21f935f	Copy
+68e43d55	Copied. Paste it into the chat.
+3f871485	Open Claude
+01e9fe3c	If the answer has a part starting with HACKFIX, paste the answer here
+0387ca24	Read the changes
+ab18ae91	The changes are shown here. Review them before applying.
+9d79712e	It asks for your password so it can read the EFI and write the full message.
+b1e7cd4a	Move the EFI to the disk
+340e0cf3	Disk
+1d606e50	This EFI is on a USB drive. Move it to the internal disk so the machine starts without it. What happens:
+e117a999	Done. Restart, unplug the USB drive, open the boot menu and choose the disk. After the first time OpenCore is listed by itself. If it does not show or Windows starts at once, go back to Windows, open HackFix and press Stuck?
+9b35e032	HackFix is not running. Open it again.
+e899e0a5	Have a real Apple computer? Windows and Linux on it, and back to macOS
+1758aa9f	Done. The changes are on the drive; try starting from it now.
+8c45a486	Terms of use
+3b83b75b	Read them once before you start. HackFix checks and changes nothing until you agree.
+b722f987	I have read the terms and agree to them
+cd9fb68c	Enter HackFix
+494f0b08	For experts
+b65800cf	Every choice and every fix on its own, if you know what you are doing. You do not need this to get your machine running.
+0f3a05f1	What does not work?
+b6e05e4b	Press what you see. HackFix tries the solution that suits your machine, and the next one if that does not help.
+ad906d7d	Check these first
+2def5bb6	Does the last text on the screen hold one of these?
+763650c3	Let HackFix try a solution
+76900f1b	Back
+522d9f57	Play a test sound
+c3fb2fec	HackFix changed something in the EFI
+69efc91d	HackFix tried a solution, and it is active now
+85d38806	Eject the drive safely, restart and start from it. If the problem is still there, come back here and press Still broken.
+0bf97eb0	Restart and see. When you open HackFix again, it asks whether the problem is gone.
+f0c4f666	See now. Is it solved?
+a64d06bd	It works
+f18a3e8f	Still broken, try the next one
+fc94cd7f	Still broken, try the next one ({1} left)
+b987d029	Last time we tried a solution for “{1}”. Is it solved?
+45989de4	Details
+b98538fb	No ready solution is left
+ea34b052	Try them all again
+04425a5a	Write a message for an AI
+c1628643	Undo the last change
+d9d895f7	The last change was taken back. Restart.
+aed67af2	Good. The change stays.
+19766ed6	Cancel
+26a52cb7	Step {1} of {2}
+6bf4675e	Try this fix
+5c94fc64	List of solutions last updated {1}
+afcc9b46	A newer HackFix is out ({1})
+a661fde2	Cancelled. Nothing changed.
+b2f2595c	Could not mount the EFI partition.
+df70473a	No OpenCore on this partition. Try another.
+11959faf	Not enough space on the EFI partition. Nothing changed.
+0055b848	The EFI changed outside HackFix. Open it again.
+2a62775b	OpenCore files are missing on this partition (OpenCore.efi or BOOTx64.efi).
+e0f36bfd	Something failed and the original files were put back.
+78e367c2	That backup matches what is installed.
+13530a62	That backup belongs to another EFI partition.
+32c301b2	A download failed its checksum and was rejected. Try again.
+d2d2ec67	No internet, and this fix needs a download.
+c3a2646d	Boot & install
+34e108c0	Display
+bc1b8890	Audio
+a2776d5f	Keyboard & touchpad
+d7015ba1	Power & heat
+d466bcf5	Sleep
+1744b964	Network
+26d8951c	USB & storage
+eea6fa4b	Apps & system
+bc1d5dea	Alongside Windows
+775ba637	Fix everything ({1})
+d621d619	Fixed by Fix everything
+c27789cf	Waiting for a restart
+e70f1ec3	Restart to finish
+01d8a5af	The changes are written and take effect after a restart. Open HackFix again afterwards and it checks the machine once more.
+1246fc93	Fixed
+d96729fe	Nothing needs changing.
+73d6a573	Restart to use the changes. If something goes wrong, press Undo the last change.
+4e55ecd1	macOS started from the USB drive
+ea3b6ebb	Without the drive this machine cannot start macOS. Move it to the disk ({1}) so it starts on its own. The Windows files are not touched, and the drive stays as it is for emergencies.
+0011db2a	Move it to the disk
+bb2db4db	Installed. Restart so the graphics driver takes over.
+5ac7c4c7	Your machine
+1c917afc	Room for macOS
+3f3f044a	USB drive
+84ce5d81	BIOS
+569ca49f	Install
+f5b47a24	After installing
+32216945	Stuck?
+794ac081	Plug the boot drive into this machine and press what happened.
+364b5c4f	HackFix is not affiliated with Apple. The macOS licence allows it on Apple hardware only; the decision is yours. The app writes only to the USB drive you choose and changes nothing in Windows unless you press the button for it.
+25b987e4	Reading your hardware…
+6e60dc6d	Best for this machine
+cfb8b2b8	The verdict on your machine
+d6e6cdd8	Project page
+83b79414	Read more
+f791f05a	Graphics through an experimental driver
+c521a077	HackFix knows every part of your machine and gives each one its driver by itself. There is nothing for you to choose.
+74e492d5	Before you start
+82cd8a1b	Things to know
+91739458	All parts and their drivers ({1})
+0a2fed88	Will work
+fb7099ad	Check again
+ada46f22	The rest is ready
+0ea59770	How?
+74e6353c	Turn it off now
+6f680c4f	If you agreed to the Windows prompt, it is fixed. Restart.
+5cc3deb4	If you agreed to the Windows prompt, it is off now.
+7984adea	Open BitLocker settings
+063ae24a	Fix the clock
+2778db74	Open Disk Management
+21337c1c	No choice here is final. The Mac edition shows the same ones.
+da2dcfb4	macOS version
+91f28645	Best for you
+8513528f	Will not work
+78bb971c	Everything supported
+88d7de5c	1 thing needs attention
+638bf5db	{1} things need attention
+cf0163d4	Reset everything to the best settings
+6cd984a2	You changed the choices under For experts.
+b67f6b69	The boot files (EFI)
+67e00f07	Build the EFI only
+d836c4f9	Ready for macOS {1}
+e9a6aad3	Everything that was added for your machine
+4976b1b8	Prepare the USB drive
+d87c610e	Plug in a drive of 4 GB or more and press the button. HackFix prepares the boot files for your exact hardware, downloads macOS from Apple itself (about 800 MB) and copies everything. Files already on the drive stay.
+a35c1d8b	Prepare everything for me
+723be831	Waiting for a USB drive…
+a5fcf859	This drive will be used
+8f1810a5	There is more than one drive. Choose one.
+3619c6c8	Format it
+e0071dc6	This drive has to be formatted first, which erases everything on it.
+b5275bb4	Windows opens its format window. Choose FAT32 and press Start. Close it when it is done, and the app goes on by itself.
+eab3112f	This drive is over 32 GB, and Windows cannot format it the way it has to be. A drive of 32 GB or less is easiest. Or get Rufus: under Boot selection choose Non bootable, under File system choose Large FAT32, and press Start (this erases the drive).
+de82b7c1	Copy only the EFI to the drive
+a5c64cbf	The drive is ready
+4cd25cd4	It holds the boot files, macOS, the Mac edition of HackFix and the guide. Leave it plugged in.
+ff2560f2	Save the guide for your phone
+c19e495c	You leave Windows from here, so keep the guide with you: save it and send it to your phone.
+24fc0764	BIOS key
+75b11f3e	Boot menu key
+1ff57a29	Next
+db379caf	Change the EFI on the drive
+9a5db134	Changes are written straight to the drive, with a backup kept on this PC.
+81f383c6	Connect the drive that holds the EFI and press Open EFI.
+82e0cb43	No drive with OpenCore found
+a1e98300	This EFI was built for another machine. Fixes that depend on the hardware will not suit it from here.
+45d43534	Type a word from the last text on the screen, or what happens.
+a3e0a5dc	The newest macOS for this Mac
+bf7d830b	On it now: macOS {1}
+a4028074	This Mac has the newest version
+4723c629	Asking Apple for the exact release…
+2c579ba0	Running now: {1}
+70ddfe44	There is no macOS partition on this disk. Back to macOS, below, shows how to bring it back over the internet.
+c9db81bd	On the disk of this Mac
+aed6b7aa	macOS
+d598026a	Windows
+4828e602	Linux
+4549d6ec	Unused space
+1468f40a	A system inside a program
+35d23afa	{1} free
+eba13ad0	Linux starter
+48951459	Linux boot files
+c3812fc4	Remove
+219b4933	Give it to macOS
+fb0d95c2	What would you like to do?
+76e4730b	Install Windows
+195fefeb	Install Linux
+56669a0a	Remove Windows
+eab15c3d	Remove Linux
+248c83cc	Back to macOS, or get the newest version
+14298ae7	Works on this Mac
+ad3d782b	Works, but take note
+c551c456	Inside macOS only, not next to it
+a4e5e61d	Not possible right now
+d2d6de1a	Take note
+51d7fc56	Good to know before you start
+1de3df70	Steps
+bcc3fdb9	Official page
+f7ed9d4e	Save the steps as a file
+edef7b6a	Send it to your phone; this Mac will be busy while you follow the steps.
+44fc24dc	Open Boot Camp Assistant
+72ba567f	Open Disk Utility
+1ecd5714	Open Startup Disk
+6ed29f4a	Open Software Update
+c73ed300	Open the installer
+ee964622	Open the Asahi installer
+3d0395b7	Prepare the Linux drive
+f4556310	Make a macOS drive
+3273c402	Download it
+20436ed3	There is no Linux on the disk of this Mac.
+201b12c6	Windows was not found on the disk of this Mac.
+5cbd3a14	This is erased for good
+75a263b0	{1} go back to macOS. macOS itself and your files there are not touched.
+f7db86cd	{1} are freed, but another partition sits between them and macOS, so they do not join it by themselves.
+6bf293ea	The small Linux boot files are taken off the shared EFI partition, after a copy is made.
+3a3edc31	I have a backup, and I know that everything on Linux is erased
+ca1520bd	This is new, and so far tested on simulated disks only. Do not start without a backup.
+1dfc82a6	This Mac starts another system by default. Open Startup Disk, choose Macintosh HD, then come back and press Scan again.
+de7e8d5c	This Mac runs on battery. Plug in the charger first.
+c2fee27e	Choose the drive
+d4e4143c	No drive found. Plug one in and press Look again.
+d36feef0	Look again
+fca1a5ad	empty or without a name
+a174e857	I know that everything on the drive is erased
+57882ac4	Erase the drive and prepare it
+03510c13	{1}: about {2}, from Apple into Applications.
+a78d81d0	Linux is gone
+15cbe0e3	macOS got {1} back.
+dfb36602	The space went to macOS
+11528956	The installer is in Applications.
+3961b9ec	The macOS drive is ready. Plug it into the Mac you want to install on. Apple silicon: hold the power button and choose it. Intel: hold Option (Alt) while starting and choose it; from 2018 on, first allow external boot in Startup Security Utility.
+2a00ebb0	The {1} drive is ready and checked. Go on with the next step.
+671e58e6	Download macOS first (the step above).
+15c5c6cd	This computer is not made by Apple. Which kind is your Apple computer?
+e4cfbe4c	Apple menu > About This Mac. If it says Chip, it is Apple silicon; if it says Processor, it is Intel.
+af033024	Apple silicon (since late 2020)
+1dc07a0f	Intel, 2018 to 2020
+b01a4a13	Intel, before 2018
+a11a6633	On the Mac itself, open the Mac edition of HackFix; it does these steps for you.
+4790d6a0	Go to the Hackintosh page
+6f2aa648	HackFix is not affiliated with Apple, Microsoft or Asahi Linux. Apple's program does the partitioning for Windows, and the official Asahi program installs Linux on Apple silicon. HackFix itself deletes Linux partitions only, after you agree.
+17e462ed	What HackFix is
+a40e433b	HackFix is a free, independent program. It does not belong to Apple, Microsoft, OpenCore, Asahi Linux or any other company, and none of them has reviewed or approved it. Names and trademarks belong to their owners. You may use it, and pass it on unchanged, free of charge.
+e56f03ac	macOS and Apple's licence
+c681c42e	Apple's licence allows macOS to be installed on Apple computers only. HackFix contains no macOS files; it downloads them from Apple's servers when you ask. Installing macOS on any other computer is your own decision and responsibility, so find out what the law says where you live.
+703e5c7d	No warranty
+09a1a9f6	The program is provided as it is. It may not work on your computer, and a wrong step can leave a computer unable to start or lose files. As far as the law allows, the people who made it are not liable for lost files, damage or any other loss that comes from using it.
+81e44126	Make a backup first
+8af9d528	Before you change anything, copy your important files to another disk and have a way to bring your system back. HackFix backs up the boot files before it changes them, but it does not back up your own files.
+2ecf8975	Things that erase
+bf390adf	Preparing a USB drive, formatting, partitioning a disk and removing a system all erase data for good. Check the name of the drive or partition before you agree, because what is erased cannot be brought back.
+c59824a5	Parts that are still experimental
+8e34848d	Anything marked Experimental may not work or may cause new problems. If you depend on a computer for important work, do not try it there.
+bd8901cd	Programs made by others
+8e637145	HackFix downloads programs such as OpenCore, drivers, macOS and Ubuntu from the people who publish them, and starts programs such as Boot Camp and Asahi. Each has its own licence and terms, and it is you who agrees to them.
+5b7021bf	Your own computers only
+3bbf90f7	Use it on a computer that is yours, or whose owner has agreed. Do not use it to get past a lock such as Activation Lock or a BIOS password, or with a serial number that belongs to someone else.
+2d90c27c	The warranty of your computer
+0beb0d79	Changing BIOS settings or the system can affect the warranty of the computer. Ask its maker first if the warranty matters to you.
+d2a7115d	Your privacy
+16c64fea	All checks happen on your computer. There is no account and no tracking, and the results are not sent to anyone. The program goes online to download what you ask for and to look for newer solutions and versions; those sites see your IP address, as with any download. The message for an AI is written when you ask for it, and you are the one who sends it.
+269416dd	Your agreement
+13ff9c2f	By pressing Enter HackFix you confirm that you have read these terms and agree to them. If you do not agree, quit the program and delete it. If you are too young to agree on your own, have a parent or guardian read them and agree. If the terms change, the program asks you again. If the languages differ, the English text applies.
+06657cc0	Still preparing in Windows
+376b938d	The machine does not start from the USB drive
+f5738538	The OpenCore menu is missing or incomplete
+aac8e3d3	It stops on text or the Apple logo while starting
+21e3bb70	It keeps restarting by itself
+f766c211	A problem inside the macOS installer
+8400b1a3	Windows or the menu misbehaves after installing
+4cf6bb6f	macOS runs but something does not work
+cc728431	Something else
+3d3bcc37	There are no changes in this answer. It needs a part that starts with HACKFIX and ends with END; ask the AI to write it.
+179c4ba1	Line not recognised and left out: {1}
+208efc3b	The answer has a HACKFIX part, but no change in it is recognised.
+5523b596	Every ready fix for sleep is in place. What is left is most often the USB ports, which need a map that only you can make, once: open the USBToolBox tool in Windows, plug a drive into each port in turn, and it gives you UTBMap.kext. Put that in EFI/OC/Kexts, open HackFix and, under For experts, choose Register kexts you added yourself. The tool: github.com/USBToolBox/tool
+9fe82572	Windows starts at once, or the machine does not see the drive
+c4a73d7b	Shut down fully (hold Shift while choosing Shut down), then turn the machine on while tapping the boot menu key.
+e4d0a22f	Choose the drive marked UEFI.
+991856e7	Not listed? Try another USB port on the machine itself, not a hub, and check that Secure Boot is off in the BIOS.
+5d73ab84	This comes from the BIOS settings, not the EFI. Go back to the BIOS step and check it line by line.
+289e9413	The menu appears but macOS or the disk is missing
+2bf8a272	Press Space in the menu; some entries are hidden.
+8f4bf1e3	It stops at a lot of text or at the Apple logo
+2c40393e	Wait 10 minutes first. Long pauses are normal, above all the first time.
+161f67ca	None of these
+395dc357	The screen goes black and stays black
+141d21a1	With an external monitor, try another cable or port (DisplayPort rather than HDMI).
+e55ebadc	On a laptop, turn the brightness up and look closely: the picture may be there but very dark.
+86f8a160	A prohibited sign 🚫
+e7b2b650	Move the drive to another USB port. USB 2.0 ports (the black ones) work best.
+6244eca3	While installing, the machine restarts 3 or 4 times, which is normal. Each time start from the drive and choose macOS Installer.
+31ad83f1	The installer does not see the disk
+6f5c2b19	In Disk Utility choose View > Show All Devices.
+eb4955a3	In the BIOS the disk mode must be AHCI, not RAID, VMD or Optane.
+8af1caeb	The installer says there is no connection
+e91a5394	Wi-Fi does not work while installing. Use a network cable, or an iPhone on a USB cable with Personal Hotspot on.
+179cdc05	If you are connected and still see it, the clock is wrong. Open Terminal from the Utilities menu and type: sntp -sS time.apple.com
+9cd20b8d	If the network card itself does not work, a USB Ethernet adapter (AX88179 or RTL8153) needs no driver.
+0c08def0	No sound
+52f1aae9	Open System Settings > Sound and check that the speakers are chosen and not muted.
+aa402617	Your audio chip has no working driver for now. USB and Bluetooth audio work at once without one.
+0ea777c5	The microphone or the headphone jack does not work
+a072b8ea	The microphones of recent laptops usually have no macOS driver. A USB microphone or a Bluetooth headset solves it.
+c3df7dd1	The brightness does not change
+c51640bd	The keyboard or touchpad does not work
+44196e34	Plug in a USB keyboard and mouse to carry on until this is solved.
+d953d158	It wakes up right after going to sleep
+e26b19d8	It never goes to sleep, or stays hot while asleep
+b98a8642	Close your apps, unplug everything from USB and choose Sleep from the Apple menu. If it sleeps now, an app or a USB device is the cause.
+b7b2d65d	It restarts or shuts down while asleep
+17075752	The screen stays black after sleep
+74df5a38	Everything is slow and nothing is transparent
+4c997c4d	This means the graphics driver is not running. Keep the boot drive at hand: if the screen goes black after a try, start from the drive and press Undo the last change.
+6cbda02b	Wi-Fi does not work
+3fa93de0	With Intel cards, open the HeliPort app; it shows the networks.
+93be547d	A card that is neither Intel nor Broadcom has no driver. Use an Intel card, a cable, or a phone's connection over USB.
+0005089c	Bluetooth does not work
+a2cad501	Shut down, unplug the power for a minute and start again. If it still fails, the card probably has no driver, and a cheap USB Bluetooth adapter solves it.
+52a8f0cb	A USB port does not work
+22e59fea	The App Store or iMessage refuses to sign in
+a49b0fe8	These keep the machine awake right now, so close them: {1}
+42aaa10b	Plug the boot drive into this machine and try again.
+d52c3455	More than one drive with OpenCore is plugged in. Leave only the boot drive.
+1cc48a6b	It is not clear which EFI partition the machine started from. Open it yourself under For experts.
+16bdbafd	Every solution I have for this has been tried. Write the AI message below: it holds every detail of your machine and everything that was tried.
+dd41f0fd	Before going back to the start
+ca3a4522	There is no backup of this EFI.
+861686ad	The right disk is not clear. Move it yourself under For experts.
+7eab17a3	Downloading OpenCore {1}
+d4bce923	Official OpenCore {1} with the drivers {2}, OpenRuntime and ResetNvramEntry
+a5f976b3	Mac model: {1}
+ea3a22af	This machine's ACPI tables could not be read, and an EFI made without them may not boot. Close the app and open it again.
+ddf57234	the EC device under the name macOS looks for
+266fa235	USB port power
+5eb67394	the processor cores listed the way macOS reads them
+6034a2a4	processor power management
+044fe6ea	the system clock macOS needs
+917245b1	working NVRAM on Intel 300-series boards
+de820536	backlight control
+614d875b	wakes the I2C touchpad the way Windows does
+bf410f41	the management engine that Intel graphics need
+98d94f75	Essentials
+e0bb5a27	Run Intel Xe graphics (WhateverXe)
+0979022a	USB ports before mapping
+b5a682a9	Register kexts you added yourself
+5722cd65	Every kext in the Kexts folder is already registered
+ecf64836	{1}: its Info.plist is missing or damaged
+4f1ffaae	Register {1}
+c8f86959	cannot run together with {1}
+0faf665a	the real port map is in place
+6d02a542	Stop MacPro7,1 panics on AMD
+5318ca32	This fix is only for AMD processors
+e54269d5	Add {1}
+29426799	conflicts with VirtualSMC
+f961bb4d	conflicts with the other audio driver
+d20c9305	must not be used on macOS 12 and later; it breaks Bluetooth
+981c3d9d	BrcmPatchRAM3 replaces it
+79da0170	BrcmFirmwareData replaces it
+aa920e56	AirportItlwm is the one in use
+e0b460ee	conflicts with itlwm
+7950ba55	is for laptops only and causes trouble on desktops
+28bdd87e	is for Intel processors only
+6ea1cbac	RealtekCardReader replaces it
+d9aaafc7	Kexts that conflict with each other
+5d856963	An essential kext is missing
+23a27058	Lilu and VirtualSMC must be there and enabled; without them macOS does not start, or most plug-ins stay off.
+5687b508	Kexts in the folder that are not registered
+be125ff3	They are in EFI/OC/Kexts, but OpenCore does not load them: {1}. If you added them, register them.
+dab271cc	Lilu is too old for macOS 26
+07297f9d	You have {1}.{2}.{3}; 1.7.1 or newer is needed, or every plug-in that relies on it stays off.
+a5d93e27	XhciPortLimit is on
+cfc2b0f8	Since macOS 11.3 this quirk causes boot loops and USB trouble. Turn it off and use a port map instead.
+6b6037c9	Graphics are held in safe mode
+1ca928b0	A boot argument turns acceleration off. It is meant for diagnosis only.
+f16c6631	A supported card is being hidden
+972d4f24	{1} ({2}) is supported, but -wegnoegpu hides it. Remove that argument to use the card.
+a6a5a635	This Mac model is older than the system
+bbfa19aa	{1} stops at macOS {2}, so updates won't appear. Either pick a newer model with a new serial from the guide, or use this fix.
+5c9d275e	Updates may not appear
+0d21b2b6	{1} needs RestrictEvents and SecureBootModel off since 14.4 to be offered updates.
+4f5c87de	The serial number is still the sample one
+7ad8448d	iMessage, FaceTime and iCloud will not work. Make your own from the guide; HackFix does not generate serials.
+dacdfd3e	ROM is still the sample value
+4ad8b5b8	Put your network card's MAC address there for iMessage.
+3bae8b76	The SMBIOS setting is only half done
+fead9bf9	UpdateSMBIOSMode = Custom needs CustomSMBIOSGuid as well.
+e91dac97	A laptop posing as a desktop Mac
+eec67405	{1} can hurt power management. The guide lists the best match for your processor.
+dc54a402	System Integrity Protection is partly off
+50248927	Value 0x{1}. Normal if you use OpenCore Legacy Patcher; otherwise 00000000 is safer.
+78dd1dbb	OpenCore does not show every disk
+b9042cbc	If a disk or USB stick is missing from the boot menu, the fix shows them all.
+c5f16448	OpenRuntime.efi is not enabled
+21c7b612	Most machines will not boot without it. Add the one from your own OpenCore version.
+bd21e52e	There is no HFS+ driver
+5553c9b1	Without it you can't boot a macOS installer USB.
+4a746338	More than one SSDT-PNLF
+016e09d8	Keep only one enabled, or backlight control can fail.
+d660d21a	Protection from sleep panics is off
+6ea451a2	Turn it on if panics happen while sleeping or shutting down.
+b21640b0	The core count is wrong
+cb468f07	The patches say {1}; the processor has {2}.
+f178b8d5	Kexts in the folder that are not listed
+d0e2c4da	The files are there, but OpenCore does not load them.
+86f25b06	{1} is already there and enabled
+5717167f	{1} is already there
+6c558d5c	Enable {1}
+066237c9	Disable {1}, its files are missing or damaged
+3a26c68d	Disable duplicate {1}
+f651e7bb	Put kexts in dependency order
+076137a2	Disable {1}, its file is missing
+09590ba8	config.plist has no {1} section
+eba19b6c	Driver {1} is missing
+2a0d3bdc	Disable {1}: {2}
+031afa7f	Set up Intel graphics acceleration
+2c4ee104	Hide the unsupported graphics card
+e7c28da6	Run the AMD card under a supported ID
+0d0e8d3f	Fix the black screen on AMD Navi cards
+b0572119	Bring the screen back after sleep (Intel)
+2c0d0547	Fix a stuck or black backlight (Intel 7th to 10th gen)
+e2b914fb	Allow 4K on Intel graphics
+f806b35f	Stop panics with a 4K laptop panel (Intel)
+1473d859	Set up Ice Lake graphics
+b65d54bb	Work around low graphics memory in the BIOS (Intel)
+79e613e2	No Intel GPU was found in this machine
+97c77fea	Leave graphics safe mode
+e1933c5d	Enable backlight control
+09f88ba2	Enable brightness keys
+015a118d	Enable audio
+bf147788	Choose your audio codec and layout first
+cb54e92f	Bring audio back on macOS 26
+4d26e33f	This fix is only for macOS 26
+5f0f4848	conflicts with SimpleHDA
+02eb5526	the generic mode does not need it
+b059a534	Show the battery
+c374183f	This is a desktop and has no battery
+f8921439	You use FakeSMC; replace it with VirtualSMC by hand first
+4ae40e3f	PS/2 keyboard and touchpad
+3e53716b	I2C touchpad
+33577fdd	ELAN touchpad (I2C)
+9eb99949	Synaptics touchpad (I2C)
+b275c64e	VoodooRMI replaces it
+976bda79	Synaptics touchpad (SMBus), such as ThinkPads
+1b2677ed	Intel Ethernet
+804852b2	Intel I210/I211/I350 Ethernet
+0e0faa23	Intel I225/I226 Ethernet
+6f60b24f	Intel 10Gb Ethernet
+48f4f4f1	Realtek Ethernet
+264b0ddb	Realtek 2.5Gb/5Gb Ethernet
+fea69af1	Atheros/Killer Ethernet
+e4d00c6d	Aquantia 10Gb Ethernet
+c5a66efc	Mark Ethernet as built-in
+66a67943	Intel Wi-Fi
+fc69d140	Broadcom Wi-Fi
+422c56f6	Intel Bluetooth
+9504ec96	must not be used on macOS 12 and later
+2a7dd00a	Broadcom Bluetooth
+dbcf478f	Stop waking right after sleep
+940f2b99	NVMe power and stability
+5f035d31	Enable TRIM on SATA SSDs
+6885e1a9	Speed up boot with an SSD
+d4d9ef0c	Skip the TRIM pass at boot
+43a187a8	Show a missing SATA drive
+32bea704	Realtek card reader
+07194024	SDHC card reader
+36a06a12	Turn off XhciPortLimit
+beec36d8	Make macOS updates appear
+98e1e21f	Hide the memory warning (MacPro7,1)
+5a4d30d3	Real processor name in About This Mac
+e680a166	Sidecar and AirPlay on older models
+8ae8471c	Support a CPU without AVX2 (macOS 13 and later)
+64a63ca0	Temperature and fan readings
+addaa524	Ryzen power and temperature
+d47737aa	Refresh the AMD processor patches
+fb8c2e93	Synchronise the CPU clocks
+d0d32b5f	Intel CPU power management
+ba5ab00f	Enable NVRAM on Intel 300-series boards
+931df092	Stop the BIOS resetting itself
+21e782e2	Stop panics while sleeping or shutting down
+74749c21	Turn off conflicting kexts
+43cdcfde	Show every disk in the boot menu
+d4df8a24	Turn Vault off
+2ecbdaca	Turn SecureBootModel off
+3007a1d6	Get past PCI configuration
+eff669e9	Make USB work during boot
+51446948	Hide the Mac identity from Windows
+0fda0726	Mac identity is shown to macOS only
+de0da6c3	Clean boot screen
+772dc6ec	Show boot text to find the fault
+401b3160	Update kexts
+d71eb898	Repair config.plist
+3d8c3b5a	SimpleBCM includes it
+de1ac0e4	Stop blocking IOSkywalkFamily
+1d446a54	This firmware doesn't use the method this fix changes, or the fix is already in place
+cce86efd	Rename {1} to XPRW
+5f613aec	The number of processor cores is unknown
+59d38cf0	New AMD patches: {1}, core count {2}
+b2977e46	Update {1} from {2} to {3}
+e8771073	All known kexts are up to date
+f497419b	macOS has no driver for this Intel GPU
+3aa54e38	{1} graphics are not supported on this macOS. Use an older version or OpenCore Legacy Patcher
+4e1527b0	This generation has to be set up by hand from the guide
+7672bef0	Properties of {1}: {2}
+2eccc026	No card here needs this change
+ef22ecc7	The card's position on the board is unknown, so this can't be written
+9fbf10aa	There is no card to hide
+58c6a2c0	The other way: on the Windows disk (only if you are at home with commands)
+6608216a	They could not be read from Windows, and a correct EFI cannot be built without them. Close the app and open it again.
+d78f5a73	ACPI tables
+787aef1e	Boot mode
+b72833c8	Windows runs in UEFI mode.
+d86e513b	Windows is installed in the old Legacy mode. OpenCore needs UEFI. To install on the same disk, convert it first; your files stay.
+fdae5050	Back up your important files first.
+bc83e9e2	Open Command Prompt as administrator and check that the disk can be converted:
+1762b453	If it says Validation completed successfully, convert it:
+c80834be	Enter the BIOS ({1}), set the boot mode to UEFI and turn CSM off.
+5604a42d	BitLocker encryption
+b0bac2ea	The Windows drive is encrypted. A BIOS change can make Windows ask for a long key, and without it your files stay locked.
+ffa12270	Open the guide below and photograph or write down your recovery key.
+4316fdcc	Open Command Prompt as administrator, turn encryption off, and wait until it finishes (it can take an hour or more):
+c35fc8ef	This shows its progress. Go on when it reads 0%:
+c1fc792d	Off.
+97c7c1a0	Its state could not be read. Search Windows Settings for Device encryption or BitLocker, and turn it off if it is on.
+c1dc83ab	On. Windows then only half shuts down, which upsets Wi-Fi, Bluetooth and shared disks when you switch to macOS.
+861c6ea0	Open Command Prompt as administrator and type:
+259538c8	On. It must be turned off in the BIOS for OpenCore to start. Turn BitLocker off before it.
+f21b4b9b	The disk controller is in RAID or VMD mode, which macOS cannot see. Switch to AHCI in this order so that Windows keeps starting:
+844c28c5	Disk mode
+02837433	Restart into the BIOS ({1}) and set SATA Mode to AHCI, or turn Intel VMD / RST off.
+202af21f	Windows starts in Safe Mode. Open Command Prompt as administrator, type this, then restart:
+c3963aed	Memory
+ceb5cecb	{1} GB. macOS needs at least 4.
+dae9985e	{1} GB. It will run, but 8 or more is far more comfortable.
+0bb669e7	{1} GB.
+7ee2c945	There is a second disk besides the Windows one ({1}, {2} GB). That is the easiest and safest place for macOS.
+4aba6d5d	The disks could not be read. At least {1} GB is needed.
+dd4e42f0	Only {1} GB is free on the Windows disk, and macOS needs at least {2}. Free some space or add a disk.
+bf1f752a	There is room on the Windows disk, but its EFI partition is {1} MB and macOS needs 200. The steps to enlarge it are under macOS next to Windows.
+567f4eae	There is room on the Windows disk ({1} GB free).
+7a5ab307	macOS next to Windows
+ad428611	You have a second disk, so macOS gets it to itself and Windows is not touched.
+709d371e	Move anything important off {1} ({2} GB); it will be erased completely.
+acd994e0	While installing, pick this disk by name and size in Disk Utility and Erase it: APFS, with the GUID Partition Map scheme.
+d774855a	If you worry about erasing the wrong disk, unplug the Windows one until the installation is over.
+d7a2f48b	Both systems will share one disk. Do these steps in Windows before installing, and first back up your important files to an external drive.
+15eb1a78	The easiest and safest way is to give macOS a disk of its own. Sharing the Windows disk takes difficult commands, because its EFI partition is {1} MB and macOS asks for 200.
+26d7570b	Add a second disk ({1} GB or more, ideally an SSD). If there is no room inside the machine, an external SSD on a USB 3 cable will do.
+7fdfef35	While installing, pick this disk by name and size in Disk Utility and Erase it: APFS, with the GUID Partition Map scheme. Leave the Windows disk alone.
+8679f6e0	Back up your important files to an external drive first.
+1740f3f6	This disk is MBR. Convert it to GPT first (see Boot mode in the machine check).
+df27e328	Open Disk Management (Windows + X).
+aed9fb96	Right-click C:, choose Shrink Volume and type the space for macOS in MB ({1} GB = {2}). 100 GB or more is better.
+b7e9cd74	Make a larger EFI partition in the space you just freed. Open Command Prompt as administrator and type these lines one by one:
+41d092a0	Move the Windows boot files to the new partition:
+cf8900f7	Check that the device line now reads partition=S:
+3ffbda3c	Restart. If Windows starts normally, delete only the old one (type System), because two of them cause trouble. X is its number in the list; check the size twice. This is the riskiest step here: if you are not sure, leave it and ask someone who knows.
+7cc57234	In Disk Management, right-click the free space and make a New Simple Volume. Choose exFAT and name it MAC so you can recognise it while installing.
+f2319f28	While installing, select only MAC under the disk in Disk Utility and Erase it as APFS. Never erase the whole disk; that would wipe Windows.
+5414bb97	If the clock is wrong after switching systems later on, come back here and fix it.
+893c2e9b	After installing, the OpenCore menu offers macOS and Windows at every start. If Windows starts by itself, put OpenCore first in the BIOS boot order.
+ff7b4836	BIOS settings
+57e7bd17	Turn the machine on while tapping {1}. Names vary between machines; skip any option you cannot find.
+32978681	Turn off: Secure Boot
+f03be50f	Turn off: Fast Boot
+aefea563	Turn off: CSM or Legacy Boot, and use UEFI only
+ce2d16b4	Turn off: IOMMU
+04935d65	Turn off: VT-d (leave it on if your network card is an Aquantia)
+1c1e84de	Turn off: CFG Lock, if it is there
+7d6b61b6	Turn off: Intel SGX and Platform Trust
+246a9189	Turn on: Above 4G Decoding and Resizable BAR
+6cf6513e	Turn on: Above 4G Decoding, and turn Resizable BAR off
+7bb4ae2f	Set SATA Mode to AHCI{1}
+b567e490	Set DVMT Pre-Allocated to 64MB or more, if it is there
+a1274ff4	On Acer: set a Supervisor Password first so Secure Boot can be changed, and turn on the F12 Boot Menu
+15a2cc8e	Save and exit (usually F10).
+d1fced39	Installing macOS
+4b21ced2	From here you are outside Windows. Keep this page on your phone or photograph it: the same guide is saved on the drive as HackFix-Guide.html.
+873a02ef	Connect a network cable, or an iPhone sharing its connection over USB. The installer downloads about 13 GB from Apple.
+e56233af	Leave the drive plugged in, turn the machine on while tapping {1}, and choose the drive (the entry marked UEFI).
+4be9a122	The OpenCore menu appears. Choose macOS Base System, or the entry ending in (dmg).
+52308657	A lot of text appears. That is normal and can take 10 minutes. If it stops for longer, photograph the screen, go back to Windows, open HackFix and press Stuck?
+3698d8dc	Open Disk Utility, choose View > Show All Devices, and prepare the space as described under macOS next to Windows. Quit it when done.
+71d296fd	Choose Reinstall macOS {1} and continue.
+a5ba56bd	The machine restarts 3 or 4 times. Each time start from the drive and choose macOS Installer; once that is gone, choose the name of your macOS disk.
+4639b486	On the first start, skip the Apple ID step and do it later.
+1faab4bf	The Mac edition of HackFix is waiting on the drive. It takes over from inside macOS.
+5eca8d31	Open the drive in Finder, double-click HackFix-Mac.zip, move HackFix to Applications and open it.
+67eb9793	It tells you that the machine started from the drive. Press Move it to the disk, so it starts without the drive from then on. Keep the drive for emergencies.
+bc67c1ba	Press Fix everything if it is there. If something does not work (sound, brightness, touchpad), press it in the list and the app tries one solution after another.
+19a41535	Optional: if a USB port is slow or dead, map the ports with the USBToolBox tool in Windows. It produces UTBMap.kext: put that in EFI/OC/Kexts on the drive, open HackFix and, under For experts, choose Register kexts you added yourself.
+a9ae1868	iMessage and FaceTime need a serial number of your own. HackFix does not make them; the guide explains how.
+ba9a21bc	For Wi-Fi, get HeliPort on the Mac; it lists the networks.
+3862f3e9	On AMD, refresh the AMD patches from the app before any major macOS update.
+9a9fe7ad	(first follow Disk mode in the machine check, or Windows will not start)
+06edbbc5	Another task is running; wait for it or cancel it
+d353a99e	Cancelled
+880f1532	conflicts with {1}
+2304b103	New drivers for parts of this machine
+6e39c2be	There is no new driver for anything in this machine
+d37d536f	{1} has to be running first. Add it to the EFI and restart.
+a1a0fe1f	This driver does not support your version of macOS yet ({1}).
+48c71a5d	Update macOS first: open System Settings > General > Software Update. The driver needs {1} or later, and this is {2}.
+53c252fd	Downloading: {1}
+6d5ff054	Installing. macOS will ask for your password.
+b93a0d64	The terms have changed. Open the page again and read them.
+363b09e5	This language is not available
+19573d0d	Tap to click
+a46e8f8d	Use F1 to F12 as standard keys
+b4ea1135	Scroll the way Windows does
+0e47ee7f	Repeat a letter while its key is held
+3fe63e78	Restart audio
+0e5923b2	Restart Bluetooth
+3e94be7c	Set the clock from the internet
+7a4e51f8	Clear the DNS cache
+fc445a85	Rebuild the Spotlight index
+42e9f498	Reset network interfaces
+0bca1f16	Fix sleep settings
+24dcb0c4	No sleep setting needs changing
+20b8da4d	Boot Camp Assistant is not part of this macOS
+de190415	Download macOS first
+0887d93e	That project is for Apple silicon only
+9b7cde9a	Linux cannot be installed on this Mac yet ({1}). The Asahi Linux project is working on it, without a date.
+0d8f9410	Update macOS first: it takes 13.5 or later.
+4d4d2132	Plug in the charger first. If the battery runs out halfway, the Mac may not start.
+0ea17e53	This Mac still starts Linux by default. Make macOS the startup disk first, then remove Linux.
+fdcca4e6	The partitions changed since they were checked. Scan again.
+6bb34835	There is no free space next to macOS
+90d0d892	Apple offers no full installer for this Mac here. Use Software Update, or the second way below the steps, which gets the right version straight from Apple.
+39a2ea8e	Still waiting for Apple to name the newest version. Check the connection and try again in a minute.
+d632d3de	macOS needs {1} GB of free space to download
+fa2b933a	Downloading macOS {1} {2} from Apple
+3332dd07	The download ended, but the installer is not in Applications. Get macOS {1} from the App Store instead.
+961993ae	The drive is too small. It takes {1} GB or more.
+77ad1c6d	Apple silicon cannot start Linux from a USB drive. Use the Asahi installer.
+e976eee1	Looking up the newest version
+8026fd5d	Downloading {1}
+efc9ae05	The download needs {1} GB of free space on this Mac
+bee5febc	Checking the download
+6a0b48d2	The download was damaged and has been deleted. Try again.
+690a0e4a	Windows and Linux on {1}
+fc9ef1e0	This is not an Apple computer
+6170f1c5	The partitions of the disk could not be read, so nothing will be touched
+1f7d7da4	There is no Linux on the disk of this Mac
+6cc2f8ca	macOS could not be made the startup system. If the Mac does not start it by itself, hold Option while starting, choose Macintosh HD, then select it under System Settings > General > Startup Disk.
+fe5ab9c5	The small Linux boot files stay on the EFI partition. They do no harm, but EFI Boot may still show in the Option menu.
+80a35ed1	Removing {1}
+67992b11	Partition {1} stays, because it may not belong to Linux alone.
+150998a3	Giving the space to macOS. The Mac may freeze for a while; leave it.
+b7d61952	The space is free, but macOS could not take it. Restart, open HackFix and press Give it to macOS. If it happens again, run First Aid on the Mac disk from Recovery > Disk Utility and try once more. ({1})
+1c68fffe	Stopped at {1} because the disk is not as expected. macOS itself was not touched. Scan again.
+379b34d1	the Linux boot files
+b6064b51	the Linux starter
+7d2a2845	The drive was unplugged or changed. Plug it in again and choose it once more.
+46c07e9b	the newest macOS for this Mac
+68fbd55f	Back up your files to an external disk first. On macOS: System Settings > General > Time Machine.
+24242baa	Installing Windows
+7f6a7440	Windows cannot be installed next to macOS on Apple silicon; there is no way to do that. What works: Windows 11 inside macOS, in a program, like any other window.
+a4c82fb7	Heavy games, and games with anti-cheat, mostly do not work
+b997af4e	Takes at least 8 GB of memory (16 is better) and 64 GB of free space
+897916af	The Windows licence is yours to buy from Microsoft
+7b84224f	This Mac has {1} GB of memory, so close other programs while Windows runs
+0d6d6f6a	Download VMware Fusion from VMware. It is free, and may ask you to make an account.
+fc2864d6	Install and open it, then press + and New.
+0c0a8b6b	Choose Get Windows from Microsoft. The program downloads the right Windows 11 by itself.
+2d185868	Follow the steps until Windows opens. If it says there is no internet, choose Virtual Machine > Install VMware Tools.
+1c9c989f	Other programs that do the same
+f2f2df80	Parallels Desktop: paid, and the easiest.
+d0253494	UTM: free, but slower with graphics.
+9834d75e	Goes next to macOS with Apple's own program (Boot Camp Assistant). You choose the system when the Mac starts.
+456e48e3	Apple supports Windows 10 only. Windows 11 is not supported on Intel Macs.
+295e82c2	Regular support for Windows 10 has ended; the extra security updates for consumers run until October 2027
+e7ea1d82	Takes at least 64 GB of free space, 128 is better
+307b057a	Touch ID and some trackpad gestures do not work in Windows
+108bb335	Windows is already on this Mac
+88937b0f	Linux is on the disk. Boot Camp refuses to work while it is there, so remove it first.
+c060ab7e	Only {1} GB are free. Make that at least 75.
+9c04b67b	Download Windows 10 from Microsoft: choose Windows 10, the language, then 64-bit Download.
+5025f918	Open Boot Camp Assistant (in Applications > Utilities) and choose the Windows file you downloaded.
+45ffb2e4	Drag the line between macOS and Windows to set the size for Windows. It cannot grow later, so choose well now. Press Install.
+becd7e8a	The Mac restarts into the Windows setup. Without a key, press I don't have a product key. If it asks for a partition, choose only the one called BOOTCAMP.
+792660ba	Once Windows opens, the Boot Camp window appears. Press Install: these are Apple's drivers for sound, Wi-Fi and the keyboard.
+42b67742	To choose the system, hold Option (Alt) while the Mac starts.
+e916a688	Installing Linux
+05912fae	Linux is already on this Mac
+c8472305	Goes next to macOS with the official installer of the Asahi Linux project. macOS stays, and has to stay.
+59e90b03	Works on M1, M2 and M3 (except the Mac Studio with M3 Ultra). M4 and later: not yet.
+91762b5c	Touch ID does not work, and external screens over USB-C are still in development
+2acdcfab	macOS must keep 38 GB free, on top of the space you give to Linux
+22cbfb41	On M3 the graphics are not accelerated yet, so they are slow
+ab1071d8	Only {1} GB are free. Make that at least 70.
+25923786	Open the Asahi installer. It runs in a Terminal window and asks for the password of this Mac (nothing shows while you type).
+5de8cea9	It asks what to do: type r and press Enter to shrink macOS and make room, then type the size macOS keeps.
+660236de	Then choose f to install into the free space, choose Fedora Asahi Remix, and a name.
+607f745d	At the end it shuts the Mac down. Read what is on the screen, and wait 25 seconds with the Mac off.
+d3ae8318	Press and keep holding the power button until Loading startup options appears, choose the new system, and follow what it says.
+b766de7d	To get back to macOS, hold the power button and choose Macintosh HD.
+5f06d427	Ubuntu next to macOS. HackFix downloads the version for this Mac and prepares the USB drive; you choose the space.
+74e05237	This Mac has the T2 chip, so it takes the Ubuntu of the t2linux project. In the regular one the keyboard and trackpad do not work.
+997a9e9b	Sleep and Bluetooth work on some models only
+06f3d8b7	Wi-Fi needs one step after installing (see below)
+80c7417b	On many Macs, Wi-Fi needs a cable or a phone connected by USB while installing
+bd4236fd	2016 and 2017 models have trouble with sound and sleep
+0ddae4e5	With {1} GB of memory, Ubuntu will be slow
+2b4c4473	Only {1} GB are free. Make that at least 50.
+74ca9e99	Prepare a USB drive of 8 GB or more. Everything on it is erased.
+d4db6b19	Make room: open Disk Utility, choose the disk of the Mac, press Partition, then +, and if asked choose Add Partition (not Add Volume). Name it LINUX, format ExFAT, and set the size (40 GB or more).
+b6b2bb32	Allow starting from a drive: shut down, then start while holding Command-R. In the menu: Utilities > Startup Security Utility. Choose No Security and Allow booting from external media.
+f1108dec	Plug in the drive and restart while holding Option (Alt). Choose the orange EFI Boot; if there are two, the one on the right.
+9a015cf2	Start installing Ubuntu. If it offers third-party software, tick it.
+c68f7f20	The most important step: when asked how to install, choose Manual installation. Never choose Erase disk; that wipes macOS.
+0a842e50	Choose the partition you made (you know it by its size and the type exfat), press Change, set Ext4 and mount point /. Leave the rest as it is and go on.
+05b7809f	Wi-Fi: once Ubuntu runs, open Terminal, type this line, then restart.
+ce739266	To choose the system, hold Option (Alt) while the Mac starts. Macintosh HD is macOS, EFI Boot is Linux.
+cb6f71f6	Removing Windows
+326a9e4f	Windows is a file inside a program here, so removing it is easy and does not touch macOS.
+e6dd1d96	Copy the files you need from Windows to macOS.
+aa273612	Shut Windows down from inside.
+3a371325	VMware Fusion: in Window > Virtual Machine Library, right-click Windows, then Delete, then Move to Trash.
+077bc6ea	Parallels: in the Control Center, right-click Windows, then Remove, then Move to Trash. UTM: right-click, then Delete.
+b1f2c166	Empty the Trash to get the space back. If you do not need the program either, drag it from Applications to the Trash.
+270fa19d	Apple's own program removes it and gives the space back to macOS. Everything on Windows is erased.
+57d09c16	Linux is there too. Remove it first, because Apple's program refuses to work while it is there.
+baa40cf4	You are in Windows now. Copy your files to an external disk, restart while holding Option (Alt), and choose Macintosh HD.
+2a5cc4ac	Copy the files you need from Windows.
+2608cee4	Open Boot Camp Assistant (in Applications > Utilities).
+33b906d6	Press Continue. If there are choices, tick only Remove Windows 10 or later version.
+5bf78334	Press Restore and wait until it is done. Do not switch the Mac off.
+7a6aac96	If Boot Camp Assistant refuses
+7498c7b9	Make sure you have a backup. Apple advises its own program only, so use this way when that one refuses.
+a001495a	Open Disk Utility, choose the disk of the Mac on the left, and press Partition.
+01e675eb	Choose BOOTCAMP in the circle, press −, then Apply. Do not touch any other partition.
+b92e7cd3	Removing Linux
+f6a80abc	HackFix removes only the Linux partitions and gives their space back to macOS. macOS and your files there are not touched; everything on Linux is erased.
+6cd9bbc6	This is done from macOS: restart while holding Option (Alt), choose Macintosh HD, and open the Mac edition of HackFix.
+d4ca7db9	Make macOS the default: System Settings > General > Startup Disk, and choose Macintosh HD.
+f5fc0a56	Plug in the charger, open HackFix and press Remove Linux.
+e885d643	Wait until it says it is done. The Mac may freeze for a while as macOS grows; that is normal.
+59cb5d6b	Turn the protection back on: start while holding Command-R, then Utilities > Startup Security Utility > Full Security.
+22aebb60	By hand in Terminal (only if you are at home with commands)
+0754ad5d	See the partitions. The Linux ones are called Linux Filesystem.
+6482f768	For each Linux partition, with its number in place of diskXsY.
+84b0a9a7	The small Apple_APFS partition of Linux (about 2.5 GB), then the EFI partition right after it with the command above.
+bcdf9cd1	Never touch Apple_APFS_ISC, Apple_APFS_Recovery or the big partition. Without them the Mac does not start.
+1b585e8f	Do not touch the first EFI partition or the Apple_APFS one.
+41f8ae6f	Give the space back, with the number of the big Apple_APFS partition.
+c88c54a2	Back to macOS, with the newest version
+d9d6ec50	With the second way below, Apple itself chooses the version that fits this Mac.
+242f587d	The last version Apple made for this Mac: {1}. There is nothing newer for this model.
+e9386b03	The last version for Intel Macs: {1}. Later ones are for Apple silicon only.
+e3c7a787	The newest version for this Mac: {1}.
+8bb7ba71	The last version for Intel Macs is macOS 26 Tahoe, and older models end earlier. The second way below picks the right one by itself.
+bb0422c7	If macOS runs and you only want the newest version: System Settings > General > Software Update. Your files and apps stay.
+960fcc58	For the full installer: on the Mac, HackFix downloads it from Apple into Applications.
+ca29f7e5	Open it and press Continue. It installs over what is there without erasing your files.
+127ef673	Or make a macOS drive (32 GB) for a Mac that does not start, or for a clean install.
+fd4a4243	macOS is gone or does not start?
+129afd37	Shut down. Hold the power button until Loading startup options appears, then choose Options and Continue.
+f077f904	Connect to Wi-Fi, choose Reinstall macOS and follow the steps. Your files stay unless you erase the disk.
+7cc48634	If that screen does not appear at all, the Mac needs another Mac and a USB-C cable to bring it back (Revive, or if that fails Restore, which erases everything).
+b2152689	Plug in the charger. Start the Mac while holding Option-Command-R until the globe appears. On a Windows keyboard: Alt-Windows-R.
+7aef9233	Choose your Wi-Fi and type its password. Apple downloads the newest version that fits this Mac.
+3173cc6f	To erase everything (Windows and Linux too): Disk Utility > View > Show All Devices, choose the topmost line, press Erase: name Macintosh HD, format APFS, scheme GUID Partition Map.
+027df4b1	Close Disk Utility, choose Reinstall macOS and follow the steps. Keep the Mac online.
+6644e1ce	If it installs an older version, update from Software Update once it runs.
+80bb572b	Before erasing the disk, make sure you know the Apple ID and its password; the Mac may ask for them.
+ddd5a39e	You are in Windows now. Copy your files to an external disk.
+b81fc5a7	macOS will ask for your password
+438ca130	The drive is too small
+2400753b	Writing the drive
+4c56c5f2	Cancelled. The drive has to be made again.
+cb741089	Checking the drive
+20ea0a0d	The drive returned wrong data. Try another one.
+a543bf0b	The installer is not signed by Apple or is incomplete. Delete it from Applications and download it again.
+9318e9ce	Preparing the drive
+792e0d13	Copying macOS to the drive. This takes 10 to 40 minutes.
+67764bb0	boot-args becomes: {1}
+071501db	Before restoring {1}
+09bae7ac	Before moving the EFI to this disk
+6496059e	Agree to the terms of use first
+baec6010	Open the EFI first, so the changes have somewhere to go
+9df05828	Show boot text
+aaced6b4	Keep it on until the machine is stable: if it stops, the text on screen tells us why.
+1c07427e	System picker
+7632e691	The menu where you choose macOS or Windows each time the machine starts.
+1745303b	Wait until I choose
+225abfbe	Wait 5 seconds
+e5c4e3fa	Wait 10 seconds
+f4278253	Wait 30 seconds
+32ffabea	Hidden (hold Option at start to show it)
+e05bea4b	Installer language
+071aeae4	You can change it inside macOS at any time.
+e1253073	Audio layout
+42c59402	If there is no sound, or the microphone or headphones are missing, try another number here.
+08d51bd1	Windows sees your machine's real identity
+0bb6b6dd	Without it, Windows started from the OpenCore menu sees a Mac and may ask to be activated again.
+b89e0747	Switch the add-on graphics card off in macOS
+2b987753	Saves battery and heat when the card has no driver. Windows is not affected.
+9939b762	Mac model
+a67ae0ce	The closest match is chosen for you. If you change it after making a serial number, make a new one for the new model.
+d8128693	Intel display setting
+25e457fd	If the screen stays black or HDMI fails, try another setting (ig-platform-id).
+18be27d6	The BIOS gives Intel graphics less than 96 MB
+1c052a69	Leave it on if you could not change DVMT Pre-Allocated. If you set 96 MB or more in the BIOS, turn it off.
+7df9391a	The laptop screen goes dark when macOS takes over (Intel 11th gen)
+dc0a18eb	Try it only if the screen switches off after the boot text.
+275655b9	Register OpenCore in the BIOS boot list
+3c4b06b4	Useful once the EFI is on the internal disk: OpenCore stays first even if Windows changes the order. Leave it off on a USB stick.
+120a8dde	Show extra entries in the picker
+9747d572	Such as Recovery and NVRAM reset. When off, press Space to see them.
+700dea72	If boot stops at EB|#LOG:EXITBS:START, try the other value.
+0c27973a	The same stop; boards from 2020 on usually need it off.
+632e6cca	Needed on Z390 and later boards.
+f684dabd	For older machines (before 2018). Opposite of RebuildAppleMemoryMap.
+0e4e6213	For newer machines (2018 on).
+c282b4f4	Goes with RebuildAppleMemoryMap.
+6a121bd6	Turn off only if CFG Lock is disabled in the BIOS.
+b9bd923d	Skips VT-d. Aquantia and some I225 network cards need it off.
+e2599552	If the BIOS resets itself after using macOS.
+b55779d3	Only for macOS 10.15 and earlier; must be off on later ones.
+63b4d412	If the keyboard or USB stick disappears during boot.
+57e73a67	For HP machines whose disks do not show in the picker.
+ed88672f	Extra boot arguments
+82cbfa6e	Separate them with spaces. Arguments that other options control are not shown.
+01e01d0f	Too many boot arguments
+e4ff713d	This argument is not accepted here: {1}
+cc31939d	{1}: this value is not available: {2}
+b8d31e85	on
+b4dc66dd	off
+43f37f77	for a laptop
+920ee1b3	with a monitor
+60159207	without a monitor
+4bc9b527	This is an ARM processor (Snapdragon). macOS runs only on Intel and AMD processors, or on Apple's own.
+8b79fa97	Threadripper boards need a memory (MMIO) map made by hand from the guide.
+8ea9227e	This processor is older than the AMD patches support.
+e0fba78f	This processor is not supported.
+cd96ab96	People have run macOS on desktop Core Ultra processors, but they need a supported graphics card such as an RX 6600, and there is no established recipe for this app to build from.
+1e3afbd2	A few people have started macOS on Core Ultra processors, but no method is proven enough yet.
+a6fb6ba3	The newest Core Ultra processors (Lunar Lake and Panther Lake) have graphics with no macOS driver at all, not even one in testing.
+b77223e8	Workstation and server processors (X79/X99/X299) need extra steps from the guide.
+b6d39710	This processor is old and its machines usually lack UEFI, which this builder needs.
+c12773bc	macOS does not run on this kind of processor (such as Atom and most Celeron N and Pentium N models).
+54aac653	Processor
+337253f2	Wi-Fi
+8bb29098	Bluetooth
+681e1209	Ethernet
+517832ef	Keyboard and touchpad
+a69c4dec	Storage
+ba7af0b7	Fingerprint
+bd32a7df	{1} needs {2} or later.
+ccd90e20	macOS 13 and later need AVX2, which this processor lacks. macOS 12 is the last that suits it.
+52d74a50	Runs with the AMD patches, which are added for you. Docker, virtual machines and some Adobe apps will not work.
+d79d91ef	Apple never used this processor, so it is presented to macOS as the closest supported one.
+72e8712a	Supported.
+bcef8319	No graphics card here has a driver in this version.
+acb33d04	Your card runs through the experimental {1} project, which only covers {2} to {3}.
+299b073b	A card such as an RX 580 or RX 6600 solves it.
+4f041677	The card needs another ID, and its position on the board is unknown.
+24374dd4	It will be presented under the ID of a supported card of the same family.
+eacec510	Apple dropped its driver in macOS 13; it runs on the Kaby Lake one. Widely used, but a major update could break it.
+f5c13b33	Supported with full acceleration; its settings are written for you.
+bf3b71f1	Supported. The setting that prevents a black screen is added.
+9263f118	Supported by Apple out of the box.
+8873cc6e	It has no driver in this version. Connect the monitor to the other card, and if boot stops at it, disable it in the BIOS.
+35e23dd5	It will not work in this version, so it is switched off in macOS only. Windows is not affected.
+2e830f14	It will not work in macOS and will keep using battery. If the BIOS can switch it off (iGPU only or UMA), do so while using macOS.
+b5bcd4d3	An HDMI port wired to it will not work in macOS.
+31ae1bbc	No familiar audio codec was found. USB, Bluetooth and monitor audio do work.
+a1d70ff9	AppleALC does not list this codec. USB and Bluetooth audio do work.
+4918dbb4	Apple removed the audio driver from macOS 26. SimpleHDA is added to bring it back; it is young and may not work everywhere.
+a08d7ab3	Works through AppleALC. You may need to try more than one layout number.
+8dd99690	Works through itlwm and the HeliPort app; results on macOS 26 vary. AirDrop will not work.
+2a36a8ab	Works through itlwm; you pick networks in the HeliPort app. AirDrop will not work.
+0030590e	Apple dropped it in macOS 14. SimpleBCM is added; it is a young project.
+eef21827	Supported, usually with AirDrop.
+9816e67a	This card has no stable macOS driver. Swap in an Intel card, or use a cable or USB tethering.
+21269768	{1} is added.
+e5e58490	Uses Apple's own driver; VT-d must be on in the BIOS.
+0f36f996	HackFix does not know this network card.
+e8e242b2	Installing needs a connection. Have a USB Ethernet adapter or USB tethering ready.
+244a3f5b	Wi-Fi does not work while installing, and installing needs a connection. Have a USB Ethernet adapter ready, or an iPhone sharing its connection over USB.
+6e9ef898	Its firmware kexts are added.
+37ba5363	BrcmPatchRAM is added.
+33838722	The keyboard uses VoodooPS2 and the touchpad VoodooI2C. Keep a USB mouse at hand the first time.
+89183f05	Through VoodooPS2. Keep a USB mouse and keyboard at hand the first time.
+2db4ed23	The fingerprint reader does not work in macOS.
+0152fd69	This drive is known to crash macOS. Install on another drive, or replace it.
+d40397e7	macOS cannot see disks in this mode. It has to be switched to AHCI in the BIOS; the guide here shows how to prepare Windows first.
+91b9ff1b	No macOS version suits this machine as it is.
+414b117c	It is the version on which most of your hardware works, and it is still recent. macOS 26 is newer, but Apple removed its audio driver, and only a young add-on brings it back.
+b5c1fa28	It is the only version the graphics driver supports.
+bb61d756	The newest macOS that runs on Intel and AMD, and it supports the essential parts of this machine.
+d049a988	The last version your processor runs, since later ones need AVX2.
+932e4fb5	The last version with a driver for your graphics.
+adfa5f87	Apple's server answered with code {1}. Try again in a while.
+43e122c4	Part of the macOS download is damaged. Download it again.
+826c2a39	The macOS download is larger than it should be. Download it again.
+7e5c6767	Checking {1}
+ca2e819b	Asking Apple's server for {1}
+d5e72f6e	Downloading {1} from Apple
+ff9bd036	This fix relies on WhateverGreen, which cannot run together with {1}
+4dfbd4e3	This fix is only for Intel graphics of the 11th to 14th generations
+6667b2a8	WhateverXe covers macOS 11 to macOS 26
+25f46c86	conflicts with WhateverXe
+1c45810a	SIP: open the part the driver needs ({1})
+3b64047b	Possible, with an experimental driver
+dffd56b2	Suggested version: {1}.
+ed41e14e	Install it on another disk or next to Windows, and do not rely on it for important work.
+17f6ee60	Card: {1} ({2})
+82123609	For macOS on a laptop, look for an Intel processor of the 6th to 10th generation with its built-in graphics.
+a4294b66	Your machine is as it was: the app changed nothing.
+103e7e97	macOS cannot be installed on this machine
+aa4d75de	Possible, but by hand and not with this app
+6e18542a	Not possible yet
+13565eea	The processor works with macOS, but the graphics ({1}) have no driver.
+3613f9c5	The processor works with macOS, but no recognisable graphics card was found.
+d7668f80	No single macOS version runs both the processor and the graphics ({1}).
+9d7e1e29	Possible, with another graphics card
+a6ac96a3	A card such as an RX 580 or RX 6600 solves it. Fit one, then check again.
+fb9408a3	If the machine is too small to take a card, macOS cannot be installed on it.
+0e1e1665	No single macOS version runs both the processor and the graphics ({1}), and a laptop's graphics cannot be replaced.
+f094ce5f	is supported by Apple
+35ef46e2	has an experimental driver ({1})
+4865a08a	One BIOS setting has to change first
+b9074ca6	The processor's graphics ({1}) have no macOS driver, and the screen is wired to them right now. Your other card ({2}) {3}.
+f246d558	Enter the BIOS and look for Discrete GPU only, dGPU Mode, MUX or Discrete Graphics. Choose it, then open the app and check again.
+706efb82	If you chose it and still see this message, also look for a setting that turns the processor's own graphics off (Integrated Graphics).
+ea2b099f	If your machine has no such setting, macOS cannot be installed on it.
+63ff3f4a	No recognisable graphics card was found.
+49c67146	The graphics ({1}) have no driver in any version of macOS, from Apple or any outside project. Without one macOS is too slow to use, and a laptop's graphics cannot be replaced.
+dfcb7c16	Battery
+60320c98	This is a real Apple silicon Mac
+0959f13b	HackFix is for PCs running macOS, so there is nothing to fix here. You can still open the EFI of another machine's disk or USB stick.
+35f65e53	A new driver is out for a part of this machine: {1}
+63f2673e	OpenCore not detected
+7315022a	EFI fixes only work with OpenCore. If you do use it, enable ExposeSensitiveData in Misc › Security. If you use Clover, consider moving to OpenCore.
+d6a28535	OpenCore is too old for macOS 26
+bd4b805b	Version 1.0.5 or later is needed for kexts to load. Update OpenCore itself from the guide, since the layout of config.plist changes.
+f465adf4	OpenCore detected
+cc1dfb05	macOS 26 is the last official version for Intel and AMD
+86305de7	Apple dropped Intel in macOS 27 and OpenCore does not support it. An experimental project, Liberator, has started it on one desktop PC and is untested on laptops, so don't use it on your main machine.
+ae3d026c	The chosen Mac model is older than the system
+18988b6d	{1} stops at macOS {2}, so updates won't appear by themselves. The fix shows them without changing the model.
+bb8a0f81	Updates may not appear in Settings
+06d12a27	Since macOS 14.4 this model needs an extra setting. Skip this if updates do appear.
+d52ade64	"Memory modules misconfigured" message
+09b8afec	It shows on any PC posing as a MacPro7,1 and is harmless. The fix hides it.
+5077dde0	The Wi-Fi driver is the likely cause.
+666db81a	The Bluetooth driver is the likely cause. Update kexts; if it continues, disable IntelBTPatcher.
+2c740f7b	The NVMe drive is the likely cause. NVMeFix helps, but Samsung PM981 and PM991 and Micron 2200S need replacing.
+36e7d10d	The touchpad or keyboard driver is the likely cause.
+3b9197f9	The audio driver is the likely cause.
+c34c536e	The AMD graphics driver is the likely cause. Newer Lilu and WhateverGreen fix the macOS 26 panics.
+a9cba115	The Intel graphics setup is the likely cause.
+ff18b916	It happens while going to sleep. The fix stops the panic; a USB map removes the cause.
+441297d9	USB is the likely cause. Make a port map.
+ee882a9b	The processor cores' clocks are out of step.
+100b02d4	CPU power management is the cause: CFG Lock is on, or an old kext is in use.
+e4c1c627	The system hung until it was stopped, usually by the disk or the graphics card.
+6bf72444	Updating kexts often helps.
+8a1f18dd	Kernel panics in the last 14 days: {1}
+0b789aee	AMD temperature and speed are not readable
+9d82ffe8	The fix adds the Ryzen kexts. Virtual machines, Docker and some Adobe apps do not run on AMD, and that has no fix.
+4695b8ed	Temperatures and fans are not readable
+573aec50	Optional, for apps such as iStat or Stats.
+930d51c5	CPU power management is off
+2398e651	The processor may stay at one speed. On Haswell and newer, the fix adds SSDT-PLUG. Older processors need ssdtPRGen.
+09a23f5f	Boot shows debug text
+6e7de5bd	This is a diagnostic mode. Turn it off once the machine is stable.
+d5b851fa	Look at it in Activity Monitor.
+cbeecb14	This happens when the machine is hot or a kext is stuck. Clean the fans and update kexts.
+eb1ba222	Normal after an install or update; it ends by itself.
+3a6797f8	This happens when graphics acceleration is missing.
+b583bad7	One process is using a lot of CPU
+5729af2b	Graphics acceleration works
+4f047293	The last piece of the graphics driver is missing
+d2df94a5	The part in the EFI is running; the part inside macOS is missing. This button downloads it from the WhateverXe project's page (about 95 MB), checks it and installs it. Restart afterwards. You can remove it at any time under Undo system changes.
+71435c71	Intel Xe graphics need an experimental driver
+5b27bd1d	The card needs an experimental driver: {1}
+bf82d811	The AMD card needs a different ID
+c3b312c4	It belongs to a supported family but has another ID. The fix presents it under the supported one.
+4f986f77	No graphics acceleration
+a3d024b1	The desktop will be slow and have no transparency. The fix writes the {1} settings for your GPU ({2}). If the screen goes black afterwards, boot from your USB stick and restore the backup.
+eba2d3d5	The card is supported but not accelerated
+9995b7c7	Check that WhateverGreen is present, and that CSM is off and Above 4G Decoding is on in the BIOS.
+76bb8fb6	This macOS dropped the driver for your card
+d719b66d	An older macOS is the safest answer. OpenCore Legacy Patcher restores many drivers, but it does not officially support Hackintoshes, needs SIP partly off, and must be run again after each update. Check on its page that it covers your version.
+63ac301c	No supported graphics card
+05353a26	This macOS has no driver for the card you have. On a desktop, a card such as an RX 580 or RX 6600 works out of the box. On a laptop there is no official solution.
+59040cbf	Skylake graphics run on a workaround
+a8926415	Apple dropped it in macOS 13, and it runs as if it were Kaby Lake. A major update could break it.
+56e86801	It drains the battery and makes heat. An HDMI port wired to it will not work in macOS.
+7258b011	A graphics card is powered but unusable
+b331be82	{1} ({2}) has no driver in this macOS.
+1545bd24	The fix hides it from macOS only; Windows is unaffected.
+85c19902	Brightness and volume of an external monitor
+1f527046	macOS does not control these by itself. The free MonitorControl app connects your keyboard's keys to them.
+43e9f6a2	Backlight control works
+a110d5a4	Backlight waits for the graphics driver
+7411c3be	SSDT-PNLF is present. Control starts working once the graphics driver does.
+70366770	Backlight is defined but inactive
+88a42632	SSDT-PNLF is present, so the graphics setup is the likely cause. If acceleration works, try this fix.
+97f7b42d	Backlight control is missing
+96c64e46	The fix adds SSDT-PNLF and WhateverGreen.
+b641b7b6	Brightness keys need a helper
+af249ee5	Skip this if your brightness keys work. If not, BrightnessKeys fixes most laptops.
+980acc3b	Built-in audio detected
+2f5808f3	If sound vanishes after using Windows, shut Windows down with Shift held, then boot macOS.
+8a922e0d	macOS 26 no longer ships the audio driver
+b33de4b3	The fix adds SimpleHDA, a young project that brings the driver back at boot without touching system files. If there is still no sound, press No sound and the app tries another setting.
+612aa297	This laptop uses Intel Smart Sound, whose built-in microphone has no macOS driver, so you will probably need an external one.
+bc0e88dd	Speakers found, microphone missing
+54f01ee5	Usually the codec needs another setting. Press The microphone or the headphone jack does not work, and the app tries them one after another.
+91af91a0	No built-in audio
+707f5ce2	The fix adds AppleALC with the setting closest to your machine. If there is still no sound, press No sound and the app tries another one.
+f880e425	Battery not detected
+9ebfc86f	The fix adds SMCBatteryManager and ECEnabler. Ignore this if the battery is removed or dead.
+0e1212f6	Charge cycles: {1}.
+162979fc	Battery health: {1}%.
+7009d217	The battery itself is worn out.
+56a76ccd	Battery detected
+b6ef32a9	Laptop keyboard driver not loaded
+c9a6eb82	If the built-in keyboard doesn't type, the fix adds VoodooPS2. Skip it if typing works.
+b459073f	Keyboard driver loaded
+b28d699d	{1} touch device without a driver
+bc0abf21	If touchpad gestures work this is probably the touchscreen. Otherwise the fix adds its driver. Some machines also need SSDT-GPIO from the guide.
+a14ecc4a	Touchpad driver loaded
+c37aef06	Touchpad type unknown
+18d113de	Most older laptops work with VoodooPS2. For a ThinkPad, see the SMBus fix in the symptom guide.
+e6f966d7	Tap to click is off
+c69b3a7b	That is why double-tapping the touchpad doesn't open things.
+30558d26	macOS has no driver for it, and there is no fix.
+60f96ede	This exact Goodix model has an experimental project, NativeTouchID.
+1f9fe788	Fingerprint reader
+6d3f0187	Camera not detected
+413e85b5	Most laptop cameras are USB and work by themselves. If yours is missing, the usual causes are an incomplete USB port map or a camera kill switch.
+f2313816	Aquantia network card
+35da206d	AQC-107 and AQC-113 types use Apple's own driver. If yours doesn't work, the fix enables support; VT-d must be on in the BIOS.
+36027d3c	HackFix does not know this network card
+50129e7c	{1} ({2}). Look for its driver in the guide. A USB Ethernet adapter works without one.
+9d3f4dbf	Ethernet has no driver
+25ddde05	The fix adds {1} for {2}.
+63bec17c	Network interface en0 is not built-in
+e02177e6	This stops the App Store, iMessage and FaceTime. The fix marks your Ethernet card. If the order itself is wrong, reset the interfaces from the symptom guide.
+fc2c4679	Intel Wi-Fi driver loaded
+eeb4a692	Intel Wi-Fi has no driver
+f222179e	The fix adds itlwm. Then install HeliPort to pick a network. Results on macOS 26 vary, and AirDrop won't work.
+b9e4d3cc	Broadcom Wi-Fi is set up
+9c9fc877	Broadcom Wi-Fi was dropped in macOS 14
+3e16b31c	Skip this if it works for you, for example through OpenCore Legacy Patcher. If not, the fix adds SimpleBCM, a young project that runs it without touching system files.
+c90ddb81	The card is supported. If it doesn't work, the fix adds AirportBrcmFixup.
+448cc015	This Realtek Wi-Fi has an experimental driver
+21922ce6	The Feixiao project covers this family and is installed by hand from its page. Swapping in an Intel card is safer.
+03fd19d7	The AirPort_RTW89 project covers this card, with AirDrop on some models. It is a preview and is installed by hand from its page.
+28ea3a0d	Swap in an Intel card, or use Ethernet or USB tethering.
+d376e164	Older Atheros cards worked up to macOS 10.15.
+ebe204a1	This Wi-Fi card has no macOS driver
+9dbca101	Bluetooth works
+a91e3b5e	macOS 26 also needs -ibtcompatbeta, which the fix adds.
+507f4517	The Bluetooth module itself is not visible on USB, so if the fix doesn't help its port is missing from your USB map.
+ece79048	Bluetooth is not working
+cb4bc6af	The fix adds the Intel firmware kext and BlueToolFixup.
+41c9d6d2	Broadcom Bluetooth is not working
+a933000a	The fix adds BrcmPatchRAM and its companions.
+1a2ca174	This Bluetooth has no macOS driver
+31e4a3e4	Use another card or a dongle from the guide.
+849d0db5	Bluetooth not detected
+dfebd401	If this machine has Bluetooth, its USB port is probably missing from the port map.
+d68d711f	Sleep settings can wake the machine
+3d67862c	Settings: {1}. The fix turns them off; you can undo it.
+6ad48aee	Sleep settings look right
+bbc9f53c	Apps blocking sleep right now
+edf4c3d4	If the machine wakes seconds after sleeping, the fix covers this firmware.
+b6acfb73	Recent wake reasons
+9e91000d	XHC or EHC means a USB device woke it; a USB port map fixes that.
+0c0f11b1	The disk reports it is failing
+0096ddb8	Copy your important files to another disk now, and replace this one.
+d1ba2188	Only {1} GB free
+9d00f7f9	This slows the system and blocks updates. Free some space from Settings › General › Storage.
+c845a862	Too many USB ports
+fa97341a	{1} ports on one controller; macOS allows 15. This often breaks sleep and Bluetooth. Mapping needs you to plug into every port: use USBToolBox on Windows.
+ad38a7a6	USB ports may charge slowly
+a729dcdf	Optional: if phones charge slowly or USB drives disconnect, the fix tells macOS how much power the ports can give.
+a8b87969	TRIM is off on a SATA SSD
+6582e92a	Without it the drive slows down over time. The fix turns it on.
+a2b327d5	Storage is in RAID or VMD mode
+91faaa97	macOS cannot see disks behind it. Switch it to AHCI in the BIOS. If Windows is installed on it, prepare Windows first or it will stop booting.
+9fe37b21	Samsung NVMe drive
+2f16dfb0	Some OEM models (PM981, PM991) cause panics. If you see panics, the fix adds NVMeFix; if they continue, replace the drive.
+66efadd6	NVMe power saving
+2f7d1b62	Optional: NVMeFix lowers heat and power use.
+187f0bbb	The card reader has no driver
+5aea9483	If you use SD cards, the fix adds the Realtek driver.
+961ee367	The drive must be FAT32. Format it first with the button next to it.
+7639ff59	Not enough free space on the drive: {1} MB needed
+8a85e4f8	Copying files to the drive
+27a67c07	The drive already had an EFI folder; it is now called {1}
+13a38907	EFI is on the drive
+2cf51b36	The macOS installer is on the drive
+cafc2b34	This drive is not connected
+150884bf	The drive must be FAT32. Format it first.
+ecc62f11	The drive is too small. Use one of 4 GB or more.
+9ecd77cc	Build the EFI first
+f7ef00d6	The download stopped because of the connection. Check it and try again. ({1})
+2219bd71	macOS {1} on {2}
+64a1c9ce	Turn on boot text with this fix and photograph the last lines before it stops.
+4868b919	Search here for a word from the last line, such as EXITBS, PCI or Waiting for root device.
+0f5cddff	Machine won't start? Connect its disk or boot USB to a working Mac and open that EFI here.
+76d6c43f	Stuck on the Apple logo with no clue why
+9f659e53	This comes from the Booter settings or processor patches, before macOS itself starts.
+f4eeee35	Intel: enable AppleXcpmCfgLock, or turn CFG Lock off in the BIOS.
+1820f37d	Boards from 2020 on: turn SetupVirtualMap off. Older ones: leave it on.
+19870532	AMD: refresh the patches and check the core count. The AMD fix here uses the core count of the machine HackFix is running on.
+e57b6abd	Stuck at EB|#LOG:EXITBS:START
+e6f79b09	Update the BIOS, turn Above 4G Decoding on and CSM off.
+51fa5d96	If there is no Above 4G option, use this fix. Never use both together.
+8344c364	Intel 300-series and newer boards need SSDT-AWAC; older laptops need SSDT-HPET from the SSDTTime tool.
+d39e8663	Stuck at PCI configuration begin, RTC, HPET or previous shutdown cause
+c1025ee0	From a USB stick: try a USB 2.0 port, then another port, and enable XHCI Handoff in the BIOS.
+649b6077	From a SATA disk: set storage to AHCI, and if the controller is unsupported use the SATA fix.
+f927b232	From NVMe: Samsung PM981 and PM991 and Micron 2200S do not work.
+070f0d21	Prohibited sign or Waiting for root device
+413ba4e2	AMD RX 5000 or 6000: use the Navi fix.
+63621d99	Intel: use the Intel acceleration fix. If the BIOS gives the GPU less than 64 MB and won't change, add the DVMT fix.
+d73fc77a	Desktop: try another video output, and connect the monitor to the card, not the motherboard.
+04d8ac88	NVIDIA cards from the GTX 900 series onwards have no official driver.
+b034229d	Black screen after gIOScreenLockState or before the login window
+0e8dee9c	On many machines, especially Dell, HP, X99, X299 and AMD, the cause is unsynchronised CPU clocks.
+5ed94113	Freezes just before or after the login window
+5bb3784d	The Mac model in config.plist is older than the system. The best cure is a newer model with a new serial, from the guide.
+a351ae9c	macOS 26 supports MacBookPro16,1, 16,2 and 16,4, iMac20 and MacPro7,1.
+7b4ca7e0	"This version of Mac OS X is not supported"
+603199e8	The fix makes OpenCore show every disk.
+24f2ac37	Press Space in the menu to reveal Recovery and hidden tools.
+2f656d67	HfsPlus.efi must be present for installer sticks.
+111bb814	The boot menu is empty or a disk is missing
+07663c85	no vault provided: turn Vault off.
+3e5929f8	Security Violation: turn SecureBootModel off, and restore it once the machine starts.
+07c89ee5	"no vault provided" or "Security Violation"
+b08caf5c	Since macOS 11.3 XhciPortLimit must be off and a port map used instead.
+483f81ac	Reboots at AppleUSBHostPort::createDevice
+ac1b026e	macOS can't write to NVRAM. On true Intel 300-series boards (Z390, B360, H310, H370, Q370) the fix solves it.
+ea7eef31	Give it half an hour first; it sometimes finishes by itself.
+c5e521fe	The installer hangs at 2 minutes remaining
+3021ea75	You need wired internet or USB tethering, with the Ethernet kext in the EFI.
+668dc5d5	Set the clock in Terminal: sntp -sS time.apple.com
+45d98254	"The recovery server could not be contacted"
+867a19ee	Choose View, then Show All Devices, and erase the whole disk, not the partition. Everything on it is deleted.
+1b96b1da	If it isn't listed: change RAID, VMD or Optane to AHCI in the BIOS.
+d98be318	If a SATA disk still doesn't show, try the SATA fix.
+df1b8616	Disk Utility can't erase the disk or doesn't see it
+5facce2b	macOS writes to CMOS memory in a way some boards reject.
+8e041dbe	If the fix doesn't help, replace the coin cell, or use RTCMemoryFixup from the guide.
+40651768	The BIOS resets itself or enters safe mode
+dc3dccaf	Many drives, Samsung above all, take long to finish TRIM at every start.
+edd43cf4	The fix skips that step. The drawback is that freed space isn't cleaned at boot, so a better-suited drive such as a WD is the long-term answer.
+cd7c7a64	Very slow boot with an SSD
+0e042c43	Update kexts and OpenCore before an update, not after it.
+3a18e688	Open its EFI from a boot stick or another Mac, and update the kexts from here.
+628f6150	AMD: major updates need new patches.
+9d1cd005	Won't start after a macOS update
+f50400a1	Intel processors before Haswell need CryptexFixup, and OpenCore Legacy Patcher for graphics.
+b951c91b	Old processor without AVX2 on macOS 13 or later
+a5b38944	Intel: try this fix.
+a948fc21	AMD: try DisplayPort instead of HDMI, and update WhateverGreen.
+098a1b32	Black screen after sleep
+2840889f	Apply the backlight fix first. If it doesn't help and you have 7th to 10th gen Intel, try the second one.
+8fcaf001	Backlight stuck at full, or the picture is there but very dark
+c9235dfd	Laptop with two GPUs: an output wired to the NVIDIA chip can't work in macOS. Try USB-C or a dock.
+14a16e95	Intel: each port needs a connector patch in the framebuffer, found by trial with the guide.
+d4244092	External monitor doesn't work over HDMI or DisplayPort
+bb916779	Try the fix, and a DisplayPort cable if you can.
+a3f06b68	Set graphics memory (DVMT) to 64 MB in the BIOS.
+8a5ad0c6	4K or 60 Hz not offered on Intel graphics
+d0c2b340	The Intel driver misreads the panel's link speed. The fix corrects it.
+3a3b4271	Laptop with a 4K panel panics or stays black
+f90604e6	It needs three extra settings to avoid the CD clock panic.
+31ae31e9	Intel 10th gen Ice Lake processor (G4 or G7)
+85fae7c8	macOS tunes text for Retina screens only. The BetterDisplay app unlocks HiDPI modes for ordinary ones.
+d6562a07	Text looks blurry on a 1080p or 1440p screen
+da450141	Apple never made a driver for these. The WhateverXe project runs some of them (Tiger, Alder and Raptor Lake) experimentally and needs the latest update of your macOS version.
+81785588	On a desktop a supported AMD card is safer. On a laptop, read the project's known issues first.
+246eb4a9	Intel 11th gen or newer (Iris Xe or UHD 7xx)
+752b4729	GTX 600 and 700 (Kepler): up to macOS 11, later with OpenCore Legacy Patcher.
+0fb7b6a3	GTX 900 and 1000: up to macOS 10.13. RTX: no official driver.
+66fe63c0	On a desktop use an AMD card; on a laptop hide the chip.
+b918c414	NVIDIA graphics cards
+ad001ff0	Since macOS 11 protected video in Safari needs a supported AMD card. Intel graphics alone won't play it.
+e39b5fb2	Use Chrome or Firefox; they work at a lower resolution.
+23eef0d6	Apple TV or Netflix is black in Safari
+170e40f7	Graphics acceleration is off. See the scan result above.
+19964a15	If you have Intel graphics, use this fix.
+eb0a464b	macOS 26: use the second fix (SimpleHDA). Older versions: the first.
+afc07cc6	Try each layout number for your codec, restarting every time.
+4ccfb2c6	If the machine was last in Windows, shut Windows down fully with Shift held.
+4150efcf	No sound at all
+5b775eff	Common with Realtek ALC255, ALC256, ALC295 and others, usually after sleep.
+ef957738	Try another layout first. If that fails, ALCPlugFix or ComboJack sends the codec the missing commands.
+0cfd1a2a	Headphones hiss or stay silent
+7c0641ec	On laptops from about 2019 on, the microphone hangs off Intel Smart Sound, which has no macOS driver.
+8da51e3b	Use a headset or USB microphone. There is no software fix in that case.
+f94a9b75	On older machines it is usually the layout number.
+cd8a5cb1	The built-in microphone doesn't work
+b4468a6e	AMD: works by itself once AppleALC or SimpleHDA is in place.
+5772c5fe	Intel: the connector type must be HDMI in the framebuffer (00080000).
+5467ad76	No sound over HDMI or DisplayPort
+f52376a0	Usually the processor cores' clocks. Common on AMD, X99 and X299.
+4fd7708e	Also try turning XMP off in the BIOS as a test.
+99e8b98a	Sound crackles or cuts out
+66c0abf6	Connect a USB keyboard and apply the fix.
+827ad4a7	The laptop keyboard doesn't type
+09837359	Some Dells never send the key-up signal. The guide has the SSDT-KEY-DELL-WN09 file for it.
+e888ca0c	A key keeps repeating by itself (Dell)
+66344fc1	Brightness keys: BrightnessKeys.
+f2dbc074	To use F1 to F12 without Fn, apply the second fix and log out.
+3459ef06	ASUS needs AsusSMC, and Lenovo YogaSMC, for the remaining keys.
+da22d369	F1 to F12, brightness and volume keys
+4c507d8c	Settings › Keyboard › Keyboard Shortcuts › Modifier Keys, then swap them for each keyboard.
+226c40f5	Command and Option are swapped
+237a2790	macOS opens an accent menu instead. The fix brings repeating back after you log out.
+b44cc12e	Holding a key doesn't repeat it
+26a4fd4a	Most ThinkPads from the T440 to about 2020 use SMBus.
+3b4a166f	Apply this fix; if the touchpad stops, restore the backup.
+ee5003da	ThinkPad or Synaptics touchpad is poor or has no gestures
+9a90e6dc	Pick one fix by type: Synaptics, ELAN or generic I2C. The scan suggests the right one.
+4575a74f	If it doesn't help, your machine needs SSDT-GPIO or SSDT-XOSI from the guide.
+30e4802c	A modern touchpad doesn't work at all
+87e68ce9	The fix makes it work like Windows after you log out.
+d1fb236f	Scrolling goes the wrong way
+597eb63c	Windows Hello face unlock has no macOS solution.
+0dcc07c9	Fingerprint readers have no driver, except Goodix 27C6:533C through an experimental project.
+e8eddd86	Fingerprint or face unlock
+8c0ddfee	The fix covers most laptops. Older ones need a DSDT battery patch from the guide.
+26bf23f7	The battery is missing or its level never changes
+0e56e682	The biggest cause is an NVIDIA chip left running. The fix hides it.
+cda880c2	NVMeFix and the sleep settings help as well.
+cc74262a	Short battery life or a hot machine
+12181f90	macOS 12.2 and older with Haswell or newer: use the fix.
+54b00fc9	The Mac model must be close to your processor. CPUFriend tunes speeds after that.
+7936fa02	The processor stays at one speed
+52a91247	The fix picks the right one: Intel, Dell or AMD.
+1d10a2c8	Temperature and fan apps show nothing
+2559a45a	USB staying powered is the usual cause. The cure is the FixShutdown SSDT, edited for your USB controller's name.
+cabf703f	On ASUS and other boards, try enabling ErP or turning wake on USB off in the BIOS.
+b5dfd700	The machine restarts instead of shutting down
+9162e604	The first fix works if the firmware has GPRW or UPRW; HackFix checks for you.
+9d01ba91	Then map your USB ports, and unplug the mouse dongle as a test.
+fd66e779	Sleeps and wakes straight away
+96e4eb37	A USB map is the real cure. The fix prevents the panic until you make one.
+6900e91d	Samsung PM981 drives cause the same symptom.
+9d3f1bb9	Panics or restarts while sleeping
+b9b4d4ea	See "Apps blocking sleep" in the results above.
+d62940ab	File, printer and media sharing block sleep.
+373de9f0	Never goes to sleep by itself
+8cf549bc	Map the USB ports, then apply the port power fix.
+7f69099b	Disk not ejected properly, or the camera is gone after sleep
+ba823223	Interface en0 must be built-in. The first fix does that.
+ebd0c30f	If the numbering is off (there is no en0), reset the interfaces and restart. Saved Wi-Fi and VPN settings are cleared.
+5bf31f0c	The serial number must be yours alone, never someone else's.
+7dc8b1d2	The App Store, iMessage or FaceTime refuse to sign in
+4e6cc7c9	Intel cards with itlwm don't support them. ForbiddenItlwm adds AirDrop experimentally, and its author warns it can stop the machine from booting, so keep a boot USB ready.
+ea73895f	Broadcom cards were the dependable answer up to macOS 13. From macOS 14 they need SimpleBCM or OpenCore Legacy Patcher.
+0ed7939d	AirDrop and Handoff don't work
+6eb10186	Some Realtek types have a community driver; check its page for your macOS version. No AirDrop.
+6651edfa	Simpler: Ethernet, USB tethering, or a small travel router on Ethernet.
+96db78f7	USB Wi-Fi adapters
+bef428ab	Install the latest HeliPort and make sure itlwm and AirportItlwm are not both enabled.
+878265ec	Use WPA2 on the router and try the 5 GHz network.
+1b5124b9	Intel Wi-Fi drops or is slow
+0ef8f7f3	Restart it first.
+3b753db8	Then use the fix for your card, and check that the Bluetooth port is in your USB map as Internal (255).
+8772c2c5	Bluetooth is listed but won't turn on, or vanishes after sleep
+9279a120	On macOS 13 and later the fix adds AppleIGC.
+b85515d9	On macOS 12 and older, use device-id F2150000 from the guide.
+95d4e5fd	Intel I225-V on Z490 and newer boards
+cda90acf	Try clearing the DNS cache.
+d2733c64	Sites don't open although the internet works
+d25b7b46	Make a port map with USBToolBox on Windows: plug a USB 2 and a USB 3 stick into every port.
+e16de39b	Each USB 3 port counts twice, and the limit is 15 per controller.
+a0bb2037	USB ports before mapping runs them for now, which is enough for installing. Once you have UTBMap.kext, put it in EFI/OC/Kexts and choose Register kexts you added yourself.
+5658ff6b	A USB port is dead or slow
+f3e45b99	The fix tells macOS how much power the ports can give.
+adaed82a	iPhone or iPad charges slowly, or USB devices disconnect
+7beecc54	Realtek: the first fix. A plain Intel SDHC reader: the second.
+4d95c70d	RTS5228 and RTS5261 are not supported yet.
+64d53a30	The memory card reader doesn't work
+47344809	Connect it before starting. Hot-plugging needs an SSDT written for your exact machine.
+aa4d1c7e	Thunderbolt or a dock isn't recognised while running
+3d663a51	Known trouble: Samsung PM981 and PM991, Micron 2200S, Intel 600p, SK hynix PC711 before macOS 26, and Intel Optane.
+21f5b914	NVMeFix sometimes helps; replacing the drive is the final answer.
+f740a1c7	Samsung 970 EVO Plus needs its latest firmware.
+4c0088e4	Hangs or panics with an NVMe drive
+7ec898d1	It appears with the MacPro7,1 model and is harmless. The fix hides it.
+a40396d0	Cosmetic only; the fix shows the real name.
+7c3228ed	About This Mac shows the wrong or an unknown processor
+8336fa04	Since macOS 14.4, models with a T2 chip and unsupported models need this fix.
+cd939531	macOS updates don't show up
+ead71bc9	Docker, Parallels and VMware need an Intel processor. VirtualBox 6 works on older systems.
+4a6eda55	Some Adobe apps have community workarounds in the guide.
+98916c89	Apps crash on an AMD processor
+46f47478	Older models need FeatureUnlock, and a Wi-Fi card that supports AirDrop.
+b6440d3e	Sidecar or AirPlay to Mac is missing
+bc6cf3bb	The fix rebuilds the index, which takes a while.
+27c63c6f	Spotlight doesn't find files
+62743b6c	It needs an Apple-made Broadcom card and working iMessage.
+41c0e58d	Unlocking with Apple Watch
+fcca1edc	In Windows, open cmd as administrator and run:
+d96c1901	In macOS, this fix sets the clock now.
+b8b21a72	The clock is wrong after switching to Windows
+f070c621	The fix shows the Mac identity to macOS only. It matters most on Dell and Sony VAIO.
+79c8d4b2	Windows lost its activation or thinks the PC is a Mac
+519ac4c7	Start it from the BIOS boot menu (F9 or F12) to confirm it is healthy.
+0acd1932	Blue screen: usually an SSDT without a check for macOS. Every ACPI file HackFix adds has that check.
+93fc8cde	Windows doesn't start from OpenCore
+519a9db9	Windows puts itself first again. In the BIOS, move OpenCore back to the top.
+c7591457	LauncherOption = Full in OpenCore registers it with the BIOS and prevents this.
+87f06238	macOS stopped booting after a Windows update
+565bb76f	This model loads Apple's Intel error reporter, which crashes AMD machines from macOS 12 on.
+2d515d43	The fix keeps it from starting without changing the model.
+313d2b0f	Panic on AMD with the MacPro7,1 model (AppleIntelMCEReporter)
+0cf2cf42	Install the rest of the graphics driver (WhateverXe-Graphics)
+323ac530	The screen stays slow until this step, which is normal. Open System Settings > General > Software Update and update macOS to the latest release of the same version.
+db22a002	Open HackFix on the Mac and press the button next to The last piece of the graphics driver is missing. It downloads the rest from the project's page, checks it and installs it. Then restart.
+2eb16ef0	Do not move to a new macOS release until HackFix or the project's page says it is supported.
+544e4761	If you find DVMT Pre-Allocated, set it to 96MB or more. If it is not there, that is fine; the app allows for it.
+cdce7305	Apple wrote no driver for this one, but the WhateverXe project runs it with full acceleration. It is experimental: expect an occasional black screen or freeze, protected video such as Netflix or Apple TV may not play, and sleep is not dependable. HackFix puts its driver into your EFI and, after the installation, installs one last piece from inside macOS.
+f8309381	The screen stays slow until you install Radeonized. Follow its page in order, because it needs a file taken from your own machine.
+06cf8758	If the machine does not start afterwards, press Space in the OpenCore menu and open Recovery, which starts without the driver.
+3dd5d2ce	If the machine has a second graphics card, switch it to the processor's graphics only (called iGPU only, Eco or UMA). Without that this driver cannot reach the laptop's screen. On ASUS machines the switch is in Armoury Crate in Windows.
+2182a5cc	Apple wrote no driver for this one, but the Radeonized project runs it with full acceleration on several laptops. It is experimental: only the built-in screen works, HDMI and USB-C displays do not, sleep is not dependable, and you install it by hand after macOS.
+c6b140ca	The screen stays slow until you install nullarc. Read its whole installation page first, and keep the boot drive at hand.
+4209bdac	Apple wrote no driver for this one. A project called nullarc runs it with acceleration, but it is an alpha release tested on a single machine, on macOS 26 only. External displays do not work, and installing it lowers the system's protection. Try it only if you enjoy experiments and do not depend on this machine.
+34ac4850	The screen stays slow until you add NootedRed. Download it from its page, and read its terms and which macOS versions it supports.
+7941a4f1	Put NootedRed.kext in EFI/OC/Kexts, open HackFix and choose the fix Register kexts you added yourself.
+f0b2b1a5	Apple wrote no driver for this one, but the NootedRed project runs integrated Vega graphics. It is experimental and can freeze. It has its own licence, so this app neither downloads nor changes it: you get it from its page after reading the terms, and the app prepares the rest of the EFI.
+31b7f47e	The screen stays slow until you install the NullMoth driver. Download the 1401 Mac app from its page; it adjusts the EFI, installs the driver and makes a backup.
+0b8fa86d	Neither Apple nor NVIDIA has a driver for this one, but the NullMoth project runs GTX 16 and RTX cards. It is experimental: most of its testing is on a desktop RTX 5060, and on laptops brightness control may not work. You install it from inside macOS.
+d8234a1e	Core Ultra graphics have a driver that is still in testing, WTLIntelGfx. It has run on a handful of laptops and still crashes. There is hope once it settles.
+e9ee2b00	The Radeon 740M has a driver in development (nullarc), but nobody has confirmed it on this chip yet.

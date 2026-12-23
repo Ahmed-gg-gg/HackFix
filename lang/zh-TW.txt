@@ -1,0 +1,1399 @@
+5ae42dfa	EFI/OC 和 EFI/BOOT/BOOTx64.efi 會複製到硬碟的 EFI 分割區並進行校驗。
+e369b38f	如果那裡已有舊的 OpenCore，會先備份。
+0d5b9f7c	Windows 的檔案（EFI/Microsoft）不會動，隨身碟也保持原樣。
+9a5d10e1	第一次從硬碟啟動時，OpenCore 會自動加入 BIOS 的啟動列表。
+3d04584d	重新掃描
+38d96da6	正在掃描…
+ffedb1c8	複製報告
+b3eb37ac	退出
+a4fe6526	語言
+36ecb4f8	鍵盤
+a1c5ae7b	問題
+9d60841e	注意
+c939327c	正常
+d8da2c49	提示
+879349f6	立即修復
+e6de681a	加入修復列表
+befbd50c	開啟指南
+c1ebc781	需要處理
+a92f0449	正常工作
+7d9ff1cb	提示和選項
+3dc9f569	實驗性
+0d8bb923	沒有列出來？搜尋一下
+923b8ebd	輸入發生的情況、錯誤訊息裡的一個詞，或選擇一個類別。
+e3497929	例如：黑屏、EXITBS、藍牙
+668813fc	沒有找到。試試更短的詞。
+15af50a0	筆電
+9bd88f24	桌機
+4b1f31b1	已選的修復
+84bc866d	還沒有選擇修復。請從結果或指南中選擇。
+5844b1db	檢視已選的修復（{1}）
+1a1d092e	在這個 EFI 中發現的問題
+13c714d4	這個 EFI 沒有發現問題。
+b68f0845	如果 layout 留空，就使用 EFI 裡已有的；如果沒有，就使用一般模式。
+eaa8d8e1	要修的電腦啟動不了？把它的硬碟或啟動隨身碟接到這裡，然後在列表中選擇它的 EFI。與硬體有關的修復（例如顯示卡）是按執行 HackFix 的這台電腦計算的，所以不要用在另一台不同的電腦上。
+6725e7bb	系統
+a29e9b81	HackFix 已檢查你的電腦，知道每個部件需要什麼。每次更改前都會保留備份。
+adf1e326	沒有發現問題
+58b2fe12	{1} 項需要檢視
+e564ee9e	1 項需要檢視
+e6cc5c19	啟動修復（EFI）
+bb29fb37	它們會寫入 EFI 分割區，重新開機後生效。請準備好一個能用的啟動隨身碟。
+4204b067	開啟 EFI
+ed077f3d	已開啟
+49df61fb	電腦是從這裡啟動的
+e6a22175	沒有找到 EFI 分割區
+7d020407	把已知的 kext 更新到最新版本
+b1e0d22f	config.plist 中的問題，任何更改都會一併修復
+6c8d4e43	需要你先手動解決的問題
+330c32c4	檢視更改
+85045ccc	套用更改
+6eb4bc42	將會更改的內容
+abc7e989	檔案
+78aa4421	沒有要更改的內容
+5474eef8	請稍候…
+1e7d5ae2	完成。重新開機後更改生效。如果出了問題，可以在這裡恢復備份。
+11a6767d	完成
+f75282ff	完成。登出再重新登入後生效。
+e36aaea5	完成。請現在重新開機，讓 macOS 重新建立設定。
+3334fee2	備份
+a76e13b9	恢復
+8652b557	要恢復備份，請先開啟同一個 EFI 分割區。
+e442a674	撤銷系統更改
+a8283ade	撤銷
+4fd00b75	音效晶片
+a5119091	Layout
+7ca41615	選擇…
+bebeadfe	報告已複製。裡面沒有序列號。
+565339bc	好
+1405adf9	HackFix 已關閉。你可以關掉這個頁面。
+0ecda042	你的選擇
+7296ad85	和建立 EFI 時顯示的選項相同。改好你想改的，然後檢視更改。
+7b0bd218	進階設定
+13001175	開
+ca7981b4	關
+1095e75c	問 AI
+ce66d9a0	HackFix 會寫一段訊息，包含你的硬體、它新增的所有內容，以及你卡在哪裡。把它發給 Claude 或任何其他模型，就能從那裡繼續。訊息裡沒有序列號，也沒有你的名字。
+ce7eae1a	你卡在哪裡？
+9d61c41d	準確描述發生了什麼，以及螢幕上最後的文字
+cfa86831	寫訊息
+27f8268c	訊息已準備好。複製併發送，如果有螢幕照片也一起發。
+e21f935f	複製
+68e43d55	已複製。請貼上到聊天中。
+3f871485	開啟 Claude
+01e9fe3c	如果回覆中有以 HACKFIX 開頭的部分，把回覆貼上到這裡
+0387ca24	讀取更改
+ab18ae91	更改會顯示在這裡。套用前請先檢查。
+9d79712e	它會要求輸入密碼，以便讀取 EFI 並寫出完整的訊息。
+b1e7cd4a	把 EFI 移到硬碟
+340e0cf3	硬碟
+1d606e50	這個 EFI 在隨身碟上。把它移到內建硬碟，電腦就能不插隨身碟啟動。過程如下：
+e117a999	完成。重新開機，拔掉隨身碟，開啟啟動選單並選擇硬碟。第一次之後，OpenCore 會自動出現在列表中。如果沒有出現，或者直接進了 Windows，請回到 Windows，開啟 HackFix，點一下「卡住了？」。
+9b35e032	HackFix 沒有執行。請重新開啟。
+e899e0a5	有真正的蘋果電腦？在上面裝 Windows 和 Linux，以及如何回到 macOS
+1758aa9f	完成。更改已寫入隨身碟；現在試著從它啟動。
+8c45a486	使用條款
+3b83b75b	開始前請閱讀一次。在你同意之前，HackFix 不會檢查或更改任何東西。
+b722f987	我已閱讀並同意這些條款
+cd9fb68c	進入 HackFix
+494f0b08	給高手
+b65800cf	每個選項和每個修復都單獨列出，適合知道自己在做什麼的人。你不需要它也能讓電腦正常工作。
+0f3a05f1	什麼不能用？
+b6e05e4b	點一下你看到的情況。HackFix 會為你的電腦嘗試合適的解決辦法，不行再試下一個。
+ad906d7d	先檢查這個
+2def5bb6	螢幕上最後的文字裡有這些嗎？
+763650c3	讓 HackFix 嘗試解決
+76900f1b	返回
+522d9f57	播放測試音
+c3fb2fec	HackFix 更改了 EFI 中的內容
+69efc91d	HackFix 試了一個辦法，已經生效
+85d38806	安全彈出隨身碟，重新開機並從它啟動。如果問題還在，回到這裡點一下「還是不行」。
+0bf97eb0	重新開機看看。下次開啟 HackFix 時，它會問你問題是否消失。
+f0c4f666	現在看一下。解決了嗎？
+a64d06bd	好了
+f18a3e8f	還是不行，試下一個
+fc94cd7f	還是不行，試下一個（還剩 {1} 個）
+b987d029	上次我們為「{1}」試了一個辦法。解決了嗎？
+45989de4	詳情
+b98538fb	沒有現成的辦法了
+ea34b052	全部重新試一遍
+04425a5a	給 AI 寫一段訊息
+c1628643	撤銷上次更改
+d9d895f7	上次更改已撤銷。請重新開機。
+aed67af2	很好。更改會保留。
+19766ed6	取消
+26a52cb7	第 {1} 步，共 {2} 步
+6bf4675e	試試這個修復
+5c94fc64	解決辦法列表更新於 {1}
+afcc9b46	有更新的 HackFix（{1}）
+a661fde2	已取消。沒有任何更改。
+b2f2595c	無法開啟 EFI 分割區。
+df70473a	這個分割區上沒有 OpenCore。請試另一個。
+11959faf	EFI 分割區空間不足。沒有任何更改。
+0055b848	EFI 在 HackFix 之外被更改了。請重新開啟。
+2a62775b	這個分割區缺少 OpenCore 檔案（OpenCore.efi 或 BOOTx64.efi）。
+e0f36bfd	出了錯，原來的檔案已放回。
+78e367c2	這個備份和已安裝的內容相同。
+13530a62	這個備份屬於另一個 EFI 分割區。
+32c301b2	有一個下載未通過校驗，已被拒絕。請重試。
+d2d2ec67	沒有網路，而這個修復需要下載。
+c3a2646d	啟動和安裝
+34e108c0	顯示
+bc1b8890	聲音
+a2776d5f	鍵盤和觸控板
+d7015ba1	電源和發熱
+d466bcf5	睡眠
+1744b964	網路
+26d8951c	USB 和硬碟
+eea6fa4b	App和系統
+bc1d5dea	與 Windows 並存
+775ba637	全部修復（{1}）
+d621d619	會由「全部修復」解決
+c27789cf	等待重新開機
+e70f1ec3	重新開機以完成
+01d8a5af	更改已寫入，重新開機後生效。之後再開啟 HackFix，它會重新檢查電腦。
+1246fc93	已修復
+d96729fe	沒有需要更改的內容。
+73d6a573	重新開機後更改生效。如果出了問題，點一下「撤銷上次更改」。
+4e55ecd1	macOS 是從隨身碟啟動的
+ea3b6ebb	沒有隨身碟，這台電腦就無法啟動 macOS。把它移到硬碟（{1}），電腦就能自己啟動。Windows 的檔案不會動，隨身碟保持原樣以備急用。
+0011db2a	移到硬碟
+bb2db4db	已安裝。重新開機後顯示卡驅動程式生效。
+5ac7c4c7	你的電腦
+1c917afc	macOS 的空間
+3f3f044a	隨身碟
+84ce5d81	BIOS
+569ca49f	安裝
+f5b47a24	安裝之後
+32216945	卡住了？
+794ac081	把啟動隨身碟插到這台電腦，然後點一下發生的情況。
+364b5c4f	HackFix 與 Apple 無關。macOS 的授權只允許在蘋果硬體上使用；由你自己決定。本程式只寫入你選擇的隨身碟，除非你點一下相應按鈕，否則不會更改 Windows。
+25b987e4	正在讀取你的硬體…
+6e60dc6d	最適合這台電腦
+cfb8b2b8	對你電腦的判斷
+d6e6cdd8	專案頁面
+83b79414	瞭解更多
+f791f05a	使用實驗性驅動程式的顯示卡
+c521a077	HackFix 認識你電腦裡的每個部件，會自動配好驅動程式。你什麼都不用選。
+74e492d5	開始之前
+82cd8a1b	你需要知道的事
+91739458	所有部件及其驅動程式（{1}）
+0a2fed88	可以用
+fb7099ad	再檢查一次
+ada46f22	其餘都已就緒
+0ea59770	怎麼做？
+74e6353c	現在關閉
+6f680c4f	如果你同意了 Windows 的提示，就已經修好了。請重新開機。
+5cc3deb4	如果你同意了 Windows 的提示，它現在已關閉。
+7984adea	開啟 BitLocker 設定
+063ae24a	校正時鐘
+2778db74	開啟磁碟管理
+21337c1c	這裡的選擇都可以再改。Mac 版會顯示相同的選項。
+da2dcfb4	macOS 版本
+91f28645	最適合你
+8513528f	不能用
+78bb971c	全部支援
+88d7de5c	1 項需要處理
+638bf5db	{1} 項需要處理
+cf0163d4	全部恢復為最佳設定
+6cd984a2	你在「給高手」中更改了選項。
+b67f6b69	啟動檔案（EFI）
+67e00f07	只建立 EFI
+d836c4f9	已為 macOS {1} 準備好
+e9a6aad3	為你的電腦新增的所有內容
+4976b1b8	準備隨身碟
+d87c610e	插入 4 GB 或更大的隨身碟，然後點一下按鈕。HackFix 會為你的硬體準備啟動檔案，從 Apple 直接下載 macOS（約 800 MB），並全部複製進去。隨身碟上已有的檔案會保留。
+a35c1d8b	幫我全部準備好
+723be831	正在等待隨身碟…
+a5fcf859	將使用這個隨身碟
+8f1810a5	有多個隨身碟。請選擇一個。
+3619c6c8	格式化
+e0071dc6	這個隨身碟需要先格式化，這會清空上面的所有內容。
+b5275bb4	Windows 會開啟格式化視窗。選擇 FAT32 並點一下「開始」。完成後關閉視窗，App會自動繼續。
+eab3112f	這個隨身碟大於 32 GB，Windows 無法按要求格式化。最簡單的辦法是用 32 GB 或更小的隨身碟。也可以用 Rufus：Boot selection 選 Non bootable，File system 選 Large FAT32，然後點 Start（這會清空隨身碟）。
+de82b7c1	只把 EFI 複製到隨身碟
+a5c64cbf	隨身碟準備好了
+4cd25cd4	裡面有啟動檔案、macOS、Mac 版 HackFix 和指南。讓它插著別拔。
+ff2560f2	儲存指南到手機
+c19e495c	從這裡開始你會離開 Windows，所以帶上指南：儲存下來併發到手機。
+24fc0764	BIOS 鍵
+75b11f3e	啟動選單鍵
+1ff57a29	下一步
+db379caf	更改隨身碟上的 EFI
+9a5db134	更改會直接寫入隨身碟，並在這台電腦上保留備份。
+81f383c6	插入裝有 EFI 的隨身碟，然後點一下「開啟 EFI」。
+82e0cb43	沒有找到帶 OpenCore 的隨身碟
+a1e98300	這個 EFI 是為另一台電腦做的。從這裡套用與硬體有關的修復並不適合它。
+45d43534	輸入螢幕上最後文字中的一個詞，或發生的情況。
+a3e0a5dc	這台 Mac 可用的最新 macOS
+bf7d830b	現在安裝的是：macOS {1}
+a4028074	這台 Mac 已是最新版本
+4723c629	正在向 Apple 查詢準確版本…
+2c579ba0	正在執行：{1}
+70ddfe44	這個硬碟上沒有 macOS 分割區。下面的「回到 macOS」說明了如何透過網路恢復。
+c9db81bd	這台 Mac 的硬碟上
+aed6b7aa	macOS
+d598026a	Windows
+4828e602	Linux
+4549d6ec	未使用的空間
+1468f40a	程式裡的系統
+35d23afa	{1} 可用
+eba13ad0	Linux 啟動器
+48951459	Linux 啟動檔案
+c3812fc4	刪除
+219b4933	交給 macOS
+fb0d95c2	你想做什麼？
+76e4730b	安裝 Windows
+195fefeb	安裝 Linux
+56669a0a	刪除 Windows
+eab15c3d	刪除 Linux
+248c83cc	回到 macOS 或獲取最新版本
+14298ae7	這台 Mac 可以
+ad3d782b	可以，但請注意
+c551c456	只能在 macOS 裡面用，不能並存
+a4e5e61d	現在還不行
+d2d6de1a	請注意
+51d7fc56	開始前值得了解
+1de3df70	步驟
+bcc3fdb9	官方頁面
+f7ed9d4e	把步驟儲存為檔案
+edef7b6a	發到你的手機上；你按步驟操作時，這台 Mac 會被佔用。
+44fc24dc	開啟「Boot Camp 輔助程式」
+72ba567f	開啟「磁碟工具程式」
+1ecd5714	開啟「啟動磁碟」
+6ed29f4a	開啟「軟體更新」
+c73ed300	開啟安裝程式
+ee964622	開啟 Asahi 安裝程式
+3d0395b7	準備 Linux 隨身碟
+f4556310	製作 macOS 隨身碟
+3273c402	下載
+20436ed3	這台 Mac 的硬碟上沒有 Linux。
+201b12c6	這台 Mac 的硬碟上沒有找到 Windows。
+5cbd3a14	以下內容會被永久刪除
+75a263b0	{1} 會還給 macOS。macOS 本身和你的檔案不會動。
+f7db86cd	{1} 會變為可用，但它和 macOS 之間隔著另一個分割區，所以不會自動合併。
+6bf293ea	Linux 的小啟動檔案會從共用的 EFI 分割區中移除，移除前會先保留副本。
+3a3edc31	我有備份，並且知道 Linux 上的所有內容都會被刪除
+ca1520bd	這是新功能，目前只在模擬硬碟上測試過。沒有備份請不要開始。
+1dfc82a6	這台 Mac 預設啟動另一個系統。開啟「啟動磁碟」，選擇 Macintosh HD，再回到這裡點一下「重新掃描」。
+de7e8d5c	這台 Mac 正在使用電池。請先接上充電器。
+c2fee27e	選擇隨身碟
+d4e4143c	沒有找到隨身碟。插入一個，然後點一下「再找一次」。
+d36feef0	再找一次
+fca1a5ad	空的或沒有名稱
+a174e857	我知道隨身碟上的所有內容都會被刪除
+57882ac4	清空隨身碟並準備好
+03510c13	{1}：約 {2}，從 Apple 下載到「應用程式」。
+a78d81d0	Linux 已刪除
+15cbe0e3	macOS 收回了 {1}。
+dfb36602	空間已交給 macOS
+11528956	安裝程式在「應用程式」中。
+3961b9ec	macOS 隨身碟準備好了。把它插到要安裝的 Mac 上。Apple 晶片：按住電源按鈕，然後選擇它。Intel：啟動時按住 Option（Alt）鍵，然後選擇它；2018 年及以後的機型，要先在「啟動安全性工具程式」中允許從外部啟動。
+2a00ebb0	{1} 隨身碟已準備好並通過校驗。請繼續下一步。
+671e58e6	請先下載 macOS（上面的步驟）。
+15c5c6cd	這台電腦不是蘋果電腦。你的蘋果電腦是哪一種？
+e4cfbe4c	蘋果選單 > 關於這台 Mac。如果顯示「晶片」，就是 Apple 晶片；如果顯示「處理器」，就是 Intel。
+af033024	Apple 晶片（2020 年底起）
+1dc07a0f	Intel，2018 到 2020 年
+b01a4a13	Intel，2018 年以前
+a11a6633	在那台 Mac 上開啟 Mac 版 HackFix，它會替你完成這些步驟。
+4790d6a0	前往黑蘋果頁面
+6f2aa648	HackFix 與 Apple、Microsoft 或 Asahi Linux 無關。Windows 的分割區由 Apple 的程式完成，Apple 晶片 Mac 上的 Linux 由 Asahi 官方程式安裝。HackFix 自己只會在你同意後刪除 Linux 分割區。
+17e462ed	HackFix 是什麼
+a40e433b	HackFix 是免費、獨立的程式。它不屬於 Apple、Microsoft、OpenCore、Asahi Linux 或任何其他公司，也沒有經過它們的審查或認可。名稱和商標歸各自所有者所有。你可以免費使用它，也可以原樣轉給別人。
+e56f03ac	macOS 與 Apple 的授權
+c681c42e	Apple 的授權只允許在蘋果電腦上安裝 macOS。HackFix 不包含 macOS 檔案；只在你要求時從 Apple 的伺服器下載。在其他電腦上安裝 macOS 是你自己的決定和責任，請了解你所在地的法律規定。
+703e5c7d	不作保證
+09a1a9f6	本程式按現狀提供。它在你的電腦上可能不起作用，錯誤的步驟可能讓電腦無法啟動或丟失檔案。在法律允許的範圍內，製作者不對使用本程式造成的檔案丟失、損壞或任何其他損失負責。
+81e44126	請先備份
+8af9d528	更改任何東西之前，請把重要檔案複製到另一個硬碟，並準備好恢復系統的辦法。HackFix 會在更改啟動檔案前備份它們，但不會備份你自己的檔案。
+2ecf8975	會清除資料的操作
+bf390adf	準備隨身碟、格式化、給硬碟分割區和刪除系統都會永久清除資料。同意之前請核對硬碟或分割區的名稱，因為刪除的內容無法找回。
+c59824a5	仍屬實驗性的部分
+8e34848d	標有「實驗性」的內容可能不起作用，或帶來新的問題。如果你靠某台電腦做重要的事，不要在它上面嘗試。
+bd8901cd	其他人的程式
+8e637145	HackFix 會從釋出者那裡下載 OpenCore、驅動程式、macOS 和 Ubuntu 等程式，並開啟Boot Camp和 Asahi 等程式。它們各有自己的授權和條款，由你來同意。
+5b7021bf	只用於你自己的電腦
+3bbf90f7	只在屬於你或主人同意的電腦上使用。不要用它繞過鎖定，例如「啟用鎖定」或 BIOS 密碼，也不要使用屬於別人的序列號。
+2d90c27c	你電腦的保修
+0beb0d79	更改 BIOS 設定或系統可能影響電腦的保修。如果你在意保修，請先詢問製造商。
+d2a7115d	你的隱私
+16c64fea	所有檢查都在你的電腦上進行。沒有帳號，沒有跟蹤，結果不會發給任何人。程式會連上網路下載你要求的內容，並查詢更新的解決辦法和版本；這些網站會看到你的 IP 位址，和任何下載一樣。給 AI 的訊息只在你要求時才寫，由你自己傳送。
+269416dd	你的同意
+13ff9c2f	點一下「進入 HackFix」，即表示你已閱讀並同意這些條款。如果不同意，請關閉並刪除本程式。如果你年齡太小，不能自己同意，請讓父母或監護人閱讀並同意。如果條款有變，程式會再次詢問。各語言版本如有不同，以英文為準。
+06657cc0	還在 Windows 裡準備
+376b938d	電腦無法從隨身碟啟動
+f5738538	OpenCore 選單沒有出現或不完整
+aac8e3d3	啟動時停在文字或蘋果標誌
+21e3bb70	一直自己重新開機
+f766c211	macOS 安裝程式裡出了問題
+8400b1a3	安裝後 Windows 或選單不正常
+4cf6bb6f	macOS 能用，但有些東西不行
+cc728431	其他
+3d3bcc37	這段回覆裡沒有更改。它需要有以 HACKFIX 開頭、以 END 結尾的部分；請讓 AI 寫出來。
+179c4ba1	無法識別並已跳過的行：{1}
+208efc3b	回覆裡有 HACKFIX 部分，但沒有識別出任何更改。
+5523b596	所有現成的睡眠修復都已到位。剩下的通常是 USB 連接埠，需要一份只有你能做的對應，做一次就行：在 Windows 中開啟 USBToolBox 工具，把隨身碟依次插進每個連接埠，它會生成 UTBMap.kext。把它放進 EFI/OC/Kexts，開啟 HackFix，在「給高手」中選擇「註冊你自己新增的 kext」。工具：github.com/USBToolBox/tool
+9fe82572	直接進了 Windows，或者電腦看不到隨身碟
+c4a73d7b	完全關機（按住 Shift 再選擇關機），然後開機時反覆按啟動選單鍵。
+e4d0a22f	選擇標有 UEFI 的那個磁碟機。
+991856e7	沒有出現？換電腦本身的另一個 USB 連接埠，不要用集線器，並確認 BIOS 中 Secure Boot 已關閉。
+5d73ab84	這是 BIOS 設定的問題，不是 EFI 的問題。回到 BIOS 那一步，逐行檢查。
+289e9413	選單出現了，但沒有 macOS 或硬碟
+2bf8a272	在選單中按空格鍵；有些選項是隱藏的。
+8f4bf1e3	停在很多文字或蘋果標誌
+2c40393e	先等 10 分鐘。長時間停頓很正常，尤其是第一次。
+161f67ca	都不是
+395dc357	螢幕變黑，一直黑著
+141d21a1	如果用外接螢幕，換一根線或另一個連接埠（用 DisplayPort 代替 HDMI）。
+e55ebadc	如果是筆電，把亮度調高並仔細看：畫面可能在，只是非常暗。
+86f8a160	禁止標誌 🚫
+e7b2b650	把隨身碟換到另一個 USB 連接埠。USB 2.0（黑色的）最好用。
+6244eca3	安裝過程中電腦會重新開機 3 到 4 次，這很正常。每次都從隨身碟啟動並選擇 macOS Installer。
+31ad83f1	安裝程式看不到硬碟
+6f5c2b19	在「磁碟工具程式」中選擇「顯示 > 顯示所有裝置」。
+eb4955a3	在 BIOS 中，硬碟模式必須是 AHCI，不能是 RAID、VMD 或 Optane。
+8af1caeb	安裝程式說沒有網路連線
+e91a5394	安裝過程中 Wi-Fi 不能用。請用網路線，或者用 USB 線連線打開了「個人熱點」的 iPhone。
+179cdc05	如果已經連上網路但仍然這樣，說明時鐘不對。從「工具程式」選單開啟「終端」，輸入：sntp -sS time.apple.com
+9cd20b8d	如果網路卡本身不能用，USB 網路卡（AX88179 或 RTL8153）不需要驅動程式。
+0c08def0	沒有聲音
+52f1aae9	開啟「系統設定 > 聲音」，確認選中了喇叭並且沒有靜音。
+aa402617	你的音效晶片目前沒有可用的驅動程式。USB 和藍牙音訊不需要它，馬上就能用。
+0ea777c5	麥克風或耳機插孔不能用
+a072b8ea	較新筆電的麥克風在 macOS 中通常沒有驅動程式。用 USB 麥克風或藍牙耳機可以解決。
+c3df7dd1	亮度不能調
+c51640bd	鍵盤或觸控板不能用
+44196e34	先接上 USB 鍵盤和滑鼠繼續用，直到解決。
+d953d158	睡眠後馬上醒來
+e26b19d8	不會睡眠，或睡眠時仍然發熱
+b98a8642	關閉你的App，拔掉所有 USB 裝置，然後從蘋果選單選擇「睡眠」。如果現在能睡眠，原因就是某個App或 USB 裝置。
+b7b2d65d	睡眠時重新開機或關機
+17075752	睡眠後螢幕一直黑
+74df5a38	一切都很慢，沒有透明效果
+4c997c4d	這說明顯示卡驅動程式沒有執行。準備好啟動隨身碟：如果嘗試後螢幕變黑，從它啟動並點一下「撤銷上次更改」。
+6cbda02b	Wi-Fi 不能用
+3fa93de0	如果是 Intel 網路卡，開啟 HeliPort App；它會顯示網路。
+93be547d	既不是 Intel 也不是 Broadcom 的網路卡沒有驅動程式。請用 Intel 網路卡、網路線，或手機的 USB 共享網路。
+0005089c	藍牙不能用
+a2cad501	關機，拔掉電源一分鐘，再開機。如果還是不行，這張卡很可能沒有驅動程式，一個便宜的 USB 藍牙轉接器就能解決。
+52a8f0cb	某個 USB 連接埠不能用
+22e59fea	App Store 或 iMessage 無法登入
+a49b0fe8	這個正在讓電腦保持喚醒，請關閉它：{1}
+42aaa10b	把啟動隨身碟插到這台電腦，然後重試。
+d52c3455	插了多個帶 OpenCore 的隨身碟。只留下啟動用的那個。
+1cc48a6b	不清楚電腦是從哪個 EFI 分割區啟動的。請在「給高手」中自己開啟。
+16bdbafd	我所有的辦法都試過了。在下面寫一段給 AI 的訊息：裡面有你電腦的每個細節和所有試過的辦法。
+dd41f0fd	回到起點之前
+ca3a4522	這個 EFI 沒有備份。
+861686ad	不清楚哪個硬碟是對的。請在「給高手」中自己移動。
+7eab17a3	正在下載 OpenCore {1}
+d4bce923	官方 OpenCore {1}，帶有 {2}、OpenRuntime 和 ResetNvramEntry 驅動程式
+a5f976b3	Mac 機型：{1}
+ea3a22af	無法讀取這台電腦的 ACPI 表，沒有它們做出來的 EFI 可能無法啟動。請關閉App再開啟。
+ddf57234	macOS 所找名稱的 EC 裝置
+266fa235	USB 連接埠供電
+5eb67394	按 macOS 的讀取方式列出處理器核心
+6034a2a4	處理器電源管理
+044fe6ea	macOS 需要的系統時鐘
+917245b1	在 Intel 300 系列主機板上可用的 NVRAM
+de820536	亮度控制
+614d875b	像 Windows 那樣開啟 I2C 觸控板
+bf410f41	Intel 顯示卡需要的管理引擎
+98d94f75	必需內容
+e0bb5a27	讓 Intel Xe 顯示卡運作（WhateverXe）
+0979022a	對應之前的 USB 連接埠
+b5a682a9	註冊你自己新增的 kext
+5722cd65	Kexts 檔案夾中的所有 kext 都已註冊
+ecf64836	{1}：它的 Info.plist 缺失或損壞
+4f1ffaae	註冊 {1}
+c8f86959	不能和 {1} 一起執行
+0faf665a	最終的連接埠對應已經到位
+6d02a542	防止 MacPro7,1 在 AMD 上核心崩潰
+5318ca32	這個修復只適用於 AMD 處理器
+e54269d5	新增 {1}
+29426799	與 VirtualSMC 衝突
+f961bb4d	與另一個音效驅動程式衝突
+d20c9305	不能在 macOS 12 及以後使用；它會弄壞藍牙
+981c3d9d	已由 BrcmPatchRAM3 取代
+79da0170	已由 BrcmFirmwareData 取代
+aa920e56	正在使用的是 AirportItlwm
+e0b460ee	與 itlwm 衝突
+7950ba55	只適用於筆電，在桌機上會出問題
+28bdd87e	只適用於 Intel 處理器
+6ea1cbac	已由 RealtekCardReader 取代
+d9aaafc7	互相沖突的 kext
+5d856963	缺少一個必需的 kext
+23a27058	Lilu 和 VirtualSMC 必須存在並啟用；沒有它們，macOS 無法啟動，或者大多數外掛都不起作用。
+5687b508	檔案夾中沒有註冊的 kext
+be125ff3	它們在 EFI/OC/Kexts 裡，但 OpenCore 沒有載入：{1}。如果是你新增的，請註冊它們。
+dab271cc	Lilu 對 macOS 26 來說太舊
+07297f9d	你的是 {1}.{2}.{3}；需要 1.7.1 或更新，否則依賴它的外掛都不起作用。
+a5d93e27	XhciPortLimit 已開啟
+cfc2b0f8	從 macOS 11.3 起，這個選項會導致反覆重新開機和 USB 問題。請關閉它並使用連接埠對應。
+6b6037c9	顯示卡卡在安全模式
+1ca928b0	有一個啟動參數關閉了硬體加速。它只用於診斷。
+f16c6631	一張受支援的顯示卡被隱藏了
+972d4f24	{1}（{2}）受支援，但被 -wegnoegpu 隱藏了。去掉這個參數就能使用顯示卡。
+a6a5a635	這個 Mac 機型比系統舊
+bbfa19aa	{1} 最高支援到 macOS {2}，所以不會出現更新。從指南中選擇更新的機型並配新的序列號，或使用這個修復。
+5c9d275e	可能不會出現更新
+0d21b2b6	從 14.4 起，{1} 需要 RestrictEvents 並關閉 SecureBootModel 才能收到更新。
+4f5c87de	序列號仍是示例的
+7ad8448d	iMessage、FaceTime 和 iCloud 不能用。請按指南建立你自己的；HackFix 不生成序列號。
+dacdfd3e	ROM 仍是示例值
+4ad8b5b8	為了 iMessage，請填入你網路卡的 MAC 地址。
+3bae8b76	SMBIOS 設定只做了一半
+fead9bf9	UpdateSMBIOSMode = Custom 還需要 CustomSMBIOSGuid。
+e91dac97	筆電偽裝成了桌上型 Mac
+eec67405	{1} 可能影響電源管理。指南中有最適合你處理器的機型。
+dc54a402	系統完整保護部分關閉
+50248927	值為 0x{1}。如果使用 OpenCore Legacy Patcher，這很正常；否則 00000000 更安全。
+78dd1dbb	OpenCore 沒有顯示所有硬碟
+b9042cbc	如果啟動選單裡少了硬碟或隨身碟，這個修復會全部顯示出來。
+c5f16448	OpenRuntime.efi 沒有啟用
+21c7b612	大多數電腦沒有它無法啟動。請新增與你的 OpenCore 版本相同的那個。
+bd21e52e	沒有 HFS+ 驅動程式
+5553c9b1	沒有它就無法啟動 macOS 安裝隨身碟。
+4a746338	有多個 SSDT-PNLF
+016e09d8	只保留一個啟用，否則亮度控制可能失效。
+d660d21a	睡眠核心崩潰保護已關閉
+6ea451a2	如果睡眠或關機時發生核心崩潰，請開啟它。
+b21640b0	核心數不對
+cb468f07	修補程式里寫的是 {1}；處理器有 {2} 個。
+f178b8d5	檔案夾中不在列表裡的 kext
+d0e2c4da	檔案在那裡，但 OpenCore 沒有載入它們。
+86f25b06	{1} 已經存在並啟用
+5717167f	{1} 已經存在
+6c558d5c	啟用 {1}
+066237c9	停用 {1}：它的檔案缺失或損壞
+3a26c68d	停用重複的 {1}
+f651e7bb	按依賴順序排列 kext
+076137a2	停用 {1}：缺少檔案
+09590ba8	config.plist 中沒有 {1} 部分
+eba19b6c	缺少 {1} 驅動程式
+2a0d3bdc	停用 {1}：{2}
+031afa7f	設定 Intel 顯示卡加速
+2c4ee104	隱藏不支援的顯示卡
+e7c28da6	讓 AMD 顯示卡使用受支援的 ID
+0d0e8d3f	修復 AMD Navi 顯示卡黑屏
+b0572119	睡眠後恢復螢幕（Intel）
+2c0d0547	修復亮度固定或黑屏（Intel 7 到 10 代）
+e2b914fb	讓 Intel 顯示卡支援 4K
+f806b35f	防止 4K 筆電螢幕導致核心崩潰（Intel）
+1473d859	設定 Ice Lake 顯示卡
+b65d54bb	繞過 BIOS 視訊記憶體過小的限制（Intel）
+79e613e2	這台電腦沒有找到 Intel GPU
+97c77fea	退出顯示卡安全模式
+e1933c5d	開啟亮度控制
+09f88ba2	開啟亮度鍵
+015a118d	開啟聲音
+bf147788	請先選擇音效晶片和 layout
+cb54e92f	在 macOS 26 上恢復聲音
+4d26e33f	這個修復只適用於 macOS 26
+5f0f4848	與 SimpleHDA 衝突
+02eb5526	一般模式不需要它
+b059a534	顯示電池
+c374183f	這是桌機，沒有電池
+f8921439	你使用的是 FakeSMC；請先手動換成 VirtualSMC
+4ae40e3f	PS/2 鍵盤和觸控板
+3e53716b	I2C 觸控板
+33577fdd	ELAN 觸控板（I2C）
+9eb99949	Synaptics 觸控板（I2C）
+b275c64e	已由 VoodooRMI 取代
+976bda79	Synaptics 觸控板（SMBus），如 ThinkPad
+1b2677ed	Intel Ethernet
+804852b2	Intel I210/I211/I350 Ethernet
+0e0faa23	Intel I225/I226 Ethernet
+6f60b24f	Intel 10Gb Ethernet
+48f4f4f1	Realtek Ethernet
+264b0ddb	Realtek 2.5Gb/5Gb Ethernet
+fea69af1	Atheros/Killer Ethernet
+e4d00c6d	Aquantia 10Gb Ethernet
+c5a66efc	把乙太網路標記為內建
+66a67943	Intel Wi-Fi
+fc69d140	Broadcom Wi-Fi
+422c56f6	Intel 藍牙
+9504ec96	不能在 macOS 12 及以後使用
+2a7dd00a	Broadcom 藍牙
+dbcf478f	防止睡眠後立即醒來
+940f2b99	NVMe 電源和穩定性
+5f035d31	在 SATA 固態硬碟上啟用 TRIM
+6885e1a9	加快固態硬碟的啟動
+d4d9ef0c	跳過啟動時的 TRIM
+43a187a8	顯示不出現的 SATA 硬碟
+32bea704	Realtek 讀卡機
+07194024	SDHC 讀卡機
+36a06a12	關閉 XhciPortLimit
+beec36d8	讓 macOS 更新出現
+98e1e21f	隱藏記憶體警告（MacPro7,1）
+5a4d30d3	在「關於這台 Mac」中顯示真實的處理器名稱
+e680a166	舊機型上的 Sidecar 和 AirPlay
+8ae8471c	支援沒有 AVX2 的 CPU（macOS 13 及以後）
+64a63ca0	溫度和風扇讀數
+addaa524	Ryzen 電源和溫度
+d47737aa	更新 AMD 處理器修補程式
+fb8c2e93	同步 CPU 時鐘
+d0d32b5f	Intel CPU 電源管理
+ba5ab00f	在 Intel 300 系列主機板上啟用 NVRAM
+931df092	防止 BIOS 自己重置
+21e782e2	防止睡眠或關機時核心崩潰
+74749c21	停用衝突的 kext
+43cdcfde	在啟動選單中顯示所有硬碟
+d4df8a24	關閉 Vault
+2ecbdaca	關閉 SecureBootModel
+3007a1d6	越過 PCI configuration
+eff669e9	讓 USB 在啟動時可用
+51446948	對 Windows 隱藏 Mac 身份
+0fda0726	Mac 身份只顯示給 macOS
+de0da6c3	乾淨的啟動畫面
+772dc6ec	顯示啟動文字以查詢故障
+401b3160	更新 kext
+d71eb898	修復 config.plist
+3d8c3b5a	SimpleBCM 已經包含它
+de1ac0e4	不再遮蔽 IOSkywalkFamily
+1d446a54	這個韌體沒有使用此修復所更改的方法，或者修復已經到位
+cce86efd	把 {1} 重新命名為 XPRW
+5f613aec	處理器核心數未知
+59d38cf0	新的 AMD 修補程式：{1}，核心數 {2}
+b2977e46	把 {1} 從 {2} 更新到 {3}
+e8771073	所有已知的 kext 都是最新的
+f497419b	macOS 沒有這個 Intel GPU 的驅動程式
+3aa54e38	{1} 顯示卡不受這個 macOS 支援。請用更舊的版本或 OpenCore Legacy Patcher
+4e1527b0	這一代需要按指南手動設定
+7672bef0	{1} 的屬性：{2}
+2eccc026	這裡沒有顯示卡需要這個更改
+ef22ecc7	不知道顯示卡的插槽位置，所以無法寫入
+9fbf10aa	沒有需要隱藏的顯示卡
+58c6a2c0	另一種辦法：裝在 Windows 硬碟上（只適合熟悉命令的人）
+6608216a	無法從 Windows 讀取它們，而沒有它們就做不出正確的 EFI。請關閉App再開啟。
+d78f5a73	ACPI 表
+787aef1e	啟動模式
+b72833c8	Windows 以 UEFI 模式執行。
+d86e513b	Windows 安裝在舊的 Legacy 模式。OpenCore 需要 UEFI。要裝在同一個硬碟上，請先轉換；你的檔案會保留。
+fdae5050	請先備份重要檔案。
+bc83e9e2	以管理員身份開啟命令提示字元，檢查硬碟能否轉換：
+1762b453	如果顯示 Validation completed successfully，就進行轉換：
+c80834be	進入 BIOS（{1}），把啟動模式設為 UEFI，並關閉 CSM。
+5604a42d	BitLocker 加密
+b0bac2ea	Windows 硬碟已加密。更改 BIOS 後，Windows 可能會要求輸入一長串金鑰，沒有它你的檔案就會被鎖住。
+ffa12270	開啟下面的指南，拍下或記下你的恢復金鑰。
+4316fdcc	以管理員身份開啟命令提示字元，關閉加密並等待完成（可能需要一小時或更久）：
+c35fc8ef	這會顯示進度。顯示 0% 時繼續：
+c1fc792d	已關閉。
+97c7c1a0	無法讀取它的狀態。在 Windows 設定中搜索「裝置加密」或 BitLocker，如果開著就關掉。
+c1dc83ab	已開啟。這樣 Windows 只會關機一半，切換到 macOS 時會影響 Wi-Fi、藍牙和共用的硬碟。
+861c6ea0	以管理員身份開啟命令提示字元，輸入：
+259538c8	已開啟。必須在 BIOS 中關閉，OpenCore 才能啟動。請先關閉 BitLocker。
+f21b4b9b	硬碟控制器處於 RAID 或 VMD 模式，macOS 看不到。請按以下順序切換到 AHCI，這樣 Windows 仍能啟動：
+844c28c5	硬碟模式
+02837433	重新開機進入 BIOS（{1}），把 SATA Mode 設為 AHCI，或關閉 Intel VMD / RST。
+202af21f	Windows 會進入安全模式。以管理員身份開啟命令提示字元，輸入以下命令後重新開機：
+c3963aed	記憶體
+ceb5cecb	{1} GB。macOS 至少需要 4 GB。
+dae9985e	{1} GB。可以執行，但 8 GB 或更多會舒服得多。
+0bb669e7	{1} GB。
+7ee2c945	除了 Windows 硬碟外還有第二個硬碟（{1}，{2} GB）。這是裝 macOS 最簡單、最安全的地方。
+4aba6d5d	無法讀取硬碟。至少需要 {1} GB。
+dd4e42f0	Windows 硬碟上只剩 {1} GB，而 macOS 至少需要 {2} GB。請騰出空間或加一個硬碟。
+bf1f752a	Windows 硬碟上有空間，但它的 EFI 分割區是 {1} MB，而 macOS 需要 200 MB。擴大的步驟在「macOS 與 Windows 並存」中。
+567f4eae	Windows 硬碟上有空間（可用 {1} GB）。
+7a5ab307	macOS 與 Windows 並存
+ad428611	你有第二個硬碟，所以 macOS 單獨用它，Windows 不會動。
+709d371e	把 {1}（{2} GB）上的重要內容全部移走；它會被完全清空。
+acd994e0	安裝時，在「磁碟工具程式」中按名稱和大小選擇這個硬碟並清除：APFS，方案為「GUID 分割區配置表」。
+d774855a	如果擔心抹錯硬碟，安裝完成前先拔掉 Windows 硬碟。
+d7a2f48b	兩個系統會共用一個硬碟。安裝前在 Windows 中完成這些步驟，並先把重要檔案複製到外接硬碟。
+15eb1a78	最簡單、最安全的辦法是給 macOS 一個單獨的硬碟。共用 Windows 硬碟需要複雜的命令，因為它的 EFI 分割區是 {1} MB，而 macOS 需要 200 MB。
+26d7570b	加一個第二硬碟（{1} GB 或更大，最好是固態硬碟）。如果機器裡沒有位置，用 USB 3 線連線的外接固態硬碟也可以。
+7fdfef35	安裝時，在「磁碟工具程式」中按名稱和大小選擇這個硬碟並清除：APFS，方案為「GUID 分割區配置表」。不要動 Windows 硬碟。
+8679f6e0	先把重要檔案複製到外接硬碟。
+1740f3f6	這個硬碟是 MBR。請先轉換為 GPT（見電腦檢查中的「啟動模式」）。
+df27e328	開啟磁碟管理（Windows + X）。
+aed9fb96	右鍵點一下 C:，選擇「壓縮磁碟區」，輸入給 macOS 的空間，以 MB 為單位（{1} GB = {2}）。100 GB 或更多更好。
+b7e9cd74	在剛騰出的空間裡建立一個更大的 EFI 分割區。以管理員身份開啟命令提示字元，逐行輸入：
+41d092a0	把 Windows 的啟動檔案移到新分割區：
+cf8900f7	確認 device 那一行現在顯示 partition=S:
+3ffbda3c	重新開機。如果 Windows 正常啟動，只刪除舊的那個（型別為系統），因為有兩個會出問題。X 是它在列表中的編號；請核對兩遍大小。這是風險最大的一步：如果不確定，就留著它，問問懂的人。
+7cc57234	在磁碟管理中右鍵點一下空閒空間，新增簡單磁碟區。選擇 exFAT，命名為 MAC，方便安裝時認出它。
+f2319f28	安裝時，在「磁碟工具程式」中只選擇硬碟下面的 MAC，並清除為 APFS。千萬不要清除整個硬碟；那會刪掉 Windows。
+5414bb97	如果之後切換系統時時鐘不對，回到這裡校正。
+893c2e9b	安裝後，每次啟動時 OpenCore 選單都會列出 macOS 和 Windows。如果直接進了 Windows，請在 BIOS 的啟動順序中把 OpenCore 放到第一位。
+ff7b4836	BIOS 設定
+57e7bd17	開機時反覆按 {1}。不同電腦的名稱不同；找不到的選項就跳過。
+32978681	關閉：Secure Boot
+f03be50f	關閉：Fast Boot
+aefea563	關閉：CSM 或 Legacy Boot，只用 UEFI
+ce2d16b4	關閉：IOMMU
+04935d65	關閉：VT-d（如果網路卡是 Aquantia，請保持開啟）
+1c1e84de	關閉：CFG Lock（如果有）
+7d6b61b6	關閉：Intel SGX 和 Platform Trust
+246a9189	開啟：Above 4G Decoding 和 Resizable BAR
+6cf6513e	開啟：Above 4G Decoding，並關閉 Resizable BAR
+7bb4ae2f	把 SATA Mode 設為 AHCI{1}
+b567e490	把 DVMT Pre-Allocated 設為 64MB 或更大（如果有）
+a1274ff4	宏碁電腦：先設定 Supervisor Password 才能更改 Secure Boot，並開啟 F12 Boot Menu
+15a2cc8e	儲存並退出（通常是 F10）。
+d1fced39	安裝 macOS
+4b21ced2	從這裡開始你就在 Windows 之外了。把這個頁面放在手機上或拍下來：同樣的指南儲存在隨身碟上，名為 HackFix-Guide.html。
+873a02ef	接上網路線，或接上透過 USB 共享網路的 iPhone。安裝程式會從 Apple 下載約 13 GB。
+e56233af	讓隨身碟插著，開機時反覆按 {1}，然後選擇隨身碟（標有 UEFI 的那一項）。
+4be9a122	OpenCore 選單會出現。選擇 macOS Base System，或以 (dmg) 結尾的那一項。
+52308657	會出現很多文字。這很正常，可能持續 10 分鐘。如果停得更久，拍下螢幕，回到 Windows，開啟 HackFix，點一下「卡住了？」。
+3698d8dc	開啟「磁碟工具程式」，選擇「顯示 > 顯示所有裝置」，按「macOS 與 Windows 並存」中的說明準備空間。完成後關閉。
+71d296fd	選擇「重新安裝 macOS {1}」並繼續。
+a5ba56bd	電腦會重新開機 3 到 4 次。每次都從隨身碟啟動並選擇 macOS Installer；等它消失後，選擇你的 macOS 硬碟名稱。
+4639b486	第一次進入時，跳過 Apple ID 那一步，以後再做。
+1faab4bf	Mac 版 HackFix 就在隨身碟上。它會在 macOS 裡接著幫你。
+5eca8d31	在「Finder」中開啟隨身碟，雙擊 HackFix-Mac.zip，把 HackFix 移到「應用程式」並開啟。
+67eb9793	它會告訴你電腦是從隨身碟啟動的。點一下「移到硬碟」，以後就不用插隨身碟了。隨身碟留著以備急用。
+bc67c1ba	如果出現「全部修復」，點一下它。如果有東西不能用（聲音、亮度、觸控板），在列表中點一下它，App會一個接一個地嘗試解決辦法。
+19a41535	可選：如果某個 USB 連接埠很慢或不能用，在 Windows 中用 USBToolBox 工具做連接埠對應。它會生成 UTBMap.kext：把它放進隨身碟的 EFI/OC/Kexts，開啟 HackFix，在「給高手」中選擇「註冊你自己新增的 kext」。
+a9ae1868	iMessage 和 FaceTime 需要你自己的序列號。HackFix 不會建立；指南中有方法。
+ba9a21bc	要用 Wi-Fi，請在 Mac 上安裝 HeliPort；它會列出網路。
+3862f3e9	如果是 AMD，每次 macOS 大更新前都要在App中更新 AMD 修補程式。
+9a9fe7ad	（請先按電腦檢查中的「硬碟模式」操作，否則 Windows 無法啟動）
+06edbbc5	另一個任務正在進行；請等它完成或取消它
+d353a99e	已取消
+880f1532	與 {1} 衝突
+2304b103	這台電腦的部件有新驅動程式
+6e39c2be	這台電腦沒有新驅動程式
+d37d536f	需要先讓 {1} 執行。把它加入 EFI 並重新開機。
+a1a0fe1f	這個驅動程式還不支援你的 macOS 版本（{1}）。
+48c71a5d	請先更新 macOS：開啟「系統設定 > 一般 > 軟體更新」。驅動程式需要 {1} 或更新，而現在是 {2}。
+53c252fd	正在下載：{1}
+6d5ff054	正在安裝。macOS 會要求輸入密碼。
+b93a0d64	條款已更改。請重新開啟頁面並閱讀。
+363b09e5	沒有這種語言
+19573d0d	輕點來點按
+a46e8f8d	把 F1 到 F12 當作標準功能鍵使用
+b4ea1135	像 Windows 那樣捲動
+0e47ee7f	按住按鍵時重複字母
+3fe63e78	重新啟動聲音
+0e5923b2	重新啟動藍牙
+3e94be7c	從網路校正時鐘
+7a4e51f8	清除 DNS 快取
+fc445a85	重建Spotlight索引
+42e9f498	重置網路介面
+0bca1f16	修正睡眠設定
+24dcb0c4	沒有需要更改的睡眠設定
+20b8da4d	這個 macOS 沒有「Boot Camp 輔助程式」
+de190415	請先下載 macOS
+0887d93e	那個專案只適用於 Apple 晶片
+9b7cde9a	這台 Mac（{1}）還不能安裝 Linux。Asahi Linux 專案正在開發，沒有確定日期。
+0d8f9410	請先更新 macOS：需要 13.5 或更新。
+4d4d2132	請先接上充電器。如果中途沒電，Mac 可能無法啟動。
+0ea17e53	這台 Mac 預設仍啟動 Linux。請把 macOS 設為啟動磁碟，然後再刪除 Linux。
+fdcca4e6	檢查之後分割區有變化。請重新掃描。
+6bb34835	macOS 旁邊沒有空閒空間
+90d0d892	Apple 在這裡沒有提供適合這台 Mac 的完整安裝程式。請用「軟體更新」，或步驟下面的第二種辦法，它會直接從 Apple 獲取正確的版本。
+39a2ea8e	還在等 Apple 告知最新版本。請檢查網路，一分鐘後重試。
+d632d3de	macOS 需要 {1} GB 可用空間來下載
+fa2b933a	正在從 Apple 下載 macOS {1} {2}
+3332dd07	下載完成了，但安裝程式不在「應用程式」中。請從 App Store 獲取 macOS {1}。
+961993ae	隨身碟太小。需要 {1} GB 或更大。
+77ad1c6d	Apple 晶片的 Mac 無法從隨身碟啟動 Linux。請用 Asahi 安裝程式。
+e976eee1	正在查詢最新版本
+8026fd5d	正在下載 {1}
+efc9ae05	下載需要這台 Mac 上有 {1} GB 可用空間
+bee5febc	正在校驗下載內容
+6a0b48d2	下載內容已損壞並被刪除。請重試。
+690a0e4a	{1} 上的 Windows 和 Linux
+fc9ef1e0	這不是蘋果電腦
+6170f1c5	無法讀取硬碟分割區，所以不會動任何東西
+1f7d7da4	這台 Mac 的硬碟上沒有 Linux
+6cc2f8ca	無法把 macOS 設為啟動系統。如果 Mac 沒有自動啟動它，請在啟動時按住 Option 鍵，選擇 Macintosh HD，然後在「系統設定 > 一般 > 啟動磁碟」中選中它。
+fe5ab9c5	Linux 的小啟動檔案會留在 EFI 分割區上。它們沒有害處，但 EFI Boot 可能仍會出現在 Option 鍵選單中。
+80a35ed1	正在刪除 {1}
+67992b11	分割區 {1} 會保留，因為它可能不只屬於 Linux。
+150998a3	正在把空間交給 macOS。Mac 可能會卡住一會兒；別管它。
+b7d61952	空間已騰出，但 macOS 沒能接收。請重新開機，開啟 HackFix，點一下「交給 macOS」。如果再次發生，請在「復原 > 磁碟工具程式」中對 Mac 的硬碟執行「急救」，然後重試。（{1}）
+1c68fffe	在 {1} 處停止，因為硬碟和預期的不一樣。macOS 本身沒有動。請重新掃描。
+379b34d1	Linux 啟動檔案
+b6064b51	Linux 啟動器
+7d2a2845	隨身碟被拔出或有變化。請重新插入並再次選擇。
+46c07e9b	這台 Mac 可用的最新 macOS
+68fbd55f	請先把檔案複製到外接硬碟。在 macOS 中：「系統設定 > 一般 > 時光機」。
+24242baa	安裝 Windows
+7f6a7440	在 Apple 晶片的 Mac 上，Windows 不能與 macOS 並存安裝，沒有任何辦法。可行的是：在 macOS 的一個程式裡執行 Windows 11，就像其他視窗一樣。
+a4c82fb7	大型遊戲和帶反作弊的遊戲幾乎都不能執行
+b997af4e	至少需要 8 GB 記憶體（16 GB 更好）和 64 GB 可用空間
+897916af	Windows 授權需要你自己向 Microsoft 購買
+7b84224f	這台 Mac 有 {1} GB 記憶體，所以執行 Windows 時請關閉其他程式
+0d6d6f6a	從 VMware 下載 VMware Fusion。它是免費的，可能要求你建立帳號。
+fc2864d6	安裝並開啟它，然後點一下 + 和「新建」。
+0c0a8b6b	選擇「從 Microsoft 獲取 Windows」。程式會自動下載正確的 Windows 11。
+2d185868	按步驟操作，直到 Windows 開啟。如果提示沒有網路，選擇「虛擬機器 > 安裝 VMware Tools」。
+1c9c989f	其他有同樣功能的程式
+f2f2df80	Parallels Desktop：付費，最簡單。
+d0253494	UTM：免費，但圖形較慢。
+9834d75e	透過 Apple 自帶的程式（Boot Camp 輔助程式）與 macOS 並存。啟動 Mac 時選擇系統。
+456e48e3	Apple 只支援 Windows 10。Intel Mac 不支援 Windows 11。
+295e82c2	Windows 10 的常規支援已結束；面向個人使用者的擴充套件安全更新到 2027 年 10 月
+e7ea1d82	至少需要 64 GB 可用空間，128 GB 更好
+307b057a	Touch ID 和部分觸控板手勢在 Windows 中不能用
+108bb335	這台 Mac 上已經有 Windows
+88937b0f	硬碟上有 Linux。只要它在，Boot Camp 就拒絕工作，請先刪除它。
+c060ab7e	只剩 {1} GB 可用。請至少騰出 75 GB。
+9c04b67b	從 Microsoft 下載 Windows 10：選擇 Windows 10、語言，然後選擇 64-bit Download。
+5025f918	開啟「Boot Camp 輔助程式」（在「應用程式 > 工具程式」中），選擇你下載的 Windows 檔案。
+45ffb2e4	拖動 macOS 和 Windows 之間的分界線來設定 Windows 的大小。以後不能再變大，所以現在要選好。點一下「安裝」。
+becd7e8a	Mac 會重新開機進入 Windows 安裝程式。沒有金鑰就點一下「我沒有產品金鑰」。如果要求選擇分割區，只選名為 BOOTCAMP 的那個。
+792660ba	Windows 開啟後，會出現Boot Camp視窗。點一下「安裝」：這些是 Apple 的聲音、Wi-Fi 和鍵盤驅動程式。
+42b67742	要選擇系統，在 Mac 啟動時按住 Option（Alt）鍵。
+e916a688	安裝 Linux
+05912fae	這台 Mac 上已經有 Linux
+c8472305	用 Asahi Linux 專案的官方安裝程式與 macOS 並存。macOS 會保留，也必須保留。
+59e90b03	適用於 M1、M2 和 M3（M3 Ultra 的 Mac Studio 除外）。M4 及以後：還不行。
+91762b5c	Touch ID 不能用，USB-C 外接螢幕仍在開發中
+2acdcfab	除了給 Linux 的空間，macOS 必須保留 38 GB 可用空間
+22cbfb41	M3 的顯示卡還沒有硬體加速，所以很慢
+ab1071d8	只剩 {1} GB 可用。請至少騰出 70 GB。
+25923786	開啟 Asahi 安裝程式。它在「終端」視窗中執行，會要求輸入這台 Mac 的密碼（輸入時不會顯示任何內容）。
+5de8cea9	它會問要做什麼：輸入 r 並按回車，縮小 macOS 騰出空間，然後輸入 macOS 保留的大小。
+660236de	接著選擇 f 安裝到空閒空間，選擇 Fedora Asahi Remix 和一個名稱。
+607f745d	最後它會關閉 Mac。閱讀螢幕上的內容，在 Mac 關機狀態下等待 25 秒。
+d3ae8318	按住電源按鈕，直到出現「正在載入啟動選項」，選擇新系統並按提示操作。
+b766de7d	要回到 macOS，按住電源按鈕，選擇 Macintosh HD。
+5f06d427	Ubuntu 與 macOS 並存。HackFix 會下載適合這台 Mac 的版本並準備隨身碟；空間由你來分。
+74e05237	這台 Mac 有 T2 晶片，所以使用 t2linux 專案的 Ubuntu。用普通版的話，鍵盤和觸控板不能用。
+997a9e9b	睡眠和藍牙只在部分機型上能用
+06f3d8b7	Wi-Fi 在安裝後需要一個步驟（見下文）
+80c7417b	很多 Mac 在安裝過程中需要網路線或手機 USB 共享才能上網
+bd4236fd	2016 和 2017 年機型的聲音和睡眠有問題
+0ddae4e5	只有 {1} GB 記憶體，Ubuntu 會很慢
+2b4c4473	只剩 {1} GB 可用。請至少騰出 50 GB。
+74ca9e99	準備一個 8 GB 或更大的隨身碟。上面的所有內容都會被清除。
+d4db6b19	騰出空間：開啟「磁碟工具程式」，選擇 Mac 的硬碟，點一下「分割區」，再點 +，如果詢問，選擇「加入分割區」（不是「加入卷宗」）。命名為 LINUX，格式選 ExFAT，設定大小（40 GB 或更多）。
+b6b2bb32	允許從隨身碟啟動：關機，按住 Command-R 啟動。在選單中選擇「工具程式 > 啟動安全性工具程式」。選擇「無安全性」和「允許從外部介質啟動」。
+f1108dec	插入隨身碟，按住 Option（Alt）鍵重新開機。選擇橙色的 EFI Boot；如果有兩個，選右邊那個。
+9a015cf2	開始安裝 Ubuntu。如果提供第三方軟體，請勾選。
+c68f7f20	最重要的一步：問你如何安裝時，選擇「手動安裝」。千萬不要選「擦除磁碟」；那會刪掉 macOS。
+0a842e50	選擇你建立的分割區（從大小和 exfat 型別可以認出來），點一下「更改」，設為 Ext4，掛載點為 /。其他保持不變並繼續。
+05b7809f	Wi-Fi：Ubuntu 執行後，開啟「終端」，輸入這一行，然後重新開機。
+ce739266	要選擇系統，在 Mac 啟動時按住 Option（Alt）鍵。Macintosh HD 是 macOS，EFI Boot 是 Linux。
+cb6f71f6	刪除 Windows
+326a9e4f	這裡的 Windows 只是程式裡的一個檔案，所以刪除很簡單，不會動 macOS。
+e6dd1d96	把需要的檔案從 Windows 複製到 macOS。
+aa273612	從 Windows 內部關機。
+3a371325	VMware Fusion：在「視窗 > 虛擬機器資料庫」中，右鍵點一下 Windows，選擇「刪除」，然後「移到垃圾桶」。
+077bc6ea	Parallels：在控制中心右鍵點一下 Windows，選擇「移除」，然後「移到垃圾桶」。UTM：右鍵點一下，然後刪除。
+b1f2c166	清空垃圾桶以收回空間。如果程式也不需要了，把它從「應用程式」拖到垃圾桶。
+270fa19d	Apple 自帶的程式會刪除它，並把空間還給 macOS。Windows 上的所有內容都會被清除。
+57d09c16	還有 Linux。請先刪除它，因為有它在，Apple 的程式拒絕工作。
+baa40cf4	你現在在 Windows 裡。把檔案複製到外接硬碟，然後按住 Option（Alt）鍵重新開機，選擇 Macintosh HD。
+2a5cc4ac	把需要的檔案從 Windows 中複製出來。
+2608cee4	開啟「Boot Camp 輔助程式」（在「應用程式 > 工具程式」中）。
+33b906d6	點一下「繼續」。如果有選項，只勾選「移除 Windows 10 或更高版本」。
+5bf78334	點一下「恢復」並等待完成。不要關閉 Mac。
+7a6aac96	如果「Boot Camp 輔助程式」拒絕
+7498c7b9	確認你有備份。Apple 只推薦自己的程式，所以只在它拒絕時才用這個辦法。
+a001495a	開啟「磁碟工具程式」，在左側選擇 Mac 的硬碟，點一下「分割區」。
+01e675eb	在圓圖中選擇 BOOTCAMP，點一下 −，然後點一下「App」。不要動其他分割區。
+b92e7cd3	刪除 Linux
+f6a80abc	HackFix 只刪除 Linux 的分割區，並把空間還給 macOS。macOS 和你的檔案不會動；Linux 上的所有內容都會被清除。
+6cd9bbc6	這要在 macOS 中進行：按住 Option（Alt）鍵重新開機，選擇 Macintosh HD，開啟 Mac 版 HackFix。
+d4ca7db9	把 macOS 設為預設：「系統設定 > 一般 > 啟動磁碟」，然後選擇 Macintosh HD。
+f5fc0a56	接上充電器，開啟 HackFix，點一下「刪除 Linux」。
+e885d643	等到它說完成。macOS 擴大時，Mac 可能會卡住一會兒；這很正常。
+59cb5d6b	重新開啟保護：按住 Command-R 啟動，然後選擇「工具程式 > 啟動安全性工具程式 > 完整安全性」。
+22aebb60	在「終端」中手動操作（只適合熟悉命令的人）
+0754ad5d	檢視分割區。Linux 的分割區名為 Linux Filesystem。
+6482f768	對每個 Linux 分割區執行，用它的編號代替 diskXsY。
+84b0a9a7	Linux 的小 Apple_APFS 分割區（約 2.5 GB），然後用上面的命令處理緊跟其後的 EFI 分割區。
+bcdf9cd1	千萬不要動 Apple_APFS_ISC、Apple_APFS_Recovery 或那個大分割區。沒有它們 Mac 無法啟動。
+1b585e8f	不要動第一個 EFI 分割區和 Apple_APFS。
+41f8ae6f	用大的 Apple_APFS 分割區編號把空間還回去。
+c88c54a2	回到 macOS，並使用最新版本
+d9d6ec50	用下面的第二種辦法，Apple 會自己為這台 Mac 選擇正確的版本。
+242f587d	Apple 為這台 Mac 做的最後一個版本：{1}。這個機型沒有更新的了。
+e9386b03	Intel Mac 的最後一個版本：{1}。之後的只適用於 Apple 晶片。
+e3c7a787	這台 Mac 可用的最新版本：{1}。
+8bb7ba71	Intel Mac 的最後一個版本是 macOS 26 Tahoe，更舊的機型停得更早。下面的第二種辦法會自動選對。
+bb0422c7	如果 macOS 能用，你只想要最新版本：「系統設定 > 一般 > 軟體更新」。你的檔案和App都會保留。
+960fcc58	要完整安裝程式：在 Mac 上，HackFix 會從 Apple 下載到「應用程式」。
+ca29f7e5	開啟它並點一下「繼續」。它會覆蓋安裝，不會清除你的檔案。
+127ef673	或者製作一個 macOS 隨身碟（32 GB），用於啟動不了的 Mac 或全新安裝。
+fd4a4243	macOS 沒了或啟動不了？
+129afd37	關機。按住電源按鈕，直到出現「正在載入啟動選項」，然後選擇「選項」和「繼續」。
+f077f904	連線 Wi-Fi，選擇「重新安裝 macOS」並按步驟操作。除非你清除硬碟，否則檔案會保留。
+7cc48634	如果這個畫面完全不出現，就需要另一台 Mac 和一根 USB-C 線來恢復（「修復」；如果失敗，用「恢復」，它會清除所有內容）。
+b2152689	接上充電器。按住 Option-Command-R 啟動 Mac，直到出現地球圖示。在 Windows 鍵盤上是 Alt-Windows-R。
+7aef9233	選擇你的 Wi-Fi 並輸入密碼。Apple 會下載適合這台 Mac 的最新版本。
+3173cc6f	要清除所有內容（包括 Windows 和 Linux）：「磁碟工具程式 > 顯示 > 顯示所有裝置」，選擇最上面一行，點一下「清除」：名稱 Macintosh HD，格式 APFS，方案「GUID 分割區配置表」。
+027df4b1	關閉「磁碟工具程式」，選擇「重新安裝 macOS」並按步驟操作。讓 Mac 保持連上網路。
+6644e1ce	如果裝的是舊版本，執行後再用「軟體更新」升級。
+80bb572b	清除硬碟之前，請確認你知道 Apple ID 及其密碼；Mac 可能會要求輸入。
+ddd5a39e	你現在在 Windows 裡。請把檔案複製到外接硬碟。
+b81fc5a7	macOS 會要求輸入密碼
+438ca130	隨身碟太小
+2400753b	正在寫入隨身碟
+4c56c5f2	已取消。隨身碟需要重新制作。
+cb741089	正在校驗隨身碟
+20ea0a0d	隨身碟返回了錯誤的資料。請換一個。
+a543bf0b	安裝程式沒有 Apple 的簽名或不完整。請從「應用程式」中刪除並重新下載。
+9318e9ce	正在準備隨身碟
+792e0d13	正在把 macOS 複製到隨身碟。需要 10 到 40 分鐘。
+67764bb0	boot-args 變為：{1}
+071501db	恢復 {1} 之前
+09bae7ac	把 EFI 移到這個硬碟之前
+6496059e	請先同意使用條款
+baec6010	請先開啟 EFI，這樣更改才有地方寫入
+9df05828	顯示啟動文字
+aaced6b4	在電腦穩定之前保持開啟：如果停住，螢幕上的文字會說明原因。
+1c07427e	系統選擇選單
+7632e691	每次開機時選擇 macOS 或 Windows 的選單。
+1745303b	等我選擇
+225abfbe	等 5 秒
+e5c4e3fa	等 10 秒
+f4278253	等 30 秒
+32ffabea	隱藏（啟動時按住 Option 鍵顯示）
+e05bea4b	安裝程式語言
+071aeae4	之後可以在 macOS 裡隨時更改。
+e1253073	音效 layout
+42c59402	如果沒有聲音，或缺少麥克風、耳機，在這裡換一個編號試試。
+08d51bd1	讓 Windows 看到你電腦的真實身份
+0bb6b6dd	不這樣做的話，從 OpenCore 選單啟動的 Windows 會看到一台 Mac，可能要求重新啟用。
+b89e0747	在 macOS 中關閉獨立顯示卡
+2b987753	當顯示卡沒有驅動程式時，可以省電降溫。Windows 不受影響。
+9939b762	Mac 機型
+a67ae0ce	已為你選好最接近的。如果在建立序列號之後更改，請為新機型重新建立一個。
+d8128693	Intel 顯示設定
+25e457fd	如果螢幕變黑或 HDMI 不能用，換一個設定試試（ig-platform-id）。
+18be27d6	BIOS 給 Intel 顯示卡的視訊記憶體少於 96 MB
+1c052a69	如果無法更改 DVMT Pre-Allocated，請保持開啟。如果已在 BIOS 中設為 96 MB 或更大，請關閉。
+7df9391a	macOS 接管時筆電螢幕熄滅（Intel 11 代）
+dc0a18eb	只有當螢幕在啟動文字之後熄滅時才試。
+275655b9	把 OpenCore 註冊到 BIOS 啟動列表
+3c4b06b4	EFI 放到內建硬碟後有用：即使 Windows 改了順序，OpenCore 仍排第一。在隨身碟上請保持關閉。
+120a8dde	在選擇選單中顯示額外選項
+9747d572	例如復原和重置 NVRAM。關閉時，按空格鍵可以看到。
+700dea72	如果啟動停在 EB|#LOG:EXITBS:START，試試另一個值。
+0c27973a	同樣的停頓；2020 年起的主機板通常需要關閉它。
+632e6cca	Z390 及以後的主機板需要。
+f684dabd	用於較舊的電腦（2018 年以前）。與 RebuildAppleMemoryMap 相反。
+0e4e6213	用於較新的電腦（2018 年及以後）。
+c282b4f4	與 RebuildAppleMemoryMap 配合使用。
+6a121bd6	只有在 BIOS 中停用了 CFG Lock 時才關閉。
+b9bd923d	繞過 VT-d。Aquantia 和部分 I225 網路卡需要關閉它。
+e2599552	如果使用 macOS 後 BIOS 自己重置。
+b55779d3	只用於 macOS 10.15 及更早版本；更新的版本必須關閉。
+63b4d412	如果啟動過程中鍵盤或隨身碟消失。
+57e73a67	用於硬碟不出現在選擇選單中的 HP 電腦。
+ed88672f	額外的啟動參數
+82cbfa6e	用空格分隔。由其他選項控制的參數不會顯示。
+01e01d0f	啟動參數太多
+e4ff713d	這裡不接受這個參數：{1}
+cc31939d	{1}：沒有這個值：{2}
+b8d31e85	開
+b4dc66dd	關
+43f37f77	用於筆電
+920ee1b3	接螢幕
+60159207	不接螢幕
+4bc9b527	這是 ARM 處理器（Snapdragon）。macOS 只能在 Intel 和 AMD 處理器，或 Apple 自己的處理器上執行。
+8b79fa97	Threadripper 主機板需要按指南手動製作記憶體對應（MMIO）。
+8ea9227e	這個處理器太舊，AMD 修補程式不支援。
+e0fba78f	這個處理器不受支援。
+cd96ab96	有人在桌機的 Core Ultra 處理器上執行過 macOS，但需要一張受支援的顯示卡，例如 RX 6600，而且還沒有成熟的方案可供本程式照做。
+1e3afbd2	有少數人在 Core Ultra 處理器上啟動過 macOS，但還沒有足夠可靠的辦法。
+a6fb6ba3	最新的 Core Ultra 處理器（Lunar Lake 和 Panther Lake）的顯示卡完全沒有 macOS 驅動程式，連測試中的都沒有。
+b77223e8	工作站和伺服器處理器（X79/X99/X299）需要指南中的額外步驟。
+b6d39710	這個處理器很舊，它的電腦通常沒有本程式所需的 UEFI。
+c12773bc	macOS 不能在這類處理器上執行（如 Atom，以及大多數 Celeron N 和 Pentium N 型號）。
+54aac653	處理器
+337253f2	Wi-Fi
+8bb29098	Bluetooth
+681e1209	藍牙
+517832ef	鍵盤和觸控板
+a69c4dec	儲存
+ba7af0b7	指紋
+bd32a7df	{1} 需要 {2} 或更新。
+ccd90e20	macOS 13 及以後需要 AVX2，而這個處理器沒有。適合它的最後版本是 macOS 12。
+52d74a50	使用 AMD 修補程式執行，會自動為你新增。Docker、虛擬機器和部分 Adobe App不能用。
+d79d91ef	Apple 從未用過這個處理器，所以會把它當作最接近的受支援處理器呈現給 macOS。
+72e8712a	支援。
+bcef8319	這裡的顯示卡在這個版本中都沒有驅動程式。
+acb33d04	你的顯示卡透過實驗性專案 {1} 執行，它只支援 {2} 到 {3}。
+299b073b	裝一張 RX 580 或 RX 6600 這樣的顯示卡就能解決。
+4f041677	這張顯示卡需要另一個 ID，而且不知道它的插槽位置。
+24374dd4	會用同系列受支援顯示卡的 ID 來呈現它。
+eacec510	Apple 在 macOS 13 中去掉了它的驅動程式；它用 Kaby Lake 的驅動程式執行。這種做法很普遍，但大更新可能會讓它失效。
+f5c13b33	支援完整硬體加速；它的設定會自動寫好。
+bf3b71f1	支援。會新增防止黑屏的設定。
+9263f118	Apple 原生支援。
+8873cc6e	它在這個版本中沒有驅動程式。把螢幕接到另一張顯示卡；如果啟動停在它這裡，請在 BIOS 中停用它。
+35e23dd5	在這個版本中不能用，所以只在 macOS 中關閉它。Windows 不受影響。
+2e830f14	在 macOS 中不能用，而且會一直耗電。如果 BIOS 可以關閉它（iGPU only 或 UMA），使用 macOS 時請關閉。
+b5bcd4d3	接在它上面的 HDMI 連接埠在 macOS 中不能用。
+31ae1bbc	沒有找到已知的音效晶片。USB、藍牙和螢幕音訊可以用。
+a1d70ff9	AppleALC 沒有收錄這個晶片。USB 和藍牙音訊可以用。
+4918dbb4	Apple 從 macOS 26 中去掉了音效驅動程式。會新增 SimpleHDA 來恢復它；這個專案還很新，可能不是到處都能用。
+a08d7ab3	透過 AppleALC 使用。你可能需要試多個 layout 編號。
+8dd99690	透過 itlwm 和 HeliPort App使用；在 macOS 26 上效果不一。AirDrop 不能用。
+2a36a8ab	透過 itlwm 使用；在 HeliPort App中選擇網路。AirDrop 不能用。
+0030590e	Apple 在 macOS 14 中去掉了它。會新增 SimpleBCM；這是一個新專案。
+eef21827	支援，通常 AirDrop 也能用。
+9816e67a	這張卡沒有穩定的 macOS 驅動程式。請換成 Intel 網路卡，或使用網路線或手機 USB 共享。
+21269768	會新增 {1}。
+e5e58490	使用 Apple 自帶的驅動程式；BIOS 中必須開啟 VT-d。
+0f36f996	HackFix 不認識這張網路卡。
+e8e242b2	安裝需要網路。請準備好 USB 網路卡或手機 USB 共享。
+244a3f5b	安裝過程中 Wi-Fi 不能用，而安裝需要網路。請準備好 USB 網路卡，或透過 USB 共享網路的 iPhone。
+6e9ef898	會新增它的韌體 kext。
+37ba5363	會新增 BrcmPatchRAM。
+33838722	鍵盤使用 VoodooPS2，觸控板使用 VoodooI2C。第一次請準備一個 USB 滑鼠。
+89183f05	透過 VoodooPS2 使用。第一次請準備 USB 滑鼠和鍵盤。
+2db4ed23	指紋識別器在 macOS 中不能用。
+0152fd69	已知這個硬碟會導致 macOS 崩潰。請裝在另一個硬碟上，或更換它。
+d40397e7	macOS 在這種模式下看不到硬碟。必須在 BIOS 中改為 AHCI；這裡的指南說明了如何先準備好 Windows。
+91b9ff1b	這台電腦以現在的配置，沒有適合的 macOS 版本。
+414b117c	你的大部分硬體在這個版本上能用，而且它仍然較新。macOS 26 更新，但 Apple 去掉了它的音效驅動程式，只有一個新的外掛能恢復。
+b5c1fa28	這是顯示卡驅動程式唯一支援的版本。
+bb61d756	能在 Intel 和 AMD 上執行的最新 macOS，並支援這台電腦的主要部件。
+d049a988	你的處理器能執行的最後版本，因為之後的都需要 AVX2。
+932e4fb5	有你顯示卡驅動程式的最後版本。
+adfa5f87	Apple 的伺服器返回了程式碼 {1}。請過一會兒再試。
+43e122c4	macOS 下載內容有一部分損壞。請重新下載。
+826c2a39	macOS 下載內容比應有的大。請重新下載。
+7e5c6767	正在校驗 {1}
+ca2e819b	正在向 Apple 的伺服器查詢 {1}
+d5e72f6e	正在從 Apple 下載 {1}
+ff9bd036	這個修復依賴 WhateverGreen，而它不能和 {1} 一起執行
+4dfbd4e3	這個修復只適用於 11 到 14 代 Intel 顯示卡
+6667b2a8	WhateverXe 支援 macOS 11 到 macOS 26
+25f46c86	與 WhateverXe 衝突
+1c45810a	SIP：開啟驅動程式需要的部分（{1}）
+3b64047b	可行，使用實驗性驅動程式
+dffd56b2	建議的版本：{1}。
+ed41e14e	把它裝在另一個硬碟上或與 Windows 並存，重要的工作不要依賴它。
+17f6ee60	顯示卡：{1}（{2}）
+82123609	想在筆電上用 macOS，請找帶整合顯示卡的 6 到 10 代 Intel 處理器。
+a4294b66	你的電腦和原來一樣：本程式沒有更改任何東西。
+103e7e97	這台電腦不能安裝 macOS
+aa4d75de	可行，但要手動做，不能用本程式
+6e18542a	現在還不行
+13565eea	處理器支援 macOS，但顯示卡（{1}）沒有驅動程式。
+3613f9c5	處理器支援 macOS，但沒有找到可識別的顯示卡。
+d7668f80	沒有任何 macOS 版本能同時支援這個處理器和顯示卡（{1}）。
+9d7e1e29	可行，但需要換一張顯示卡
+a6ac96a3	裝一張 RX 580 或 RX 6600 這樣的顯示卡就能解決。裝好後再檢查一次。
+fb9408a3	如果機箱太小裝不下顯示卡，就不能安裝 macOS。
+0e1e1665	沒有任何 macOS 版本能同時支援這個處理器和顯示卡（{1}），而筆電的顯示卡無法更換。
+f094ce5f	受 Apple 支援
+35ef46e2	有實驗性驅動程式（{1}）
+4865a08a	需要先更改一個 BIOS 設定
+b9074ca6	處理器的顯示卡（{1}）沒有 macOS 驅動程式，而螢幕現在接在它上面。你的另一張顯示卡（{2}）{3}。
+f246d558	進入 BIOS，找到 Discrete GPU only、dGPU Mode、MUX 或 Discrete Graphics。選中它，然後開啟App再檢查一次。
+706efb82	如果已經選了但仍看到這條訊息，再找找關閉處理器顯示卡的設定（Integrated Graphics）。
+ea2b099f	如果你的電腦沒有這個設定，就不能安裝 macOS。
+63ff3f4a	沒有找到可識別的顯示卡。
+49c67146	這個顯示卡（{1}）在任何 macOS 版本中都沒有驅動程式，Apple 沒有，其他專案也沒有。沒有驅動程式，macOS 慢得沒法用，而筆電的顯示卡無法更換。
+dfcb7c16	電池
+60320c98	這是真正的 Apple 晶片 Mac
+0959f13b	HackFix 是給安裝 macOS 的 PC 用的，所以這裡沒有什麼要修的。你仍然可以開啟另一台電腦的硬碟或隨身碟上的 EFI。
+35f65e53	這台電腦的一個部件有了新驅動程式：{1}
+63f2673e	沒有檢測到 OpenCore
+7315022a	EFI 修復只適用於 OpenCore。如果你在用它，請在 Misc › Security 中開啟 ExposeSensitiveData。如果你在用 Clover，建議換成 OpenCore。
+d6a28535	OpenCore 對 macOS 26 來說太舊
+bd4b805b	kext 需要 1.0.5 或更新的版本才能載入。請按指南更新 OpenCore 本身，因為 config.plist 的結構會變。
+f465adf4	檢測到 OpenCore
+cc1dfb05	macOS 26 是 Intel 和 AMD 的最後一個官方版本
+86305de7	Apple 在 macOS 27 中放棄了 Intel，OpenCore 也不支援它。一個實驗性專案 Liberator 在桌機上啟動過它，但沒有在筆電上測試，所以不要用在你的主力電腦上。
+ae3d026c	所選的 Mac 機型比系統舊
+18988b6d	{1} 最高支援到 macOS {2}，所以不會自動出現更新。這個修復會讓更新顯示出來，而不改變機型。
+bb8a0f81	「設定」中可能不會出現更新
+06d12a27	從 macOS 14.4 起，這個機型需要一個額外設定。如果能看到更新就跳過。
+d52ade64	訊息 "Memory modules misconfigured"
+09b8afec	任何偽裝成 MacPro7,1 的電腦都會出現，沒有害處。這個修復會隱藏它。
+5077dde0	可能的原因是 Wi-Fi 驅動程式。
+666db81a	可能的原因是藍牙驅動程式。更新 kext；如果仍然發生，停用 IntelBTPatcher。
+2c740f7b	可能的原因是 NVMe 硬碟。NVMeFix 有幫助，但 Samsung PM981、PM991 和 Micron 2200S 需要更換。
+36e7d10d	可能的原因是觸控板或鍵盤驅動程式。
+3b9197f9	可能的原因是音效驅動程式。
+c34c536e	可能的原因是 AMD 顯示卡驅動程式。更新的 Lilu 和 WhateverGreen 修復了 macOS 26 的核心崩潰。
+a9cba115	可能的原因是 Intel 顯示卡的設定。
+ff18b916	發生在進入睡眠時。這個修復能防止核心崩潰；USB 對應能根除原因。
+441297d9	可能的原因是 USB。請做一份連接埠對應。
+ee882a9b	處理器核心的時鐘不同步。
+100b02d4	原因是 CPU 電源管理：CFG Lock 開啟著，或者用了舊的 kext。
+e4c1c627	系統一直卡住直到被停止，通常是因為硬碟或顯示卡。
+6bf72444	更新 kext 往往有幫助。
+8a1f18dd	最近 14 天的核心崩潰：{1}
+0b789aee	無法讀取 AMD 的溫度和頻率
+9d82ffe8	這個修復會新增 Ryzen 的 kext。虛擬機器、Docker 和部分 Adobe App不能在 AMD 上執行，這個沒有辦法解決。
+4695b8ed	無法讀取溫度和風扇
+573aec50	可選，用於 iStat 或 Stats 等App。
+930d51c5	CPU 電源管理已關閉
+2398e651	處理器可能一直停在一個頻率。在 Haswell 及更新的處理器上，這個修復會新增 SSDT-PLUG。更舊的處理器需要 ssdtPRGen。
+09a23f5f	啟動時顯示除錯文字
+6e7de5bd	這是診斷模式。電腦穩定後請關閉它。
+d5b851fa	在「活動監視器」中檢視它。
+cbeecb14	電腦過熱或某個 kext 卡住時會發生。請清理風扇並更新 kext。
+eb1ba222	安裝或更新後屬於正常現象；它會自己結束。
+3a6797f8	缺少顯示卡加速時會發生。
+b583bad7	有一個程序大量佔用 CPU
+5729af2b	顯示卡加速正常
+4f047293	缺少顯示卡驅動程式的最後一部分
+d2df94a5	EFI 部分已在執行；還缺 macOS 裡的部分。這個按鈕會從 WhateverXe 專案頁面下載它（約 95 MB），校驗並安裝。之後請重新開機。你可以隨時在「撤銷系統更改」中移除它。
+71435c71	Intel Xe 顯示卡需要實驗性驅動程式
+5b27bd1d	這張顯示卡需要實驗性驅動程式：{1}
+bf82d811	AMD 顯示卡需要另一個 ID
+c3b312c4	它屬於受支援的系列，但 ID 不同。這個修復會用受支援的 ID 來呈現它。
+4f986f77	沒有顯示卡加速
+a3d024b1	桌面會很慢，沒有透明效果。這個修復會為你的 GPU（{2}）寫入 {1} 設定。如果之後螢幕變黑，從隨身碟啟動並恢復備份。
+eba2d3d5	顯示卡受支援，但沒有加速
+9995b7c7	檢查 WhateverGreen 是否存在，以及 BIOS 中 CSM 是否關閉、Above 4G Decoding 是否開啟。
+76bb8fb6	這個 macOS 去掉了你顯示卡的驅動程式
+d719b66d	較舊的 macOS 是最穩妥的選擇。OpenCore Legacy Patcher 能恢復很多驅動程式，但不正式支援黑蘋果，需要部分關閉 SIP，而且每次更新後都要重新執行。請在它的頁面確認是否支援你的版本。
+63ac301c	沒有受支援的顯示卡
+05353a26	這個 macOS 沒有你顯示卡的驅動程式。桌機裝一張 RX 580 或 RX 6600 這樣的顯示卡就能直接用。筆電沒有官方解決辦法。
+59040cbf	Skylake 顯示卡用變通辦法執行
+a8926415	Apple 在 macOS 13 中去掉了它，現在當作 Kaby Lake 來執行。大更新可能會讓它失效。
+56e86801	它會耗電併發熱。接在它上面的 HDMI 連接埠在 macOS 中不能用。
+7258b011	有一張顯示卡開著但不能用
+b331be82	{1}（{2}）在這個 macOS 中沒有驅動程式。
+1545bd24	這個修復只對 macOS 隱藏它；Windows 不受影響。
+85c19902	外接螢幕的亮度和音量
+1f527046	macOS 自己不能控制它們。免費App MonitorControl 可以讓鍵盤上的按鍵控制它們。
+43e9f6a2	亮度控制正常
+a110d5a4	亮度在等顯示卡驅動程式
+7411c3be	SSDT-PNLF 已存在。顯示卡驅動程式工作後，亮度控制就能用。
+70366770	亮度已定義但沒有生效
+88a42632	SSDT-PNLF 已存在，所以可能是顯示卡設定的問題。如果加速正常，試試這個修復。
+97f7b42d	缺少亮度控制
+96c64e46	這個修復會新增 SSDT-PNLF 和 WhateverGreen。
+b641b7b6	亮度鍵需要幫助
+af249ee5	如果亮度鍵能用就跳過。否則，BrightnessKeys 在大多數筆電上能解決。
+980acc3b	檢測到內建音效
+2f5808f3	如果用過 Windows 後沒有聲音，請按住 Shift 關閉 Windows，然後啟動 macOS。
+8a922e0d	macOS 26 不再帶有音效驅動程式
+b33de4b3	這個修復會新增 SimpleHDA，一個在啟動時恢復驅動程式、不改動系統檔案的新專案。如果仍然沒有聲音，點一下「沒有聲音」，App會換一個設定再試。
+612aa297	這台筆電使用 Intel Smart Sound，它的內建麥克風沒有 macOS 驅動程式，所以你可能需要外接麥克風。
+bc0e88dd	找到了喇叭，缺少麥克風
+54f01ee5	通常是音效晶片需要換一個設定。點一下「麥克風或耳機插孔不能用」，App會逐個嘗試。
+91af91a0	沒有內建音效
+707f5ce2	這個修復會用最接近你電腦的設定新增 AppleALC。如果仍然沒有聲音，點一下「沒有聲音」，App會換一個再試。
+f880e425	沒有檢測到電池
+9ebfc86f	這個修復會新增 SMCBatteryManager 和 ECEnabler。如果電池已拆下或損壞，請忽略。
+0e1212f6	充電迴圈次數：{1}。
+162979fc	電池健康度：{1}%。
+7009d217	電池本身已經老化。
+56a76ccd	檢測到電池
+b6ef32a9	筆電鍵盤驅動程式沒有載入
+c9a6eb82	如果內建鍵盤不能打字，這個修復會新增 VoodooPS2。如果能打字就跳過。
+b459073f	鍵盤驅動程式已載入
+b28d699d	觸控裝置 {1} 沒有驅動程式
+bc0abf21	如果觸控板手勢能用，這很可能是觸控螢幕。如果不能，這個修復會新增它的驅動程式。有些電腦還需要指南中的 SSDT-GPIO。
+a14ecc4a	觸控板驅動程式已載入
+c37aef06	未知的觸控板型別
+18d113de	大多數舊筆電用 VoodooPS2。如果是 ThinkPad，請看症狀指南中的 SMBus 修復。
+e6f966d7	「輕點來點按」已關閉
+c69b3a7b	所以在觸控板上連點兩下打不開東西。
+30558d26	macOS 沒有它的驅動程式，也沒有辦法解決。
+60f96ede	這個特定的 Goodix 型號有一個實驗性專案 NativeTouchID。
+1f9fe788	指紋識別器
+6d3f0187	沒有檢測到攝像頭
+413e85b5	大多數筆電攝像頭是 USB 的，能自動工作。如果你的不見了，常見原因是 USB 連接埠對應不完整，或攝像頭開關關著。
+f2313816	Aquantia 網路卡
+35da206d	AQC-107 和 AQC-113 使用 Apple 自帶的驅動程式。如果你的不能用，這個修復會開啟支援；BIOS 中必須開啟 VT-d。
+36027d3c	HackFix 不認識這張網路卡
+50129e7c	{1}（{2}）。請在指南中查詢它的驅動程式。USB 網路卡不需要驅動程式。
+9d3f4dbf	乙太網路沒有驅動程式
+25ddde05	這個修復會為 {2} 新增 {1}。
+63bec17c	網路介面 en0 不是內建的
+e02177e6	這會讓 App Store、iMessage 和 FaceTime 不能用。這個修復會標記你的以太網路卡。如果是順序不對，請在症狀指南中重置介面。
+fc2c4679	Intel Wi-Fi 驅動程式已載入
+eeb4a692	Intel Wi-Fi 沒有驅動程式
+f222179e	這個修復會新增 itlwm。然後安裝 HeliPort 來選擇網路。在 macOS 26 上效果不一，AirDrop 不能用。
+b9e4d3cc	Broadcom Wi-Fi 已設定好
+9c9fc877	macOS 14 去掉了 Broadcom Wi-Fi
+3e16b31c	如果你那裡能用就跳過，例如用了 OpenCore Legacy Patcher。否則這個修復會新增 SimpleBCM，一個不改動系統檔案就能讓它工作的新專案。
+c90ddb81	這張卡受支援。如果不能用，這個修復會新增 AirportBrcmFixup。
+448cc015	這個 Realtek Wi-Fi 有實驗性驅動程式
+21922ce6	Feixiao 專案支援這個系列，要從它的頁面手動安裝。換成 Intel 網路卡更穩妥。
+03fd19d7	AirPort_RTW89 專案支援這張卡，部分型號還支援 AirDrop。它是預覽版，要從它的頁面手動安裝。
+28ea3a0d	請換成 Intel 網路卡，或使用乙太網路或手機 USB 共享。
+d376e164	舊的 Atheros 網路卡最高能用到 macOS 10.15。
+ebe204a1	這張 Wi-Fi 網路卡沒有 macOS 驅動程式
+9dbca101	藍牙正常
+a91e3b5e	macOS 26 還需要 -ibtcompatbeta，這個修復會新增它。
+507f4517	在 USB 上看不到藍牙模組本身，所以如果修復沒用，就是你的 USB 對應裡缺少它的連接埠。
+ece79048	藍牙沒有工作
+cb4bc6af	這個修復會新增 Intel 韌體 kext 和 BlueToolFixup。
+41c9d6d2	Broadcom 藍牙沒有工作
+a933000a	這個修復會新增 BrcmPatchRAM 及其配套檔案。
+1a2ca174	這個藍牙沒有 macOS 驅動程式
+31e4a3e4	請換一張卡，或使用指南中的轉接器。
+849d0db5	沒有檢測到藍牙
+dfebd401	如果這台電腦有藍牙，很可能是連接埠對應裡缺少它的 USB 連接埠。
+d68d711f	睡眠設定可能會喚醒電腦
+3d67862c	設定：{1}。這個修復會關閉它們；你可以撤銷。
+6ad48aee	睡眠設定看起來沒問題
+bbc9f53c	正在阻止睡眠的App
+edf4c3d4	如果電腦睡眠幾秒後就醒來，這個修復適用於這個韌體。
+b6acfb73	最近的喚醒原因
+9e91000d	XHC 或 EHC 表示是 USB 裝置喚醒了它；做一份 USB 連接埠對應就能解決。
+0c0f11b1	硬碟報告即將損壞
+0096ddb8	請立即把重要檔案複製到另一個硬碟，並更換這個。
+d1ba2188	只剩 {1} GB 可用
+9d00f7f9	這會讓系統變慢，也無法更新。請在「設定 › 一般 › 儲存空間」中騰出空間。
+c845a862	USB 連接埠太多
+fa97341a	一個控制器上有 {1} 個連接埠；macOS 只允許 15 個。這常常會影響睡眠和藍牙。做對應時需要在每個連接埠插東西：請在 Windows 中使用 USBToolBox。
+ad38a7a6	USB 連接埠可能充電很慢
+a729dcdf	可選：如果手機充電慢或隨身碟會斷開，這個修復會告訴 macOS 連接埠能提供多少電力。
+a8b87969	SATA 固態硬碟的 TRIM 已關閉
+6582e92a	沒有它，硬碟會越來越慢。這個修復會開啟它。
+a2b327d5	儲存處於 RAID 或 VMD 模式
+91faaa97	macOS 看不到它後面的硬碟。請在 BIOS 中改為 AHCI。如果上面裝了 Windows，請先準備好，否則它會無法啟動。
+9fe37b21	Samsung NVMe 硬碟
+2f16dfb0	有些 OEM 型號（PM981、PM991）會導致核心崩潰。如果你遇到，這個修復會新增 NVMeFix；如果還有，請更換硬碟。
+66efadd6	NVMe 節能
+2f7d1b62	可選：NVMeFix 能減少發熱和耗電。
+187f0bbb	讀卡機沒有驅動程式
+5aea9483	如果你用 SD 卡，這個修復會新增 Realtek 驅動程式。
+961ee367	隨身碟必須是 FAT32。請先用旁邊的按鈕格式化。
+7639ff59	隨身碟可用空間不足：需要 {1} MB
+8a85e4f8	正在把檔案複製到隨身碟
+27a67c07	隨身碟上原來有一個 EFI 檔案夾；現在改名為 {1}
+13a38907	EFI 已在隨身碟上
+2cf51b36	macOS 安裝程式已在隨身碟上
+cafc2b34	這個隨身碟沒有插入
+150884bf	隨身碟必須是 FAT32。請先格式化。
+ecc62f11	隨身碟太小。請用 4 GB 或更大的。
+9ecd77cc	請先建立 EFI
+f7ef00d6	下載因網路中斷。請檢查網路後重試。（{1}）
+2219bd71	{2} 上的 macOS {1}
+64a1c9ce	用這個修復開啟啟動文字，並在停住之前拍下最後幾行。
+4868b919	在這裡搜尋最後一行中的一個詞，如 EXITBS、PCI 或 Waiting for root device。
+0f5cddff	電腦啟動不了？把它的硬碟或啟動隨身碟接到一台能用的 Mac，然後在這裡開啟那個 EFI。
+76d6c43f	停在蘋果標誌，不知道原因
+9f659e53	這是 Booter 設定或處理器修補程式的問題，發生在 macOS 本身啟動之前。
+f4eeee35	Intel：開啟 AppleXcpmCfgLock，或在 BIOS 中關閉 CFG Lock。
+1820f37d	2020 年起的主機板：關閉 SetupVirtualMap。更舊的主機板：保持開啟。
+19870532	AMD：更新修補程式並檢查核心數。這裡的 AMD 修復使用的是執行 HackFix 的這台電腦的核心數。
+e57b6abd	停在 EB|#LOG:EXITBS:START
+e6f79b09	更新 BIOS，開啟 Above 4G Decoding，關閉 CSM。
+51fa5d96	如果沒有 Above 4G 選項，就用這個修復。千萬不要兩個一起用。
+8344c364	Intel 300 系列及更新的主機板需要 SSDT-AWAC；舊筆電需要用 SSDTTime 工具生成的 SSDT-HPET。
+d39e8663	停在 PCI configuration begin、RTC、HPET 或 previous shutdown cause
+c1025ee0	從隨身碟啟動：先試 USB 2.0 連接埠，再試另一個，並在 BIOS 中開啟 XHCI Handoff。
+649b6077	從 SATA 硬碟啟動：把儲存設為 AHCI；如果控制器不受支援，使用 SATA 修復。
+f927b232	從 NVMe 啟動：Samsung PM981、PM991 和 Micron 2200S 不能用。
+070f0d21	禁止標誌或 Waiting for root device
+413ba4e2	AMD RX 5000 或 6000：使用 Navi 修復。
+63621d99	Intel：使用 Intel 加速修復。如果 BIOS 給 GPU 的視訊記憶體少於 64 MB 且無法更改，再加上 DVMT 修復。
+d73fc77a	桌機：換一個顯示輸出口，並把螢幕接到顯示卡上，而不是主機板上。
+04d8ac88	GTX 900 系列及以後的 NVIDIA 顯示卡沒有官方驅動程式。
+b034229d	gIOScreenLockState 之後或登入視窗之前黑屏
+0e8dee9c	在很多電腦上，尤其是 Dell、HP、X99、X299 和 AMD，原因是 CPU 時鐘不同步。
+5ed94113	在登入視窗前後卡住
+5bb3784d	config.plist 中的 Mac 機型比系統舊。最好按指南換成更新的機型並配新的序列號。
+a351ae9c	macOS 26 支援 MacBookPro16,1、16,2 和 16,4，iMac20 以及 MacPro7,1。
+7b4ca7e0	"This version of Mac OS X is not supported"
+603199e8	這個修復會讓 OpenCore 顯示所有硬碟。
+24f2ac37	在選單中按空格鍵可以顯示復原和隱藏的工具。
+2f656d67	安裝隨身碟需要 HfsPlus.efi。
+111bb814	啟動選單是空的，或缺少硬碟
+07663c85	no vault provided：關閉 Vault。
+3e5929f8	Security Violation：關閉 SecureBootModel，等電腦能啟動後再開啟。
+07c89ee5	"no vault provided" 或 "Security Violation"
+b08caf5c	從 macOS 11.3 起，XhciPortLimit 必須關閉，改用連接埠對應。
+483f81ac	在 AppleUSBHostPort::createDevice 處重新開機
+ac1b026e	macOS 無法寫入 NVRAM。在真正的 Intel 300 系列主機板（Z390、B360、H310、H370、Q370）上，這個修復能解決。
+ea7eef31	先等半小時；有時它會自己完成。
+c5e521fe	安裝程式卡在「剩餘 2 分鐘」
+3021ea75	你需要有線網路或手機 USB 共享，並在 EFI 中有乙太網路 kext。
+668dc5d5	在「終端」中校正時鐘：sntp -sS time.apple.com
+45d98254	「無法連線到恢復伺服器」
+867a19ee	選擇「顯示」，再選擇「顯示所有裝置」，然後清除整個硬碟，而不是分割區。上面的所有內容都會消失。
+1b96b1da	如果沒有顯示：在 BIOS 中把 RAID、VMD 或 Optane 改為 AHCI。
+d98be318	如果 SATA 硬碟仍然不出現，試試 SATA 修復。
+df1b8616	「磁碟工具程式」無法清除硬碟或看不到它
+5facce2b	macOS 寫入 CMOS 記憶體的方式有些主機板不接受。
+8e041dbe	如果修復沒用，更換紐扣電池，或使用指南中的 RTCMemoryFixup。
+40651768	BIOS 自己重置或進入安全模式
+dc3dccaf	很多硬碟，尤其是 Samsung，每次啟動都要花很久完成 TRIM。
+edd43cf4	這個修復會跳過它。缺點是啟動時不會清理已釋放的空間，所以從長遠看，換一個更合適的硬碟（例如 WD）更值得。
+cd7c7a64	用固態硬碟啟動很慢
+0e042c43	請在更新之前更新 kext 和 OpenCore，而不是之後。
+3a18e688	從啟動隨身碟或另一台 Mac 開啟它的 EFI，然後在這裡更新 kext。
+628f6150	AMD：大更新需要新的修補程式。
+9d1cd005	macOS 更新後無法啟動
+f50400a1	Haswell 之前的 Intel 處理器需要 CryptexFixup，顯示卡需要 OpenCore Legacy Patcher。
+b951c91b	沒有 AVX2 的舊處理器使用 macOS 13 或更新版本
+a5b38944	Intel：試試這個修復。
+a948fc21	AMD：用 DisplayPort 代替 HDMI 試試，並更新 WhateverGreen。
+098a1b32	睡眠後黑屏
+2840889f	先套用亮度修復。如果沒用，而你是 Intel 7 到 10 代，試試第二個。
+8fcaf001	亮度一直最亮，或有畫面但非常暗
+c9235dfd	雙顯示卡筆電：接在 NVIDIA 晶片上的連接埠在 macOS 中不能用。試試 USB-C 或擴充座。
+14a16e95	Intel：每個連接埠都需要在 framebuffer 中打連接埠修補程式，要按指南逐個嘗試。
+d4244092	外接螢幕用 HDMI 或 DisplayPort 不能用
+bb916779	試試這個修復，可以的話再試 DisplayPort 線。
+a3f06b68	在 BIOS 中把視訊記憶體（DVMT）設為 64 MB。
+8a5ad0c6	Intel 顯示卡沒有 4K 或 60 Hz 選項
+d0c2b340	Intel 驅動程式讀錯了螢幕的連線速度。這個修復會改正。
+3a3b4271	4K 螢幕的筆電核心崩潰或黑屏
+f90604e6	它需要三個額外設定來避免 CD 時鐘引起的核心崩潰。
+31ae31e9	Intel 10 代 Ice Lake 處理器（G4 或 G7）
+85fae7c8	macOS 只為 Retina 螢幕最佳化文字。BetterDisplay App可以在普通螢幕上開啟 HiDPI 模式。
+d6562a07	1080p 或 1440p 螢幕上的文字模糊
+da450141	Apple 從未為它們做過驅動程式。WhateverXe 專案能以實驗方式讓其中一部分（Tiger、Alder 和 Raptor Lake）執行，需要你所用 macOS 版本的最新更新。
+81785588	桌機用受支援的 AMD 顯示卡更穩妥。筆電請先閱讀該專案的已知問題。
+246eb4a9	Intel 11 代或更新（Iris Xe 或 UHD 7xx）
+752b4729	GTX 600 和 700（Kepler）：最高 macOS 11，之後用 OpenCore Legacy Patcher。
+0fb7b6a3	GTX 900 和 1000：最高 macOS 10.13。RTX：沒有官方驅動程式。
+66fe63c0	桌機請用 AMD 顯示卡；筆電請隱藏這個晶片。
+b918c414	NVIDIA 顯示卡
+ad001ff0	從 macOS 11 起，Safari 播放受保護的影片需要受支援的 AMD 顯示卡。只有 Intel 顯示卡無法播放。
+e39b5fb2	請用 Chrome 或 Firefox；它們能以較低解析度播放。
+23eef0d6	Safari 中 Apple TV 或 Netflix 黑屏
+170e40f7	顯示卡加速已關閉。請看上面的掃描結果。
+19964a15	如果是 Intel 顯示卡，使用這個修復。
+eb0a464b	macOS 26：用第二個修復（SimpleHDA）。更舊的版本：用第一個。
+afc07cc6	逐個嘗試你音效晶片的 layout 編號，每次都要重新開機。
+4ccfb2c6	如果上次用的是 Windows，請按住 Shift 完全關閉 Windows。
+4150efcf	完全沒有聲音
+5b775eff	Realtek ALC255、ALC256、ALC295 等很常見，通常在睡眠之後。
+ef957738	先試另一個 layout。如果不行，ALCPlugFix 或 ComboJack 會向晶片傳送缺少的命令。
+0cfd1a2a	耳機有雜音或沒有聲音
+7c0641ec	2019 年起的筆電，麥克風接在 Intel Smart Sound 上，它沒有 macOS 驅動程式。
+8da51e3b	請用耳麥或 USB 麥克風。這種情況沒有軟體解決辦法。
+f94a9b75	較舊的電腦上，往往是 layout 編號的問題。
+cd8a5cb1	內建麥克風不能用
+b4468a6e	AMD：裝好 AppleALC 或 SimpleHDA 後會自動工作。
+5772c5fe	Intel：framebuffer 中的連接埠型別必須是 HDMI（00080000）。
+5467ad76	HDMI 或 DisplayPort 沒有聲音
+f52376a0	往往是處理器核心時鐘的問題。AMD、X99 和 X299 上很常見。
+4fd7708e	也可以在 BIOS 中關閉 XMP 試試。
+99e8b98a	聲音有爆音或斷斷續續
+66c0abf6	接上 USB 鍵盤，然後套用這個修復。
+827ad4a7	筆電鍵盤不能打字
+09837359	有些 Dell 從不傳送鬆開按鍵的訊號。指南中有為此準備的 SSDT-KEY-DELL-WN09 檔案。
+e888ca0c	某個鍵自己不停重複（Dell）
+66344fc1	亮度鍵：BrightnessKeys。
+f2dbc074	要不按 Fn 直接使用 F1 到 F12，請套用第二個修復並登出。
+3459ef06	其餘按鍵，華碩需要 AsusSMC，聯想需要 YogaSMC。
+da22d369	F1 到 F12、亮度鍵和音量鍵
+4c507d8c	「設定 › 鍵盤 › 鍵盤快捷鍵 › 修飾鍵」，然後為每個鍵盤互換。
+226c40f5	Command 和 Option 鍵互換了
+237a2790	macOS 會開啟重音符號選單。登出後，這個修復會恢復重複輸入。
+b44cc12e	按住按鍵不會重複
+26a4fd4a	從 T440 到 2020 年左右的大多數 ThinkPad 使用 SMBus。
+3b4a166f	套用這個修復；如果觸控板停止工作，請恢復備份。
+ee5003da	ThinkPad 或 Synaptics 觸控板不好用或沒有手勢
+9a90e6dc	按型別選擇修復：Synaptics、ELAN 或一般 I2C。掃描會建議合適的。
+4575a74f	如果沒用，你的電腦需要指南中的 SSDT-GPIO 或 SSDT-XOSI。
+30e4802c	較新的觸控板完全不能用
+87e68ce9	登出後，這個修復會讓它像在 Windows 中一樣。
+d1fb236f	捲動方向反了
+597eb63c	Windows Hello 人臉解鎖在 macOS 中沒有解決辦法。
+0dcc07c9	指紋識別器沒有驅動程式，只有 Goodix 27C6:533C 有一個實驗性專案。
+e8eddd86	指紋或人臉解鎖
+8c0ddfee	這個修復適用於大多數筆電。舊的需要指南中的 DSDT 電池修補程式。
+26bf23f7	電池不顯示或電量從不變化
+0e56e682	最大的原因是 NVIDIA 晶片一直開著。這個修復會隱藏它。
+cda880c2	NVMeFix 和睡眠設定也有幫助。
+cc74262a	續航短或電腦發熱
+12181f90	macOS 12.2 及更早版本，配 Haswell 或更新處理器：使用這個修復。
+54b00fc9	Mac 機型必須接近你的處理器。之後用 CPUFriend 調整頻率。
+7936fa02	處理器一直停在一個頻率
+52a91247	這個修復會選擇正確的：Intel、Dell 或 AMD。
+1d10a2c8	溫度和風扇App什麼都不顯示
+2559a45a	常見原因是 USB 一直通電。解決辦法是 FixShutdown SSDT，要改成你的 USB 控制器名稱。
+cabf703f	在華碩等主機板上，試試在 BIOS 中開啟 ErP 或關閉 USB 喚醒。
+b5dfd700	電腦重新開機而不是關機
+9162e604	如果韌體有 GPRW 或 UPRW，第一個修復有效；HackFix 會替你檢查。
+9d01ba91	然後做 USB 連接埠對應，並拔掉滑鼠接收器試試。
+fd66e779	睡眠後立即醒來
+96e4eb37	真正的解決辦法是 USB 對應。在你做好之前，這個修復會防止核心崩潰。
+6900e91d	Samsung PM981 硬碟會引起同樣的症狀。
+9d3f1bb9	睡眠時核心崩潰或重新開機
+b9b4d4ea	請看上面結果中的「正在阻止睡眠的App」。
+d62940ab	檔案、印表機和媒體共享會阻止睡眠。
+373de9f0	從不自動睡眠
+8cf549bc	做好 USB 連接埠對應，然後套用連接埠供電修復。
+7f69099b	「磁碟沒有正常推出」，或攝像頭在睡眠後消失
+ba823223	en0 連接埠必須是內建的。第一個修復會處理。
+ebd0c30f	如果編號不對（沒有 en0），請重置介面並重新開機。已儲存的 Wi-Fi 和 VPN 設定會被清除。
+5bf31f0c	序列號必須是你獨有的，絕不能是別人的。
+7dc8b1d2	App Store、iMessage 或 FaceTime 無法登入
+4e6cc7c9	使用 itlwm 的 Intel 網路卡不支援它們。ForbiddenItlwm 以實驗方式新增 AirDrop，作者警告它可能讓電腦無法啟動，所以請準備好啟動隨身碟。
+ea73895f	在 macOS 13 之前，Broadcom 網路卡是可靠的選擇。從 macOS 14 起，它們需要 SimpleBCM 或 OpenCore Legacy Patcher。
+0ed7939d	AirDrop 和「接力」不能用
+6eb10186	有些 Realtek 型號有社群驅動程式；請在它的頁面檢視是否支援你的 macOS 版本。沒有 AirDrop。
+6651edfa	更簡單的辦法：乙太網路、手機 USB 共享，或用網路線連線的小型旅行路由器。
+96db78f7	USB Wi-Fi 轉接器
+bef428ab	安裝最新的 HeliPort，並確認 itlwm 和 AirportItlwm 沒有同時啟用。
+878265ec	在路由器上使用 WPA2，並試試 5 GHz 網路。
+1b5124b9	Intel Wi-Fi 掉線或很慢
+0ef8f7f3	先重新開機它。
+3b753db8	然後使用適合你網路卡的修復，並確認藍牙連接埠在 USB 對應中設為 Internal（255）。
+8772c2c5	藍牙顯示了但打不開，或睡眠後消失
+9279a120	在 macOS 13 及以後，這個修復會新增 AppleIGC。
+b85515d9	在 macOS 12 及更早版本上，使用指南中的 device-id F2150000。
+95d4e5fd	Z490 及更新主機板上的 Intel I225-V
+cda90acf	試試清除 DNS 快取。
+d2733c64	有網路但網頁打不開
+d25b7b46	在 Windows 中用 USBToolBox 做連接埠對應：在每個連接埠插入一個 USB 2 和一個 USB 3 的隨身碟。
+e16de39b	每個 USB 3 連接埠算兩個，每個控制器的上限是 15 個。
+a0bb2037	「對應之前的 USB 連接埠」能讓它們暫時可用，安裝時夠用了。得到 UTBMap.kext 後，把它放進 EFI/OC/Kexts，並選擇「註冊你自己新增的 kext」。
+5658ff6b	某個 USB 連接埠不能用或很慢
+f3e45b99	這個修復會告訴 macOS 連接埠能提供多少電力。
+adaed82a	iPhone 或 iPad 充電慢，或 USB 裝置會斷開
+7beecc54	Realtek：第一個修復。普通的 Intel SDHC 讀卡機：第二個。
+4d95c70d	RTS5228 和 RTS5261 還不支援。
+64d53a30	儲存卡讀卡機不能用
+47344809	請在啟動前接上。熱插拔需要專門為你的電腦編寫的 SSDT。
+aa4d1c7e	開機後接上 Thunderbolt 或擴充座無法識別
+3d663a51	已知問題：Samsung PM981 和 PM991、Micron 2200S、Intel 600p、macOS 26 之前的 SK hynix PC711，以及 Intel Optane。
+21f5b914	NVMeFix 有時有幫助；更換硬碟才是最終辦法。
+f740a1c7	Samsung 970 EVO Plus 需要最新的韌體。
+4c0088e4	使用 NVMe 硬碟時當機或核心崩潰
+7ec898d1	使用 MacPro7,1 機型時會出現，沒有害處。這個修復會隱藏它。
+a40396d0	這只是顯示問題；這個修復會顯示真實名稱。
+7c3228ed	「關於這台 Mac」顯示錯誤或未知的處理器
+8336fa04	從 macOS 14.4 起，帶 T2 晶片的機型和不受支援的機型需要這個修復。
+cd939531	不出現 macOS 更新
+ead71bc9	Docker、Parallels 和 VMware 需要 Intel 處理器。VirtualBox 6 能在舊系統上使用。
+4a6eda55	指南中有一些針對 Adobe App的社群變通辦法。
+98916c89	AMD 處理器上App會崩潰
+46f47478	舊機型需要 FeatureUnlock，以及支援 AirDrop 的 Wi-Fi 網路卡。
+b6440d3e	沒有 Sidecar 或AirPlay到 Mac
+bc6cf3bb	這個修復會重建索引，需要一些時間。
+27c63c6f	Spotlight找不到檔案
+62743b6c	它需要 Apple 製造的 Broadcom 網路卡，並且 iMessage 能用。
+41c0e58d	用 Apple Watch 解鎖
+fcca1edc	在 Windows 中，以管理員身份開啟 cmd 並執行：
+d96c1901	在 macOS 中，這個修復會立即校正時鐘。
+b8b21a72	切換到 Windows 後時鐘不對
+f070c621	這個修復只向 macOS 顯示 Mac 身份。對 Dell 和 Sony VAIO 最重要。
+79c8d4b2	Windows 失去啟用，或以為電腦是 Mac
+519ac4c7	從 BIOS 啟動選單（F9 或 F12）啟動它，確認它本身沒問題。
+0acd1932	藍色畫面：通常是某個 SSDT 沒有檢查是否為 macOS。HackFix 新增的每個 ACPI 檔案都有這個檢查。
+93fc8cde	無法從 OpenCore 啟動 Windows
+519a9db9	Windows 又把自己放到了第一位。請在 BIOS 中把 OpenCore 移回最上面。
+c7591457	OpenCore 中的 LauncherOption = Full 會把它註冊到 BIOS，防止這種情況。
+87f06238	Windows 更新後 macOS 無法啟動
+565bb76f	這個機型會載入 Apple 的 Intel 錯誤報告程式，從 macOS 12 起會讓 AMD 電腦崩潰。
+2d515d43	這個修復會阻止它啟動，而不改變機型。
+313d2b0f	AMD 使用 MacPro7,1 機型時核心崩潰（AppleIntelMCEReporter）
+0cf2cf42	安裝顯示卡驅動程式的其餘部分（WhateverXe-Graphics）
+323ac530	在這一步之前顯示會很慢，這很正常。開啟「系統設定 > 一般 > 軟體更新」，把 macOS 更新到同一版本的最新發布。
+db22a002	在 Mac 上開啟 HackFix，點一下「缺少顯示卡驅動程式的最後一部分」旁邊的按鈕。它會從專案頁面下載其餘部分，校驗並安裝。然後重新開機。
+2eb16ef0	在 HackFix 或專案頁面說明支援之前，不要升級到新的 macOS 版本。
+544e4761	如果找到 DVMT Pre-Allocated，請設為 96MB 或更大。如果沒有也沒關係；App已經考慮到了。
+cdce7305	Apple 沒有為它做驅動程式，但 WhateverXe 專案能以完整加速讓它運作。這是實驗性的：偶爾可能黑屏或當機，Netflix 或 Apple TV 等受保護的影片可能無法播放，睡眠也不可靠。HackFix 會把它的驅動程式放進你的 EFI，安裝後再從 macOS 裡裝上最後一部分。
+f8309381	安裝 Radeonized 之前顯示會很慢。請按順序照它的頁面操作，因為它需要從你自己電腦上取的一個檔案。
+06cf8758	如果之後電腦無法啟動，在 OpenCore 選單中按空格鍵，開啟「復原」，它不載入這個驅動程式。
+3dd5d2ce	如果電腦有第二張顯示卡，請切換為只用處理器顯示卡（名為 iGPU only、Eco 或 UMA）。否則這個驅動程式無法接管筆電的螢幕。華碩電腦的開關在 Windows 的 Armoury Crate 中。
+2182a5cc	Apple 沒有為它做驅動程式，但 Radeonized 專案能在多款筆電上以完整加速讓它運作。這是實驗性的：只有內建螢幕能用，HDMI 和 USB-C 螢幕不能用，睡眠不可靠，而且要在裝好 macOS 後手動安裝。
+c6b140ca	安裝 nullarc 之前顯示會很慢。請先讀完它的整個安裝頁面，並準備好啟動隨身碟。
+4209bdac	Apple 沒有為它做驅動程式。一個名為 nullarc 的專案能以硬體加速讓它執行，但這是隻在一台電腦上測試過的 alpha 版本，而且只支援 macOS 26。外接螢幕不能用，安裝它還會降低系統保護。只有喜歡折騰並且不依賴這台電腦時才試。
+34ac4850	新增 NootedRed 之前顯示會很慢。請從它的頁面下載，並閱讀它的條款以及支援哪些 macOS 版本。
+7941a4f1	把 NootedRed.kext 放進 EFI/OC/Kexts，開啟 HackFix，選擇「註冊你自己新增的 kext」這個修復。
+f0b2b1a5	Apple 沒有為它做驅動程式，但 NootedRed 專案能讓內建的 Vega 顯示卡運作。這是實驗性的，可能會當機。它有自己的授權，所以本程式不會下載或修改它：你閱讀條款後從它的頁面獲取，EFI 的其餘部分由本程式準備。
+31b7f47e	安裝 NullMoth 驅動程式之前顯示會很慢。從它的頁面下載 Mac 版 1401 App；它會調整 EFI、安裝驅動程式並保留備份。
+0b8fa86d	Apple 和 NVIDIA 都沒有它的驅動程式，但 NullMoth 專案能讓 GTX 16 和 RTX 顯示卡運作。這是實驗性的：大部分測試是在桌機的 RTX 5060 上做的，筆電上亮度控制可能不能用。你要從 macOS 裡安裝它。
+d8234a1e	Core Ultra 顯示卡有一個仍在測試的驅動程式 WTLIntelGfx。它在少數筆電上執行過，但仍會崩潰。等它穩定後就有希望。
+e9ee2b00	Radeon 740M 有一個正在開發的驅動程式（nullarc），但還沒有人在這個晶片上確認過。
