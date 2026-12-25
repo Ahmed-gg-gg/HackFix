@@ -64,7 +64,7 @@ Removing Linux is the only thing that changes the partitions of a disk:
 - It deletes only partitions of a type that Linux alone uses, and the boot files of Linux. It never touches the macOS partition, Windows or Apple's own partitions.
 - It shows the names and sizes first, and starts only after you agree and the charger is connected.
 - It reads the disk again before and after every step and stops if anything is not as expected.
-- **So far this has been tried on virtual disks only.** Try it on a computer without important files first, and always have a backup.
+- **So far this has been tried with Apple's own tools on virtual disks, not on the disk of a real Mac.** Try it on a computer without important files first, and always have a backup.
 
 ## New graphics cards
 Apple never made drivers for these. Open projects do, all of them **experimental**, and HackFix says so before you start:
