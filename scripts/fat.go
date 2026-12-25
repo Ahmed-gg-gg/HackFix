@@ -19,7 +19,7 @@ func main() {
 	in := os.Args[2:]
 	at := uint32(1 << align)
 	binary.Write(&head, binary.BigEndian, []uint32{macho.MagicFat, uint32(len(in))})
-	for _, p := range in {
+	for i, p := range in {
 		b, err := os.ReadFile(p)
 		if err != nil {
 			log.Fatal(err)
@@ -30,7 +30,9 @@ func main() {
 		}
 		binary.Write(&head, binary.BigEndian, []uint32{uint32(f.Cpu), f.SubCpu, at, uint32(len(b)), align})
 		body.Write(b)
-		body.Write(make([]byte, -len(b)&(1<<align-1)))
+		if i < len(in)-1 { // codesign refuses a file with anything after the last one
+			body.Write(make([]byte, -len(b)&(1<<align-1)))
+		}
 		at = 1<<align + uint32(body.Len())
 	}
 	head.Write(make([]byte, 1<<align-head.Len()))

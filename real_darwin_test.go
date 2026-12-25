@@ -151,7 +151,7 @@ func TestRealLinuxGoesApple(t *testing.T) {
 // The three scripts, with real partitions instead of folders.
 func TestRealEFI(t *testing.T) {
 	a, oc := setup(t)
-	from, to := realDisk(t, "1g", "ExFAT", "HFONE", "R")+"s1", ""
+	from, to := realDisk(t, "4g", "ExFAT", "HFONE", "R")+"s1", ""
 	put := func(dir string) error { return os.CopyFS(filepath.Join(dir, "EFI"), os.DirFS(filepath.Dir(oc))) }
 	write(t, filepath.Join(filepath.Dir(oc), "BOOT/BOOTx64.efi"), "OpenCore")
 	write(t, filepath.Join(oc, "OpenCore.efi"), "OpenCore")
@@ -195,7 +195,7 @@ func TestRealEFI(t *testing.T) {
 		t.Error("restore did not bring back the original")
 	}
 	// Moving to another disk, where Windows already is.
-	to = realDisk(t, "1g", "ExFAT", "HFTWO", "R") + "s1"
+	to = realDisk(t, "4g", "ExFAT", "HFTWO", "R") + "s1"
 	if err := withEFI(Runner{}, to, false, func(dir string) error {
 		write(t, filepath.Join(dir, "EFI/Microsoft/Boot/bootmgfw.efi"), "Windows")
 		write(t, filepath.Join(dir, "EFI/BOOT/BOOTx64.efi"), "Windows")
@@ -227,7 +227,7 @@ func TestRealEFI(t *testing.T) {
 
 // Writing a Linux image to a raw device, which only takes whole blocks.
 func TestRealImage(t *testing.T) {
-	d := realDisk(t, "1g", "ExFAT", "HFUSB", "R")
+	d := realDisk(t, "4g", "ExFAT", "HFUSB", "R")
 	r := realRunner(t, "none")
 	write(t, filepath.Join(r.Fixture, "bin/diskutil"), `#!/bin/bash
 if [ "$1" = info ]; then /usr/sbin/diskutil "$@" | sed 's/>Disk Image</>USB</; s/>Virtual</>Physical</'

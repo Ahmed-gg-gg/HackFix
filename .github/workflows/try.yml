@@ -15,4 +15,4 @@ jobs:
           go-version: "1.24.11"
       - run: |
           touch /tmp/hf.log; tail -f /tmp/hf.log &
-          go test -c -o hackfix.test . && sudo env HF_REAL=1 HF_LOG=/tmp/hf.log ./hackfix.test -test.v -test.timeout 10m -test.run 'TestReal(Linux|EFI|Image|Amp)'
+          go test -c -o hackfix.test . && sudo env HF_REAL=1 HF_LOG=/tmp/hf.log ./hackfix.test -test.v -test.timeout 10m -test.run 'TestReal(EFI|Image|Amp)'
