@@ -6,6 +6,7 @@ import (
 	"crypto/rand"
 	"crypto/sha256"
 	"encoding/hex"
+	"fmt"
 	"os"
 	"os/exec"
 	"path/filepath"
@@ -18,9 +19,20 @@ import (
 // The tests in this file let Apple's own tools change disks that are only
 // files. They take HF_REAL=1 and root, on a Mac nobody works on.
 
+// say goes out at once, so that a step that hangs can be seen.
+func say(f string, a ...any) {
+	fmt.Println(time.Now().Format("15:04:05"), fmt.Sprintf(f, a...))
+}
+
 func tool(t *testing.T, name string, args ...string) string {
 	t.Helper()
-	b, err := exec.Command(name, args...).CombinedOutput()
+	say("%s %v", name, args)
+	ctx, cancel := context.WithTimeout(context.Background(), 2*time.Minute)
+	defer cancel()
+	c := exec.CommandContext(ctx, name, args...)
+	c.WaitDelay = 5 * time.Second
+	b, err := c.CombinedOutput()
+	say("done: %v", err)
 	if err != nil {
 		t.Fatalf("%s %v: %v\n%s", name, args, err, b)
 	}
@@ -53,7 +65,8 @@ func realRunner(t *testing.T, root string) Runner {
 		os.Chmod(filepath.Join(dir, "bin", n), 0o755)
 	}
 	sh("bless", "exit 0\n")
-	sh("diskutil", `if [ "$*" = "info -plist /" ]; then set -- info -plist "/Volumes/`+root+`"; fi
+	sh("diskutil", `[ -z "$HF_LOG" ] || echo "$(date +%T) diskutil $*" >> "$HF_LOG"
+if [ "$*" = "info -plist /" ]; then set -- info -plist "/Volumes/`+root+`"; fi
 exec /usr/sbin/diskutil "$@"
 `)
 	return Runner{dir}
