@@ -31,7 +31,7 @@ if [ "$SCAN" = scan ]; then
   api POST mac/usb '{}' 600; fine
   echo "--- hackintosh scan"
 fi
-api POST "$SCAN" '{}' 0; fine
+api POST "$SCAN" '{}' 1; fine
 sed 's/{"id":[0-9]*,"name":"[^"]*","vendor":[^]]*\]},*//g' "$D/answer" | head -c 6000; echo
 api POST quit '{}' || true
 for i in $(seq 20); do kill -0 $P 2>/dev/null || break; sleep 0.5; done

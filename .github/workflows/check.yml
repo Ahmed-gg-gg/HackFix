@@ -85,7 +85,7 @@ jobs:
         run: |
           cd got
           if [ "$RUNNER_OS" = Windows ]; then
-            unzip -q HackFix-Windows.zip && ../scripts/smoke.sh ./HackFix.exe
+            powershell -Command 'Expand-Archive HackFix-Windows.zip .' && ../scripts/smoke.sh ./HackFix.exe
           else
             ditto -xk HackFix-Mac.zip . && codesign --verify --strict --verbose HackFix.app
             ../scripts/smoke.sh HackFix.app/Contents/MacOS/HackFix
