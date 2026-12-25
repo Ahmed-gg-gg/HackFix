@@ -2,17 +2,41 @@ name: Try
 on:
   push:
     branches: [try-real]
-env:
-  GOTOOLCHAIN: go1.24.11
 jobs:
   real:
-    runs-on: macos-26-intel
-    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-26-intel, macos-15-intel, macos-15]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-go@v7
-        with:
-          go-version: "1.24.11"
       - run: |
-          touch /tmp/hf.log; tail -f /tmp/hf.log &
-          go test -c -o hackfix.test . && sudo env HF_REAL=1 HF_LOG=/tmp/hf.log ./hackfix.test -test.v -test.timeout 5m -test.run 'TestReal(Linux|EFI|Image|Amp)'
+          cat > /tmp/x.sh <<'X'
+          lim() { local s=$1; shift; echo "+ $(date +%T) $*"; perl -e 'alarm shift; exec @ARGV' "$s" "$@"; local r=$?; echo "= $(date +%T) exit $r"; return $r; }
+          img() { hdiutil create -size $2 -type SPARSE -layout NONE /tmp/$1 >/dev/null; D=$(hdiutil attach -nomount /tmp/$1.sparseimage | head -1 | awk '{print $1}'); D=${D#/dev/}; echo "$1 is $D"; }
+          whoami; sw_vers -productVersion
+          img a$1 3g
+          (sleep 20; P=$(pgrep -x diskutil | head -1); [ -n "$P" ] && { sudo sample $P 1 2>/dev/null | sed -n '/Call graph/,/Total number/p' | head -45; sudo log show --last 30s --style compact --predicate 'process == "diskarbitrationd" OR process == "storagekitd"' 2>/dev/null | tail -25 | cut -c1-220; }) &
+          lim 45 diskutil partitionDisk $D 1 GPT ExFAT HFONE R
+          wait
+          img b$1 3g
+          lim 45 diskutil eraseDisk APFS HFTWO GPT $D
+          diskutil list $D
+          img c$1 6g
+          echo "--- by hand"
+          lim 20 sudo gpt create -f $D
+          lim 20 sudo gpt add -b 40 -s 409600 -t C12A7328-F81F-11D2-BA4B-00A0C93EC93B $D
+          lim 20 sudo gpt add -b 409640 -s 6000000 -t 7C3457EF-0000-11AA-AA11-00306543ECAC $D
+          lim 20 sudo gpt add -b 6409640 -s 2000000 -t 0FC63DAF-8483-4772-8E79-3D69D8477DE4 $D
+          sudo gpt -r show $D
+          lim 30 sudo newfs_msdos -F 32 -v EFI /dev/r${D}s1
+          lim 30 sudo newfs_apfs -v HFTHREE /dev/r${D}s2
+          sleep 3; lim 20 diskutil list
+          lim 30 sudo diskutil eraseVolume free free ${D}s3
+          lim 60 sudo diskutil apfs resizeContainer ${D}s2 0
+          lim 20 diskutil list $D
+          X
+          bash /tmp/x.sh u
+          echo "=================== as root"
+          sudo bash /tmp/x.sh r 2>&1 | head -60
