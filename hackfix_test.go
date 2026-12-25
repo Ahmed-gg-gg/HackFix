@@ -669,6 +669,7 @@ func TestAllFixesOnline(t *testing.T) {
 			facts = append(facts, m.pc().facts(v))
 		}
 	}
+	facts = append(facts, dellFirmware())
 	for id, f := range fixes {
 		if f.EFI == nil || id == "know" { // TestNewSolutionArrives covers that one
 			continue

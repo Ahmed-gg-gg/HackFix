@@ -15,6 +15,9 @@ on:
         description: Publish the version that build.go names
         type: boolean
         default: false
+concurrency: # a newer push makes the older run pointless
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
 permissions:
   contents: read
 env:
@@ -41,7 +44,7 @@ jobs:
       - run: go test -count=1 .
       - name: Apple's own disk tools on disks that are only files
         if: runner.os == 'macOS'
-        run: go test -c -o hackfix.test . && sudo env HF_REAL=1 ./hackfix.test -test.v -test.run Real
+        run: go test -c -o hackfix.test . && sudo env HF_REAL=1 ./hackfix.test -test.v -test.timeout 8m -test.run Real
       - name: Every download the app can ask for
         if: runner.os == 'Linux'
         run: ONLINE=1 go test -count=1 -v -run Online .

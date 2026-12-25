@@ -266,3 +266,46 @@ func TestBrokenDownload(t *testing.T) {
 		t.Error("asked again for a file that is not there", err, n)
 	}
 }
+
+// dellFirmware is a Dell laptop whose firmware has what the fixes for the
+// shutdown and for stuck keys look for.
+func dellFirmware() *Facts {
+	hid := func(v uint32) []byte { return amlNamed("_HID", amlDword(v)) }
+	adr := func(v uint32) []byte { return amlNamed("_ADR", amlDword(v)) }
+	field := amlPkg([]byte{0x5b, 0x81}, amlName("XPRT"), []byte{0}, []byte("PMEE"), []byte{1})
+	return &Facts{Machine: "Dell Inc. Latitude 7490", Laptop: true, Darwin: 24, Major: 15, DSDT: amlTable("FIRMWARE",
+		amlMethod("_PTS", 1, []byte{0x70, 0x68, 0x60}),
+		amlScope(`\_SB`, amlDevice("PCI0", hid(0x080ad041),
+			amlDevice("LPCB", adr(0x1f0000), amlDevice("PS2K", hid(0x0303d041))),
+			amlDevice("XHC", adr(0x140000), field))))}
+}
+
+func TestFirmwareFixes(t *testing.T) {
+	s, err := openStage(sampleOC(t), 24, nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	s.F = dellFirmware()
+	if err := fixShutdown(s, Params{}); err != nil {
+		t.Fatal(err)
+	}
+	b, _ := os.ReadFile(filepath.Join(s.Dir, "ACPI", "SSDT-Shutdown.aml"))
+	if !strings.Contains(string(b), "ZPTSh") || !strings.Contains(string(b), "_SB_PCI0XHC_PMEE") {
+		t.Errorf("%q", b)
+	}
+	l := entries(sub(s.Cfg, "ACPI"), "Patch")
+	if p := l[len(l)-1]; string(p["Find"].([]byte)) != "_PTS\x01" || string(p["Replace"].([]byte)) != "ZPTS\x01" || string(p["TableSignature"].([]byte)) != "DSDT" {
+		t.Error(p)
+	}
+	if at := readACPI(s.F.DSDT).lpc() + ".PS2K"; at != `\_SB.PCI0.LPCB.PS2K` || !strings.Contains(string(ssdtDellKeys(at)), "WN09") {
+		t.Error(at)
+	}
+	// Once renamed, and on other machines, there is nothing to do.
+	s.F.DSDT = []byte(strings.Replace(string(s.F.DSDT), "_PTS", "ZPTS", 1))
+	if fixShutdown(s, Params{}) == nil {
+		t.Error("renamed twice")
+	}
+	if s.F.Machine = "HP ZBook"; fixDellKeys(s, Params{}) == nil {
+		t.Error("the Dell mode is not for others")
+	}
+}
