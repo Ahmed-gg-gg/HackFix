@@ -95,7 +95,7 @@ HackFix goes by the numbers of the parts, not by a list of models, so it can che
 ## For developers
 - `./build.sh` builds both editions into `dist/`. On Linux it needs [rcodesign](https://github.com/indygreg/apple-platform-rs/releases) for the signature.
 - `go test .` runs the tests. `ONLINE=1` adds real downloads. `HF_REAL=1`, as root on a Mac nobody works on, runs Apple's own disk tools on disks that are only files.
-- GitHub Actions (`.github/workflows/check.yml`) runs all of it on Windows, macOS on Intel and macOS on Apple silicon, and then starts the finished programs there.
+- GitHub Actions runs all of it on Windows and macOS, and then starts the finished programs there: `check.yml` on every change, `apple-silicon.yml` once a week and by hand.
 - **New version:** change `appVersion` in `build.go` and `winres/winres.json` (rebuild the `.syso` as `build.sh` says) and push a tag with the same number, such as `v5.1`. GitHub builds and publishes it. Then raise `app` in `data/know.json`, so that people with an older version hear about it.
 - **New solutions:** `data/know.json` holds the list of drivers and settings. Published programs look at the copy in this repository every six hours at most, so a new solution reaches everyone without a new version. Raise `date` and run `go test .` before pushing. Whoever can change that file can put boot files on other people's computers, so protect the account.
 - **Translations:** `lang/en.txt` holds all texts, and each language is a file next to it with the same numbers. `go test -run LangSource -update .` brings the English one and `TERMS.md` up to date after a text has changed.
