@@ -1138,6 +1138,16 @@ a2b327d5	Depolama RAID veya VMD modunda
 2f7d1b62	İsteğe bağlı: NVMeFix ısıyı ve pil kullanımını azaltır.
 187f0bbb	Kart okuyucunun sürücüsü yok
 5aea9483	SD kart kullanıyorsan bu düzeltme Realtek sürücüsünü ekler.
+77d79d05	Bilgisayarına macOS kur, çalışmayanı düzelt
+1711f015	Ücretsiz, hesap gerektirmez, 19 dilde.
+62eaf8ed	Windows için indir
+11db9577	Bilgisayarını denetler, önyükleme dosyalarını oluşturur ve USB belleği hazırlar.
+eb7c9ff3	Mac için indir
+608f3472	Kurulumdan sonra macOS'i onarır. Apple bilgisayarlara Windows ve Linux kurar, istersen kaldırır.
+d6e4ebff	Program imzalı değil, bu yüzden sistem ilk seferde sorar. Windows'ta “Ek bilgi”ye, sonra “Yine de çalıştır”a bas. Mac'te Sistem Ayarları > Gizlilik ve Güvenlik bölümünü aç ve “Yine de Aç”a bas.
+28323cfa	Henüz yeni
+67f3514d	HackFix şimdiye kadar yalnızca simüle edilmiş bilgisayarlarda denendi. Önce dosyalarını yedekle, sonra nasıl gittiğini bize anlat.
+6de0bfef	Kaynak kodu GitHub'da
 751a484a	Sesi hoparlörlere geri getir
 044163c0	Kısa bir uyku, ses yongası baştan başlasın diye
 c6fd4494	Önce işini kaydet. Bilgisayar yaklaşık yarım dakika uyur ve kendiliğinden uyanır. Uyanmazsa güç düğmesine bir kez bas.

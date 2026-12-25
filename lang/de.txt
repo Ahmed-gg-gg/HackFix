@@ -1138,6 +1138,16 @@ a2b327d5	Der Speicher ist im RAID- oder VMD-Modus
 2f7d1b62	Optional: NVMeFix senkt Wärme und Verbrauch.
 187f0bbb	Der Kartenleser hat keinen Treiber
 5aea9483	Nutzt du SD-Karten, fügt die Reparatur den Realtek-Treiber hinzu.
+77d79d05	Installiere macOS auf deinem PC und behebe, was nicht funktioniert
+1711f015	Kostenlos, ohne Konto, in 19 Sprachen.
+62eaf8ed	Für Windows laden
+11db9577	Prüft deinen Computer, erstellt die Startdateien und bereitet den USB-Stick vor.
+eb7c9ff3	Für den Mac laden
+608f3472	Repariert macOS nach der Installation. Auf Apple-Computern installiert es Windows und Linux und entfernt sie wieder.
+d6e4ebff	Das Programm ist nicht signiert, deshalb fragt das System beim ersten Mal nach. Klick unter Windows auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“. Öffne auf dem Mac Systemeinstellungen > Datenschutz & Sicherheit und klick auf „Dennoch öffnen“.
+28323cfa	Noch neu
+67f3514d	HackFix wurde bisher nur auf simulierten Computern getestet. Sichere zuerst deine Dateien und erzähl uns, wie es lief.
+6de0bfef	Quellcode auf GitHub
 751a484a	Ton zurück auf die Lautsprecher holen
 044163c0	Kurzer Ruhezustand, damit der Audiochip neu beginnt
 c6fd4494	Speichere zuerst deine Arbeit. Der Computer schläft etwa eine halbe Minute und wacht von selbst auf. Wenn nicht, drück einmal die Einschalttaste.

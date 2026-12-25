@@ -1138,6 +1138,16 @@ a2b327d5	L'archiviazione è in modalità RAID o VMD
 2f7d1b62	Facoltativo: NVMeFix riduce calore e consumi.
 187f0bbb	Il lettore di schede non ha un driver
 5aea9483	Se usi schede SD, questa correzione aggiunge il driver Realtek.
+77d79d05	Installa macOS sul tuo PC e ripara ciò che non funziona
+1711f015	Gratis, senza account, in 19 lingue.
+62eaf8ed	Scarica per Windows
+11db9577	Controlla il computer, crea i file di avvio e prepara la chiavetta USB.
+eb7c9ff3	Scarica per Mac
+608f3472	Ripara macOS dopo l'installazione. Sui computer Apple installa Windows e Linux e li rimuove.
+d6e4ebff	Il programma non è firmato, quindi la prima volta il sistema chiede conferma. Su Windows premi “Ulteriori informazioni”, poi “Esegui comunque”. Su un Mac apri Impostazioni di Sistema > Privacy e sicurezza e premi “Apri comunque”.
+28323cfa	Ancora nuovo
+67f3514d	Finora HackFix è stato provato solo su computer simulati. Prima fai un backup dei tuoi file, poi raccontaci com'è andata.
+6de0bfef	Codice sorgente su GitHub
 751a484a	Riportare l'audio sugli altoparlanti
 044163c0	Un breve stop, così il chip audio riparte da zero
 c6fd4494	Prima salva il tuo lavoro. Il computer va in stop per circa mezzo minuto e si riattiva da solo. Se non lo fa, premi una volta il pulsante di accensione.

@@ -1138,6 +1138,16 @@ a2b327d5	El almacenamiento está en modo RAID o VMD
 2f7d1b62	Opcional: NVMeFix reduce el calor y el consumo.
 187f0bbb	El lector de tarjetas no tiene controlador
 5aea9483	Si usas tarjetas SD, la reparación añade el controlador de Realtek.
+77d79d05	Instala macOS en tu PC y arregla lo que no funciona
+1711f015	Gratis, sin cuenta, en 19 idiomas.
+62eaf8ed	Descargar para Windows
+11db9577	Revisa tu ordenador, crea los archivos de arranque y prepara la memoria USB.
+eb7c9ff3	Descargar para Mac
+608f3472	Repara macOS después de instalarlo. En ordenadores Apple instala Windows y Linux y los quita.
+d6e4ebff	El programa no está firmado, así que el sistema pregunta la primera vez. En Windows pulsa «Más información» y luego «Ejecutar de todas formas». En un Mac abre Ajustes del Sistema > Privacidad y seguridad y pulsa «Abrir igualmente».
+28323cfa	Todavía es nuevo
+67f3514d	Hasta ahora HackFix solo se ha probado en equipos simulados. Haz antes una copia de tus archivos y cuéntanos cómo te ha ido.
+6de0bfef	Código fuente en GitHub
 751a484a	Devolver el sonido a los altavoces
 044163c0	Un breve reposo, para que el chip de audio empiece de cero
 c6fd4494	Guarda antes tu trabajo. El equipo entra en reposo durante medio minuto más o menos y despierta solo. Si no lo hace, pulsa una vez el botón de encendido.

@@ -1138,6 +1138,16 @@ a2b327d5	Penyimpanan dalam mode RAID atau VMD
 2f7d1b62	Opsional: NVMeFix mengurangi panas dan pemakaian baterai.
 187f0bbb	Pembaca kartu tidak punya driver
 5aea9483	Jika kamu memakai kartu SD, perbaikan ini menambahkan driver Realtek.
+77d79d05	Pasang macOS di PC-mu, dan perbaiki yang tidak berfungsi
+1711f015	Gratis, tanpa akun, dalam 19 bahasa.
+62eaf8ed	Unduh untuk Windows
+11db9577	Memeriksa komputermu, membuat file boot, dan menyiapkan flashdisk.
+eb7c9ff3	Unduh untuk Mac
+608f3472	Memperbaiki macOS setelah pemasangan. Di komputer Apple, memasang Windows dan Linux serta menghapusnya.
+d6e4ebff	Program ini tidak ditandatangani, jadi sistem akan bertanya pada kali pertama. Di Windows tekan "More info", lalu "Run anyway". Di Mac buka System Settings > Privacy & Security dan tekan "Open Anyway".
+28323cfa	Masih baru
+67f3514d	Sejauh ini HackFix baru diuji di komputer simulasi. Cadangkan dulu file-mu, lalu ceritakan hasilnya kepada kami.
+6de0bfef	Kode sumber di GitHub
 751a484a	Kembalikan suara ke speaker
 044163c0	Tidur sebentar, agar chip audio mulai dari awal
 c6fd4494	Simpan dulu pekerjaanmu. Komputer akan tidur sekitar setengah menit lalu bangun sendiri. Jika tidak bangun, tekan tombol daya sekali.

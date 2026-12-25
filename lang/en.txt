@@ -1138,6 +1138,16 @@ a2b327d5	Storage is in RAID or VMD mode
 2f7d1b62	Optional: NVMeFix lowers heat and power use.
 187f0bbb	The card reader has no driver
 5aea9483	If you use SD cards, the fix adds the Realtek driver.
+77d79d05	Install macOS on your PC, and fix what does not work
+1711f015	Free, without an account, in 19 languages.
+62eaf8ed	Download for Windows
+11db9577	Checks your computer, builds the boot files and prepares the USB drive.
+eb7c9ff3	Download for Mac
+608f3472	Repairs macOS after the installation. On Apple computers it installs Windows and Linux and removes them.
+d6e4ebff	The program is not signed, so the system asks the first time. On Windows press More info, then Run anyway. On a Mac open System Settings > Privacy & Security and press Open Anyway.
+28323cfa	Still new
+67f3514d	So far HackFix has only been tested on simulated computers. Back up your files first, and tell us how it went.
+6de0bfef	Source code on GitHub
 751a484a	Bring the sound back to the speakers
 044163c0	A short sleep, so the audio chip starts afresh
 c6fd4494	Save your work first. The machine goes to sleep for about half a minute and wakes up by itself. If it does not, press the power button once.

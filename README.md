@@ -11,7 +11,7 @@ HackFix helps you install macOS on an ordinary PC (a Hackintosh) and solves the 
 
 If the computer was made by Apple, both editions have a page for installing **Windows and Linux** on it, removing them again and returning to macOS.
 
-![HackFix on Windows](.github/images/windows.png)
+![HackFix on Windows](docs/img/en.webp)
 
 The Mac edition is copied to the USB drive by itself, so there is no need to download it.
 

@@ -1138,6 +1138,16 @@ a2b327d5	Le stockage est en mode RAID ou VMD
 2f7d1b62	Facultatif : NVMeFix réduit la chaleur et la consommation.
 187f0bbb	Le lecteur de cartes n’a pas de pilote
 5aea9483	Si vous utilisez des cartes SD, la réparation ajoute le pilote Realtek.
+77d79d05	Installez macOS sur votre PC et réparez ce qui ne marche pas
+1711f015	Gratuit, sans compte, en 19 langues.
+62eaf8ed	Télécharger pour Windows
+11db9577	Vérifie votre ordinateur, crée les fichiers de démarrage et prépare la clé USB.
+eb7c9ff3	Télécharger pour Mac
+608f3472	Répare macOS après l’installation. Sur les ordinateurs Apple, installe Windows et Linux et les retire.
+d6e4ebff	Le programme n’est pas signé, le système pose donc la question la première fois. Sous Windows, cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ». Sur un Mac, ouvrez Réglages Système > Confidentialité et sécurité et cliquez sur « Ouvrir quand même ».
+28323cfa	Encore nouveau
+67f3514d	Jusqu’ici, HackFix n’a été testé que sur des ordinateurs simulés. Sauvegardez d’abord vos fichiers et dites-nous comment cela s’est passé.
+6de0bfef	Code source sur GitHub
 751a484a	Ramener le son sur les haut-parleurs
 044163c0	Une courte mise en veille, pour que la puce audio reparte de zéro
 c6fd4494	Enregistrez d’abord votre travail. La machine se met en veille environ trente secondes et se réveille toute seule. Sinon, appuyez une fois sur le bouton d’alimentation.

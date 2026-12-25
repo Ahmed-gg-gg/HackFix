@@ -1138,6 +1138,16 @@ a2b327d5	Lưu trữ đang ở chế độ RAID hoặc VMD
 2f7d1b62	Tùy chọn: NVMeFix giảm nhiệt và điện tiêu thụ.
 187f0bbb	Đầu đọc thẻ không có driver
 5aea9483	Nếu bạn dùng thẻ SD, bản sửa này thêm driver Realtek.
+77d79d05	Cài macOS trên PC của bạn và sửa những gì không hoạt động
+1711f015	Miễn phí, không cần tài khoản, 19 ngôn ngữ.
+62eaf8ed	Tải cho Windows
+11db9577	Kiểm tra máy, tạo tệp khởi động và chuẩn bị USB.
+eb7c9ff3	Tải cho Mac
+608f3472	Sửa macOS sau khi cài. Trên máy Apple, cài Windows và Linux rồi gỡ chúng khi cần.
+d6e4ebff	Chương trình chưa được ký nên lần đầu hệ thống sẽ hỏi. Trên Windows bấm “More info” rồi “Run anyway”. Trên Mac mở System Settings > Privacy & Security và bấm “Open Anyway”.
+28323cfa	Vẫn còn mới
+67f3514d	Đến nay HackFix mới chỉ được thử trên máy mô phỏng. Hãy sao lưu tệp của bạn trước, rồi cho chúng tôi biết kết quả.
+6de0bfef	Mã nguồn trên GitHub
 751a484a	Đưa âm thanh về loa
 044163c0	Ngủ một lát để chip âm thanh bắt đầu lại từ đầu
 c6fd4494	Hãy lưu công việc trước. Máy sẽ ngủ khoảng nửa phút rồi tự thức dậy. Nếu không, bấm nút nguồn một lần.
