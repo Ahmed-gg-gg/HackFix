@@ -527,6 +527,7 @@ func (a *App) handler(token string, quit func()) http.Handler {
 		Stage   string            `json:"stage"`
 		Text    string            `json:"text"`
 		Word    string            `json:"word"`
+		Yes     string            `json:"yes"`
 	}
 	in := func(b []byte) (q req, err error) { err = json.Unmarshal(b, &q); return }
 	ok := map[string]bool{"ok": true}
@@ -556,8 +557,8 @@ func (a *App) handler(token string, quit func()) http.Handler {
 			restart = restart || p.Booted && a.restart(p.UUID)
 		}
 		return map[string]any{"findings": diagnose(f), "fixes": titles, "codecs": codecs, "found": f.Codecs, "undo": undo,
-			"macos": f.MacOS, "model": f.Model, "cpu": f.CPU, "machine": f.Machine, "laptop": f.Laptop, "symptoms": symptoms, "stages": aiStages,
-			"troubles": troublesFor(false, f.Laptop, f.SleepBlockers), "pending": a.pending(), "stick": stick, "restart": restart, "know": know.Date, "newer": newer(), "get": know.Get,
+			"macos": f.MacOS, "model": f.Model, "cpu": f.CPU, "machine": f.Machine, "laptop": f.Laptop, "stages": aiStages,
+			"troubles": troublesFor(false, f.Laptop, f.SleepBlockers, f.OutTo), "pending": a.pending(), "stick": stick, "restart": restart, "know": know.Date, "newer": newer(), "get": know.Get,
 			"packages": slices.Sorted(maps.Keys(know.Packages))}, nil
 	})
 	api("GET /api/report", func([]byte) (any, error) { return map[string]string{"text": a.report()}, nil })
@@ -665,7 +666,7 @@ func (a *App) handler(token string, quit func()) http.Handler {
 		if err != nil {
 			return nil, err
 		}
-		return a.help(q.ID, q.Word)
+		return a.help(q.ID, q.Word, q.Yes)
 	})
 	api("POST /api/help/ok", func(b []byte) (any, error) {
 		q, err := in(b)
@@ -777,6 +778,10 @@ func main() {
 	flag.CommandLine.Parse(os.Args[1:])
 	if (*testMP != "" || *testTo != "") && *fixture == "" || *stick != "" && *pcFile == "" {
 		fatal("-test-mount and -test-target need -fixture, and -test-usb needs -pc")
+	}
+	if *rootFile != "" && onWindows {
+		winRoot(*rootFile, *rootJob)
+		return
 	}
 	if *rootFile != "" {
 		rootMain(*rootFile, *rootJob)

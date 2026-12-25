@@ -34,3 +34,6 @@ func scanPC() (*PC, error)      { return nil, errNotHere }
 func usbDrives() []Stick        { return nil }
 func formatDialog(string) error { return errNotHere }
 func windowsTask(string) error  { return errNotHere }
+func elevate(string) error      { return errNotHere }
+
+func hidden(name string, args ...string) *exec.Cmd { return exec.Command(name, args...) }

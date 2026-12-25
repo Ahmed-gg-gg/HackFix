@@ -159,19 +159,6 @@ func tryFixes(ids ...string) (out []remedy) {
 	return
 }
 
-// trouble is something the user can see going wrong, in their words.
-type trouble struct {
-	ID    string
-	Where string // "win", "mac", or "" for both editions
-	Kind  string // "laptop" when only laptops have it
-	Title T
-	First []T // what to check by hand before changing anything
-	Words []word
-	Live  []string // fixes for the running system, tried before the EFI
-	List  func(s *Stage, word string) []remedy
-	End   T // said when nothing is left to try
-}
-
 // word is something the user may recognise on the screen.
 type word struct {
 	ID string `json:"id"`
@@ -340,109 +327,6 @@ func asleep(ids ...string) func(*Stage, string) []remedy {
 	}
 }
 
-var troubles = []trouble{
-	{ID: "nostart", Where: "win", Title: T{"الويندوز بيفتح على طول، أو الجهاز مش شايف الفلاشة", "Windows starts at once, or the machine does not see the drive"},
-		First: []T{{"اقفل الجهاز خالص (دوس Shift وانت بتختار Shut down)، وبعدين افتحه وانت بتدوس زرار قايمة الإقلاع كذا مرة ورا بعض.", "Shut down fully (hold Shift while choosing Shut down), then turn the machine on while tapping the boot menu key."},
-			{"اختار الفلاشة اللي مكتوب جنبها UEFI.", "Choose the drive marked UEFI."},
-			{"مش ظاهرة؟ جرّب مدخل USB تاني في الجهاز نفسه مش في وصلة، واتأكد إن Secure Boot مقفول في الـ BIOS.", "Not listed? Try another USB port on the machine itself, not a hub, and check that Secure Boot is off in the BIOS."}},
-		End: T{"المشكلة دي من إعدادات الـ BIOS مش من الـ EFI. ارجع لخطوة الـ BIOS وراجعها سطر سطر.", "This comes from the BIOS settings, not the EFI. Go back to the BIOS step and check it line by line."}},
-	{ID: "menu", Where: "win", Title: T{"القايمة ظهرت بس مفيهاش ماك أو الهارد", "The menu appears but macOS or the disk is missing"},
-		First: []T{{"دوس زرار المسافة وانت في القايمة، لأن فيه اختيارات بتبقى مخفية.", "Press Space in the menu; some entries are hidden."}},
-		List: func(s *Stage, _ string) []remedy {
-			return []remedy{tryFix("show-disks"), s.flip("q-UEFI-UnblockFsConnect"), s.flip("q-UEFI-ReleaseUsbOwnership"), tryFix("vault"), tryFix("secure-boot-off")}
-		}},
-	{ID: "hang", Where: "win", Title: T{"وقف عند كلام كتير أو عند التفاحة", "It stops at a lot of text or at the Apple logo"},
-		First: []T{{"استنى 10 دقايق الأول. السكوت شوية طبيعي، خصوصًا أول مرة.", "Wait 10 minutes first. Long pauses are normal, above all the first time."}},
-		Words: []word{{"exitbs", T{"EXITBS:START", "EXITBS:START"}}, {"pci", T{"PCI configuration begin", "PCI configuration begin"}}, {"root", T{"Waiting for root device", "Waiting for root device"}},
-			{"screen", T{"gIOScreenLockState", "gIOScreenLockState"}}, {"", T{"مفيش حاجة من دول", "None of these"}}},
-		List: hangs},
-	{ID: "black", Where: "win", Title: T{"الشاشة بتسود وماترجعش", "The screen goes black and stays black"},
-		First: []T{{"لو الشاشة خارجية، جرّب كابل أو مخرج تاني (DisplayPort أحسن من HDMI).", "With an external monitor, try another cable or port (DisplayPort rather than HDMI)."},
-			{"لو لابتوب، ارفع الإضاءة، وبص كويس: ممكن الصورة موجودة بس ضلمة جدًا.", "On a laptop, turn the brightness up and look closely: the picture may be there but very dark."}},
-		List: func(s *Stage, _ string) []remedy { return s.dark() }},
-	{ID: "forbid", Where: "win", Title: T{"علامة ممنوع 🚫", "A prohibited sign 🚫"},
-		First: []T{{"انقل الفلاشة لمدخل USB تاني. مداخل USB 2.0 (اللي لونها أسود) أحسن.", "Move the drive to another USB port. USB 2.0 ports (the black ones) work best."}},
-		List:  func(s *Stage, _ string) []remedy { return s.roots() }},
-	{ID: "reboot", Title: T{"بيعمل إعادة تشغيل لوحده", "It keeps restarting by itself"},
-		First: []T{{"وقت التسطيب الجهاز بيعمل إعادة تشغيل 3 أو 4 مرات، وده طبيعي. كل مرة ادخل من الفلاشة واختار macOS Installer.", "While installing, the machine restarts 3 or 4 times, which is normal. Each time start from the drive and choose macOS Installer."}},
-		List:  restarts},
-	{ID: "disk", Where: "win", Title: T{"برنامج التسطيب مش شايف الهارد", "The installer does not see the disk"},
-		First: []T{{"في Disk Utility اختار View ثم Show All Devices.", "In Disk Utility choose View > Show All Devices."},
-			{"في الـ BIOS لازم وضع الهارد يبقى AHCI، مش RAID ولا VMD ولا Optane.", "In the BIOS the disk mode must be AHCI, not RAID, VMD or Optane."}},
-		List: only("sata", "nvme")},
-	{ID: "net", Where: "win", Title: T{"التسطيب بيقول مفيش نت", "The installer says there is no connection"},
-		First: []T{{"الواي فاي مش بيشتغل وقت التسطيب. استخدم كابل نت، أو آيفون موصّل بكابل USB ومفتوح فيه Personal Hotspot.", "Wi-Fi does not work while installing. Use a network cable, or an iPhone on a USB cable with Personal Hotspot on."},
-			{"لو النت موصّل ولسه الرسالة بتظهر، يبقى الساعة غلط. افتح Terminal من قايمة Utilities واكتب: sntp -sS time.apple.com", "If you are connected and still see it, the clock is wrong. Open Terminal from the Utilities menu and type: sntp -sS time.apple.com"}},
-		End: T{"لو كارت النت نفسه مش شغال، محوّل USB لنت الكابل (نوعه AX88179 أو RTL8153) بيشتغل من غير تعريف.", "If the network card itself does not work, a USB Ethernet adapter (AX88179 or RTL8153) needs no driver."}},
-
-	{ID: "sound", Where: "mac", Title: T{"مفيش صوت", "No sound"},
-		First: []T{{"افتح System Settings ثم Sound، واتأكد إن السماعات مختارة والصوت مش مكتوم.", "Open System Settings > Sound and check that the speakers are chosen and not muted."}},
-		List:  sounds,
-		End:   T{"كارت الصوت بتاعك مالوش تعريف شغال دلوقتي. سماعة USB أو بلوتوث بتشتغل على طول من غير تعريف.", "Your audio chip has no working driver for now. USB and Bluetooth audio work at once without one."}},
-	{ID: "mic", Where: "mac", Title: T{"المايك أو السماعة السلك مش شغالين", "The microphone or the headphone jack does not work"}, List: sounds,
-		End: T{"مايك اللابتوبات الحديثة غالبًا نوعه مالوش تعريف لماك. مايك USB أو سماعة بلوتوث بيحلوا الموضوع.", "The microphones of recent laptops usually have no macOS driver. A USB microphone or a Bluetooth headset solves it."}},
-	{ID: "bright", Where: "mac", Kind: "laptop", Title: T{"الإضاءة مش بتتغيّر", "The brightness does not change"}, List: only("backlight", "brightness-keys", "igfx-blr")},
-	{ID: "input", Kind: "laptop", Title: T{"الكيبورد أو التاتش باد مش شغالين", "The keyboard or touchpad does not work"},
-		First: []T{{"وصّل كيبورد وماوس USB عشان تكمّل لحد ما المشكلة تتحل.", "Plug in a USB keyboard and mouse to carry on until this is solved."}}, List: inputs},
-	{ID: "wake", Where: "mac", Title: T{"بيصحى لوحده بعد ما ينام", "It wakes up right after going to sleep"}, Live: []string{"sleep"}, List: asleep("instant-wake", "usbx", "power-panic"), End: noSleep},
-	{ID: "nosleep", Where: "mac", Title: T{"مش بينام خالص، أو بيفضل سخن وهو نايم", "It never goes to sleep, or stays hot while asleep"},
-		First: []T{{"اقفل البرامج المفتوحة، وافصل أي حاجة في الـ USB، ومن قايمة التفاحة دوس Sleep. لو نام كده، يبقى برنامج أو جهاز USB هو السبب.", "Close your apps, unplug everything from USB and choose Sleep from the Apple menu. If it sleeps now, an app or a USB device is the cause."}},
-		Live:  []string{"sleep"}, List: asleep("usb-ports", "usbx", "power-panic"), End: noSleep},
-	{ID: "crash", Where: "mac", Title: T{"بيعمل إعادة تشغيل أو بيقفل وهو نايم", "It restarts or shuts down while asleep"}, Live: []string{"sleep"}, List: asleep("power-panic", "nvme", "usb-ports", "igfx-wake"), End: noSleep},
-	{ID: "dark", Where: "mac", Title: T{"الشاشة بتفضل سودا بعد النوم", "The screen stays black after sleep"}, List: asleep("igfx-wake", "instant-wake", "power-panic"), End: noSleep},
-	{ID: "slow", Where: "mac", Title: T{"كل حاجة بطيئة ومفيش شفافية", "Everything is slow and nothing is transparent"},
-		First: []T{{"ده معناه إن تعريف كارت الشاشة مش شغال. خلي فلاشة الإقلاع جنبك: لو الشاشة سودت بعد الحل، قوم من الفلاشة وادوس «رجّع آخر تعديل».", "This means the graphics driver is not running. Keep the boot drive at hand: if the screen goes black after a try, start from the drive and press Undo the last change."}},
-		List: func(s *Stage, _ string) []remedy {
-			if _, tr := s.F.trial(); tr == routes["xe"] {
-				return tryFixes("xe")
-			} else if tr != nil {
-				return nil
-			}
-			return append(tryFixes("igpu", "gpu-spoof"), s.dark()...)
-		}},
-	{ID: "wifi", Where: "mac", Title: T{"الواي فاي مش شغال", "Wi-Fi does not work"},
-		First: []T{{"مع كروت Intel لازم تفتح برنامج HeliPort، وهو اللي بيوريك الشبكات.", "With Intel cards, open the HeliPort app; it shows the networks."}},
-		List: func(s *Stage, _ string) []remedy {
-			l := tryFixes("conflicts")
-			for _, w := range s.F.pci(0x0280) {
-				l = append(l, tryFix(map[bool]string{true: "wifi-intel", false: "wifi-broadcom"}[w.Vendor == 0x8086]))
-			}
-			return l
-		}, End: T{"لو كارتك مش Intel ولا Broadcom فمالوش تعريف. الحل كارت Intel، أو كابل، أو نت الموبايل بكابل USB.", "A card that is neither Intel nor Broadcom has no driver. Use an Intel card, a cable, or a phone's connection over USB."}},
-	{ID: "bt", Where: "mac", Title: T{"البلوتوث مش شغال", "Bluetooth does not work"}, Live: []string{"restart-bluetooth"},
-		List: func(s *Stage, _ string) []remedy {
-			if f := btFix(s.F); f != "" {
-				return tryFixes(f, "usb-ports")
-			}
-			return nil
-		}, End: T{"اقفل الجهاز خالص وافصل الكهربا دقيقة وافتحه. لو لسه، الكارت غالبًا مالوش تعريف، ومحوّل بلوتوث USB رخيص بيحلها.", "Shut down, unplug the power for a minute and start again. If it still fails, the card probably has no driver, and a cheap USB Bluetooth adapter solves it."}},
-	{ID: "usb", Where: "mac", Title: T{"مدخل USB مش شغال", "A USB port does not work"}, List: only("usb-ports", "xhci-limit", "usbx")},
-	{ID: "store", Where: "mac", Title: T{"App Store أو iMessage مش بيسجّلوا دخول", "The App Store or iMessage refuses to sign in"}, Live: []string{"net-reset"}, List: only("en0")},
-}
-
-// TroubleView is what the page needs to offer a trouble.
-type TroubleView struct {
-	ID    string `json:"id"`
-	Title T      `json:"title"`
-	First []T    `json:"first,omitempty"`
-	Words []word `json:"words,omitempty"`
-}
-
-// troublesFor lists what to offer; busy names the apps that keep the machine
-// from sleeping right now.
-func troublesFor(win, laptop bool, busy []string) (out []TroubleView) {
-	for _, t := range troubles {
-		if (t.Where == "" || (t.Where == "win") == win) && (t.Kind == "" || laptop) {
-			if t.ID == "nosleep" && len(busy) > 0 {
-				x := "\u2066" + strings.Join(busy, ", ") + "\u2069"
-				t.First = append([]T{{"دول مانعين النوم دلوقتي، اقفلهم: " + x, "These keep the machine awake right now, so close them: " + x}}, t.First...)
-			}
-			out = append(out, TroubleView{t.ID, t.Title, t.First, t.Words})
-		}
-	}
-	return
-}
-
 // attempt remembers how far the app got with one trouble.
 type attempt struct {
 	ID     string   `json:"id"`
@@ -452,7 +336,8 @@ type attempt struct {
 	Wrote  string   `json:"wrote,omitempty"`  // hash of the config.plist the last try left
 	What   []T      `json:"what,omitempty"`
 	Time   int64    `json:"time"`
-	Open   bool     `json:"open"` // still waiting to hear whether it helped
+	Open   bool     `json:"open"`           // still waiting to hear whether it helped
+	Live   string   `json:"live,omitempty"` // the last try, if it was not in the EFI
 }
 
 func (a *App) triesPath() string { return filepath.Join(a.Data, "tries.json") }
@@ -534,15 +419,19 @@ type HelpView struct {
 	Now  bool   `json:"now,omitempty"`  // took effect without a restart
 	Left int    `json:"left,omitempty"` // how many more there are to try
 	End  *T     `json:"end,omitempty"`  // nothing is left
+	Ask  *T     `json:"ask,omitempty"`  // the next one needs a yes first
+	Yes  string `json:"yes,omitempty"`  // what to say yes to
+	Boot bool   `json:"boot,omitempty"` // changed how the machine starts, not the EFI
 }
 
-// help takes the last try for this trouble back and makes the next one.
-func (a *App) help(id, w string) (*HelpView, error) {
-	i := slices.IndexFunc(troubles, func(t trouble) bool { return t.ID == id })
-	if i < 0 {
+// help takes the last try for this trouble back and makes the next one. yes
+// names a try that was announced and agreed to; "no " before it skips it.
+func (a *App) help(id, w, yes string) (*HelpView, error) {
+	t, ok := troubleOf(id)
+	if !ok {
 		return nil, errors.New("unknown trouble")
 	}
-	t, m := troubles[i], a.tries()
+	m := a.tries()
 	at := func(key string) *attempt {
 		if m[key] == nil {
 			m[key] = &attempt{ID: id}
@@ -551,21 +440,39 @@ func (a *App) help(id, w string) (*HelpView, error) {
 		x.Word, x.Time = w, time.Now().Unix()
 		return x
 	}
-	if !a.win {
-		for _, l := range t.Live {
-			x := at(id)
-			if slices.Contains(x.Done, l) {
-				continue
-			}
-			x.Done = append(x.Done, l)
-			if err := fixes[l].Live(a); errors.Is(err, errCancelled) {
+	if x := m[id]; x != nil && x.Live != "" {
+		if fixes[x.Live].Back && exists(a.undoPath(x.Live)) {
+			if err := a.undo(x.Live); err != nil {
 				return nil, err
-			} else if err != nil {
-				continue // nothing for it to do here
 			}
-			x.What, x.Open = []T{fixes[l].Title}, true
-			return &HelpView{ID: id, What: x.What, Now: l != "net-reset", Left: 1}, a.saveTries(m)
 		}
+		x.Live = ""
+	}
+	for _, l := range t.Live {
+		f, win := winFixes[l]
+		if win != a.win {
+			continue
+		} else if !win {
+			f = fixes[l]
+		}
+		if x := m[id]; x != nil && slices.Contains(x.Done, l) || f.Can != nil && !f.Can(a) {
+			continue
+		}
+		if f.Warn.En != "" && yes != l && yes != "no "+l {
+			return &HelpView{ID: id, What: []T{}, Ask: &f.Warn, Yes: l}, nil
+		}
+		x := at(id)
+		x.Done = append(x.Done, l)
+		if yes == "no "+l {
+			continue
+		}
+		if err := f.Live(a); errors.Is(err, errCancelled) {
+			return nil, err
+		} else if err != nil {
+			continue // nothing for it to do here
+		}
+		x.What, x.Open, x.Live = []T{f.Title}, true, l
+		return &HelpView{ID: id, What: x.What, Now: !win && l != "net-reset", Boot: win, Left: 1}, a.saveTries(m)
 	}
 	end := func(x *attempt) (*HelpView, error) {
 		x.Open, x.Backup, x.Wrote = false, "", ""
@@ -576,7 +483,7 @@ func (a *App) help(id, w string) (*HelpView, error) {
 		}
 		return &HelpView{ID: id, What: []T{}, End: &e}, a.saveTries(m)
 	}
-	if t.List == nil {
+	if t.List == nil || t.Home && a.win {
 		return end(at(id))
 	}
 
@@ -643,7 +550,7 @@ func (a *App) help(id, w string) (*HelpView, error) {
 			x.Backup = id2
 		}
 		news := slices.DeleteFunc(pl.Changes, func(t T) bool { return strings.Contains(t.En, "is already there") })
-		x.Wrote, x.What, x.Open = wrote, news, true
+		x.Wrote, x.What, x.Open, x.Live = wrote, news, true, ""
 		left := 0
 		for _, y := range list[n+1:] {
 			if !slices.Contains(x.Done, y.ID) {

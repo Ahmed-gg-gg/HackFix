@@ -20,13 +20,13 @@ a92f0449	Funktioniert
 7d9ff1cb	Hinweise und Optionen
 3dc9f569	Experimentell
 0d8bb923	Nicht dabei? Hier suchen
-923b8ebd	Schreib, was passiert, ein Wort aus der Fehlermeldung, oder wähle eine Kategorie.
+9a8fe4a4	{1} Probleme stehen hier, jedes mit einer Lösung oder einem Ausweg. Schreib, was passiert, oder ein Wort aus dem letzten Text auf dem Bildschirm, oder wähl eine Kategorie.
 e3497929	Zum Beispiel: schwarzer Bildschirm, EXITBS, Bluetooth
 668813fc	Nichts gefunden. Versuch ein kürzeres Wort.
 15af50a0	Laptop
 9bd88f24	Desktop-PC
 4b1f31b1	Gewählte Reparaturen
-84bc866d	Noch keine Reparaturen gewählt. Such sie in den Ergebnissen oder in der Anleitung aus.
+e07277e0	Noch keine Korrekturen gewählt. Wähl sie aus den Ergebnissen oder aus der Liste aller Korrekturen.
 5844b1db	Gewählte Reparaturen ansehen ({1})
 1a1d092e	Probleme in diesem EFI
 13c714d4	Keine Probleme in diesem EFI gefunden.
@@ -93,8 +93,9 @@ e117a999	Fertig. Starte neu, zieh den USB-Stick ab, öffne das Startmenü und w�
 e899e0a5	Du hast einen echten Apple-Computer? Windows und Linux darauf, und der Weg zurück zu macOS
 1758aa9f	Fertig. Die Änderungen sind auf dem USB-Stick; versuch jetzt, davon zu starten.
 8c45a486	Nutzungsbedingungen
+ba445cff	Datenschutzerklärung
 3b83b75b	Lies sie einmal, bevor du anfängst. HackFix prüft und ändert nichts, bis du zustimmst.
-b722f987	Ich habe die Bedingungen gelesen und stimme zu
+ca30f488	Ich habe die Bedingungen und die Datenschutzerklärung gelesen und stimme zu
 cd9fb68c	HackFix öffnen
 494f0b08	Für Profis
 b65800cf	Jede Option und jede Reparatur einzeln, wenn du weißt, was du tust. Du brauchst das nicht, damit dein Rechner läuft.
@@ -122,6 +123,15 @@ c1628643	Letzte Änderung rückgängig machen
 d9d895f7	Die letzte Änderung wurde rückgängig gemacht. Starte neu.
 aed67af2	Gut. Die Änderung bleibt.
 19766ed6	Abbrechen
+00a05fb4	Alle Korrekturen ({1})
+9ce2ef08	Beim Starten und Installieren
+80207571	Während macOS läuft
+9683cb72	Mehr zu diesem Problem
+4a6d4a7f	Los geht’s
+d4fecac3	Diese überspringen
+2415d13d	HackFix hat eine Lösung ausprobiert. Starte neu und sieh nach.
+c03e2316	Dieser Teil geschieht, während macOS läuft: Öffne die Mac-Ausgabe von HackFix, die auf dem USB-Stick ist, und klick auf dasselbe Problem.
+34873709	Die Lösung wird auf den Boot-Stick geschrieben. Starte davon, und wenn das Problem weg ist, klick in der Mac-Ausgabe auf „Auf das Laufwerk verschieben“.
 26a52cb7	Schritt {1} von {2}
 6bf4675e	Diese Reparatur probieren
 5c94fc64	Lösungsliste vom {1}
@@ -224,7 +234,6 @@ db379caf	EFI auf dem USB-Stick ändern
 81f383c6	Schließ den USB-Stick mit dem EFI an und klick auf „EFI öffnen“.
 82e0cb43	Kein USB-Stick mit OpenCore gefunden
 a1e98300	Dieses EFI wurde für einen anderen Rechner gemacht. Reparaturen, die von der Hardware abhängen, passen von hier aus nicht dazu.
-45d43534	Schreib ein Wort aus dem letzten Text auf dem Bildschirm, oder was passiert.
 a3e0a5dc	Das neueste macOS für diesen Mac
 bf7d830b	Jetzt drauf: macOS {1}
 a4028074	Dieser Mac hat die neueste Version
@@ -318,9 +327,9 @@ bd8901cd	Programme von anderen
 2d90c27c	Die Garantie deines Computers
 0beb0d79	Änderungen am BIOS oder am System können die Garantie des Computers berühren. Wenn dir die Garantie wichtig ist, frag vorher den Hersteller.
 d2a7115d	Deine Privatsphäre
-16c64fea	Alle Prüfungen laufen auf deinem Computer. Es gibt kein Konto und kein Tracking, und Ergebnisse werden an niemanden geschickt. Das Programm geht ins Internet, um zu laden, was du verlangst, und um nach neueren Lösungen und Versionen zu suchen; diese Seiten sehen deine IP-Adresse wie bei jedem Download. Die Nachricht für eine KI wird geschrieben, wenn du es verlangst, und du schickst sie selbst ab.
+c6d74006	Alle Prüfungen laufen auf deinem Computer. Es gibt kein Konto und kein Tracking, und Ergebnisse werden an niemanden geschickt. Das Programm geht ins Internet, um zu laden, was du verlangst, und um nach neueren Lösungen und Versionen zu suchen; diese Seiten sehen deine IP-Adresse wie bei jedem Download. Die Nachricht für eine KI wird geschrieben, wenn du es verlangst, und du schickst sie selbst ab. Einzelheiten stehen in der Datenschutzerklärung.
 269416dd	Deine Zustimmung
-13ff9c2f	Mit einem Klick auf „HackFix öffnen“ bestätigst du, dass du diese Bedingungen gelesen hast und ihnen zustimmst. Wenn du nicht einverstanden bist, schließ das Programm und lösche es. Wenn du zu jung bist, um selbst zuzustimmen, bitte einen Elternteil oder Erziehungsberechtigten, sie zu lesen und zuzustimmen. Wenn sich die Bedingungen ändern, fragt das Programm noch einmal. Weichen die Sprachen voneinander ab, gilt der englische Text.
+f4031185	Mit einem Klick auf „HackFix öffnen“ bestätigst du, dass du diese Bedingungen und die Datenschutzerklärung gelesen hast und ihnen zustimmst. Wenn du nicht einverstanden bist, schließ das Programm und lösche es. Wenn du zu jung bist, um selbst zuzustimmen, bitte einen Elternteil oder Erziehungsberechtigten, sie zu lesen und zuzustimmen. Wenn sich die Bedingungen ändern, fragt das Programm noch einmal. Weichen die Sprachen voneinander ab, gilt der englische Text.
 06657cc0	Noch bei der Vorbereitung in Windows
 376b938d	Der Rechner startet nicht vom USB-Stick
 f5738538	Das OpenCore-Menü fehlt oder ist unvollständig
@@ -334,52 +343,6 @@ cc728431	Etwas anderes
 179c4ba1	Zeile nicht erkannt und ausgelassen: {1}
 208efc3b	Die Antwort hat einen HACKFIX-Teil, aber keine Änderung darin wurde erkannt.
 5523b596	Jede fertige Reparatur für den Ruhezustand ist eingerichtet. Was bleibt, sind meist die USB-Anschlüsse. Sie brauchen eine Zuordnung, die nur du machen kannst, einmal: Öffne das Werkzeug USBToolBox in Windows, steck nacheinander einen Stick in jeden Anschluss, und du bekommst UTBMap.kext. Leg sie in EFI/OC/Kexts, öffne HackFix und wähle unter „Für Profis“ „Selbst hinzugefügte Kexts eintragen“. Das Werkzeug: github.com/USBToolBox/tool
-9fe82572	Windows startet direkt, oder der Rechner sieht den USB-Stick nicht
-c4a73d7b	Fahr ganz herunter (halte Umschalt, während du Herunterfahren wählst), schalte den Rechner dann ein und drück dabei mehrmals die Taste fürs Startmenü.
-e4d0a22f	Wähle das Laufwerk mit der Bezeichnung UEFI.
-991856e7	Nicht da? Versuch einen anderen USB-Anschluss am Rechner selbst, keinen Hub, und prüf, ob Secure Boot im BIOS aus ist.
-5d73ab84	Das kommt von den BIOS-Einstellungen, nicht vom EFI. Geh zurück zum BIOS-Schritt und prüf ihn Zeile für Zeile.
-289e9413	Das Menü erscheint, aber macOS oder das Laufwerk fehlt
-2bf8a272	Drück im Menü die Leertaste; manche Einträge sind versteckt.
-8f4bf1e3	Er bleibt bei viel Text oder beim Apple-Logo stehen
-2c40393e	Warte zuerst 10 Minuten. Lange Pausen sind normal, besonders beim ersten Mal.
-161f67ca	Nichts davon
-395dc357	Der Bildschirm wird schwarz und bleibt schwarz
-141d21a1	Mit externem Monitor: Versuch ein anderes Kabel oder einen anderen Anschluss (DisplayPort statt HDMI).
-e55ebadc	Am Laptop: Dreh die Helligkeit hoch und sieh genau hin. Vielleicht ist das Bild da, nur sehr dunkel.
-86f8a160	Ein Verbotszeichen 🚫
-e7b2b650	Steck den Stick in einen anderen USB-Anschluss. USB 2.0 (die schwarzen) klappt am besten.
-6244eca3	Während der Installation startet der Rechner 3- oder 4-mal neu, das ist normal. Starte jedes Mal vom USB-Stick und wähle macOS Installer.
-31ad83f1	Das Installationsprogramm sieht das Laufwerk nicht
-6f5c2b19	Wähle im Festplattendienstprogramm Darstellung > Alle Geräte einblenden.
-eb4955a3	Im BIOS muss der Laufwerksmodus AHCI sein, nicht RAID, VMD oder Optane.
-8af1caeb	Das Installationsprogramm meldet, es gebe keine Verbindung
-e91a5394	WLAN geht während der Installation nicht. Nimm ein Netzwerkkabel oder ein iPhone am USB-Kabel mit eingeschaltetem Persönlichem Hotspot.
-179cdc05	Wenn du verbunden bist und es bleibt so, geht die Uhr falsch. Öffne Terminal im Menü Dienstprogramme und tipp: sntp -sS time.apple.com
-9cd20b8d	Wenn die Netzwerkkarte selbst nicht geht, braucht ein USB-Ethernet-Adapter (AX88179 oder RTL8153) keinen Treiber.
-0c08def0	Kein Ton
-52f1aae9	Öffne Systemeinstellungen > Ton und prüf, ob die Lautsprecher gewählt und nicht stumm sind.
-aa402617	Für deinen Audiochip gibt es im Moment keinen funktionierenden Treiber. USB- und Bluetooth-Audio gehen sofort ohne ihn.
-0ea777c5	Das Mikrofon oder die Kopfhörerbuchse geht nicht
-a072b8ea	Mikrofone neuerer Laptops haben unter macOS meist keinen Treiber. Ein USB-Mikrofon oder Bluetooth-Kopfhörer lösen das.
-c3df7dd1	Die Helligkeit ändert sich nicht
-c51640bd	Tastatur oder Touchpad geht nicht
-44196e34	Schließ eine USB-Tastatur und -Maus an, um weiterzumachen, bis das gelöst ist.
-d953d158	Wacht direkt nach dem Ruhezustand wieder auf
-e26b19d8	Geht nie in den Ruhezustand oder bleibt dabei warm
-b98a8642	Schließ deine Apps, zieh alles an USB ab und wähle im Apple-Menü Ruhezustand. Klappt es jetzt, liegt es an einer App oder einem USB-Gerät.
-b7b2d65d	Startet neu oder geht aus, während er schläft
-17075752	Der Bildschirm bleibt nach dem Ruhezustand schwarz
-74df5a38	Alles ist langsam und nichts ist durchscheinend
-4c997c4d	Das heißt, der Grafiktreiber läuft nicht. Halte den Boot-Stick bereit: Wird der Bildschirm nach einem Versuch schwarz, starte davon und klick auf „Letzte Änderung rückgängig machen“.
-6cbda02b	WLAN geht nicht
-3fa93de0	Öffne bei Intel-Karten die App HeliPort; sie zeigt die Netzwerke.
-93be547d	Eine Karte, die weder Intel noch Broadcom ist, hat keinen Treiber. Nimm eine Intel-Karte, ein Kabel oder die Verbindung eines Handys über USB.
-0005089c	Bluetooth geht nicht
-a2cad501	Fahr herunter, zieh für eine Minute den Strom und schalte wieder ein. Geht es dann noch nicht, hat die Karte wohl keinen Treiber, und ein billiger Bluetooth-USB-Adapter löst das.
-52a8f0cb	Ein USB-Anschluss geht nicht
-22e59fea	Im App Store oder in iMessage klappt die Anmeldung nicht
-a49b0fe8	Das hält den Rechner gerade wach, also schließ es: {1}
 42aaa10b	Schließ den Boot-Stick an diesen Rechner an und versuch es noch einmal.
 d52c3455	Es ist mehr als ein USB-Stick mit OpenCore angeschlossen. Lass nur den Boot-Stick stecken.
 1cc48a6b	Es ist nicht klar, von welcher EFI-Partition der Rechner gestartet ist. Öffne sie selbst unter „Für Profis“.
@@ -537,6 +500,9 @@ fb8c2e93	CPU-Uhren synchronisieren
 d0d32b5f	Energieverwaltung für Intel-CPUs
 ba5ab00f	NVRAM auf Intel-Boards der 300er-Serie einschalten
 931df092	Verhindern, dass sich das BIOS zurücksetzt
+a9bba0c7	USB-Strom beim Ausschalten abstellen
+496e1123	Tastaturmodus für Dell
+275655b9	OpenCore in die Startliste des BIOS eintragen
 21e782e2	Kernel-Panics beim Schlafen oder Herunterfahren verhindern
 74749c21	Störende Kexts ausschalten
 43cdcfde	Alle Laufwerke im Startmenü anzeigen
@@ -864,7 +830,6 @@ d8128693	Intel-Anzeigeeinstellung
 1c052a69	Lass es an, wenn du DVMT Pre-Allocated nicht ändern konntest. Steht es im BIOS auf 96 MB oder mehr, schalte es aus.
 7df9391a	Der Laptop-Bildschirm geht aus, wenn macOS übernimmt (Intel 11. Gen.)
 dc0a18eb	Nur probieren, wenn der Bildschirm nach dem Starttext ausgeht.
-275655b9	OpenCore in die Startliste des BIOS eintragen
 3c4b06b4	Nützlich, sobald das EFI auf dem internen Laufwerk liegt: OpenCore bleibt vorn, auch wenn Windows die Reihenfolge ändert. Auf einem USB-Stick aus lassen.
 120a8dde	Zusätzliche Einträge in der Auswahl zeigen
 9747d572	Etwa Wiederherstellung und NVRAM zurücksetzen. Ist es aus, drück die Leertaste, um sie zu sehen.
@@ -952,6 +917,25 @@ b5c1fa28	Es ist die einzige Version, die der Grafiktreiber unterstützt.
 bb61d756	Das neueste macOS, das auf Intel und AMD läuft, und es unterstützt die nötigen Teile dieses Rechners.
 d049a988	Die letzte Version, die dein Prozessor schafft, denn spätere brauchen AVX2.
 932e4fb5	Die letzte Version mit einem Treiber für deine Grafik.
+9e90b1ac	Kurz gesagt
+61499dbb	HackFix sammelt nichts über dich. Es hat kein Konto, keine Werbung, kein Tracking und keinen eigenen Server. Was es über deinen Computer erfährt, bleibt auf deinem Computer, und nichts wird verkauft oder weitergegeben.
+9893635c	Was es auf deinem Computer liest
+9345f2ee	Um die richtigen Einstellungen zu finden, liest es die Liste der Bauteile, die Firmware-Tabellen, die Laufwerke und ihre Partitionen, die benutzten Treiber und einige Systemeinstellungen; unter macOS auch Berichte über Systemabstürze und die Namen virtueller Maschinen. Es öffnet weder Dokumente noch Fotos, Nachrichten, Passwörter oder den Browser.
+d959459c	Was es behält
+be9e2f66	Auf deinem Computer behält es deine Sprache, das Datum deiner Zustimmung zu den Bedingungen, deine Auswahl, welche Lösungen ausprobiert wurden, die geladenen Dateien und Sicherungen der Startdateien. Eine Sicherung enthält die Seriennummer aus deiner EFI. Auf den USB-Stick schreibt es die Startdateien, eine Anleitung und eine Beschreibung deiner Bauteile für die KI-Nachricht.
+74192064	Was übers Internet geht
+3163cfab	Wenn HackFix eine Datei braucht oder nach neueren Lösungen und Versionen sucht, fragt es GitHub, Apple oder Ubuntu danach. Wie bei jedem Download sieht diese Seite deine IP-Adresse und die Uhrzeit. Über dich oder deinen Computer geht nichts mit, außer der Nummer eines Mac-Modells, nach der Apples Server das richtige macOS auswählt.
+fba64a3f	Die Nachricht für eine KI
+9f9baa2b	Sie wird nur geschrieben, wenn du es verlangst. Sie enthält deine Bauteile, die ausprobierten Lösungen und das, was du selbst geschrieben hast, aber keine Seriennummern und nicht deinen Namen. Du kopierst und verschickst sie selbst, und ab dann gelten die Regeln des Dienstes, an den du sie schickst.
+912a8a46	Wenn du ein Problem auf GitHub meldest
+04b60a70	Was du dort schreibst, ist öffentlich, und dafür gilt GitHubs eigene Datenschutzerklärung. Lade weder deinen EFI-Ordner noch eine Sicherung hoch, denn sie enthalten eine Seriennummer.
+4ea8f5a3	Programme, die HackFix lädt oder öffnet, etwa macOS, Boot Camp, HeliPort und Asahi Linux, haben eigene Datenschutzerklärungen.
+d470ec38	So löschst du alles
+8e6df180	Lösche das Programm und seinen Ordner: %LocalAppData%\HackFix unter Windows, ~/Library/Application Support/HackFix unter macOS. Wenn du vorher bei jeder Systemänderung auf „Rückgängig“ klickst, bleibt nichts davon übrig. Eine weitere Kopie gibt es nirgends.
+d349fdb1	Deine Rechte und Fragen
+bbb03358	Die Leute, die HackFix machen, bekommen keine persönlichen Daten, weder deine noch die von Kindern oder anderen. Sie haben also nichts, was man einsehen, berichtigen oder löschen könnte. Alles liegt in deiner Hand, auf deinem eigenen Computer. Fragen kannst du auf der GitHub-Seite des Projekts stellen.
+ba3fefca	Wenn sich diese Erklärung ändert
+e46e5865	Ändert sie sich in einem wichtigen Punkt, zeigt das Programm sie und fragt dich noch einmal, bevor es weitergeht. Weichen die Sprachen voneinander ab, gilt der englische Text.
 adfa5f87	Apples Server hat mit Code {1} geantwortet. Versuch es später noch einmal.
 43e122c4	Ein Teil des macOS-Downloads ist beschädigt. Lade es noch einmal.
 826c2a39	Der macOS-Download ist größer, als er sein sollte. Lade es noch einmal.
@@ -968,6 +952,7 @@ dffd56b2	Vorgeschlagene Version: {1}.
 ed41e14e	Installier es auf ein anderes Laufwerk oder neben Windows, und verlass dich für wichtige Arbeit nicht darauf.
 17f6ee60	Karte: {1} ({2})
 82123609	Für macOS auf einem Laptop such einen Intel-Prozessor der 6. bis 10. Generation mit eingebauter Grafik.
+7ad708b6	Wenn du auf diesem Gerät jetzt Mac-Programme brauchst, miete einen echten Mac und benutze ihn übers Internet, zum Beispiel bei MacinCloud oder Scaleway. Auf Dauer ist ein gebrauchter Mac mini mit M1 günstiger.
 a4294b66	Dein Rechner ist, wie er war: Die App hat nichts geändert.
 103e7e97	macOS lässt sich auf diesem Rechner nicht installieren
 aa4d75de	Möglich, aber von Hand und nicht mit dieser App
@@ -1064,6 +1049,8 @@ a110d5a4	Die Helligkeit wartet auf den Grafiktreiber
 96c64e46	Die Reparatur fügt SSDT-PNLF und WhateverGreen hinzu.
 b641b7b6	Die Helligkeitstasten brauchen Hilfe
 af249ee5	Überspring das, wenn deine Helligkeitstasten gehen. Sonst löst BrightnessKeys es auf den meisten Laptops.
+6c7d536a	Der Ton geht an ein anderes Gerät
+642d1d80	Der Ton geht gerade an {1}, nicht an die Lautsprecher. HackFix holt ihn zurück.
 980acc3b	Eingebautes Audio erkannt
 2f5808f3	Ist der Ton nach Windows weg, fahr Windows mit gedrückter Umschalttaste herunter und starte dann macOS.
 8a922e0d	macOS 26 hat keinen Audiotreiber mehr
@@ -1151,6 +1138,79 @@ a2b327d5	Der Speicher ist im RAID- oder VMD-Modus
 2f7d1b62	Optional: NVMeFix senkt Wärme und Verbrauch.
 187f0bbb	Der Kartenleser hat keinen Treiber
 5aea9483	Nutzt du SD-Karten, fügt die Reparatur den Realtek-Treiber hinzu.
+751a484a	Ton zurück auf die Lautsprecher holen
+044163c0	Kurzer Ruhezustand, damit der Audiochip neu beginnt
+c6fd4494	Speichere zuerst deine Arbeit. Der Computer schläft etwa eine halbe Minute und wacht von selbst auf. Wenn nicht, drück einmal die Einschalttaste.
+14d400f3	Den Lautsprecherverstärker bei jedem Start und Aufwachen einschalten (HP)
+8f893b3e	Die Firmware dieses Computers ist nicht von der Art, für die diese Korrektur gedacht ist
+4f2f50f0	{1} in {2} umbenennen
+e988c09a	Diese Korrektur ist nur für Dell-Laptops
+244f1e39	Bring das BIOS auf den neuesten Stand, lade seine Standardeinstellungen und geh den BIOS-Schritt noch einmal durch. Hilft das nicht, erstell unter „Für Profis“ die EFI für eine ältere macOS-Version.
+3916e68b	Schalte den Computer aus, zieh das Netzteil ab, halte die Einschalttaste 15 Sekunden gedrückt und starte dann direkt macOS, ohne vorher Windows zu öffnen. Hilft das nicht: Ton über USB oder Bluetooth geht sofort und ohne Treiber.
+9fe82572	Windows startet direkt, oder der Rechner sieht den USB-Stick nicht
+c4a73d7b	Fahr ganz herunter (halte Umschalt, während du Herunterfahren wählst), schalte den Rechner dann ein und drück dabei mehrmals die Taste fürs Startmenü.
+e4d0a22f	Wähle das Laufwerk mit der Bezeichnung UEFI.
+991856e7	Nicht da? Versuch einen anderen USB-Anschluss am Rechner selbst, keinen Hub, und prüf, ob Secure Boot im BIOS aus ist.
+5d73ab84	Das kommt von den BIOS-Einstellungen, nicht vom EFI. Geh zurück zum BIOS-Schritt und prüf ihn Zeile für Zeile.
+289e9413	Das Menü erscheint, aber macOS oder das Laufwerk fehlt
+2bf8a272	Drück im Menü die Leertaste; manche Einträge sind versteckt.
+fda6a38c	Starte vom USB-Stick. Wenn macOS damit erscheint, aber nicht ohne ihn, klick in der Mac-Ausgabe auf „Auf das Laufwerk verschieben“.
+8f4bf1e3	Er bleibt bei viel Text oder beim Apple-Logo stehen
+2c40393e	Warte zuerst 10 Minuten. Lange Pausen sind normal, besonders beim ersten Mal.
+161f67ca	Nichts davon
+395dc357	Der Bildschirm wird schwarz und bleibt schwarz
+141d21a1	Mit externem Monitor: Versuch ein anderes Kabel oder einen anderen Anschluss (DisplayPort statt HDMI).
+e55ebadc	Am Laptop: Dreh die Helligkeit hoch und sieh genau hin. Vielleicht ist das Bild da, nur sehr dunkel.
+a73a7484	Es heißt, dieser Mac werde nicht unterstützt
+be62c384	Erstell in der Windows-Ausgabe eine neue EFI: Sie wählt ein Mac-Modell, das deine macOS-Version unterstützt.
+86f8a160	Ein Verbotszeichen 🚫
+e7b2b650	Steck den Stick in einen anderen USB-Anschluss. USB 2.0 (die schwarzen) klappt am besten.
+6244eca3	Während der Installation startet der Rechner 3- oder 4-mal neu, das ist normal. Starte jedes Mal vom USB-Stick und wähle macOS Installer.
+6e4217a1	Windows startet sofort und macOS ist weg
+f049de85	Das passiert nach Windows-Updates; macOS selbst ist noch da. HackFix setzt OpenCore wieder ganz oben in die Startliste des BIOS.
+76c4cef3	Wenn BitLocker an ist, sichere zuerst seinen Wiederherstellungsschlüssel.
+a155eeae	Öffne das BIOS und schieb OpenCore über Windows Boot Manager. Steht OpenCore nicht in der Liste, starte vom USB-Stick und klick in der Mac-Ausgabe auf „Auf das Laufwerk verschieben“.
+31ad83f1	Das Installationsprogramm sieht das Laufwerk nicht
+6f5c2b19	Wähle im Festplattendienstprogramm Darstellung > Alle Geräte einblenden.
+eb4955a3	Im BIOS muss der Laufwerksmodus AHCI sein, nicht RAID, VMD oder Optane.
+e9b3ed4d	Die Samsung PM981 und PM991 und die Micron 2200S funktionieren nicht mit macOS. Jede andere SSD, SATA oder NVMe, löst das Problem.
+8af1caeb	Das Installationsprogramm meldet, es gebe keine Verbindung
+e91a5394	WLAN geht während der Installation nicht. Nimm ein Netzwerkkabel oder ein iPhone am USB-Kabel mit eingeschaltetem Persönlichem Hotspot.
+179cdc05	Wenn du verbunden bist und es bleibt so, geht die Uhr falsch. Öffne Terminal im Menü Dienstprogramme und tipp: sntp -sS time.apple.com
+9cd20b8d	Wenn die Netzwerkkarte selbst nicht geht, braucht ein USB-Ethernet-Adapter (AX88179 oder RTL8153) keinen Treiber.
+41817b12	Der Ton ging und ist dann ausgefallen
+c421d7b9	Prüfe, ob der Ton stummgeschaltet ist, und zieh Kopfhörer und externe Bildschirme ab.
+0c08def0	Kein Ton
+52f1aae9	Öffne Systemeinstellungen > Ton und prüf, ob die Lautsprecher gewählt und nicht stumm sind.
+0ea777c5	Das Mikrofon oder die Kopfhörerbuchse geht nicht
+a072b8ea	Mikrofone neuerer Laptops haben unter macOS meist keinen Treiber. Ein USB-Mikrofon oder Bluetooth-Kopfhörer lösen das.
+c3df7dd1	Die Helligkeit ändert sich nicht
+dd85314c	Die kostenlose App BetterDisplay macht das Bild auch ohne Treiber dunkler: github.com/waydabber/BetterDisplay
+90a2b826	Ein externer Bildschirm bleibt schwarz oder hat keinen Ton
+26c82d86	Schließ den Bildschirm an, während der Computer läuft, und probier jeden Ausgang und ein anderes Kabel.
+42d03f8e	Dieser Ausgang hängt sehr wahrscheinlich an einer Karte ohne Treiber. Ein USB-Adapter mit DisplayLink betreibt einen Bildschirm ohne die Grafikkarte, zusammen mit der kostenlosen App DisplayLink Manager.
+c51640bd	Tastatur oder Touchpad geht nicht
+44196e34	Schließ eine USB-Tastatur und -Maus an, um weiterzumachen, bis das gelöst ist.
+22b51851	Tastatur und Maus über USB oder Bluetooth gehen immer ohne Treiber.
+d953d158	Wacht direkt nach dem Ruhezustand wieder auf
+e26b19d8	Geht nie in den Ruhezustand oder bleibt dabei warm
+b98a8642	Schließ deine Apps, zieh alles an USB ab und wähle im Apple-Menü Ruhezustand. Klappt es jetzt, liegt es an einer App oder einem USB-Gerät.
+b7b2d65d	Startet neu oder geht aus, während er schläft
+17075752	Der Bildschirm bleibt nach dem Ruhezustand schwarz
+74df5a38	Alles ist langsam und nichts ist durchscheinend
+4c997c4d	Das heißt, der Grafiktreiber läuft nicht. Halte den Boot-Stick bereit: Wird der Bildschirm nach einem Versuch schwarz, starte davon und klick auf „Letzte Änderung rückgängig machen“.
+0e2b300b	Die Grafikkarte hat in dieser macOS-Version keinen Treiber. Öffne die Windows-Ausgabe: Sie sagt dir, welche Version einen für deine Karte hat, und bereitet sie vor.
+250c494f	Das Netzwerkkabel funktioniert nicht
+6cbda02b	WLAN geht nicht
+3fa93de0	Öffne bei Intel-Karten die App HeliPort; sie zeigt die Netzwerke.
+93be547d	Eine Karte, die weder Intel noch Broadcom ist, hat keinen Treiber. Nimm eine Intel-Karte, ein Kabel oder die Verbindung eines Handys über USB.
+0005089c	Bluetooth geht nicht
+a2cad501	Fahr herunter, zieh für eine Minute den Strom und schalte wieder ein. Geht es dann noch nicht, hat die Karte wohl keinen Treiber, und ein billiger Bluetooth-USB-Adapter löst das.
+52a8f0cb	Ein USB-Anschluss geht nicht
+e44a18c7	Steck einen USB-Hub mit eigenem Netzteil an einen Anschluss, der geht; so hast du so viele Anschlüsse, wie du brauchst.
+22e59fea	Im App Store oder in iMessage klappt die Anmeldung nicht
+575fe895	Melde dich zuerst im Browser bei account.apple.com an und versuch es dann noch einmal in den Systemeinstellungen. Klappt es immer noch nicht, liegt es meist an der Seriennummer in der EFI.
+a49b0fe8	Das hält den Rechner gerade wach, also schließ es: {1}
 961ee367	Der USB-Stick muss FAT32 sein. Formatier ihn zuerst mit dem Knopf daneben.
 7639ff59	Zu wenig freier Platz auf dem USB-Stick: {1} MB sind nötig
 8a85e4f8	Dateien werden auf den USB-Stick kopiert
@@ -1163,6 +1223,8 @@ ecc62f11	Der USB-Stick ist zu klein. Nimm einen mit 4 GB oder mehr.
 9ecd77cc	Erstell zuerst das EFI
 f7ef00d6	Der Download ist wegen der Verbindung abgebrochen. Prüf sie und versuch es noch einmal. ({1})
 2219bd71	macOS {1} auf {2}
+59ce0715	OpenCore steht an erster Stelle der Startliste
+9dbf31c2	OpenCore ist nicht auf dem Laufwerk dieses Computers. Starte vom USB-Stick und klick in der Mac-Ausgabe auf „Auf das Laufwerk verschieben“.
 64a1c9ce	Schalte mit dieser Reparatur den Starttext ein und fotografier die letzten Zeilen, bevor er stehen bleibt.
 4868b919	Such hier nach einem Wort aus der letzten Zeile, etwa EXITBS, PCI oder Waiting for root device.
 0f5cddff	Der Rechner startet nicht? Schließ sein Laufwerk oder seinen Boot-Stick an einen laufenden Mac an und öffne das EFI hier.
@@ -1269,7 +1331,7 @@ f52376a0	Oft sind es die Uhren der Prozessorkerne. Häufig bei AMD, X99 und X299
 99e8b98a	Der Ton knackt oder setzt aus
 66c0abf6	Schließ eine USB-Tastatur an und wende dann die Reparatur an.
 827ad4a7	Die Laptop-Tastatur schreibt nicht
-09837359	Manche Dell schicken nie das Signal, dass eine Taste losgelassen wurde. Die Anleitung hat dafür die Datei SSDT-KEY-DELL-WN09.
+bd9cd91d	Manche Dell-Geräte melden nie, dass eine Taste losgelassen wurde. HackFix schaltet den Dell-Modus des Tastaturtreibers ein.
 e888ca0c	Eine Taste wiederholt sich von selbst (Dell)
 66344fc1	Helligkeitstasten: BrightnessKeys.
 f2dbc074	Um F1 bis F12 ohne Fn zu nutzen, wende die zweite Reparatur an und melde dich ab.
@@ -1287,8 +1349,11 @@ ee5003da	ThinkPad- oder Synaptics-Touchpad ist schlecht oder ohne Gesten
 30e4802c	Ein modernes Touchpad geht gar nicht
 87e68ce9	Mit der Reparatur geht es wie in Windows, wenn du dich abgemeldet hast.
 d1fb236f	Es wird in die falsche Richtung gescrollt
+d86f57cc	Eine USB-Kamera braucht keinen Treiber. Ab macOS 13 geht auch ein iPhone am Kabel als Kamera, wenn es denselben Apple-Account benutzt.
+8a53b276	Die Kamera funktioniert nicht
 597eb63c	Für die Gesichtserkennung von Windows Hello gibt es in macOS keine Lösung.
 0dcc07c9	Fingerabdruckleser haben keinen Treiber, außer Goodix 27C6:533C mit einem experimentellen Projekt.
+627045eb	macOS funktioniert ganz normal mit deinem Passwort. Damit es seltener danach fragt, stell unter Systemeinstellungen > Sperrbildschirm eine längere Zeit ein.
 e8eddd86	Entsperren mit Finger oder Gesicht
 8c0ddfee	Die Reparatur deckt die meisten Laptops ab. Ältere brauchen einen DSDT-Akkupatch aus der Anleitung.
 26bf23f7	Der Akku fehlt oder sein Stand ändert sich nie
@@ -1300,7 +1365,7 @@ cc74262a	Der Akku hält nicht lange oder der Rechner wird heiß
 7936fa02	Der Prozessor bleibt bei einem Takt
 52a91247	Die Reparatur wählt die richtige: Intel, Dell oder AMD.
 1d10a2c8	Temperatur- und Lüfter-Apps zeigen nichts
-2559a45a	Meist bleibt USB unter Strom. Die Lösung ist die SSDT FixShutdown, angepasst an den Namen deines USB-Controllers.
+dd246650	Meist bekommt USB nach dem Ausschalten noch Strom. HackFix lässt macOS ihn abstellen.
 cabf703f	Versuch bei ASUS und anderen Boards, ErP im BIOS einzuschalten oder das Wecken über USB auszuschalten.
 b5dfd700	Der Rechner startet neu, statt auszugehen
 9162e604	Die erste Reparatur wirkt, wenn die Firmware GPRW oder UPRW hat; HackFix prüft das für dich.
@@ -1318,6 +1383,7 @@ ba823223	Die Schnittstelle en0 muss eingebaut sein. Das macht die erste Reparatu
 ebd0c30f	Stimmt die Nummerierung nicht (es gibt kein en0), setz die Schnittstellen zurück und starte neu. Gespeicherte WLAN- und VPN-Einstellungen werden dabei gelöscht.
 5bf31f0c	Die Seriennummer muss dir allein gehören, nie jemand anderem.
 7dc8b1d2	Im App Store, in iMessage oder FaceTime klappt die Anmeldung nicht
+f3d51c09	Was auf jedem Gerät geht: die kostenlose App LocalSend (localsend.org). Sie schickt Dateien zwischen Mac, iPhone, Android und Windows im selben Netzwerk.
 4e6cc7c9	Intel-Karten mit itlwm unterstützen sie nicht. ForbiddenItlwm fügt AirDrop experimentell hinzu, und der Autor warnt, dass der Rechner dann vielleicht nicht startet. Halte also einen Boot-Stick bereit.
 ea73895f	Broadcom-Karten waren bis macOS 13 die verlässliche Antwort. Ab macOS 14 brauchen sie SimpleBCM oder OpenCore Legacy Patcher.
 0ed7939d	AirDrop und Handoff gehen nicht
@@ -1345,6 +1411,7 @@ adaed82a	iPhone oder iPad lädt langsam, oder USB-Geräte trennen sich
 4d95c70d	RTS5228 und RTS5261 werden noch nicht unterstützt.
 64d53a30	Der Speicherkartenleser geht nicht
 47344809	Schließ es vor dem Start an. Für das Anstecken im Betrieb ist eine SSDT nötig, die für genau deinen Rechner geschrieben ist.
+29d6c796	Ein gewöhnlicher USB-C-Hub lässt sich jederzeit anschließen und kann fast alles, was ein Thunderbolt-Dock kann.
 aa4d1c7e	Thunderbolt oder ein Dock wird im Betrieb nicht erkannt
 3d663a51	Bekannte Probleme: Samsung PM981 und PM991, Micron 2200S, Intel 600p, SK hynix PC711 vor macOS 26, und Intel Optane.
 21f5b914	NVMeFix hilft manchmal; endgültig hilft nur ein anderes Laufwerk.
@@ -1357,6 +1424,7 @@ a40396d0	Das ist nur Optik; die Reparatur zeigt den echten Namen.
 cd939531	macOS-Updates erscheinen nicht
 ead71bc9	Docker, Parallels und VMware brauchen einen Intel-Prozessor. VirtualBox 6 läuft auf älteren Systemen.
 4a6eda55	Für einige Adobe-Apps stehen Tricks der Community in der Anleitung.
+c50b0244	Wenn du Docker oder eine virtuelle Maschine brauchst, starte sie unter Windows auf demselben Computer.
 98916c89	Apps stürzen auf einem AMD-Prozessor ab
 46f47478	Ältere Modelle brauchen FeatureUnlock und eine WLAN-Karte, die AirDrop unterstützt.
 b6440d3e	Sidecar oder AirPlay zum Mac fehlt

@@ -12,6 +12,7 @@ import (
 	"strconv"
 	"strings"
 	"testing"
+	"time"
 )
 
 // The tests in this file let Apple's own tools change disks that are only
@@ -248,4 +249,35 @@ else exec /usr/sbin/diskutil "$@"; fi
 	if n, err := f.ReadAt(got, 0); n < len(data) || !bytes.Equal(got[:len(data)], data) {
 		t.Error("the drive holds something else", n, err)
 	}
+}
+
+// The service for the speaker amplifier, with a stand-in for the program that
+// talks to the audio chip.
+func TestRealAmp(t *testing.T) {
+	if os.Getenv("HF_REAL") == "" {
+		t.Skip("set HF_REAL=1, as root")
+	}
+	dir := t.TempDir()
+	log := filepath.Join(dir, "log")
+	sums, err := ampFiles(dir, []byte("#!/bin/sh\necho \"$@\" >> '"+log+"'\necho 0x00000000\n"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	tool(t, "plutil", "-lint", filepath.Join(dir, "app.hackfix.sound.plist"))
+	t.Cleanup(func() { exec.Command("/bin/sh", "-c", ampRemove).Run() })
+	if b, err := exec.Command("/bin/sh", "-c", ampInstall, "sh", dir, strings.Replace(sums, sums[:4], "0000", 1)).CombinedOutput(); err == nil || exists(ampDir) || !strings.Contains(string(b), "checksum mismatch") {
+		t.Errorf("a changed file was installed: %v %s", err, b)
+	}
+	tool(t, "/bin/sh", "-c", ampInstall, "sh", dir, sums)
+	for range 40 {
+		if b, _ := os.ReadFile(log); strings.HasPrefix(string(b), "-q 0x20 0x500 0x65\n-q 0x20 0x400 0x0\n") {
+			tool(t, "/bin/sh", "-c", ampRemove)
+			if exists(ampDir) || exists(ampDaemon) {
+				t.Error("something is left behind")
+			}
+			return
+		}
+		time.Sleep(250 * time.Millisecond)
+	}
+	t.Error("the service did not run")
 }

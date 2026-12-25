@@ -224,21 +224,26 @@ func TestLangSource(t *testing.T) {
 	}
 	t.Log(len(list), "texts,", b.Len(), "bytes")
 	// The same terms, for people who want to read them before downloading.
-	page := func(title string, get func(T) string) string {
+	page := func(list []Term, title string, get func(T) string) string {
 		out := "# " + title + "\n"
-		for i, x := range terms {
+		for i, x := range list {
 			out += fmt.Sprintf("\n### %d. %s\n%s\n", i+1, get(x.Title), get(x.Text))
 		}
 		return out
 	}
-	doc := page("Terms of use", func(t T) string { return t.En }) + "\n---\n\n<div dir=\"rtl\">\n\n" + page("شروط الاستخدام", func(t T) string { return t.Ar }) + "\n</div>\n"
-	if *updateLang {
-		if err := os.WriteFile("TERMS.md", []byte(doc), 0o644); err != nil {
-			t.Fatal(err)
+	for file, x := range map[string]struct {
+		list   []Term
+		en, ar string
+	}{"TERMS.md": {terms, "Terms of use", "شروط الاستخدام"}, "PRIVACY.md": {privacy, "Privacy policy", "سياسة الخصوصية"}} {
+		doc := page(x.list, x.en, func(t T) string { return t.En }) + "\n---\n\n<div dir=\"rtl\">\n\n" + page(x.list, x.ar, func(t T) string { return t.Ar }) + "\n</div>\n"
+		if *updateLang {
+			if err := os.WriteFile(file, []byte(doc), 0o644); err != nil {
+				t.Fatal(err)
+			}
 		}
-	}
-	if have, _ := os.ReadFile("TERMS.md"); string(have) != doc {
-		t.Error("TERMS.md is out of date: run  go test -run LangSource -update .")
+		if have, _ := os.ReadFile(file); string(have) != doc {
+			t.Error(file, "is out of date: run  go test -run LangSource -update .")
+		}
 	}
 }
 

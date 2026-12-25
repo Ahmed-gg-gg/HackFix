@@ -24,6 +24,9 @@ type Fix struct {
 	EFI   func(*Stage, Params) error
 	Live  func(*App) error
 	Test  bool
+	Can   func(*App) bool // whether Live has something to do here; nil means always
+	Warn  T               // said before Live runs, which then waits for a yes
+	Back  bool            // Live is undone when it did not help
 }
 
 //go:embed data/SSDT-GPRW.aml
@@ -358,12 +361,20 @@ var fixes = map[string]Fix{
 		}
 		return kextFix(k...)(s, p)
 	}},
-	"amd-power":   {Title: T{"طاقة وحرارة معالج Ryzen", "Ryzen power and temperature"}, EFI: addAMDPower},
-	"amd-patches": {Title: T{"تحديث باتشات معالج AMD", "Refresh the AMD processor patches"}, Test: true, EFI: fixAMDPatches},
-	"tsc-sync":    {Title: T{"مزامنة توقيت أنوية المعالج", "Synchronise the CPU clocks"}, EFI: kextFix("Lilu.kext", "CpuTscSync.kext")},
-	"plug":        {Title: T{"إدارة طاقة معالج Intel", "Intel CPU power management"}, EFI: ssdtFix("PLUG", plugAML)},
-	"pmc":         {Title: T{"تشغيل NVRAM على لوحات Intel 300", "Enable NVRAM on Intel 300-series boards"}, EFI: ssdtFix("PMC", pmcAML)},
-	"rtc":         {Title: T{"منع الـ BIOS يرجع لإعدادات المصنع", "Stop the BIOS resetting itself"}, EFI: quirkFix("Kernel", "DisableRtcChecksum", true)},
+	"amd-power":    {Title: T{"طاقة وحرارة معالج Ryzen", "Ryzen power and temperature"}, EFI: addAMDPower},
+	"amd-patches":  {Title: T{"تحديث باتشات معالج AMD", "Refresh the AMD processor patches"}, Test: true, EFI: fixAMDPatches},
+	"tsc-sync":     {Title: T{"مزامنة توقيت أنوية المعالج", "Synchronise the CPU clocks"}, EFI: kextFix("Lilu.kext", "CpuTscSync.kext")},
+	"plug":         {Title: T{"إدارة طاقة معالج Intel", "Intel CPU power management"}, EFI: ssdtFix("PLUG", plugAML)},
+	"pmc":          {Title: T{"تشغيل NVRAM على لوحات Intel 300", "Enable NVRAM on Intel 300-series boards"}, EFI: ssdtFix("PMC", pmcAML)},
+	"rtc":          {Title: T{"منع الـ BIOS يرجع لإعدادات المصنع", "Stop the BIOS resetting itself"}, EFI: quirkFix("Kernel", "DisableRtcChecksum", true)},
+	"shutdown-usb": {Title: T{"قفل كهربا الـ USB وقت الـ Shut Down", "Cut USB power at shutdown"}, EFI: fixShutdown},
+	"dell-keys":    {Title: T{"وضع كيبورد Dell", "Keyboard mode for Dell"}, EFI: fixDellKeys},
+	"boot-entry": {Title: T{"تسجيل OpenCore في قايمة الـ BIOS", "Register OpenCore in the BIOS boot list"}, EFI: func(s *Stage, _ Params) error {
+		b := sub(s.Cfg, "Misc", "Boot")
+		b["LauncherOption"], b["LauncherPath"] = "Full", "Default"
+		s.say("Misc › Boot › %s = %v", "Misc › Boot › %s = %v", "LauncherOption", "Full")
+		return nil
+	}},
 	"power-panic": {Title: T{"منع الانهيار وقت النوم أو القفل", "Stop panics while sleeping or shutting down"}, EFI: quirkFix("Kernel", "PowerTimeoutKernelPanic", true)},
 	"conflicts": {Title: T{"قفل الكيكستات المتعارضة", "Turn off conflicting kexts"}, EFI: func(s *Stage, _ Params) error {
 		for _, c := range s.conflicts() {
@@ -404,8 +415,10 @@ var fixes = map[string]Fix{
 }
 
 func init() {
-	for id, f := range liveFixes {
-		fixes[id] = f
+	for _, m := range []map[string]Fix{liveFixes, soundFixes} {
+		for id, f := range m {
+			fixes[id] = f
+		}
 	}
 }
 

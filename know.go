@@ -127,6 +127,7 @@ func (k *knowledge) use() {
 		panic(err)
 	}
 	symptoms = append(symptoms, k.Symptoms...)
+	troubles = gather(symptoms)
 	forgetDicts()
 	for id, p := range k.Packages {
 		fixes[id] = Fix{Title: p.Title, Test: true, Live: func(a *App) error { return a.startPackage(id) }}

@@ -28,10 +28,10 @@ Use it on a computer that is yours, or whose owner has agreed. Do not use it to 
 Changing BIOS settings or the system can affect the warranty of the computer. Ask its maker first if the warranty matters to you.
 
 ### 10. Your privacy
-All checks happen on your computer. There is no account and no tracking, and the results are not sent to anyone. The program goes online to download what you ask for and to look for newer solutions and versions; those sites see your IP address, as with any download. The message for an AI is written when you ask for it, and you are the one who sends it.
+All checks happen on your computer. There is no account and no tracking, and the results are not sent to anyone. The program goes online to download what you ask for and to look for newer solutions and versions; those sites see your IP address, as with any download. The message for an AI is written when you ask for it, and you are the one who sends it. The privacy policy has the details.
 
 ### 11. Your agreement
-By pressing Enter HackFix you confirm that you have read these terms and agree to them. If you do not agree, quit the program and delete it. If you are too young to agree on your own, have a parent or guardian read them and agree. If the terms change, the program asks you again. If the languages differ, the English text applies.
+By pressing Enter HackFix you confirm that you have read these terms and the privacy policy and agree to them. If you do not agree, quit the program and delete it. If you are too young to agree on your own, have a parent or guardian read them and agree. If the terms change, the program asks you again. If the languages differ, the English text applies.
 
 ---
 
@@ -67,9 +67,9 @@ HackFix بينزّل برامج زي OpenCore والتعريفات وmacOS وUbu
 تغيير إعدادات الـ BIOS أو النظام ممكن يأثر على ضمان الجهاز. اسأل الشركة الأول لو الضمان مهم ليك.
 
 ### 10. خصوصيتك
-الفحص كله بيحصل على جهازك. مفيش حساب ولا تتبّع، ونتيجة الفحص مش بتتبعت لحد. البرنامج بيدخل على النت عشان ينزّل اللي بتطلبه ويشوف لو فيه حلول أو نسخة أحدث، والمواقع دي بتشوف عنوان الـ IP بتاعك زي أي تنزيل. رسالة الذكاء الاصطناعي بتتكتب لما تطلبها، وانت اللي بتبعتها.
+الفحص كله بيحصل على جهازك. مفيش حساب ولا تتبّع، ونتيجة الفحص مش بتتبعت لحد. البرنامج بيدخل على النت عشان ينزّل اللي بتطلبه ويشوف لو فيه حلول أو نسخة أحدث، والمواقع دي بتشوف عنوان الـ IP بتاعك زي أي تنزيل. رسالة الذكاء الاصطناعي بتتكتب لما تطلبها، وانت اللي بتبعتها. التفاصيل كلها في سياسة الخصوصية.
 
 ### 11. موافقتك
-لما تدوس «ادخل HackFix» يبقى قريت الشروط ووافقت عليها. لو مش موافق، اقفل البرنامج وامسحه. لو سنك مايسمحش توافق لوحدك، خلي ولي أمرك يقراها ويوافق. لو الشروط اتغيرت البرنامج هيسألك تاني. لو فيه فرق بين اللغات، النسخة الإنجليزي هي المرجع.
+لما تدوس «ادخل HackFix» يبقى قريت الشروط وسياسة الخصوصية ووافقت عليهم. لو مش موافق، اقفل البرنامج وامسحه. لو سنك مايسمحش توافق لوحدك، خلي ولي أمرك يقراها ويوافق. لو الشروط اتغيرت البرنامج هيسألك تاني. لو فيه فرق بين اللغات، النسخة الإنجليزي هي المرجع.
 
 </div>

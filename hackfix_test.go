@@ -176,7 +176,7 @@ func TestEveryOfferIsReal(t *testing.T) {
 	}
 	offered := map[string]bool{"update-kexts": true, "repair": true}
 	src := ""
-	for _, n := range []string{"rules.go", "doctor.go", "auto.go", "build.go", "ui/common.js"} {
+	for _, n := range []string{"rules.go", "doctor.go", "auto.go", "troubles.go", "sound.go", "build.go", "ui/common.js"} {
 		b, _ := os.ReadFile(n)
 		src += string(b)
 	}

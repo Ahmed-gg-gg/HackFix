@@ -302,6 +302,11 @@ func dropped(f *Facts) bool {
 }
 
 func audio(f *Facts, add addFn) {
+	if f.OutTo != "" && f.BuiltinOut {
+		x := "\u2068" + f.OutTo + "\u2069"
+		add("info", aAudio, "sound-out", "الصوت رايح لجهاز تاني", "Sound goes to another device",
+			"الصوت خارج دلوقتي من "+x+" مش من السماعات. HackFix هيرجّعه.", "The sound goes to "+x+" right now, not to the speakers. HackFix brings it back.", "sound-on", false)
+	}
 	sst := false
 	for _, p := range append(f.pci(0x0401), f.pci(0x0480)...) {
 		sst = sst || p.Vendor == 0x8086 && p.Class>>8 == 0x0401

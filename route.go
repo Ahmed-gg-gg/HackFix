@@ -222,6 +222,7 @@ func (p *PC) verdict(best string, why T) Verdict {
 	}
 	other := []T{
 		{"لو عايز ماك على لابتوب، دوّر على جهاز بمعالج Intel من الجيل 6 لـ 10 وكارت Intel مدمج.", "For macOS on a laptop, look for an Intel processor of the 6th to 10th generation with its built-in graphics."},
+		{"لو محتاج برامج الماك دلوقتي على الجهاز ده: أجّر ماك حقيقي وافتحه من النت، زي MacinCloud أو Scaleway. وMac mini مستعمل بمعالج M1 أرخص على المدى الطويل.", "If you need Mac apps on this machine now, rent a real Mac and use it over the internet, for example from MacinCloud or Scaleway. In the long run a used Mac mini with an M1 is cheaper."},
 		{"جهازك هيفضل زي ما هو: التطبيق ماغيّرش فيه حاجة.", "Your machine is as it was: the app changed nothing."},
 	}
 	no := func(w T) Verdict {

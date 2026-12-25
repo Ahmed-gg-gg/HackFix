@@ -4,8 +4,8 @@ const S={
  bad:['مشكلة','Problem'],warn:['انتبه','Check'],ok:['سليم','Good'],info:['معلومة','Note'],
  fix:['صلّح دلوقتي','Fix now'],pick:['أضف للإصلاح','Add to fixes'],guide:['افتح الدليل','Open guide'],
  needs:['محتاج تتصلّح','Needs attention'],good:['شغال كويس','Working'],notes:['معلومات واختيارات','Notes and options'],test:['تجريبي','Experimental'],
- symH:['مش لاقي مشكلتك؟ دوّر عليها','Not listed? Look it up'],symP:['اكتب اللي بيحصل، أو كلمة من رسالة الخطأ، أو اختار نوع المشكلة.','Type what happens, a word from the error message, or pick a category.'],q:['مثلًا: شاشة سودا، EXITBS، البلوتوث','For example: black screen, EXITBS, Bluetooth'],nores:['مفيش نتيجة. جرّب كلمة أقصر.','Nothing found. Try a shorter word.'],
- book:['لابتوب','Laptop'],desk:['مكتبي','Desktop'],chosen:['الإصلاحات المختارة','Chosen fixes'],nochosen:['لسه ماخترتش إصلاحات. اختارها من النتايج أو من دليل المشاكل.','No fixes chosen yet. Pick them from the results or the guide.'],go:['راجع الإصلاحات المختارة ({1})','Review chosen fixes ({1})'],
+ symH:['مش لاقي مشكلتك؟ دوّر عليها','Not listed? Look it up'],symP:['فيه {1} مشكلة هنا، كل واحدة ليها حل أو بديل. اكتب اللي بيحصل، أو كلمة من آخر كلام ظهر على الشاشة، أو اختار النوع.','{1} problems are listed here, each with a solution or a way around it. Type what happens, a word from the last text on the screen, or pick a category.'],q:['مثلًا: شاشة سودا، EXITBS، البلوتوث','For example: black screen, EXITBS, Bluetooth'],nores:['مفيش نتيجة. جرّب كلمة أقصر.','Nothing found. Try a shorter word.'],
+ book:['لابتوب','Laptop'],desk:['مكتبي','Desktop'],chosen:['الإصلاحات المختارة','Chosen fixes'],nochosen:['لسه ماخترتش إصلاحات. اختارها من النتايج أو من قايمة كل الإصلاحات.','No fixes chosen yet. Pick them from the results or from the list of all fixes.'],go:['راجع الإصلاحات المختارة ({1})','Review chosen fixes ({1})'],
  doc:['مشاكل لقيتها جوه الـ EFI','Problems found inside this EFI'],docok:['مفيش مشاكل ظاهرة جوه الـ EFI ده.','No problems found inside this EFI.'],gen:['لو سبت الـ layout فاضي هيستخدم الرقم الموجود في الـ EFI، ولو مفيش هيشتغل بالوضع العام.','If you leave the layout empty, it uses the one already in your EFI, or its generic mode if there is none.'],
  other:['الجهاز اللي عايز تصلّحه مش بيقوم؟ وصّل الهارد أو فلاشة الإقلاع بتاعته هنا، واختار الـ EFI بتاعها من القايمة. وقتها الإصلاحات اللي بتعتمد على نوع الجهاز (زي كارت الشاشة) هتتحسب على الجهاز ده، فماتستخدمهاش لجهاز مختلف.','Is the machine you want to fix not starting? Connect its disk or boot USB here and choose its EFI from the list. Fixes that depend on hardware, such as graphics, are worked out for the machine HackFix is running on, so don\'t use those for a different one.'],
  sys:['النظام','System'],
@@ -37,7 +37,7 @@ const S={
 S.apple=['عندك جهاز Apple حقيقي؟ ويندوز ولينكس عليه، والرجوع للماك','Have a real Apple computer? Windows and Linux on it, and back to macOS'];
 S.doneUsb=['تم، والتعديلات اتكتبت على الفلاشة. جرّب تقوم منها دلوقتي.','Done. The changes are on the drive; try starting from it now.'];
 Object.assign(S,{
- terms:['شروط الاستخدام','Terms of use'],termsT:['اقراها مرة واحدة قبل ما تبدأ. HackFix مش هيفحص ولا يغيّر أي حاجة قبل ما توافق.','Read them once before you start. HackFix checks and changes nothing until you agree.'],agree:['قريت الشروط وموافق عليها','I have read the terms and agree to them'],enter:['ادخل HackFix','Enter HackFix'],
+ terms:['شروط الاستخدام','Terms of use'],priv:['سياسة الخصوصية','Privacy policy'],termsT:['اقراها مرة واحدة قبل ما تبدأ. HackFix مش هيفحص ولا يغيّر أي حاجة قبل ما توافق.','Read them once before you start. HackFix checks and changes nothing until you agree.'],agree:['قريت الشروط وسياسة الخصوصية وموافق عليهم','I have read the terms and the privacy policy and agree to them'],enter:['ادخل HackFix','Enter HackFix'],
  pro:['للمحترفين','For experts'],proT:['لو عارف إنت بتعمل إيه: كل اختيار وكل إصلاح لوحده. مش محتاجه عشان جهازك يشتغل.','Every choice and every fix on its own, if you know what you are doing. You do not need this to get your machine running.'],
  what:['إيه اللي مش شغال؟','What does not work?'],whatT:['دوس على اللي شايفه. HackFix هيجرّب الحل المناسب لجهازك، ولو مانفعش هيجرّب اللي بعده.','Press what you see. HackFix tries the solution that suits your machine, and the next one if that does not help.'],
  firstT:['بص على دول الأول','Check these first'],wordT:['آخر كلام على الشاشة فيه حاجة من دول؟','Does the last text on the screen hold one of these?'],
@@ -49,7 +49,8 @@ Object.assign(S,{
  lastT:['آخر مرة جرّبنا حل لـ «{1}». المشكلة اتحلت؟','Last time we tried a solution for “{1}”. Is it solved?'],
  details:['التفاصيل','Details'],endT:['الحلول الجاهزة خلصت','No ready solution is left'],restart0:['جرّبهم من الأول','Try them all again'],toAI:['اكتب رسالة للذكاء الاصطناعي','Write a message for an AI'],
  undoLast:['رجّع آخر تعديل','Undo the last change'],undone:['آخر تعديل رجع زي ما كان. اعمل إعادة تشغيل.','The last change was taken back. Restart.'],great:['تمام. التعديل هيفضل موجود.','Good. The change stays.'],
- stop:['إلغاء','Cancel'],phase:['خطوة {1} من {2}','Step {1} of {2}'],one1:['جرّب الحل ده','Try this fix'],
+ stop:['إلغاء','Cancel'],allF:['كل الإصلاحات ({1})','All fixes ({1})'],gBoot:['وقت الفتح والتسطيب','While starting and installing'],gMac:['وماك شغال','While macOS is running'],moreT:['معلومات أكتر عن المشكلة دي','More about this problem'],doIt:['يلا','Go ahead'],skip:['فوّت الحل ده','Skip this one'],bootT:['HackFix جرّب حل. اعمل إعادة تشغيل وشوف.','HackFix tried a solution. Restart and see.'],inMac:['الجزء ده بيتعمل وماك شغال: افتح نسخة الماك من HackFix (موجودة على الفلاشة) ودوس على نفس المشكلة.','This part is done while macOS runs: open the Mac edition of HackFix, which is on the USB drive, and press the same problem.'],
+ onUsb:['الحل بيتكتب على فلاشة الإقلاع. قوم منها، ولو المشكلة اتحلت دوس «انقله للهارد» في نسخة الماك.','The solution is written to the boot drive. Start from it, and if the problem is gone, press Move it to the disk in the Mac edition.'],phase:['خطوة {1} من {2}','Step {1} of {2}'],one1:['جرّب الحل ده','Try this fix'],
  know:['قايمة الحلول محدّثة لحد {1}','List of solutions last updated {1}'],newApp:['نزلت نسخة أحدث من HackFix ({1})','A newer HackFix is out ({1})'],
 });
 const E={cancelled:['اتلغى، ومفيش حاجة اتغيرت.','Cancelled. Nothing changed.'],'ERR mount':['معرفتش أفتح قسم الـ EFI.','Could not mount the EFI partition.'],'ERR no-opencore':['القسم ده مفيهوش OpenCore. جرّب قسم تاني.','No OpenCore on this partition. Try another.'],'ERR space':['مفيش مساحة كفاية على قسم الـ EFI. مفيش حاجة اتغيرت.','Not enough space on the EFI partition. Nothing changed.'],'ERR changed-since-scan':['الـ EFI اتغير من برّه التطبيق. افتحه تاني.','The EFI changed outside HackFix. Open it again.'],'ERR source':['ملفات OpenCore ناقصة في القسم ده (OpenCore.efi أو BOOTx64.efi).','OpenCore files are missing on this partition (OpenCore.efi or BOOTx64.efi).'],'ROLLED BACK':['حصل خطأ والملفات القديمة رجعت مكانها.','Something failed and the original files were put back.'],'nothing to change':['مفيش فرق بين النسخة دي والموجود.','That backup matches what is installed.'],'different EFI':['النسخة دي بتاعة قسم EFI تاني.','That backup belongs to another EFI partition.'],'checksum mismatch':['ملف منزّل بصمته غلط، فاترفض. جرّب تاني.','A download failed its checksum and was rejected. Try again.'],'dial tcp':['مفيش إنترنت، ولازم أنزّل ملفات للإصلاح ده.','No internet, and this fix needs a download.']};
@@ -83,10 +84,10 @@ async function begin(fn){const go=()=>{draw();run(null,fn);setInterval(()=>api('
  try{hello=await api('hello',{langs:[...navigator.languages]})}catch(e){return say(e.message)}
  LANGS=hello.languages;learn(hello.lang,hello.dict);picker();if(hello.agreed)return go();
  hello.go=go;document.body.classList.add('gated');gate();$('#gate h2').focus({preventScroll:true})}
-const termsHTML=()=>hello.terms.map(x=>`<h3>${h(m(x.title))}</h3><p>${h(m(x.text))}</p>`).join('');
-const termsFoot=()=>more('terms',t('terms'),termsHTML());
+const termsHTML=l=>l.map(x=>`<h3>${h(m(x.title))}</h3><p>${h(m(x.text))}</p>`).join('');
+const termsFoot=()=>more('terms',t('terms'),termsHTML(hello.terms))+more('priv',t('priv'),termsHTML(hello.privacy));
 function gate(){const on=$('#agree')?.checked;$('#gate')?.remove();$('#quit').textContent=t('quit');
- document.querySelector('header').insertAdjacentHTML('afterend',`<div id="gate"><h2 tabindex="-1">${t('terms')}</h2><p>${t('termsT')}</p><div class="terms" tabindex="0" role="region" aria-label="${t('terms')}">${termsHTML()}</div><label class="pick"><input type="checkbox" id="agree" ${on?'checked':''}><span>${t('agree')}</span></label><div class="row"><button id="enter" class="go big" ${on?'':'disabled'}>${t('enter')}</button></div></div>`)}
+ document.querySelector('header').insertAdjacentHTML('afterend',`<div id="gate"><h2 tabindex="-1">${t('terms')}</h2><p>${t('termsT')}</p><div class="terms" tabindex="0" role="region" aria-label="${t('terms')}">${termsHTML(hello.terms)}</div><h2>${t('priv')}</h2><div class="terms" tabindex="0" role="region" aria-label="${t('priv')}">${termsHTML(hello.privacy)}</div><label class="pick"><input type="checkbox" id="agree" ${on?'checked':''}><span>${t('agree')}</span></label><div class="row"><button id="enter" class="go big" ${on?'':'disabled'}>${t('enter')}</button></div></div>`)}
 const token=location.hash.slice(1);
 async function api(p,b){let r;try{r=await fetch('/api/'+p,{method:b?'POST':'GET',headers:{'X-Token':token},body:b?JSON.stringify(b):undefined})}catch{throw Error(t('lost'))}
  if(r.status===403)throw Error(t('lost'));return answer(r)}
@@ -102,12 +103,14 @@ function item(f,simple){return `<div class="item"><span class="lvl ${f.level}">$
 function audio(){const c=D.codecs.find(c=>c.id===codec);return `<label>${t('codec')} <select data-codec=""><option value="0">${t('choose')}</option>${D.codecs.map(c=>`<option value="${c.id}" ${c.id===codec?'selected':''}>${h(c.vendor+' '+c.name)}</option>`).join('')}</select></label>`+(c?`<label>${t('layout')} <select data-layout=""><option value="0">${t('choose')}</option>${c.layouts.map(l=>`<option value="${l.id}" ${l.id===layout?'selected':''}>${l.id}${l.c?' · '+h(l.c):''}</option>`).join('')}</select></label>`:'')+(sel.has('audio-26')?`<span class="info">${t('gen')}</span>`:'')}
 const more=(id,title,body)=>`<details class="more" data-d="${id}" ${opened.has(id)?'open':''}><summary>${title}</summary>${body}</details>`;
 const norm=x=>x.toLowerCase().replace(/[\u064b-\u0652]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي');
-function guide(){const q=norm($('#q').value.trim()),mine=x=>x.on==='all'||x.on===(D.laptop?'laptop':'desktop');
- $('#symH').textContent=t('symH');$('#symP').textContent=t('symP');$('#q').placeholder=t('q');$('#q').setAttribute('aria-label',t('symH'));
- $('#cats').innerHTML=Object.keys(G).map(k=>`<button data-cat="${h(k)}" aria-pressed="${cat===k}">${h(tx(G[k]))}</button>`).join('');
- const words=q.split(/\s+/).filter(Boolean),all=D.symptoms.filter(x=>(!cat||x.area===cat)&&words.every(w=>norm([x.t.ar,x.t.en,m(x.t),x.find,...x.s.map(s=>s.ar+' '+s.en+' '+m(s))].join(' ')).includes(w)));
- const score=x=>words.filter(w=>norm(x.t.ar+' '+x.t.en+' '+m(x.t)+' '+x.find).includes(w)).length+(mine(x)?.5:0);
- $('#sym').innerHTML=!q&&!cat?'':all.length?all.sort((a,b)=>score(b)-score(a)).map(x=>`<details data-d="s-${x.id}" ${opened.has('s-'+x.id)?'open':''}><summary>${h(m(x.t))} ${x.on==='all'?'':`<small>· ${t(x.on==='laptop'?'book':'desk')}</small>`}</summary><div class="body"><ul>${x.s.map(s=>`<li${ltr(m(s))}>${h(m(s))}</li>`).join('')}</ul>${(F=>F.length?`<div class="row">${F.map(f=>act(f,true)).join('')}</div>`:'')(x.fix.filter(f=>D.fixes[f]))}${link(x.link)}</div></details>`).join(''):`<p>${t('nores')}</p>`}
+function guide(){const q=norm($('#q').value.trim());
+ $('#symH').textContent=t('symH');$('#symP').textContent=t('symP',D.troubles.length);$('#q').placeholder=t('q');$('#q').setAttribute('aria-label',t('symH'));
+ $('#cats').innerHTML=Object.keys(G).filter(k=>D.troubles.some(x=>x.area===k)).map(k=>`<button data-cat="${h(k)}" aria-pressed="${cat===k}">${h(tx(G[k]))}</button>`).join('');
+ const words=q.split(/\s+/).filter(Boolean),name=x=>norm([x.title.ar,x.title.en,m(x.title),x.find||''].join(' ')),full=x=>name(x)+norm([...(x.first||[]),...(x.more||[]),...(x.words||[]).map(w=>w.t)].map(s=>' '+s.ar+' '+s.en+' '+m(s)).join(''));
+ const all=D.troubles.filter(x=>(!cat||x.area===cat)&&words.every(w=>full(x).includes(w))),score=x=>words.filter(w=>name(x).includes(w)).length;
+ $('#sym').innerHTML=!q&&!cat?'':all.length?`<div class="asks">${all.sort((a,b)=>score(b)-score(a)).map(askBtn).join('')}</div>`:`<p>${t('nores')}</p>`}
+const askBtn=x=>`<button data-help="open" data-id="${h(x.id)}">${h(m(x.title))}</button>`;
+const allFixes=()=>{const l=Object.keys(D.fixes).filter(k=>!live(k));return more('allf',t('allF',l.length),`<div class="opts">${l.map(k=>act(k,true)).join('')}</div>`)};
 // The same editor is used while building an EFI and when changing one later.
 function opt(o,now){const v=now[o.id]??o.value,id='o-'+o.id,ch=o.id in now&&now[o.id]!==o.value,T=o.title.ar===o.title.en?`<bdi dir="ltr">${h(o.title.en)}</bdi>`:h(m(o.title)),
  field=o.kind==='bool'?`<label class="pick"><input type="checkbox" id="${id}" data-opt="${h(o.id)}" ${v==='on'?'checked':''}><b>${T}</b></label>`:
@@ -121,7 +124,7 @@ function aiHTML(){return `<p>${t('aiT')}</p>${O||D.windows?'':`<p class="note">$
 async function copy(x){try{await navigator.clipboard.writeText(x)}catch{const e=$('#aiMsg');e?.select();document.execCommand('copy')}}
 const ul=(a,f=m)=>`<ul>${a.map(x=>`<li>${h(f(x))}</li>`).join('')}</ul>`;
 function efi(){const e=$('#efi');e.hidden=false;$('#go').hidden=!sel.size;$('#go').textContent=t('go',sel.size);
- e.innerHTML=`<h3>${t('efi')}</h3><p>${t('efiT')}</p><b>${t('chosen')}</b>${sel.size?`<div class="row">${[...sel].map(id=>act(id,true)).join('')}</div>${[...sel].some(isAudio)?`<div class="row">${audio()}</div>`:''}`:`<p>${t('nochosen')}</p>`}<div class="row"><select id="part" aria-label="EFI">${P.map(p=>`<option value="${h(p.dev)}" ${(dev?dev===p.dev:p.booted)?'selected':''}>${h(p.dev+' · '+p.disk)}${p.booted?' · '+t('booted'):''}</option>`).join('')||`<option>${t('none')}</option>`}</select><button id="open" class="${O?'':'go'}" ${P.length?'':'disabled'}>${O?t('opened')+' ✓':t('open')}</button></div>`+(O?'':`<p>${t('other')}</p>`)+
+ e.innerHTML=`<h3>${t('efi')}</h3><p>${t('efiT')}</p><b>${t('chosen')}</b>${sel.size?`<div class="row">${[...sel].map(id=>act(id,true)).join('')}</div>${[...sel].some(isAudio)?`<div class="row">${audio()}</div>`:''}`:`<p>${t('nochosen')}</p>`}<div class="row"><select id="part" aria-label="EFI">${P.map(p=>`<option value="${h(p.dev)}" ${(dev?dev===p.dev:p.booted)?'selected':''}>${h(p.dev+' · '+p.disk)}${p.booted?' · '+t('booted'):''}</option>`).join('')||`<option>${t('none')}</option>`}</select><button id="open" class="${O?'':'go'}" ${P.length?'':'disabled'}>${O?t('opened')+' ✓':t('open')}</button></div>`+allFixes()+(O?'':`<p>${t('other')}</p>`)+
  (O?(O.blockers.length?`<h3 class="bad">${t('blk')}</h3>${ul(O.blockers)}`:'')+(O.repairs.length?`<h3 class="warn">${t('rep')}</h3>${ul(O.repairs)}`:'')+
  (O.findings.length?`<h3>${t('doc')}</h3>${O.findings.map(f=>item(f)).join('')}`:`<p class="ok">${t('docok')}</p>`)+
  moveHTML()+`<h3>${t('choices')}</h3><p>${t('choicesT')}</p>${optsHTML(O.options,chg)}`+
@@ -139,19 +142,22 @@ async function watch(old){clearTimeout(poll);const r=await fetch('/api/job',{hea
 let H=null;const trouble=id=>D.troubles.find(x=>x.id===id);
 function helpHTML(){const p=!H&&D.pending&&trouble(D.pending.id);
  if(p)return `<div class="card"><h3>${h(t('lastT',m(p.title)))}</h3>${more('what',t('details'),ul(D.pending.what||[]))}<div class="row"><button data-help="ok" class="go">${t('yes')}</button><button data-help="next">${t('nope')}</button></div></div>`;
- if(!H)return `<p>${t('whatT')}</p><div class="asks">${D.troubles.map(x=>`<button data-help="open" data-id="${x.id}">${h(m(x.title))}</button>`).join('')}</div>${B.length?`<div class="row"><button data-help="undo">${t('undoLast')}</button></div>`:''}`;
+ if(!H){const own=D.troubles.filter(x=>!x.guide),grp=b=>`<h4>${t(b?'gBoot':'gMac')}</h4><div class="asks">${own.filter(x=>!!x.boot===b).map(askBtn).join('')}</div>`;
+  return `<p>${t('whatT')}</p>${grp(!!D.windows)}${grp(!D.windows)}${B.length?`<div class="row"><button data-help="undo">${t('undoLast')}</button></div>`:''}`}
  const x=trouble(H.id),r=H.res;let b='';
+ const know=x.more||x.links?more('more',t('moreT'),(x.more?ul(x.more):'')+(x.links||[]).map(link).join(' ')):'',beep=/^sound/.test(x.id)&&!D.windows?`<button data-help="beep">${t('beep')}</button>`:'';
  if(H.busy)b=`<p>${t('busy')}</p>`;
- else if(!r)b=(x.first?`<b>${t('firstT')}</b>${ul(x.first)}`:'')+(x.words?`<b>${t('wordT')}</b><div class="row chips" style="margin:8px 0 16px">${x.words.map(w=>`<button data-word="${w.id}" aria-pressed="${H.word===w.id}">${h(m(w.t))}</button>`).join('')}</div>`:'')+`<div class="row">${x.id==='sound'&&!D.windows?`<button data-help="beep">${t('beep')}</button>`:''}<button data-help="next" class="go">${t('tryIt')}</button><button data-help="back">${t('backTo')}</button></div>`;
- else if(r.end)b=`<b>${t('endT')}</b><p>${h(m(r.end))}</p><div class="row"><button data-help="ai" class="go">${t('toAI')}</button><button data-help="again">${t('restart0')}</button><button data-help="back">${t('backTo')}</button></div>`;
- else b=`<b class="ok">${t(r.now?'nowT':'didT')}</b><p>${t(r.now?'now2':D.windows?'again1':'again2')}</p>${more('what',t('details'),ul(r.what))}<div class="row">${x.id==='sound'&&r.now?`<button data-help="beep">${t('beep')}</button>`:''}<button data-help="ok" class="go">${t('yes')}</button><button data-help="next">${r.left?t('nopeN',r.left):t('nope')}</button><button data-help="back">${t('backTo')}</button></div>`;
+ else if(!r)b=(x.first?`${x.can?`<b>${t('firstT')}</b>`:''}${ul(x.first)}`:'')+(x.end?`<p class="note">${h(m(x.end))}</p>`:'')+(D.windows&&!x.boot?`<p class="note">${t(x.mac||!x.can?'inMac':'onUsb')}</p>`:'')+(x.words?`<b>${t('wordT')}</b><div class="row chips" style="margin:8px 0 16px">${x.words.map(w=>`<button data-word="${w.id}" aria-pressed="${H.word===w.id}">${h(m(w.t))}</button>`).join('')}</div>`:'')+know+`<div class="row">${beep}${x.can?`<button data-help="next" class="go">${t('tryIt')}</button>`:`<button data-help="ai">${t('toAI')}</button>`}<button data-help="back">${t('backTo')}</button></div>`;
+ else if(r.ask)b=`<p class="note">${h(m(r.ask))}</p><div class="row"><button data-help="next" data-yes="${h(r.yes)}" class="go">${t('doIt')}</button><button data-help="next" data-yes="no ${h(r.yes)}">${t('skip')}</button><button data-help="back">${t('backTo')}</button></div>`;
+ else if(r.end)b=`<b>${t('endT')}</b><p>${h(m(r.end))}</p>${know}<div class="row"><button data-help="ai" class="go">${t('toAI')}</button><button data-help="again">${t('restart0')}</button><button data-help="back">${t('backTo')}</button></div>`;
+ else b=`<b class="ok">${t(r.boot?'bootT':r.now?'nowT':'didT')}</b><p>${t(r.now?'now2':D.windows&&!r.boot?'again1':'again2')}</p>${more('what',t('details'),ul(r.what))}<div class="row">${r.now?beep:''}<button data-help="ok" class="go">${t('yes')}</button><button data-help="next">${r.left?t('nopeN',r.left):t('nope')}</button><button data-help="back">${t('backTo')}</button></div>`;
  return `<div class="card"><h3>${h(m(x.title))}</h3>${b}</div>`}
 const helpDraw=()=>{const e=$('#help');if(e&&D)e.innerHTML=`<h3>${t('what')}</h3>`+helpHTML()};
 // The server closes the EFI after each change it makes by itself.
 async function fresh(){O=plan=null;clearChg();({parts:P,backups:B}=await api('efi'))}
 async function aiMake(){if(!O&&P.length)await openEFI().catch(()=>{});ai.msg=(await api('ai',{stage:ai.stage,text:ai.text,lang:lang.id})).text}
 async function helpDo(k,d){
- if(k==='open')H={id:d.id,word:''};
+ if(k==='open'){H={id:d.id,word:''};helpDraw();$('#help').scrollIntoView();return}
  else if(k==='back')H=null;
  else if(k==='beep')return api('beep',{});
  else if(k==='undo'){await api('undo-last',{});await fresh();say(t(D.windows?'doneUsb':'undone'))}
@@ -159,7 +165,7 @@ async function helpDo(k,d){
  else if(k==='again'){await api('help/ok',{id:H.id});H={id:H.id,word:H.word}}
  else if(k==='ai'){ai.stage=D.windows?'boot':'after';ai.text||=m(trouble(H.id).title);await aiMake();opened.add('ai');aiDraw();$('#ai').scrollIntoView();return}
  else if(k==='next'){if(!H)H={id:D.pending.id,word:D.pending.word||''};H.busy=1;helpDraw();
-  try{H.res=await api('help',{id:H.id,word:H.word});D.pending=null;await fresh()}finally{H.busy=0;helpDraw()}}
+  try{H.res=await api('help',{id:H.id,word:H.word,yes:d.yes||''});D.pending=null;await fresh()}finally{H.busy=0;helpDraw()}}
  helpDraw()}
 // Redraw without losing the keyboard position.
 function keep(fn){const a=document.activeElement,box=a?.closest('#efi,#sym,#list,#cats,#ai,#step,#help,#tools')?.id,k=!a||a===document.body?'':a.id?'#'+CSS.escape(a.id):['fix','cat','codec','layout'].filter(n=>n in a.dataset).map(n=>`#${box} [data-${n}="${CSS.escape(a.dataset[n])}"]`)[0];fn();if(k)$(k)?.focus({preventScroll:true})}

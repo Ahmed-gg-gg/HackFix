@@ -91,8 +91,13 @@ func TestInstallerLang(t *testing.T) {
 func TestTroubles(t *testing.T) {
 	seen := map[string]bool{}
 	for _, x := range troubles {
-		if seen[x.ID] || x.Title.Ar == "" || x.Title.En == "" || x.List == nil && x.End.En == "" {
+		if seen[x.ID] || x.Title.Ar == "" || x.Title.En == "" || x.Area == "" {
 			t.Error("bad trouble", x.ID)
+		}
+		// Nobody is left without a next step: every trouble has something to
+		// try or a way around it, and ends in words when that is used up.
+		if x.Guide && len(x.First) == 0 || !x.Guide && x.End.En == "" {
+			t.Error("a dead end", x.ID)
 		}
 		seen[x.ID] = true
 		for _, f := range x.First {
@@ -101,7 +106,7 @@ func TestTroubles(t *testing.T) {
 			}
 		}
 		for _, l := range x.Live {
-			if fixes[l].Live == nil {
+			if fixes[l].Live == nil && winFixes[l].Live == nil {
 				t.Error("no such fix", l)
 			}
 		}
@@ -118,7 +123,7 @@ func TestTroubles(t *testing.T) {
 			}
 			s.F = p.facts(v)
 			for _, x := range troubles {
-				if x.List == nil || x.Kind == "laptop" && !p.Laptop {
+				if x.List == nil || x.Kind == "laptop" && !p.Laptop || x.Kind == "desktop" && p.Laptop {
 					continue
 				}
 				words := []string{""}
@@ -188,21 +193,21 @@ func TestHelpWithoutNetwork(t *testing.T) {
 		return []remedy{first, tryArg("one=1"), {"broken", func(*Stage) error { return fmt.Errorf("no") }}, tryArg("two=2"), tryFix("clean-boot")}
 	}}}
 	c0 := cfg()
-	v, err := a.help("x", "")
+	v, err := a.help("x", "", "")
 	if err != nil || v.End != nil || !strings.Contains(cfg(), "one=1") || a.pending() == nil {
 		t.Fatal(v, err)
 	}
-	if v, err = a.help("x", ""); err != nil || !strings.Contains(cfg(), "two=2") || strings.Contains(cfg(), "one=1") {
+	if v, err = a.help("x", "", ""); err != nil || !strings.Contains(cfg(), "two=2") || strings.Contains(cfg(), "one=1") {
 		t.Fatal("the first try is still there", v, err)
 	}
-	if v, err = a.help("x", ""); err != nil || v.End == nil || cfg() != c0 || a.pending() != nil {
+	if v, err = a.help("x", "", ""); err != nil || v.End == nil || cfg() != c0 || a.pending() != nil {
 		t.Fatal("not back to the start", v, err)
 	}
 	// Someone changed the EFI in between: their change must survive.
 	if err := a.settle("x"); err != nil {
 		t.Fatal(err)
 	}
-	if _, err = a.help("x", ""); err != nil {
+	if _, err = a.help("x", "", ""); err != nil {
 		t.Fatal(err)
 	}
 	if err := a.load("disk0s1"); err != nil {
@@ -214,7 +219,7 @@ func TestHelpWithoutNetwork(t *testing.T) {
 	if _, err := a.apply(); err != nil {
 		t.Fatal(err)
 	}
-	if v, err = a.help("x", ""); err != nil || !strings.Contains(cfg(), "mine=1") {
+	if v, err = a.help("x", "", ""); err != nil || !strings.Contains(cfg(), "mine=1") {
 		t.Fatal("lost a change made by hand", v, err)
 	}
 	if id, err := a.undoLast(); err != nil || id == "" || !strings.Contains(cfg(), "mine=1") || strings.Contains(cfg(), "two=2") {
@@ -264,7 +269,7 @@ func TestSleepNeverHidesTheOnlyScreen(t *testing.T) {
 	if hidden == 0 {
 		t.Error("never offered")
 	}
-	for _, x := range troublesFor(false, true, []string{"coreaudiod"}) {
+	for _, x := range troublesFor(false, true, []string{"coreaudiod"}, "") {
 		if x.ID == "nosleep" && (len(x.First) != 2 || !strings.Contains(x.First[0].En, "coreaudiod")) {
 			t.Error("the app that blocks sleep is not named", x.First)
 		}
@@ -353,6 +358,10 @@ func TestEveryTry(t *testing.T) {
 			troubles[i].List = func(s *Stage, w string) []remedy { l := x.List(s, w); return l[:min(len(l), 12)] }
 		}
 	}
+	list, err := (&Store{Dir: store}).index() // once is enough for all of them
+	if err != nil {
+		t.Fatal(err)
+	}
 	var wg sync.WaitGroup
 	var mu sync.Mutex
 	n, sem := 0, make(chan bool, 8)
@@ -364,7 +373,7 @@ func TestEveryTry(t *testing.T) {
 		}
 		v, _ := version(best)
 		for j, x := range troubles {
-			if x.List == nil || x.Kind == "laptop" && !p.Laptop || x.Where == "mac" && (i+j)%3 != 0 {
+			if x.List == nil || x.Kind == "laptop" && !p.Laptop || x.Kind == "desktop" && p.Laptop || !x.Boot && !x.Guide && (i+j)%3 != 0 || x.Guide && (i+j)%9 != 0 || x.Home {
 				continue
 			}
 			wg.Add(1)
@@ -373,6 +382,7 @@ func TestEveryTry(t *testing.T) {
 				sem <- true
 				defer func() { <-sem }()
 				a, usb := stickApp(t, p, store)
+				a.store.releases = list
 				defer func() { os.RemoveAll(usb); os.RemoveAll(a.Data) }() // 30 MB each
 				s, err := p.build(v, map[string]string{}, filepath.Join(usb, "EFI"), a.store, func(int, int, T) {})
 				if err != nil {
@@ -393,7 +403,7 @@ func TestEveryTry(t *testing.T) {
 				for _, w := range words {
 					last = start
 					for k := 0; ; k++ {
-						h, err := a.help(x.ID, w)
+						h, err := a.help(x.ID, w, "")
 						if err != nil {
 							t.Errorf("%s %s %s: %v", m.id, x.ID, w, err)
 							return

@@ -19,7 +19,7 @@ import (
 	"howett.net/plist"
 )
 
-const appVersion = "5.0"
+const appVersion = "5.1"
 
 // The builder always starts from the official OpenCore release it was tested
 // with, and from that release's own Sample.plist.

@@ -20,13 +20,13 @@ a92f0449	Working
 7d9ff1cb	Notes and options
 3dc9f569	Experimental
 0d8bb923	Not listed? Look it up
-923b8ebd	Type what happens, a word from the error message, or pick a category.
+9a8fe4a4	{1} problems are listed here, each with a solution or a way around it. Type what happens, a word from the last text on the screen, or pick a category.
 e3497929	For example: black screen, EXITBS, Bluetooth
 668813fc	Nothing found. Try a shorter word.
 15af50a0	Laptop
 9bd88f24	Desktop
 4b1f31b1	Chosen fixes
-84bc866d	No fixes chosen yet. Pick them from the results or the guide.
+e07277e0	No fixes chosen yet. Pick them from the results or from the list of all fixes.
 5844b1db	Review chosen fixes ({1})
 1a1d092e	Problems found inside this EFI
 13c714d4	No problems found inside this EFI.
@@ -93,8 +93,9 @@ e117a999	Done. Restart, unplug the USB drive, open the boot menu and choose the 
 e899e0a5	Have a real Apple computer? Windows and Linux on it, and back to macOS
 1758aa9f	Done. The changes are on the drive; try starting from it now.
 8c45a486	Terms of use
+ba445cff	Privacy policy
 3b83b75b	Read them once before you start. HackFix checks and changes nothing until you agree.
-b722f987	I have read the terms and agree to them
+ca30f488	I have read the terms and the privacy policy and agree to them
 cd9fb68c	Enter HackFix
 494f0b08	For experts
 b65800cf	Every choice and every fix on its own, if you know what you are doing. You do not need this to get your machine running.
@@ -122,6 +123,15 @@ c1628643	Undo the last change
 d9d895f7	The last change was taken back. Restart.
 aed67af2	Good. The change stays.
 19766ed6	Cancel
+00a05fb4	All fixes ({1})
+9ce2ef08	While starting and installing
+80207571	While macOS is running
+9683cb72	More about this problem
+4a6d4a7f	Go ahead
+d4fecac3	Skip this one
+2415d13d	HackFix tried a solution. Restart and see.
+c03e2316	This part is done while macOS runs: open the Mac edition of HackFix, which is on the USB drive, and press the same problem.
+34873709	The solution is written to the boot drive. Start from it, and if the problem is gone, press Move it to the disk in the Mac edition.
 26a52cb7	Step {1} of {2}
 6bf4675e	Try this fix
 5c94fc64	List of solutions last updated {1}
@@ -224,7 +234,6 @@ db379caf	Change the EFI on the drive
 81f383c6	Connect the drive that holds the EFI and press Open EFI.
 82e0cb43	No drive with OpenCore found
 a1e98300	This EFI was built for another machine. Fixes that depend on the hardware will not suit it from here.
-45d43534	Type a word from the last text on the screen, or what happens.
 a3e0a5dc	The newest macOS for this Mac
 bf7d830b	On it now: macOS {1}
 a4028074	This Mac has the newest version
@@ -318,9 +327,9 @@ bd8901cd	Programs made by others
 2d90c27c	The warranty of your computer
 0beb0d79	Changing BIOS settings or the system can affect the warranty of the computer. Ask its maker first if the warranty matters to you.
 d2a7115d	Your privacy
-16c64fea	All checks happen on your computer. There is no account and no tracking, and the results are not sent to anyone. The program goes online to download what you ask for and to look for newer solutions and versions; those sites see your IP address, as with any download. The message for an AI is written when you ask for it, and you are the one who sends it.
+c6d74006	All checks happen on your computer. There is no account and no tracking, and the results are not sent to anyone. The program goes online to download what you ask for and to look for newer solutions and versions; those sites see your IP address, as with any download. The message for an AI is written when you ask for it, and you are the one who sends it. The privacy policy has the details.
 269416dd	Your agreement
-13ff9c2f	By pressing Enter HackFix you confirm that you have read these terms and agree to them. If you do not agree, quit the program and delete it. If you are too young to agree on your own, have a parent or guardian read them and agree. If the terms change, the program asks you again. If the languages differ, the English text applies.
+f4031185	By pressing Enter HackFix you confirm that you have read these terms and the privacy policy and agree to them. If you do not agree, quit the program and delete it. If you are too young to agree on your own, have a parent or guardian read them and agree. If the terms change, the program asks you again. If the languages differ, the English text applies.
 06657cc0	Still preparing in Windows
 376b938d	The machine does not start from the USB drive
 f5738538	The OpenCore menu is missing or incomplete
@@ -334,52 +343,6 @@ cc728431	Something else
 179c4ba1	Line not recognised and left out: {1}
 208efc3b	The answer has a HACKFIX part, but no change in it is recognised.
 5523b596	Every ready fix for sleep is in place. What is left is most often the USB ports, which need a map that only you can make, once: open the USBToolBox tool in Windows, plug a drive into each port in turn, and it gives you UTBMap.kext. Put that in EFI/OC/Kexts, open HackFix and, under For experts, choose Register kexts you added yourself. The tool: github.com/USBToolBox/tool
-9fe82572	Windows starts at once, or the machine does not see the drive
-c4a73d7b	Shut down fully (hold Shift while choosing Shut down), then turn the machine on while tapping the boot menu key.
-e4d0a22f	Choose the drive marked UEFI.
-991856e7	Not listed? Try another USB port on the machine itself, not a hub, and check that Secure Boot is off in the BIOS.
-5d73ab84	This comes from the BIOS settings, not the EFI. Go back to the BIOS step and check it line by line.
-289e9413	The menu appears but macOS or the disk is missing
-2bf8a272	Press Space in the menu; some entries are hidden.
-8f4bf1e3	It stops at a lot of text or at the Apple logo
-2c40393e	Wait 10 minutes first. Long pauses are normal, above all the first time.
-161f67ca	None of these
-395dc357	The screen goes black and stays black
-141d21a1	With an external monitor, try another cable or port (DisplayPort rather than HDMI).
-e55ebadc	On a laptop, turn the brightness up and look closely: the picture may be there but very dark.
-86f8a160	A prohibited sign 🚫
-e7b2b650	Move the drive to another USB port. USB 2.0 ports (the black ones) work best.
-6244eca3	While installing, the machine restarts 3 or 4 times, which is normal. Each time start from the drive and choose macOS Installer.
-31ad83f1	The installer does not see the disk
-6f5c2b19	In Disk Utility choose View > Show All Devices.
-eb4955a3	In the BIOS the disk mode must be AHCI, not RAID, VMD or Optane.
-8af1caeb	The installer says there is no connection
-e91a5394	Wi-Fi does not work while installing. Use a network cable, or an iPhone on a USB cable with Personal Hotspot on.
-179cdc05	If you are connected and still see it, the clock is wrong. Open Terminal from the Utilities menu and type: sntp -sS time.apple.com
-9cd20b8d	If the network card itself does not work, a USB Ethernet adapter (AX88179 or RTL8153) needs no driver.
-0c08def0	No sound
-52f1aae9	Open System Settings > Sound and check that the speakers are chosen and not muted.
-aa402617	Your audio chip has no working driver for now. USB and Bluetooth audio work at once without one.
-0ea777c5	The microphone or the headphone jack does not work
-a072b8ea	The microphones of recent laptops usually have no macOS driver. A USB microphone or a Bluetooth headset solves it.
-c3df7dd1	The brightness does not change
-c51640bd	The keyboard or touchpad does not work
-44196e34	Plug in a USB keyboard and mouse to carry on until this is solved.
-d953d158	It wakes up right after going to sleep
-e26b19d8	It never goes to sleep, or stays hot while asleep
-b98a8642	Close your apps, unplug everything from USB and choose Sleep from the Apple menu. If it sleeps now, an app or a USB device is the cause.
-b7b2d65d	It restarts or shuts down while asleep
-17075752	The screen stays black after sleep
-74df5a38	Everything is slow and nothing is transparent
-4c997c4d	This means the graphics driver is not running. Keep the boot drive at hand: if the screen goes black after a try, start from the drive and press Undo the last change.
-6cbda02b	Wi-Fi does not work
-3fa93de0	With Intel cards, open the HeliPort app; it shows the networks.
-93be547d	A card that is neither Intel nor Broadcom has no driver. Use an Intel card, a cable, or a phone's connection over USB.
-0005089c	Bluetooth does not work
-a2cad501	Shut down, unplug the power for a minute and start again. If it still fails, the card probably has no driver, and a cheap USB Bluetooth adapter solves it.
-52a8f0cb	A USB port does not work
-22e59fea	The App Store or iMessage refuses to sign in
-a49b0fe8	These keep the machine awake right now, so close them: {1}
 42aaa10b	Plug the boot drive into this machine and try again.
 d52c3455	More than one drive with OpenCore is plugged in. Leave only the boot drive.
 1cc48a6b	It is not clear which EFI partition the machine started from. Open it yourself under For experts.
@@ -537,6 +500,9 @@ fb8c2e93	Synchronise the CPU clocks
 d0d32b5f	Intel CPU power management
 ba5ab00f	Enable NVRAM on Intel 300-series boards
 931df092	Stop the BIOS resetting itself
+a9bba0c7	Cut USB power at shutdown
+496e1123	Keyboard mode for Dell
+275655b9	Register OpenCore in the BIOS boot list
 21e782e2	Stop panics while sleeping or shutting down
 74749c21	Turn off conflicting kexts
 43cdcfde	Show every disk in the boot menu
@@ -864,7 +830,6 @@ d8128693	Intel display setting
 1c052a69	Leave it on if you could not change DVMT Pre-Allocated. If you set 96 MB or more in the BIOS, turn it off.
 7df9391a	The laptop screen goes dark when macOS takes over (Intel 11th gen)
 dc0a18eb	Try it only if the screen switches off after the boot text.
-275655b9	Register OpenCore in the BIOS boot list
 3c4b06b4	Useful once the EFI is on the internal disk: OpenCore stays first even if Windows changes the order. Leave it off on a USB stick.
 120a8dde	Show extra entries in the picker
 9747d572	Such as Recovery and NVRAM reset. When off, press Space to see them.
@@ -952,6 +917,25 @@ b5c1fa28	It is the only version the graphics driver supports.
 bb61d756	The newest macOS that runs on Intel and AMD, and it supports the essential parts of this machine.
 d049a988	The last version your processor runs, since later ones need AVX2.
 932e4fb5	The last version with a driver for your graphics.
+9e90b1ac	In short
+61499dbb	HackFix collects nothing about you. It has no account, no advertising, no tracking and no server of its own. What it learns about your computer stays on your computer, and nothing is sold or passed on.
+9893635c	What it reads on your computer
+9345f2ee	To find the right settings it reads the list of parts, the firmware tables, the disks and their partitions, the drivers in use and some system settings; on macOS also reports of system crashes and the names of virtual machines. It does not open your documents, photos, messages, passwords or browser.
+d959459c	What it keeps
+be9e2f66	On your computer it keeps your language, the date you accepted the terms, your choices, which solutions were tried, the files it downloaded and backups of the boot files. A backup holds the serial number that is in your EFI. On the USB drive it writes the boot files, a guide and a description of your parts for the AI message.
+74192064	What goes over the internet
+3163cfab	When HackFix needs a file, or looks for newer solutions and versions, it asks GitHub, Apple or Ubuntu for it. As with any download, that site sees your IP address and the time. Nothing about you or your computer goes along, except the number of a Mac model, by which Apple's server chooses the right macOS.
+fba64a3f	The message for an AI
+9f9baa2b	It is written only when you ask for it. It holds your parts, the solutions that were tried and what you typed yourself, but no serial numbers and not your name. You copy and send it yourself, and from then on the rules of the service you send it to apply.
+912a8a46	If you report a problem on GitHub
+04b60a70	What you write there is public, and GitHub's own privacy statement applies to it. Do not upload your EFI folder or a backup, because they hold a serial number.
+4ea8f5a3	Programs that HackFix downloads or opens, such as macOS, Boot Camp, HeliPort and Asahi Linux, have privacy policies of their own.
+d470ec38	How to delete everything
+8e6df180	Delete the program and its folder: %LocalAppData%\HackFix on Windows, ~/Library/Application Support/HackFix on macOS. If you first press Undo for every system change, nothing of it remains. There is no other copy anywhere.
+d349fdb1	Your rights and questions
+bbb03358	No personal data reaches the people who make HackFix, neither yours nor that of children or anyone else, so they hold nothing that could be looked up, corrected or erased. Everything is in your hands, on your own computer. Questions can be asked on the project's page on GitHub.
+ba3fefca	If this policy changes
+e46e5865	If it changes in a way that matters, the program shows it and asks you again before you go on. If the languages differ, the English text applies.
 adfa5f87	Apple's server answered with code {1}. Try again in a while.
 43e122c4	Part of the macOS download is damaged. Download it again.
 826c2a39	The macOS download is larger than it should be. Download it again.
@@ -968,6 +952,7 @@ dffd56b2	Suggested version: {1}.
 ed41e14e	Install it on another disk or next to Windows, and do not rely on it for important work.
 17f6ee60	Card: {1} ({2})
 82123609	For macOS on a laptop, look for an Intel processor of the 6th to 10th generation with its built-in graphics.
+7ad708b6	If you need Mac apps on this machine now, rent a real Mac and use it over the internet, for example from MacinCloud or Scaleway. In the long run a used Mac mini with an M1 is cheaper.
 a4294b66	Your machine is as it was: the app changed nothing.
 103e7e97	macOS cannot be installed on this machine
 aa4d75de	Possible, but by hand and not with this app
@@ -1064,6 +1049,8 @@ a110d5a4	Backlight waits for the graphics driver
 96c64e46	The fix adds SSDT-PNLF and WhateverGreen.
 b641b7b6	Brightness keys need a helper
 af249ee5	Skip this if your brightness keys work. If not, BrightnessKeys fixes most laptops.
+6c7d536a	Sound goes to another device
+642d1d80	The sound goes to {1} right now, not to the speakers. HackFix brings it back.
 980acc3b	Built-in audio detected
 2f5808f3	If sound vanishes after using Windows, shut Windows down with Shift held, then boot macOS.
 8a922e0d	macOS 26 no longer ships the audio driver
@@ -1151,6 +1138,79 @@ a2b327d5	Storage is in RAID or VMD mode
 2f7d1b62	Optional: NVMeFix lowers heat and power use.
 187f0bbb	The card reader has no driver
 5aea9483	If you use SD cards, the fix adds the Realtek driver.
+751a484a	Bring the sound back to the speakers
+044163c0	A short sleep, so the audio chip starts afresh
+c6fd4494	Save your work first. The machine goes to sleep for about half a minute and wakes up by itself. If it does not, press the power button once.
+14d400f3	Switch the speaker amplifier on at every start and wake (HP)
+8f893b3e	The firmware of this machine is not the kind this fix works with
+4f2f50f0	Rename {1} to {2}
+e988c09a	This fix is only for Dell laptops
+244f1e39	Update the BIOS to its newest version, load its default settings and go through the BIOS step again. If that does not help, build the EFI for an older version of macOS under For experts.
+3916e68b	Shut down, unplug the charger, hold the power button for 15 seconds, then start macOS directly without going into Windows. If that does not help, USB and Bluetooth audio work at once without a driver.
+9fe82572	Windows starts at once, or the machine does not see the drive
+c4a73d7b	Shut down fully (hold Shift while choosing Shut down), then turn the machine on while tapping the boot menu key.
+e4d0a22f	Choose the drive marked UEFI.
+991856e7	Not listed? Try another USB port on the machine itself, not a hub, and check that Secure Boot is off in the BIOS.
+5d73ab84	This comes from the BIOS settings, not the EFI. Go back to the BIOS step and check it line by line.
+289e9413	The menu appears but macOS or the disk is missing
+2bf8a272	Press Space in the menu; some entries are hidden.
+fda6a38c	Start from the USB drive. If macOS shows up with it but not without it, press Move it to the disk in the Mac edition.
+8f4bf1e3	It stops at a lot of text or at the Apple logo
+2c40393e	Wait 10 minutes first. Long pauses are normal, above all the first time.
+161f67ca	None of these
+395dc357	The screen goes black and stays black
+141d21a1	With an external monitor, try another cable or port (DisplayPort rather than HDMI).
+e55ebadc	On a laptop, turn the brightness up and look closely: the picture may be there but very dark.
+a73a7484	It says this Mac is not supported
+be62c384	Build a new EFI in the Windows edition: it picks a Mac model that your version of macOS supports.
+86f8a160	A prohibited sign 🚫
+e7b2b650	Move the drive to another USB port. USB 2.0 ports (the black ones) work best.
+6244eca3	While installing, the machine restarts 3 or 4 times, which is normal. Each time start from the drive and choose macOS Installer.
+6e4217a1	Windows starts at once and macOS is gone
+f049de85	This happens after Windows updates; macOS itself is still there. HackFix puts OpenCore back on top of the BIOS boot list.
+76c4cef3	If BitLocker is on, save its recovery key first.
+a155eeae	Enter the BIOS and move OpenCore above Windows Boot Manager. If OpenCore is not listed, start from the USB drive and press Move it to the disk in the Mac edition.
+31ad83f1	The installer does not see the disk
+6f5c2b19	In Disk Utility choose View > Show All Devices.
+eb4955a3	In the BIOS the disk mode must be AHCI, not RAID, VMD or Optane.
+e9b3ed4d	The Samsung PM981 and PM991 and the Micron 2200S do not work with macOS. Any other SSD, SATA or NVMe, solves it.
+8af1caeb	The installer says there is no connection
+e91a5394	Wi-Fi does not work while installing. Use a network cable, or an iPhone on a USB cable with Personal Hotspot on.
+179cdc05	If you are connected and still see it, the clock is wrong. Open Terminal from the Utilities menu and type: sntp -sS time.apple.com
+9cd20b8d	If the network card itself does not work, a USB Ethernet adapter (AX88179 or RTL8153) needs no driver.
+41817b12	The sound worked, then stopped
+c421d7b9	Check that the sound is not muted, and unplug headphones and external monitors.
+0c08def0	No sound
+52f1aae9	Open System Settings > Sound and check that the speakers are chosen and not muted.
+0ea777c5	The microphone or the headphone jack does not work
+a072b8ea	The microphones of recent laptops usually have no macOS driver. A USB microphone or a Bluetooth headset solves it.
+c3df7dd1	The brightness does not change
+dd85314c	The free app BetterDisplay dims the screen without a driver: github.com/waydabber/BetterDisplay
+90a2b826	An external monitor stays black or has no sound
+26c82d86	Connect the monitor while the machine is running, and try every output and another cable.
+42d03f8e	This output is most likely wired to a card without a driver. A USB adapter of the DisplayLink kind runs a monitor without the graphics card, together with the free DisplayLink Manager app.
+c51640bd	The keyboard or touchpad does not work
+44196e34	Plug in a USB keyboard and mouse to carry on until this is solved.
+22b51851	A USB or Bluetooth keyboard and mouse always work without a driver.
+d953d158	It wakes up right after going to sleep
+e26b19d8	It never goes to sleep, or stays hot while asleep
+b98a8642	Close your apps, unplug everything from USB and choose Sleep from the Apple menu. If it sleeps now, an app or a USB device is the cause.
+b7b2d65d	It restarts or shuts down while asleep
+17075752	The screen stays black after sleep
+74df5a38	Everything is slow and nothing is transparent
+4c997c4d	This means the graphics driver is not running. Keep the boot drive at hand: if the screen goes black after a try, start from the drive and press Undo the last change.
+0e2b300b	The graphics card has no driver in this version of macOS. Open the Windows edition: it tells which version has one for your card, and prepares it.
+250c494f	The network cable does not work
+6cbda02b	Wi-Fi does not work
+3fa93de0	With Intel cards, open the HeliPort app; it shows the networks.
+93be547d	A card that is neither Intel nor Broadcom has no driver. Use an Intel card, a cable, or a phone's connection over USB.
+0005089c	Bluetooth does not work
+a2cad501	Shut down, unplug the power for a minute and start again. If it still fails, the card probably has no driver, and a cheap USB Bluetooth adapter solves it.
+52a8f0cb	A USB port does not work
+e44a18c7	Plug a USB hub with its own power supply into a port that works; it gives you as many ports as you need.
+22e59fea	The App Store or iMessage refuses to sign in
+575fe895	Sign in at account.apple.com in a browser first, then try again in System Settings. If it still refuses, the serial number in the EFI is the usual cause.
+a49b0fe8	These keep the machine awake right now, so close them: {1}
 961ee367	The drive must be FAT32. Format it first with the button next to it.
 7639ff59	Not enough free space on the drive: {1} MB needed
 8a85e4f8	Copying files to the drive
@@ -1163,6 +1223,8 @@ ecc62f11	The drive is too small. Use one of 4 GB or more.
 9ecd77cc	Build the EFI first
 f7ef00d6	The download stopped because of the connection. Check it and try again. ({1})
 2219bd71	macOS {1} on {2}
+59ce0715	OpenCore is first in the boot list
+9dbf31c2	OpenCore is not on the disk of this machine. Start from the USB drive and press Move it to the disk in the Mac edition.
 64a1c9ce	Turn on boot text with this fix and photograph the last lines before it stops.
 4868b919	Search here for a word from the last line, such as EXITBS, PCI or Waiting for root device.
 0f5cddff	Machine won't start? Connect its disk or boot USB to a working Mac and open that EFI here.
@@ -1269,7 +1331,7 @@ f52376a0	Usually the processor cores' clocks. Common on AMD, X99 and X299.
 99e8b98a	Sound crackles or cuts out
 66c0abf6	Connect a USB keyboard and apply the fix.
 827ad4a7	The laptop keyboard doesn't type
-09837359	Some Dells never send the key-up signal. The guide has the SSDT-KEY-DELL-WN09 file for it.
+bd9cd91d	Some Dells never send the key-up signal. HackFix turns on the Dell mode of the keyboard driver.
 e888ca0c	A key keeps repeating by itself (Dell)
 66344fc1	Brightness keys: BrightnessKeys.
 f2dbc074	To use F1 to F12 without Fn, apply the second fix and log out.
@@ -1287,8 +1349,11 @@ ee5003da	ThinkPad or Synaptics touchpad is poor or has no gestures
 30e4802c	A modern touchpad doesn't work at all
 87e68ce9	The fix makes it work like Windows after you log out.
 d1fb236f	Scrolling goes the wrong way
+d86f57cc	A USB camera needs no driver. An iPhone on a cable also works as the camera from macOS 13 on, if it uses the same Apple account.
+8a53b276	The camera doesn't work
 597eb63c	Windows Hello face unlock has no macOS solution.
 0dcc07c9	Fingerprint readers have no driver, except Goodix 27C6:533C through an experimental project.
+627045eb	macOS works normally with your password. To be asked less often, choose a longer time under System Settings > Lock Screen.
 e8eddd86	Fingerprint or face unlock
 8c0ddfee	The fix covers most laptops. Older ones need a DSDT battery patch from the guide.
 26bf23f7	The battery is missing or its level never changes
@@ -1300,7 +1365,7 @@ cc74262a	Short battery life or a hot machine
 7936fa02	The processor stays at one speed
 52a91247	The fix picks the right one: Intel, Dell or AMD.
 1d10a2c8	Temperature and fan apps show nothing
-2559a45a	USB staying powered is the usual cause. The cure is the FixShutdown SSDT, edited for your USB controller's name.
+dd246650	Usually USB stays powered after the shutdown. HackFix makes macOS switch it off.
 cabf703f	On ASUS and other boards, try enabling ErP or turning wake on USB off in the BIOS.
 b5dfd700	The machine restarts instead of shutting down
 9162e604	The first fix works if the firmware has GPRW or UPRW; HackFix checks for you.
@@ -1318,6 +1383,7 @@ ba823223	Interface en0 must be built-in. The first fix does that.
 ebd0c30f	If the numbering is off (there is no en0), reset the interfaces and restart. Saved Wi-Fi and VPN settings are cleared.
 5bf31f0c	The serial number must be yours alone, never someone else's.
 7dc8b1d2	The App Store, iMessage or FaceTime refuse to sign in
+f3d51c09	What works on every machine: the free LocalSend app (localsend.org). It sends files between Mac, iPhone, Android and Windows on the same network.
 4e6cc7c9	Intel cards with itlwm don't support them. ForbiddenItlwm adds AirDrop experimentally, and its author warns it can stop the machine from booting, so keep a boot USB ready.
 ea73895f	Broadcom cards were the dependable answer up to macOS 13. From macOS 14 they need SimpleBCM or OpenCore Legacy Patcher.
 0ed7939d	AirDrop and Handoff don't work
@@ -1345,6 +1411,7 @@ adaed82a	iPhone or iPad charges slowly, or USB devices disconnect
 4d95c70d	RTS5228 and RTS5261 are not supported yet.
 64d53a30	The memory card reader doesn't work
 47344809	Connect it before starting. Hot-plugging needs an SSDT written for your exact machine.
+29d6c796	An ordinary USB-C hub can be plugged in at any time and does most of what a Thunderbolt dock does.
 aa4d1c7e	Thunderbolt or a dock isn't recognised while running
 3d663a51	Known trouble: Samsung PM981 and PM991, Micron 2200S, Intel 600p, SK hynix PC711 before macOS 26, and Intel Optane.
 21f5b914	NVMeFix sometimes helps; replacing the drive is the final answer.
@@ -1357,6 +1424,7 @@ a40396d0	Cosmetic only; the fix shows the real name.
 cd939531	macOS updates don't show up
 ead71bc9	Docker, Parallels and VMware need an Intel processor. VirtualBox 6 works on older systems.
 4a6eda55	Some Adobe apps have community workarounds in the guide.
+c50b0244	If you need Docker or a virtual machine, run it from Windows on the same machine.
 98916c89	Apps crash on an AMD processor
 46f47478	Older models need FeatureUnlock, and a Wi-Fi card that supports AirDrop.
 b6440d3e	Sidecar or AirPlay to Mac is missing

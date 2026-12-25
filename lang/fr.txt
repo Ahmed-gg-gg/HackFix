@@ -20,13 +20,13 @@ a92f0449	Fonctionne
 7d9ff1cb	Notes et options
 3dc9f569	Expérimental
 0d8bb923	Pas dans la liste ? Cherchez
-923b8ebd	Écrivez ce qui se passe, un mot du message d’erreur, ou choisissez une catégorie.
+9a8fe4a4	{1} problèmes figurent ici, chacun avec une solution ou un moyen de le contourner. Écrivez ce qui se passe, un mot du dernier texte affiché à l’écran, ou choisissez une catégorie.
 e3497929	Par exemple : écran noir, EXITBS, Bluetooth
 668813fc	Aucun résultat. Essayez un mot plus court.
 15af50a0	Portable
 9bd88f24	Fixe
 4b1f31b1	Réparations choisies
-84bc866d	Aucune réparation choisie. Prenez-les dans les résultats ou dans le guide.
+e07277e0	Aucune correction choisie. Prenez-les dans les résultats ou dans la liste de toutes les corrections.
 5844b1db	Voir les réparations choisies ({1})
 1a1d092e	Problèmes trouvés dans cet EFI
 13c714d4	Aucun problème trouvé dans cet EFI.
@@ -93,8 +93,9 @@ e117a999	Terminé. Redémarrez, retirez la clé USB, ouvrez le menu de démarrag
 e899e0a5	Vous avez un vrai ordinateur Apple ? Windows et Linux dessus, et le retour à macOS
 1758aa9f	Terminé. Les changements sont sur la clé USB ; essayez maintenant de démarrer dessus.
 8c45a486	Conditions d’utilisation
+ba445cff	Politique de confidentialité
 3b83b75b	Lisez-les une fois avant de commencer. HackFix n’analyse et ne change rien avant votre accord.
-b722f987	J’ai lu les conditions et je les accepte
+ca30f488	J’ai lu les conditions et la politique de confidentialité et je les accepte
 cd9fb68c	Entrer dans HackFix
 494f0b08	Pour les experts
 b65800cf	Chaque option et chaque réparation séparément, si vous savez ce que vous faites. Vous n’en avez pas besoin pour que votre machine fonctionne.
@@ -122,6 +123,15 @@ c1628643	Annuler le dernier changement
 d9d895f7	Le dernier changement est annulé. Redémarrez.
 aed67af2	Bien. Le changement reste.
 19766ed6	Annuler
+00a05fb4	Toutes les corrections ({1})
+9ce2ef08	Au démarrage et pendant l’installation
+80207571	Quand macOS fonctionne
+9683cb72	En savoir plus sur ce problème
+4a6d4a7f	Allons-y
+d4fecac3	Passer celle-ci
+2415d13d	HackFix a essayé une solution. Redémarrez et regardez.
+c03e2316	Cette partie se fait quand macOS fonctionne : ouvrez l’édition Mac de HackFix, qui est sur la clé USB, et cliquez sur le même problème.
+34873709	La solution est écrite sur la clé de démarrage. Démarrez dessus et, si le problème a disparu, cliquez sur « Déplacer sur le disque » dans l’édition Mac.
 26a52cb7	Étape {1} sur {2}
 6bf4675e	Essayer cette réparation
 5c94fc64	Liste des solutions mise à jour le {1}
@@ -224,7 +234,6 @@ db379caf	Modifier l’EFI de la clé USB
 81f383c6	Branchez la clé USB qui contient l’EFI et cliquez sur « Ouvrir l’EFI ».
 82e0cb43	Aucune clé USB avec OpenCore trouvée
 a1e98300	Cet EFI a été fait pour une autre machine. Les réparations liées au matériel ne lui conviendront pas depuis ici.
-45d43534	Écrivez un mot du dernier texte affiché, ou ce qui se passe.
 a3e0a5dc	Le macOS le plus récent pour ce Mac
 bf7d830b	Dessus actuellement : macOS {1}
 a4028074	Ce Mac a la version la plus récente
@@ -318,9 +327,9 @@ bd8901cd	Programmes d’autres auteurs
 2d90c27c	La garantie de votre ordinateur
 0beb0d79	Changer les réglages du BIOS ou le système peut affecter la garantie de l’ordinateur. Si la garantie compte pour vous, demandez d’abord au fabricant.
 d2a7115d	Votre vie privée
-16c64fea	Toutes les vérifications se font sur votre ordinateur. Il n’y a ni compte ni suivi, et les résultats ne sont envoyés à personne. Le programme va sur internet pour télécharger ce que vous demandez et chercher des solutions et versions plus récentes ; ces sites voient votre adresse IP, comme pour tout téléchargement. Le message pour une IA est écrit quand vous le demandez, et c’est vous qui l’envoyez.
+c6d74006	Toutes les vérifications se font sur votre ordinateur. Il n’y a ni compte ni suivi, et les résultats ne sont envoyés à personne. Le programme va sur internet pour télécharger ce que vous demandez et chercher des solutions et versions plus récentes ; ces sites voient votre adresse IP, comme pour tout téléchargement. Le message pour une IA est écrit quand vous le demandez, et c’est vous qui l’envoyez. La politique de confidentialité donne les détails.
 269416dd	Votre accord
-13ff9c2f	En cliquant sur « Entrer dans HackFix », vous confirmez avoir lu ces conditions et les accepter. Si vous n’êtes pas d’accord, fermez le programme et supprimez-le. Si vous êtes trop jeune pour accepter seul, demandez à un parent ou tuteur de les lire et d’accepter. Si les conditions changent, le programme vous redemandera. Si les langues diffèrent, le texte anglais fait foi.
+f4031185	En cliquant sur « Entrer dans HackFix », vous confirmez avoir lu ces conditions et la politique de confidentialité et les accepter. Si vous n’êtes pas d’accord, fermez le programme et supprimez-le. Si vous êtes trop jeune pour accepter seul, demandez à un parent ou tuteur de les lire et d’accepter. Si les conditions changent, le programme vous redemandera. Si les langues diffèrent, le texte anglais fait foi.
 06657cc0	Encore en préparation dans Windows
 376b938d	La machine ne démarre pas depuis la clé USB
 f5738538	Le menu d’OpenCore est absent ou incomplet
@@ -334,52 +343,6 @@ cc728431	Autre chose
 179c4ba1	Ligne non reconnue, laissée de côté : {1}
 208efc3b	La réponse a une partie HACKFIX, mais aucun changement n’y est reconnu.
 5523b596	Toutes les réparations prêtes pour la veille sont en place. Ce qui reste vient en général des ports USB, qui demandent une carte que vous seul pouvez faire, une fois : ouvrez l’outil USBToolBox dans Windows, branchez une clé dans chaque port, l’un après l’autre, et il crée UTBMap.kext. Mettez-le dans EFI/OC/Kexts, ouvrez HackFix et, dans « Pour les experts », choisissez « Enregistrer les kexts que vous avez ajoutés ». L’outil : github.com/USBToolBox/tool
-9fe82572	Windows démarre directement, ou la machine ne voit pas la clé USB
-c4a73d7b	Éteignez complètement (maintenez Maj en cliquant sur Arrêter), puis allumez la machine en appuyant plusieurs fois sur la touche du menu de démarrage.
-e4d0a22f	Choisissez le lecteur marqué UEFI.
-991856e7	Il n’apparaît pas ? Essayez un autre port USB de la machine elle-même, pas un hub, et vérifiez que Secure Boot est désactivé dans le BIOS.
-5d73ab84	Cela vient des réglages du BIOS, pas de l’EFI. Revenez à l’étape BIOS et vérifiez-la ligne par ligne.
-289e9413	Le menu apparaît, mais macOS ou le disque manque
-2bf8a272	Appuyez sur Espace dans le menu ; certaines entrées sont cachées.
-8f4bf1e3	Elle s’arrête sur beaucoup de texte ou sur le logo Apple
-2c40393e	Attendez d’abord 10 minutes. Les longues pauses sont normales, surtout la première fois.
-161f67ca	Aucun de ceux-là
-395dc357	L’écran devient noir et reste noir
-141d21a1	Avec un écran externe, essayez un autre câble ou port (DisplayPort plutôt que HDMI).
-e55ebadc	Sur un portable, montez la luminosité et regardez de près : l’image est peut-être là, mais très sombre.
-86f8a160	Un panneau d’interdiction 🚫
-e7b2b650	Mettez la clé dans un autre port USB. Les USB 2.0 (les noirs) marchent le mieux.
-6244eca3	Pendant l’installation la machine redémarre 3 ou 4 fois, c’est normal. À chaque fois, démarrez sur la clé et choisissez macOS Installer.
-31ad83f1	Le programme d’installation ne voit pas le disque
-6f5c2b19	Dans Utilitaire de disque, choisissez Présentation > Afficher tous les appareils.
-eb4955a3	Dans le BIOS, le mode du disque doit être AHCI, pas RAID, VMD ou Optane.
-8af1caeb	Le programme d’installation dit qu’il n’y a pas de connexion
-e91a5394	Le Wi-Fi ne marche pas pendant l’installation. Utilisez un câble réseau, ou un iPhone par câble USB avec le Partage de connexion activé.
-179cdc05	Si vous êtes connecté et que cela persiste, l’horloge est fausse. Ouvrez Terminal dans le menu Utilitaires et tapez : sntp -sS time.apple.com
-9cd20b8d	Si la carte réseau elle-même ne marche pas, un adaptateur USB Ethernet (AX88179 ou RTL8153) n’a besoin d’aucun pilote.
-0c08def0	Pas de son
-52f1aae9	Ouvrez Réglages Système > Son et vérifiez que les haut-parleurs sont choisis et que le son n’est pas coupé.
-aa402617	Votre puce audio n’a pas de pilote qui marche pour l’instant. L’audio USB et Bluetooth marche tout de suite sans lui.
-0ea777c5	Le micro ou la prise casque ne marche pas
-a072b8ea	Les micros des portables récents n’ont en général pas de pilote sous macOS. Un micro USB ou un casque Bluetooth règle la question.
-c3df7dd1	La luminosité ne change pas
-c51640bd	Le clavier ou le pavé tactile ne marche pas
-44196e34	Branchez un clavier et une souris USB pour continuer en attendant que ce soit réglé.
-d953d158	Elle se réveille juste après la mise en veille
-e26b19d8	Elle ne se met jamais en veille, ou reste chaude en veille
-b98a8642	Fermez vos apps, débranchez tout ce qui est USB et choisissez Suspendre l’activité dans le menu Apple. Si elle s’endort, la cause est une app ou un appareil USB.
-b7b2d65d	Elle redémarre ou s’éteint pendant la veille
-17075752	L’écran reste noir après la veille
-74df5a38	Tout est lent et rien n’est transparent
-4c997c4d	Cela veut dire que le pilote graphique ne tourne pas. Gardez la clé de démarrage sous la main : si l’écran devient noir après un essai, démarrez dessus et cliquez sur « Annuler le dernier changement ».
-6cbda02b	Le Wi-Fi ne marche pas
-3fa93de0	Avec une carte Intel, ouvrez l’app HeliPort ; elle montre les réseaux.
-93be547d	Une carte ni Intel ni Broadcom n’a pas de pilote. Utilisez une carte Intel, un câble ou la connexion d’un téléphone par USB.
-0005089c	Le Bluetooth ne marche pas
-a2cad501	Éteignez, débranchez le courant une minute, puis rallumez. Si cela échoue encore, la carte n’a sans doute pas de pilote, et un petit adaptateur Bluetooth USB règle la question.
-52a8f0cb	Un port USB ne marche pas
-22e59fea	L’App Store ou iMessage refuse la connexion
-a49b0fe8	Ceci empêche la veille en ce moment, fermez-le : {1}
 42aaa10b	Branchez la clé USB de démarrage sur cette machine et réessayez.
 d52c3455	Plusieurs clés USB avec OpenCore sont branchées. Ne laissez que celle de démarrage.
 1cc48a6b	On ne sait pas depuis quelle partition EFI la machine a démarré. Ouvrez-la vous-même dans « Pour les experts ».
@@ -537,6 +500,9 @@ fb8c2e93	Synchroniser les horloges du processeur
 d0d32b5f	Gestion d’énergie du processeur Intel
 ba5ab00f	Activer la NVRAM sur les cartes Intel série 300
 931df092	Empêcher le BIOS de se réinitialiser
+a9bba0c7	Couper l’alimentation USB à l’extinction
+496e1123	Mode clavier pour Dell
+275655b9	Enregistrer OpenCore dans la liste de démarrage du BIOS
 21e782e2	Éviter les kernel panics à la mise en veille ou à l’arrêt
 74749c21	Désactiver les kexts en conflit
 43cdcfde	Afficher tous les disques dans le menu de démarrage
@@ -864,7 +830,6 @@ d8128693	Réglage d’affichage Intel
 1c052a69	Laissez activé si vous n’avez pas pu changer DVMT Pre-Allocated. Si vous avez mis 96 Mo ou plus dans le BIOS, désactivez.
 7df9391a	L’écran du portable s’éteint quand macOS prend le relais (Intel 11e gén.)
 dc0a18eb	À essayer seulement si l’écran s’éteint après le texte de démarrage.
-275655b9	Enregistrer OpenCore dans la liste de démarrage du BIOS
 3c4b06b4	Utile une fois l’EFI sur le disque interne : OpenCore reste premier même si Windows change l’ordre. Laissez désactivé sur une clé USB.
 120a8dde	Afficher des entrées en plus dans le menu
 9747d572	Comme Récupération et la réinitialisation de la NVRAM. Si c’est désactivé, appuyez sur Espace pour les voir.
@@ -952,6 +917,25 @@ b5c1fa28	C’est la seule version prise en charge par le pilote graphique.
 bb61d756	Le macOS le plus récent qui marche sur Intel et AMD, et il prend en charge l’essentiel de cette machine.
 d049a988	La dernière version que votre processeur fait tourner, car les suivantes demandent AVX2.
 932e4fb5	La dernière version avec un pilote pour votre graphique.
+9e90b1ac	En bref
+61499dbb	HackFix ne collecte rien sur vous. Il n’a ni compte, ni publicité, ni suivi, ni serveur à lui. Ce qu’il apprend sur votre ordinateur reste sur votre ordinateur, et rien n’est vendu ni transmis.
+9893635c	Ce qu’il lit sur votre ordinateur
+9345f2ee	Pour trouver les bons réglages, il lit la liste des composants, les tables du firmware, les disques et leurs partitions, les pilotes utilisés et quelques réglages du système ; sur macOS, aussi les rapports de plantage du système et les noms des machines virtuelles. Il n’ouvre ni vos documents, ni vos photos, ni vos messages, ni vos mots de passe, ni votre navigateur.
+d959459c	Ce qu’il garde
+be9e2f66	Sur votre ordinateur, il garde votre langue, la date à laquelle vous avez accepté les conditions, vos choix, les solutions essayées, les fichiers téléchargés et des sauvegardes des fichiers de démarrage. Une sauvegarde contient le numéro de série qui est dans votre EFI. Sur la clé USB, il écrit les fichiers de démarrage, un guide et une description de vos composants pour le message à l’IA.
+74192064	Ce qui passe par internet
+3163cfab	Quand HackFix a besoin d’un fichier, ou cherche des solutions et versions plus récentes, il les demande à GitHub, Apple ou Ubuntu. Comme pour tout téléchargement, ce site voit votre adresse IP et l’heure. Rien sur vous ni sur votre ordinateur n’est envoyé, sauf le numéro d’un modèle de Mac, qui permet au serveur d’Apple de choisir le bon macOS.
+fba64a3f	Le message pour une IA
+9f9baa2b	Il n’est écrit que si vous le demandez. Il contient vos composants, les solutions essayées et ce que vous avez écrit vous-même, mais ni numéro de série ni votre nom. C’est vous qui le copiez et l’envoyez, et ce sont ensuite les règles du service choisi qui s’appliquent.
+912a8a46	Si vous signalez un problème sur GitHub
+04b60a70	Ce que vous y écrivez est public et relève de la politique de confidentialité de GitHub. N’envoyez ni votre dossier EFI ni une sauvegarde, car ils contiennent un numéro de série.
+4ea8f5a3	Les programmes que HackFix télécharge ou ouvre, comme macOS, Boot Camp, HeliPort et Asahi Linux, ont leur propre politique de confidentialité.
+d470ec38	Comment tout supprimer
+8e6df180	Supprimez le programme et son dossier : %LocalAppData%\HackFix sous Windows, ~/Library/Application Support/HackFix sous macOS. Si vous cliquez d’abord sur « Annuler » pour chaque changement du système, il n’en reste rien. Il n’existe aucune autre copie.
+d349fdb1	Vos droits et vos questions
+bbb03358	Aucune donnée personnelle n’arrive aux personnes qui font HackFix, ni les vôtres, ni celles d’enfants ou de qui que ce soit ; elles n’ont donc rien à consulter, corriger ou effacer. Tout est entre vos mains, sur votre propre ordinateur. Vous pouvez poser vos questions sur la page GitHub du projet.
+ba3fefca	Si cette politique change
+e46e5865	Si elle change sur un point important, le programme la montre et vous redemande avant de continuer. Si les langues diffèrent, le texte anglais fait foi.
 adfa5f87	Le serveur d’Apple a répondu avec le code {1}. Réessayez dans un moment.
 43e122c4	Une partie du téléchargement de macOS est endommagée. Téléchargez-le à nouveau.
 826c2a39	Le téléchargement de macOS est plus gros que prévu. Téléchargez-le à nouveau.
@@ -968,6 +952,7 @@ dffd56b2	Version conseillée : {1}.
 ed41e14e	Installez-le sur un autre disque ou à côté de Windows, et ne comptez pas dessus pour un travail important.
 17f6ee60	Carte : {1} ({2})
 82123609	Pour macOS sur un portable, cherchez un processeur Intel de 6e à 10e génération avec son graphique intégré.
+7ad708b6	S’il vous faut dès maintenant des apps Mac sur cette machine, louez un vrai Mac et utilisez-le par internet, par exemple chez MacinCloud ou Scaleway. À la longue, un Mac mini M1 d’occasion revient moins cher.
 a4294b66	Votre machine est comme avant : l’app n’a rien changé.
 103e7e97	macOS ne peut pas être installé sur cette machine
 aa4d75de	Possible, mais à la main et pas avec cette app
@@ -1064,6 +1049,8 @@ a110d5a4	La luminosité attend le pilote graphique
 96c64e46	La réparation ajoute SSDT-PNLF et WhateverGreen.
 b641b7b6	Les touches de luminosité ont besoin d’aide
 af249ee5	Passez si vos touches de luminosité marchent. Sinon, BrightnessKeys règle cela sur la plupart des portables.
+6c7d536a	Le son sort sur un autre appareil
+642d1d80	En ce moment le son va vers {1}, pas vers les haut-parleurs. HackFix le ramène.
 980acc3b	Audio intégré détecté
 2f5808f3	Si le son disparaît après avoir utilisé Windows, éteignez Windows avec Maj maintenue, puis démarrez macOS.
 8a922e0d	macOS 26 n’a plus de pilote audio
@@ -1151,6 +1138,79 @@ a2b327d5	Le stockage est en mode RAID ou VMD
 2f7d1b62	Facultatif : NVMeFix réduit la chaleur et la consommation.
 187f0bbb	Le lecteur de cartes n’a pas de pilote
 5aea9483	Si vous utilisez des cartes SD, la réparation ajoute le pilote Realtek.
+751a484a	Ramener le son sur les haut-parleurs
+044163c0	Une courte mise en veille, pour que la puce audio reparte de zéro
+c6fd4494	Enregistrez d’abord votre travail. La machine se met en veille environ trente secondes et se réveille toute seule. Sinon, appuyez une fois sur le bouton d’alimentation.
+14d400f3	Allumer l’amplificateur des haut-parleurs à chaque démarrage et réveil (HP)
+8f893b3e	Le firmware de cette machine n’est pas du type auquel s’applique cette correction
+4f2f50f0	Renommer {1} en {2}
+e988c09a	Cette correction est réservée aux portables Dell
+244f1e39	Mettez le BIOS à jour, rétablissez ses réglages par défaut et reprenez l’étape BIOS. Si cela ne suffit pas, créez l’EFI pour une version plus ancienne de macOS dans « Pour les experts ».
+3916e68b	Éteignez, débranchez le chargeur, maintenez le bouton d’alimentation 15 secondes, puis démarrez directement macOS sans passer par Windows. Si cela ne suffit pas, l’audio USB ou Bluetooth marche tout de suite, sans pilote.
+9fe82572	Windows démarre directement, ou la machine ne voit pas la clé USB
+c4a73d7b	Éteignez complètement (maintenez Maj en cliquant sur Arrêter), puis allumez la machine en appuyant plusieurs fois sur la touche du menu de démarrage.
+e4d0a22f	Choisissez le lecteur marqué UEFI.
+991856e7	Il n’apparaît pas ? Essayez un autre port USB de la machine elle-même, pas un hub, et vérifiez que Secure Boot est désactivé dans le BIOS.
+5d73ab84	Cela vient des réglages du BIOS, pas de l’EFI. Revenez à l’étape BIOS et vérifiez-la ligne par ligne.
+289e9413	Le menu apparaît, mais macOS ou le disque manque
+2bf8a272	Appuyez sur Espace dans le menu ; certaines entrées sont cachées.
+fda6a38c	Démarrez sur la clé USB. Si macOS apparaît avec elle mais pas sans elle, cliquez sur « Déplacer sur le disque » dans l’édition Mac.
+8f4bf1e3	Elle s’arrête sur beaucoup de texte ou sur le logo Apple
+2c40393e	Attendez d’abord 10 minutes. Les longues pauses sont normales, surtout la première fois.
+161f67ca	Aucun de ceux-là
+395dc357	L’écran devient noir et reste noir
+141d21a1	Avec un écran externe, essayez un autre câble ou port (DisplayPort plutôt que HDMI).
+e55ebadc	Sur un portable, montez la luminosité et regardez de près : l’image est peut-être là, mais très sombre.
+a73a7484	Un message dit que ce Mac n’est pas pris en charge
+be62c384	Créez une nouvelle EFI dans l’édition Windows : elle choisit un modèle de Mac que votre version de macOS prend en charge.
+86f8a160	Un panneau d’interdiction 🚫
+e7b2b650	Mettez la clé dans un autre port USB. Les USB 2.0 (les noirs) marchent le mieux.
+6244eca3	Pendant l’installation la machine redémarre 3 ou 4 fois, c’est normal. À chaque fois, démarrez sur la clé et choisissez macOS Installer.
+6e4217a1	Windows démarre tout de suite et macOS a disparu
+f049de85	Cela arrive après des mises à jour de Windows ; macOS est toujours là. HackFix remet OpenCore en tête de la liste de démarrage du BIOS.
+76c4cef3	Si BitLocker est activé, enregistrez d’abord sa clé de récupération.
+a155eeae	Entrez dans le BIOS et placez OpenCore au-dessus de Windows Boot Manager. Si OpenCore n’est pas dans la liste, démarrez sur la clé USB et cliquez sur « Déplacer sur le disque » dans l’édition Mac.
+31ad83f1	Le programme d’installation ne voit pas le disque
+6f5c2b19	Dans Utilitaire de disque, choisissez Présentation > Afficher tous les appareils.
+eb4955a3	Dans le BIOS, le mode du disque doit être AHCI, pas RAID, VMD ou Optane.
+e9b3ed4d	Les Samsung PM981 et PM991 et le Micron 2200S ne marchent pas avec macOS. N’importe quel autre SSD, SATA ou NVMe, règle le problème.
+8af1caeb	Le programme d’installation dit qu’il n’y a pas de connexion
+e91a5394	Le Wi-Fi ne marche pas pendant l’installation. Utilisez un câble réseau, ou un iPhone par câble USB avec le Partage de connexion activé.
+179cdc05	Si vous êtes connecté et que cela persiste, l’horloge est fausse. Ouvrez Terminal dans le menu Utilitaires et tapez : sntp -sS time.apple.com
+9cd20b8d	Si la carte réseau elle-même ne marche pas, un adaptateur USB Ethernet (AX88179 ou RTL8153) n’a besoin d’aucun pilote.
+41817b12	Le son marchait, puis s’est arrêté
+c421d7b9	Vérifiez que le son n’est pas coupé et débranchez casques et écrans externes.
+0c08def0	Pas de son
+52f1aae9	Ouvrez Réglages Système > Son et vérifiez que les haut-parleurs sont choisis et que le son n’est pas coupé.
+0ea777c5	Le micro ou la prise casque ne marche pas
+a072b8ea	Les micros des portables récents n’ont en général pas de pilote sous macOS. Un micro USB ou un casque Bluetooth règle la question.
+c3df7dd1	La luminosité ne change pas
+dd85314c	L’app gratuite BetterDisplay assombrit l’écran sans pilote : github.com/waydabber/BetterDisplay
+90a2b826	Un écran externe reste noir ou n’a pas de son
+26c82d86	Branchez l’écran pendant que la machine fonctionne, et essayez chaque sortie et un autre câble.
+42d03f8e	Cette sortie est très probablement reliée à une carte sans pilote. Un adaptateur USB de type DisplayLink fait marcher un écran sans la carte graphique, avec l’app gratuite DisplayLink Manager.
+c51640bd	Le clavier ou le pavé tactile ne marche pas
+44196e34	Branchez un clavier et une souris USB pour continuer en attendant que ce soit réglé.
+22b51851	Un clavier et une souris USB ou Bluetooth marchent toujours sans pilote.
+d953d158	Elle se réveille juste après la mise en veille
+e26b19d8	Elle ne se met jamais en veille, ou reste chaude en veille
+b98a8642	Fermez vos apps, débranchez tout ce qui est USB et choisissez Suspendre l’activité dans le menu Apple. Si elle s’endort, la cause est une app ou un appareil USB.
+b7b2d65d	Elle redémarre ou s’éteint pendant la veille
+17075752	L’écran reste noir après la veille
+74df5a38	Tout est lent et rien n’est transparent
+4c997c4d	Cela veut dire que le pilote graphique ne tourne pas. Gardez la clé de démarrage sous la main : si l’écran devient noir après un essai, démarrez dessus et cliquez sur « Annuler le dernier changement ».
+0e2b300b	La carte graphique n’a pas de pilote dans cette version de macOS. Ouvrez l’édition Windows : elle indique quelle version en a un pour votre carte, et la prépare.
+250c494f	Le câble réseau ne marche pas
+6cbda02b	Le Wi-Fi ne marche pas
+3fa93de0	Avec une carte Intel, ouvrez l’app HeliPort ; elle montre les réseaux.
+93be547d	Une carte ni Intel ni Broadcom n’a pas de pilote. Utilisez une carte Intel, un câble ou la connexion d’un téléphone par USB.
+0005089c	Le Bluetooth ne marche pas
+a2cad501	Éteignez, débranchez le courant une minute, puis rallumez. Si cela échoue encore, la carte n’a sans doute pas de pilote, et un petit adaptateur Bluetooth USB règle la question.
+52a8f0cb	Un port USB ne marche pas
+e44a18c7	Branchez un hub USB avec sa propre alimentation sur un port qui marche ; vous aurez autant de ports qu’il vous en faut.
+22e59fea	L’App Store ou iMessage refuse la connexion
+575fe895	Connectez-vous d’abord à account.apple.com dans un navigateur, puis réessayez dans Réglages Système. Si c’est encore refusé, la cause est en général le numéro de série de l’EFI.
+a49b0fe8	Ceci empêche la veille en ce moment, fermez-le : {1}
 961ee367	La clé USB doit être en FAT32. Formatez-la d’abord avec le bouton à côté.
 7639ff59	Pas assez d’espace libre sur la clé USB : il faut {1} Mo
 8a85e4f8	Copie des fichiers sur la clé USB
@@ -1163,6 +1223,8 @@ ecc62f11	La clé USB est trop petite. Prenez-en une de 4 Go ou plus.
 9ecd77cc	Créez d’abord l’EFI
 f7ef00d6	Le téléchargement s’est arrêté à cause de la connexion. Vérifiez-la et réessayez. ({1})
 2219bd71	macOS {1} sur {2}
+59ce0715	OpenCore est en tête de la liste de démarrage
+9dbf31c2	OpenCore n’est pas sur le disque de cette machine. Démarrez sur la clé USB et cliquez sur « Déplacer sur le disque » dans l’édition Mac.
 64a1c9ce	Activez le texte de démarrage avec cette réparation et photographiez les dernières lignes avant l’arrêt.
 4868b919	Cherchez ici un mot de la dernière ligne, comme EXITBS, PCI ou Waiting for root device.
 0f5cddff	La machine ne démarre pas ? Branchez son disque ou sa clé de démarrage sur un Mac qui marche et ouvrez cet EFI ici.
@@ -1269,7 +1331,7 @@ f52376a0	Souvent les horloges des cœurs du processeur. Fréquent sur AMD, X99 e
 99e8b98a	Le son craque ou se coupe
 66c0abf6	Branchez un clavier USB, puis appliquez la réparation.
 827ad4a7	Le clavier du portable n’écrit pas
-09837359	Certains Dell n’envoient jamais le signal de touche relâchée. Le guide a le fichier SSDT-KEY-DELL-WN09 pour cela.
+bd9cd91d	Certains Dell ne signalent jamais qu’une touche est relâchée. HackFix active le mode Dell du pilote de clavier.
 e888ca0c	Une touche se répète toute seule (Dell)
 66344fc1	Touches de luminosité : BrightnessKeys.
 f2dbc074	Pour utiliser F1 à F12 sans Fn, appliquez la deuxième réparation et fermez la session.
@@ -1287,8 +1349,11 @@ ee5003da	Un pavé tactile ThinkPad ou Synaptics marche mal ou sans gestes
 30e4802c	Un pavé tactile récent ne marche pas du tout
 87e68ce9	La réparation le fait marcher comme dans Windows après la fermeture de session.
 d1fb236f	Le défilement va dans le mauvais sens
+d86f57cc	Une caméra USB n’a pas besoin de pilote. Un iPhone branché par câble sert aussi de caméra à partir de macOS 13, s’il utilise le même compte Apple.
+8a53b276	La caméra ne marche pas
 597eb63c	Le déverrouillage par visage de Windows Hello n’a pas de solution dans macOS.
 0dcc07c9	Les lecteurs d’empreintes n’ont pas de pilote, sauf Goodix 27C6:533C avec un projet expérimental.
+627045eb	macOS fonctionne normalement avec votre mot de passe. Pour qu’il le demande moins souvent, choisissez une durée plus longue dans Réglages Système > Écran verrouillé.
 e8eddd86	Déverrouillage par empreinte ou visage
 8c0ddfee	La réparation couvre la plupart des portables. Les anciens demandent un patch de batterie DSDT, dans le guide.
 26bf23f7	La batterie manque ou son niveau ne change jamais
@@ -1300,7 +1365,7 @@ cc74262a	La batterie dure peu ou la machine chauffe
 7936fa02	Le processeur reste à une seule vitesse
 52a91247	La réparation choisit la bonne : Intel, Dell ou AMD.
 1d10a2c8	Les apps de température et de ventilateur n’affichent rien
-2559a45a	La cause habituelle est l’USB qui reste alimenté. La solution est le SSDT FixShutdown, modifié avec le nom de votre contrôleur USB.
+dd246650	En général, l’USB reste alimenté après l’extinction. HackFix fait en sorte que macOS le coupe.
 cabf703f	Sur ASUS et d’autres cartes, essayez d’activer ErP ou de désactiver le réveil USB dans le BIOS.
 b5dfd700	La machine redémarre au lieu de s’éteindre
 9162e604	La première réparation marche si le firmware a GPRW ou UPRW ; HackFix vérifie pour vous.
@@ -1318,6 +1383,7 @@ ba823223	L’interface en0 doit être intégrée. La première réparation le fa
 ebd0c30f	Si la numérotation est fausse (pas de en0), réinitialisez les interfaces et redémarrez. Les réglages Wi-Fi et VPN enregistrés sont effacés.
 5bf31f0c	Le numéro de série doit être à vous seul, jamais celui de quelqu’un d’autre.
 7dc8b1d2	L’App Store, iMessage ou FaceTime refuse la connexion
+f3d51c09	Ce qui marche sur toutes les machines : l’app gratuite LocalSend (localsend.org). Elle envoie des fichiers entre Mac, iPhone, Android et Windows sur le même réseau.
 4e6cc7c9	Les cartes Intel avec itlwm ne les prennent pas en charge. ForbiddenItlwm ajoute AirDrop à titre expérimental, et son auteur prévient qu’il peut empêcher la machine de démarrer : gardez une clé de démarrage prête.
 ea73895f	Les cartes Broadcom étaient la réponse fiable jusqu’à macOS 13. À partir de macOS 14, elles demandent SimpleBCM ou OpenCore Legacy Patcher.
 0ed7939d	AirDrop et Handoff ne marchent pas
@@ -1345,6 +1411,7 @@ adaed82a	L’iPhone ou l’iPad charge lentement, ou des appareils USB se décon
 4d95c70d	RTS5228 et RTS5261 ne sont pas encore pris en charge.
 64d53a30	Le lecteur de cartes mémoire ne marche pas
 47344809	Branchez-le avant le démarrage. Le branchement à chaud demande un SSDT écrit pour votre machine exacte.
+29d6c796	Un simple hub USB-C se branche à tout moment et fait presque tout ce que fait un dock Thunderbolt.
 aa4d1c7e	Thunderbolt ou une station d’accueil n’est pas reconnu en marche
 3d663a51	Problèmes connus : Samsung PM981 et PM991, Micron 2200S, Intel 600p, SK hynix PC711 avant macOS 26, et Intel Optane.
 21f5b914	NVMeFix aide parfois ; remplacer le disque est la réponse finale.
@@ -1357,6 +1424,7 @@ a40396d0	C’est seulement visuel ; la réparation affiche le vrai nom.
 cd939531	Les mises à jour de macOS n’apparaissent pas
 ead71bc9	Docker, Parallels et VMware demandent un processeur Intel. VirtualBox 6 marche sur les anciens systèmes.
 4a6eda55	Certaines apps Adobe ont des contournements de la communauté dans le guide.
+c50b0244	Si vous avez besoin de Docker ou d’une machine virtuelle, lancez-les depuis Windows sur la même machine.
 98916c89	Des apps plantent sur un processeur AMD
 46f47478	Les anciens modèles demandent FeatureUnlock, et une carte Wi-Fi compatible AirDrop.
 b6440d3e	Sidecar ou AirPlay vers le Mac manque

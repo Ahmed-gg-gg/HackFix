@@ -23,7 +23,7 @@ echo "--- nothing works before the terms are accepted"
 if [ "$(uname)" = Darwin ]; then SCAN=scan; else SCAN=pc/scan; fi
 api POST "$SCAN" '{}' >/dev/null; [ "$CODE" != 200 ] || { echo "FAIL: no gate"; exit 1; }
 api POST hello '{}' 300; fine
-api POST agree "{\"id\":\"${TERMS:-1}\"}"; fine
+api POST agree "{\"id\":\"${TERMS:-2}\"}"; fine
 if [ "$SCAN" = scan ]; then
   echo "--- which Mac"; api POST mac/who '{}' 1500; fine
   echo "--- its disks, systems and newest macOS"; api POST mac/scan '{}' 1500; fine

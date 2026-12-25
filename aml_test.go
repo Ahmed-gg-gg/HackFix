@@ -6,6 +6,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"strings"
 	"testing"
 )
 
@@ -62,10 +63,31 @@ func TestTablesOnRealFirmware(t *testing.T) {
 				os.WriteFile(filepath.Join(out, name+".aml"), x, 0o644)
 			}
 		}
+		// The two that change the DSDT's own methods, as the fixes write them.
+		st, err := openStage(sampleOC(t), 24, nil)
+		if err != nil {
+			t.Fatal(err)
+		}
+		st.F = &Facts{DSDT: b, Machine: map[bool]string{true: "Dell Latitude"}[strings.Contains(string(n), "Dell")], Laptop: laptop}
+		before := len(entries(sub(st.Cfg, "ACPI"), "Patch"))
+		if fixShutdown(st, Params{}) == nil {
+			patches = append(patches, entries(sub(st.Cfg, "ACPI"), "Patch")[before:]...)
+			x, _ := os.ReadFile(filepath.Join(st.Dir, "ACPI", "SSDT-Shutdown.aml"))
+			os.WriteFile(filepath.Join(out, "shutdown.aml"), x, 0o644)
+		}
+		if at := m.lpc() + ".PS2K"; m.get(at) != nil && m.get(at+"._DSM") == nil {
+			os.WriteFile(filepath.Join(out, "dellkeys.aml"), ssdtDellKeys(at), 0o644)
+		}
 		for i := range tabs {
 			tab := append([]byte{}, m.Tables[i]...)
 			for _, p := range patches {
 				// what OpenCore does: go to Base, skip, replace once
+				if p["Base"].(string) == "" { // or replace it everywhere
+					if i == 0 {
+						tab = bytes.ReplaceAll(tab, p["Find"].([]byte), p["Replace"].([]byte))
+					}
+					continue
+				}
 				at := m.get(p["Base"].(string))
 				if at.Table != i {
 					continue

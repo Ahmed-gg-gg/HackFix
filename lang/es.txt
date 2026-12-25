@@ -20,13 +20,13 @@ a92f0449	Funciona
 7d9ff1cb	Notas y opciones
 3dc9f569	Experimental
 0d8bb923	¿No aparece? Búscalo
-923b8ebd	Escribe lo que pasa, una palabra del mensaje de error, o elige una categoría.
+9a8fe4a4	Aquí hay {1} problemas, cada uno con una solución o una alternativa. Escribe lo que pasa, una palabra del último texto de la pantalla, o elige una categoría.
 e3497929	Por ejemplo: pantalla negra, EXITBS, Bluetooth
 668813fc	No hay resultados. Prueba con una palabra más corta.
 15af50a0	Portátil
 9bd88f24	Sobremesa
 4b1f31b1	Reparaciones elegidas
-84bc866d	Aún no has elegido ninguna. Elígelas en los resultados o en la guía.
+e07277e0	Aún no has elegido arreglos. Elígelos en los resultados o en la lista de todos los arreglos.
 5844b1db	Revisar las reparaciones elegidas ({1})
 1a1d092e	Problemas encontrados en este EFI
 13c714d4	No se encontraron problemas en este EFI.
@@ -93,8 +93,9 @@ e117a999	Listo. Reinicia, quita la memoria USB, abre el menú de arranque y elig
 e899e0a5	¿Tienes un ordenador Apple de verdad? Windows y Linux en él, y cómo volver a macOS
 1758aa9f	Listo. Los cambios están en la memoria USB; prueba a arrancar desde ella ahora.
 8c45a486	Condiciones de uso
+ba445cff	Política de privacidad
 3b83b75b	Léelas una vez antes de empezar. HackFix no revisa ni cambia nada hasta que aceptes.
-b722f987	He leído las condiciones y las acepto
+ca30f488	He leído las condiciones y la política de privacidad y las acepto
 cd9fb68c	Entrar en HackFix
 494f0b08	Para expertos
 b65800cf	Cada opción y cada reparación por separado, si sabes lo que haces. No lo necesitas para que tu equipo funcione.
@@ -122,6 +123,15 @@ c1628643	Deshacer el último cambio
 d9d895f7	Se deshizo el último cambio. Reinicia.
 aed67af2	Bien. El cambio se queda.
 19766ed6	Cancelar
+00a05fb4	Todos los arreglos ({1})
+9ce2ef08	Al arrancar y durante la instalación
+80207571	Con macOS en marcha
+9683cb72	Más sobre este problema
+4a6d4a7f	Adelante
+d4fecac3	Saltar esta
+2415d13d	HackFix ha probado una solución. Reinicia y mira.
+c03e2316	Esta parte se hace con macOS en marcha: abre la edición de HackFix para Mac, que está en la memoria USB, y pulsa el mismo problema.
+34873709	La solución se escribe en la memoria USB de arranque. Arranca desde ella y, si el problema ha desaparecido, pulsa «Mover al disco» en la edición para Mac.
 26a52cb7	Paso {1} de {2}
 6bf4675e	Probar esta reparación
 5c94fc64	Lista de soluciones actualizada el {1}
@@ -224,7 +234,6 @@ db379caf	Cambiar el EFI de la memoria USB
 81f383c6	Conecta la memoria USB que contiene el EFI y pulsa «Abrir EFI».
 82e0cb43	No se encontró ninguna memoria USB con OpenCore
 a1e98300	Este EFI se creó para otro equipo. Las reparaciones que dependen del hardware no le servirán desde aquí.
-45d43534	Escribe una palabra del último texto de la pantalla, o lo que pasa.
 a3e0a5dc	El macOS más nuevo para este Mac
 bf7d830b	Ahora tiene: macOS {1}
 a4028074	Este Mac tiene la versión más nueva
@@ -318,9 +327,9 @@ bd8901cd	Programas de otros
 2d90c27c	La garantía de tu ordenador
 0beb0d79	Cambiar los ajustes de la BIOS o el sistema puede afectar a la garantía del ordenador. Si la garantía te importa, pregunta antes al fabricante.
 d2a7115d	Tu privacidad
-16c64fea	Todas las comprobaciones se hacen en tu ordenador. No hay cuenta ni seguimiento, y los resultados no se envían a nadie. El programa se conecta para descargar lo que pides y para buscar soluciones y versiones nuevas; esos sitios ven tu dirección IP, como en cualquier descarga. El mensaje para una IA se escribe cuando lo pides, y eres tú quien lo envía.
+c6d74006	Todas las comprobaciones se hacen en tu ordenador. No hay cuenta ni seguimiento, y los resultados no se envían a nadie. El programa se conecta para descargar lo que pides y para buscar soluciones y versiones nuevas; esos sitios ven tu dirección IP, como en cualquier descarga. El mensaje para una IA se escribe cuando lo pides, y eres tú quien lo envía. Los detalles están en la política de privacidad.
 269416dd	Tu aceptación
-13ff9c2f	Al pulsar «Entrar en HackFix» confirmas que has leído estas condiciones y las aceptas. Si no estás de acuerdo, cierra el programa y bórralo. Si por tu edad no puedes aceptar por tu cuenta, pide a tu madre, padre o tutor que las lea y acepte. Si las condiciones cambian, el programa te preguntará otra vez. Si los idiomas difieren, vale el texto en inglés.
+f4031185	Al pulsar «Entrar en HackFix» confirmas que has leído estas condiciones y la política de privacidad y las aceptas. Si no estás de acuerdo, cierra el programa y bórralo. Si por tu edad no puedes aceptar por tu cuenta, pide a tu madre, padre o tutor que las lea y acepte. Si las condiciones cambian, el programa te preguntará otra vez. Si los idiomas difieren, vale el texto en inglés.
 06657cc0	Todavía preparando en Windows
 376b938d	El equipo no arranca desde la memoria USB
 f5738538	El menú de OpenCore no aparece o está incompleto
@@ -334,52 +343,6 @@ cc728431	Otra cosa
 179c4ba1	Línea no reconocida y omitida: {1}
 208efc3b	La respuesta tiene una parte HACKFIX, pero no se reconoce ningún cambio en ella.
 5523b596	Ya están puestas todas las reparaciones para el reposo. Lo que queda suele ser los puertos USB, que necesitan un mapa que solo tú puedes hacer, una vez: abre la herramienta USBToolBox en Windows, conecta una memoria USB en cada puerto, uno tras otro, y te dará UTBMap.kext. Ponlo en EFI/OC/Kexts, abre HackFix y, en «Para expertos», elige «Registrar los kexts que añadiste tú». La herramienta: github.com/USBToolBox/tool
-9fe82572	Windows arranca directamente, o el equipo no ve la memoria USB
-c4a73d7b	Apaga del todo (mantén pulsada Mayús mientras eliges Apagar) y luego enciende el equipo pulsando repetidamente la tecla del menú de arranque.
-e4d0a22f	Elige la unidad marcada como UEFI.
-991856e7	¿No aparece? Prueba otro puerto USB del propio equipo, no un concentrador, y comprueba que Secure Boot esté desactivado en la BIOS.
-5d73ab84	Esto viene de los ajustes de la BIOS, no del EFI. Vuelve al paso de la BIOS y revísalo línea por línea.
-289e9413	El menú aparece, pero falta macOS o el disco
-2bf8a272	Pulsa la barra espaciadora en el menú; algunas entradas están ocultas.
-8f4bf1e3	Se detiene en mucho texto o en el logo de Apple
-2c40393e	Espera primero 10 minutos. Las pausas largas son normales, sobre todo la primera vez.
-161f67ca	Ninguno de estos
-395dc357	La pantalla se pone negra y sigue negra
-141d21a1	Con un monitor externo, prueba otro cable o puerto (mejor DisplayPort que HDMI).
-e55ebadc	En un portátil, sube el brillo y mira de cerca: la imagen puede estar ahí, pero muy oscura.
-86f8a160	Una señal de prohibido 🚫
-e7b2b650	Cambia la memoria a otro puerto USB. Los USB 2.0 (los negros) son los que mejor funcionan.
-6244eca3	Durante la instalación el equipo se reinicia 3 o 4 veces, y es normal. Arranca cada vez desde la memoria USB y elige macOS Installer.
-31ad83f1	El instalador no ve el disco
-6f5c2b19	En Utilidad de Discos elige Visualización > Mostrar todos los dispositivos.
-eb4955a3	En la BIOS el modo del disco debe ser AHCI, no RAID, VMD ni Optane.
-8af1caeb	El instalador dice que no hay conexión
-e91a5394	El Wi-Fi no funciona durante la instalación. Usa un cable de red, o un iPhone con cable USB y Compartir internet activado.
-179cdc05	Si estás conectado y sigue apareciendo, la hora está mal. Abre Terminal en el menú Utilidades y escribe: sntp -sS time.apple.com
-9cd20b8d	Si la propia tarjeta de red no funciona, un adaptador USB Ethernet (AX88179 o RTL8153) no necesita controlador.
-0c08def0	No hay sonido
-52f1aae9	Abre Ajustes del Sistema > Sonido y comprueba que estén elegidos los altavoces y que no estén en silencio.
-aa402617	Tu chip de audio no tiene por ahora un controlador que funcione. El audio USB y Bluetooth funciona al momento sin él.
-0ea777c5	El micrófono o la toma de auriculares no funciona
-a072b8ea	Los micrófonos de los portátiles recientes no suelen tener controlador en macOS. Un micrófono USB o unos auriculares Bluetooth lo resuelven.
-c3df7dd1	El brillo no cambia
-c51640bd	El teclado o el touchpad no funciona
-44196e34	Conecta un teclado y un ratón USB para seguir hasta que esto se resuelva.
-d953d158	Se despierta justo después de entrar en reposo
-e26b19d8	Nunca entra en reposo, o sigue caliente en reposo
-b98a8642	Cierra tus apps, desconecta todo lo USB y elige Reposo en el menú Apple. Si ahora entra en reposo, la causa es una app o un dispositivo USB.
-b7b2d65d	Se reinicia o se apaga durante el reposo
-17075752	La pantalla se queda negra después del reposo
-74df5a38	Todo va lento y nada es transparente
-4c997c4d	Significa que el controlador gráfico no está en marcha. Ten a mano la memoria USB de arranque: si la pantalla se queda negra tras una prueba, arranca desde ella y pulsa «Deshacer el último cambio».
-6cbda02b	El Wi-Fi no funciona
-3fa93de0	Con tarjetas Intel, abre la app HeliPort; muestra las redes.
-93be547d	Una tarjeta que no es Intel ni Broadcom no tiene controlador. Usa una Intel, un cable o la conexión de un teléfono por USB.
-0005089c	El Bluetooth no funciona
-a2cad501	Apaga, desenchufa la corriente un minuto y vuelve a encender. Si sigue fallando, seguramente la tarjeta no tiene controlador, y un adaptador Bluetooth USB barato lo resuelve.
-52a8f0cb	Un puerto USB no funciona
-22e59fea	La App Store o iMessage no deja iniciar sesión
-a49b0fe8	Esto mantiene despierto el equipo ahora mismo, así que ciérralo: {1}
 42aaa10b	Conecta la memoria USB de arranque a este equipo e inténtalo de nuevo.
 d52c3455	Hay más de una memoria USB con OpenCore conectada. Deja solo la de arranque.
 1cc48a6b	No está claro desde qué partición EFI arrancó el equipo. Ábrela tú en «Para expertos».
@@ -537,6 +500,9 @@ fb8c2e93	Sincronizar los relojes de la CPU
 d0d32b5f	Gestión de energía de la CPU Intel
 ba5ab00f	Activar la NVRAM en placas Intel serie 300
 931df092	Evitar que la BIOS se restablezca sola
+a9bba0c7	Cortar la corriente del USB al apagar
+496e1123	Modo de teclado para Dell
+275655b9	Registrar OpenCore en la lista de arranque de la BIOS
 21e782e2	Evitar kernel panic al entrar en reposo o apagar
 74749c21	Desactivar los kexts que chocan
 43cdcfde	Mostrar todos los discos en el menú de arranque
@@ -864,7 +830,6 @@ d8128693	Ajuste de pantalla Intel
 1c052a69	Déjalo activado si no pudiste cambiar DVMT Pre-Allocated. Si pusiste 96 MB o más en la BIOS, desactívalo.
 7df9391a	La pantalla del portátil se apaga cuando macOS toma el control (Intel 11.ª gen.)
 dc0a18eb	Pruébalo solo si la pantalla se apaga después del texto de arranque.
-275655b9	Registrar OpenCore en la lista de arranque de la BIOS
 3c4b06b4	Útil cuando el EFI ya está en el disco interno: OpenCore sigue primero aunque Windows cambie el orden. Déjalo desactivado en una memoria USB.
 120a8dde	Mostrar entradas adicionales en el selector
 9747d572	Como Recuperación y restablecer NVRAM. Si está desactivado, pulsa la barra espaciadora para verlas.
@@ -952,6 +917,25 @@ b5c1fa28	Es la única versión que admite el controlador gráfico.
 bb61d756	El macOS más nuevo que funciona en Intel y AMD, y es compatible con lo esencial de este equipo.
 d049a988	La última versión que admite tu procesador, ya que las siguientes necesitan AVX2.
 932e4fb5	La última versión con controlador para tu gráfica.
+9e90b1ac	En pocas palabras
+61499dbb	HackFix no recoge nada sobre ti. No tiene cuentas, publicidad, seguimiento ni servidor propio. Lo que averigua sobre tu ordenador se queda en tu ordenador, y nada se vende ni se comparte.
+9893635c	Qué lee en tu ordenador
+9345f2ee	Para encontrar los ajustes correctos lee la lista de componentes, las tablas del firmware, los discos y sus particiones, los controladores en uso y algunos ajustes del sistema; en macOS, también los informes de fallos del sistema y los nombres de las máquinas virtuales. No abre tus documentos, fotos, mensajes, contraseñas ni navegador.
+d959459c	Qué guarda
+be9e2f66	En tu ordenador guarda tu idioma, la fecha en que aceptaste las condiciones, tus elecciones, las soluciones probadas, los archivos descargados y copias de seguridad de los archivos de arranque. Una copia contiene el número de serie que hay en tu EFI. En la memoria USB escribe los archivos de arranque, una guía y una descripción de tus componentes para el mensaje a la IA.
+74192064	Qué sale a internet
+3163cfab	Cuando HackFix necesita un archivo, o busca soluciones y versiones nuevas, se lo pide a GitHub, Apple o Ubuntu. Como en cualquier descarga, ese sitio ve tu dirección IP y la hora. No se envía nada sobre ti ni sobre tu ordenador, salvo el número de un modelo de Mac, con el que el servidor de Apple elige el macOS correcto.
+fba64a3f	El mensaje para una IA
+9f9baa2b	Solo se escribe cuando lo pides. Contiene tus componentes, las soluciones probadas y lo que tú has escrito, pero ningún número de serie ni tu nombre. Eres tú quien lo copia y lo envía, y desde ese momento valen las reglas del servicio al que lo envías.
+912a8a46	Si informas de un problema en GitHub
+04b60a70	Lo que escribas allí es público y se rige por la política de privacidad de GitHub. No subas tu carpeta EFI ni una copia de seguridad, porque contienen un número de serie.
+4ea8f5a3	Los programas que HackFix descarga o abre, como macOS, Boot Camp, HeliPort y Asahi Linux, tienen sus propias políticas de privacidad.
+d470ec38	Cómo borrarlo todo
+8e6df180	Borra el programa y su carpeta: %LocalAppData%\HackFix en Windows, ~/Library/Application Support/HackFix en macOS. Si antes pulsas «Deshacer» en cada cambio del sistema, no queda nada. No hay ninguna otra copia en ningún sitio.
+d349fdb1	Tus derechos y tus preguntas
+bbb03358	A quienes hacen HackFix no les llega ningún dato personal, ni tuyo ni de niños ni de nadie, así que no tienen nada que consultar, corregir o borrar. Todo está en tus manos, en tu propio ordenador. Puedes hacer preguntas en la página del proyecto en GitHub.
+ba3fefca	Si esta política cambia
+e46e5865	Si cambia en algo importante, el programa la muestra y vuelve a preguntarte antes de continuar. Si los idiomas difieren, vale el texto en inglés.
 adfa5f87	El servidor de Apple respondió con el código {1}. Inténtalo dentro de un rato.
 43e122c4	Parte de la descarga de macOS está dañada. Descárgala de nuevo.
 826c2a39	La descarga de macOS es mayor de lo que debería. Descárgala de nuevo.
@@ -968,6 +952,7 @@ dffd56b2	Versión sugerida: {1}.
 ed41e14e	Instálalo en otro disco o junto a Windows, y no dependas de él para trabajo importante.
 17f6ee60	Tarjeta: {1} ({2})
 82123609	Para tener macOS en un portátil, busca un procesador Intel de 6.ª a 10.ª generación con su gráfica integrada.
+7ad708b6	Si necesitas ya programas de Mac en este equipo, alquila un Mac de verdad y úsalo por internet, por ejemplo en MacinCloud o Scaleway. A la larga sale más barato un Mac mini M1 de segunda mano.
 a4294b66	Tu equipo está como estaba: la app no cambió nada.
 103e7e97	macOS no se puede instalar en este equipo
 aa4d75de	Es posible, pero a mano y no con esta app
@@ -1064,6 +1049,8 @@ a110d5a4	El brillo espera al controlador gráfico
 96c64e46	La reparación añade SSDT-PNLF y WhateverGreen.
 b641b7b6	Las teclas de brillo necesitan ayuda
 af249ee5	Omítelo si tus teclas de brillo funcionan. Si no, BrightnessKeys lo arregla en la mayoría de los portátiles.
+6c7d536a	El sonido va a otro dispositivo
+642d1d80	Ahora mismo el sonido va a {1}, no a los altavoces. HackFix lo devuelve.
 980acc3b	Audio integrado detectado
 2f5808f3	Si el sonido desaparece después de usar Windows, apaga Windows con Mayús pulsada y luego arranca macOS.
 8a922e0d	macOS 26 ya no incluye el controlador de audio
@@ -1151,6 +1138,79 @@ a2b327d5	El almacenamiento está en modo RAID o VMD
 2f7d1b62	Opcional: NVMeFix reduce el calor y el consumo.
 187f0bbb	El lector de tarjetas no tiene controlador
 5aea9483	Si usas tarjetas SD, la reparación añade el controlador de Realtek.
+751a484a	Devolver el sonido a los altavoces
+044163c0	Un breve reposo, para que el chip de audio empiece de cero
+c6fd4494	Guarda antes tu trabajo. El equipo entra en reposo durante medio minuto más o menos y despierta solo. Si no lo hace, pulsa una vez el botón de encendido.
+14d400f3	Encender el amplificador de los altavoces en cada arranque y al despertar (HP)
+8f893b3e	El firmware de este equipo no es del tipo con el que funciona este arreglo
+4f2f50f0	Cambiar el nombre {1} por {2}
+e988c09a	Este arreglo es solo para portátiles Dell
+244f1e39	Actualiza la BIOS a la última versión, carga sus ajustes predeterminados y repite el paso de la BIOS. Si no basta, crea la EFI para una versión anterior de macOS en «Para expertos».
+3916e68b	Apaga, desconecta el cargador, mantén pulsado el botón de encendido 15 segundos y arranca macOS directamente, sin pasar por Windows. Si no basta, el audio por USB o Bluetooth funciona al momento sin controlador.
+9fe82572	Windows arranca directamente, o el equipo no ve la memoria USB
+c4a73d7b	Apaga del todo (mantén pulsada Mayús mientras eliges Apagar) y luego enciende el equipo pulsando repetidamente la tecla del menú de arranque.
+e4d0a22f	Elige la unidad marcada como UEFI.
+991856e7	¿No aparece? Prueba otro puerto USB del propio equipo, no un concentrador, y comprueba que Secure Boot esté desactivado en la BIOS.
+5d73ab84	Esto viene de los ajustes de la BIOS, no del EFI. Vuelve al paso de la BIOS y revísalo línea por línea.
+289e9413	El menú aparece, pero falta macOS o el disco
+2bf8a272	Pulsa la barra espaciadora en el menú; algunas entradas están ocultas.
+fda6a38c	Arranca desde la memoria USB. Si macOS aparece con ella pero no sin ella, pulsa «Mover al disco» en la edición para Mac.
+8f4bf1e3	Se detiene en mucho texto o en el logo de Apple
+2c40393e	Espera primero 10 minutos. Las pausas largas son normales, sobre todo la primera vez.
+161f67ca	Ninguno de estos
+395dc357	La pantalla se pone negra y sigue negra
+141d21a1	Con un monitor externo, prueba otro cable o puerto (mejor DisplayPort que HDMI).
+e55ebadc	En un portátil, sube el brillo y mira de cerca: la imagen puede estar ahí, pero muy oscura.
+a73a7484	Dice que este Mac no es compatible
+be62c384	Crea una EFI nueva en la edición para Windows: elige un modelo de Mac compatible con tu versión de macOS.
+86f8a160	Una señal de prohibido 🚫
+e7b2b650	Cambia la memoria a otro puerto USB. Los USB 2.0 (los negros) son los que mejor funcionan.
+6244eca3	Durante la instalación el equipo se reinicia 3 o 4 veces, y es normal. Arranca cada vez desde la memoria USB y elige macOS Installer.
+6e4217a1	Windows arranca directamente y macOS ha desaparecido
+f049de85	Esto pasa después de actualizaciones de Windows; macOS sigue ahí. HackFix vuelve a poner OpenCore el primero en la lista de arranque de la BIOS.
+76c4cef3	Si BitLocker está activado, guarda antes su clave de recuperación.
+a155eeae	Entra en la BIOS y pon OpenCore por encima de Windows Boot Manager. Si OpenCore no está en la lista, arranca desde la memoria USB y pulsa «Mover al disco» en la edición para Mac.
+31ad83f1	El instalador no ve el disco
+6f5c2b19	En Utilidad de Discos elige Visualización > Mostrar todos los dispositivos.
+eb4955a3	En la BIOS el modo del disco debe ser AHCI, no RAID, VMD ni Optane.
+e9b3ed4d	Los Samsung PM981 y PM991 y el Micron 2200S no funcionan con macOS. Cualquier otro SSD, SATA o NVMe, lo resuelve.
+8af1caeb	El instalador dice que no hay conexión
+e91a5394	El Wi-Fi no funciona durante la instalación. Usa un cable de red, o un iPhone con cable USB y Compartir internet activado.
+179cdc05	Si estás conectado y sigue apareciendo, la hora está mal. Abre Terminal en el menú Utilidades y escribe: sntp -sS time.apple.com
+9cd20b8d	Si la propia tarjeta de red no funciona, un adaptador USB Ethernet (AX88179 o RTL8153) no necesita controlador.
+41817b12	El sonido funcionaba y dejó de hacerlo
+c421d7b9	Comprueba que el sonido no esté silenciado y desconecta auriculares y monitores externos.
+0c08def0	No hay sonido
+52f1aae9	Abre Ajustes del Sistema > Sonido y comprueba que estén elegidos los altavoces y que no estén en silencio.
+0ea777c5	El micrófono o la toma de auriculares no funciona
+a072b8ea	Los micrófonos de los portátiles recientes no suelen tener controlador en macOS. Un micrófono USB o unos auriculares Bluetooth lo resuelven.
+c3df7dd1	El brillo no cambia
+dd85314c	La app gratuita BetterDisplay oscurece la pantalla sin controlador: github.com/waydabber/BetterDisplay
+90a2b826	Un monitor externo se queda en negro o sin sonido
+26c82d86	Conecta el monitor con el equipo encendido y prueba todas las salidas y otro cable.
+42d03f8e	Lo más probable es que esta salida esté conectada a una tarjeta sin controlador. Un adaptador USB de tipo DisplayLink hace funcionar un monitor sin la tarjeta gráfica, junto con la app gratuita DisplayLink Manager.
+c51640bd	El teclado o el touchpad no funciona
+44196e34	Conecta un teclado y un ratón USB para seguir hasta que esto se resuelva.
+22b51851	Un teclado y un ratón USB o Bluetooth funcionan siempre sin controlador.
+d953d158	Se despierta justo después de entrar en reposo
+e26b19d8	Nunca entra en reposo, o sigue caliente en reposo
+b98a8642	Cierra tus apps, desconecta todo lo USB y elige Reposo en el menú Apple. Si ahora entra en reposo, la causa es una app o un dispositivo USB.
+b7b2d65d	Se reinicia o se apaga durante el reposo
+17075752	La pantalla se queda negra después del reposo
+74df5a38	Todo va lento y nada es transparente
+4c997c4d	Significa que el controlador gráfico no está en marcha. Ten a mano la memoria USB de arranque: si la pantalla se queda negra tras una prueba, arranca desde ella y pulsa «Deshacer el último cambio».
+0e2b300b	La tarjeta gráfica no tiene controlador en esta versión de macOS. Abre la edición para Windows: te dice qué versión tiene uno para tu tarjeta y la prepara.
+250c494f	El cable de red no funciona
+6cbda02b	El Wi-Fi no funciona
+3fa93de0	Con tarjetas Intel, abre la app HeliPort; muestra las redes.
+93be547d	Una tarjeta que no es Intel ni Broadcom no tiene controlador. Usa una Intel, un cable o la conexión de un teléfono por USB.
+0005089c	El Bluetooth no funciona
+a2cad501	Apaga, desenchufa la corriente un minuto y vuelve a encender. Si sigue fallando, seguramente la tarjeta no tiene controlador, y un adaptador Bluetooth USB barato lo resuelve.
+52a8f0cb	Un puerto USB no funciona
+e44a18c7	Conecta un hub USB con alimentación propia a un puerto que funcione y tendrás todos los puertos que necesites.
+22e59fea	La App Store o iMessage no deja iniciar sesión
+575fe895	Inicia sesión primero en account.apple.com con un navegador y vuelve a intentarlo en Ajustes del Sistema. Si sigue fallando, la causa suele ser el número de serie de la EFI.
+a49b0fe8	Esto mantiene despierto el equipo ahora mismo, así que ciérralo: {1}
 961ee367	La memoria USB debe ser FAT32. Formatéala antes con el botón que tiene al lado.
 7639ff59	No hay espacio libre suficiente en la memoria USB: hacen falta {1} MB
 8a85e4f8	Copiando archivos a la memoria USB
@@ -1163,6 +1223,8 @@ ecc62f11	La memoria USB es demasiado pequeña. Usa una de 4 GB o más.
 9ecd77cc	Crea primero el EFI
 f7ef00d6	La descarga se detuvo por la conexión. Compruébala e inténtalo de nuevo. ({1})
 2219bd71	macOS {1} en {2}
+59ce0715	OpenCore es el primero en la lista de arranque
+9dbf31c2	OpenCore no está en el disco de este equipo. Arranca desde la memoria USB y pulsa «Mover al disco» en la edición para Mac.
 64a1c9ce	Activa el texto de arranque con esta reparación y fotografía las últimas líneas antes de que se detenga.
 4868b919	Busca aquí una palabra de la última línea, como EXITBS, PCI o Waiting for root device.
 0f5cddff	¿El equipo no arranca? Conecta su disco o su USB de arranque a un Mac que funcione y abre aquí ese EFI.
@@ -1269,7 +1331,7 @@ f52376a0	Suelen ser los relojes de los núcleos del procesador. Habitual en AMD,
 99e8b98a	El sonido chasquea o se corta
 66c0abf6	Conecta un teclado USB y aplica la reparación.
 827ad4a7	El teclado del portátil no escribe
-09837359	Algunos Dell nunca envían la señal de soltar la tecla. La guía tiene el archivo SSDT-KEY-DELL-WN09 para eso.
+bd9cd91d	Algunos Dell nunca avisan de que se ha soltado una tecla. HackFix activa el modo Dell del controlador del teclado.
 e888ca0c	Una tecla se repite sola (Dell)
 66344fc1	Teclas de brillo: BrightnessKeys.
 f2dbc074	Para usar F1 a F12 sin Fn, aplica la segunda reparación y cierra la sesión.
@@ -1287,8 +1349,11 @@ ee5003da	El touchpad de un ThinkPad o Synaptics va mal o no tiene gestos
 30e4802c	Un touchpad moderno no funciona en absoluto
 87e68ce9	La reparación lo hace funcionar como en Windows cuando cierres la sesión.
 d1fb236f	El desplazamiento va al revés
+d86f57cc	Una cámara USB no necesita controlador. Desde macOS 13, un iPhone conectado por cable también sirve de cámara si usa la misma cuenta de Apple.
+8a53b276	La cámara no funciona
 597eb63c	El desbloqueo facial de Windows Hello no tiene solución en macOS.
 0dcc07c9	Los lectores de huellas no tienen controlador, salvo Goodix 27C6:533C con un proyecto experimental.
+627045eb	macOS funciona con normalidad con tu contraseña. Para que la pida menos veces, elige un tiempo más largo en Ajustes del Sistema > Pantalla de bloqueo.
 e8eddd86	Desbloqueo por huella o cara
 8c0ddfee	La reparación cubre la mayoría de los portátiles. Los antiguos necesitan un parche de batería DSDT de la guía.
 26bf23f7	Falta la batería o su nivel nunca cambia
@@ -1300,7 +1365,7 @@ cc74262a	La batería dura poco o el equipo se calienta
 7936fa02	El procesador se queda a una sola velocidad
 52a91247	La reparación elige el correcto: Intel, Dell o AMD.
 1d10a2c8	Las apps de temperatura y ventiladores no muestran nada
-2559a45a	La causa habitual es que el USB sigue encendido. Se arregla con el SSDT FixShutdown, editado con el nombre de tu controlador USB.
+dd246650	Lo habitual es que el USB siga con corriente después de apagar. HackFix hace que macOS lo apague.
 cabf703f	En ASUS y otras placas, prueba a activar ErP o a desactivar el encendido por USB en la BIOS.
 b5dfd700	El equipo se reinicia en vez de apagarse
 9162e604	La primera reparación funciona si el firmware tiene GPRW o UPRW; HackFix lo comprueba por ti.
@@ -1318,6 +1383,7 @@ ba823223	La interfaz en0 debe ser integrada. La primera reparación lo hace.
 ebd0c30f	Si la numeración está mal (no hay en0), restablece las interfaces y reinicia. Se borran los ajustes guardados de Wi-Fi y VPN.
 5bf31f0c	El número de serie tiene que ser solo tuyo, nunca de otra persona.
 7dc8b1d2	La App Store, iMessage o FaceTime no deja iniciar sesión
+f3d51c09	Lo que funciona en cualquier equipo: la app gratuita LocalSend (localsend.org). Envía archivos entre Mac, iPhone, Android y Windows en la misma red.
 4e6cc7c9	Las tarjetas Intel con itlwm no los admiten. ForbiddenItlwm añade AirDrop de forma experimental, y su autor avisa de que puede impedir que el equipo arranque, así que ten listo un USB de arranque.
 ea73895f	Las tarjetas Broadcom fueron la opción fiable hasta macOS 13. Desde macOS 14 necesitan SimpleBCM u OpenCore Legacy Patcher.
 0ed7939d	AirDrop y Handoff no funcionan
@@ -1345,6 +1411,7 @@ adaed82a	El iPhone o iPad carga despacio, o los dispositivos USB se desconectan
 4d95c70d	RTS5228 y RTS5261 aún no son compatibles.
 64d53a30	El lector de tarjetas de memoria no funciona
 47344809	Conéctalo antes de arrancar. Conectarlo en caliente necesita un SSDT escrito para tu equipo exacto.
+29d6c796	Un hub USB-C normal se puede conectar en cualquier momento y hace casi todo lo que hace una base Thunderbolt.
 aa4d1c7e	Thunderbolt o una base no se reconoce con el equipo en marcha
 3d663a51	Problemas conocidos: Samsung PM981 y PM991, Micron 2200S, Intel 600p, SK hynix PC711 antes de macOS 26, e Intel Optane.
 21f5b914	NVMeFix ayuda a veces; la solución definitiva es cambiar la unidad.
@@ -1357,6 +1424,7 @@ a40396d0	Es solo estético; la reparación muestra el nombre real.
 cd939531	No aparecen las actualizaciones de macOS
 ead71bc9	Docker, Parallels y VMware necesitan un procesador Intel. VirtualBox 6 funciona en sistemas antiguos.
 4a6eda55	Para algunas apps de Adobe hay trucos de la comunidad en la guía.
+c50b0244	Si necesitas Docker o una máquina virtual, úsalos desde Windows en el mismo equipo.
 98916c89	Las apps se cierran en un procesador AMD
 46f47478	Los modelos antiguos necesitan FeatureUnlock, y una tarjeta Wi-Fi compatible con AirDrop.
 b6440d3e	Falta Sidecar o AirPlay al Mac

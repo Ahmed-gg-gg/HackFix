@@ -39,10 +39,10 @@ footer{color:var(--mute);font-size:14px;margin-top:40px;max-width:72ch}
   <div id="step" tabindex="-1"></div>
   <div id="stuck" hidden>
    <section id="help"></section>
+   <section id="guide"><h3 id="symH"></h3><p id="symP"></p><input type="search" id="q" autocomplete="off"><div class="row cats" id="cats"></div><div id="sym"></div></section>
    <section id="ai"></section>
   </div>
   <div id="tools" hidden>
-   <section id="guide"><h3 id="symH"></h3><p id="symP"></p><input type="search" id="q" autocomplete="off"><div class="row cats" id="cats"></div><div id="sym"></div></section>
    <button id="go" hidden></button>
    <section class="efi" id="efi" hidden></section>
   </div>
@@ -75,7 +75,6 @@ Object.assign(S,{
  key1:['زرار الـ BIOS','BIOS key'],key2:['زرار قايمة الإقلاع','Boot menu key'],next:['التالي','Next'],
  efi:['عدّل الـ EFI اللي على الفلاشة','Change the EFI on the drive'],efiT:['التعديل بيتكتب على الفلاشة على طول، ومعاه نسخة احتياطية محفوظة على جهازك.','Changes are written straight to the drive, with a backup kept on this PC.'],other:['وصّل الفلاشة اللي عليها الـ EFI ودوس «افتح الـ EFI».','Connect the drive that holds the EFI and press Open EFI.'],none:['مفيش فلاشة عليها OpenCore','No drive with OpenCore found'],booted:['',''],
  differ:['الـ EFI ده معمول لجهاز تاني. الإصلاحات اللي بتعتمد على نوع الجهاز مش هتنفع له من هنا.','This EFI was built for another machine. Fixes that depend on the hardware will not suit it from here.'],
- symP:['اكتب كلمة من آخر كلام ظهر على الشاشة، أو اللي بيحصل.','Type a word from the last text on the screen, or what happens.'],
 });
 let at=+(sessionStorage.at||0),C={macos:'',options:{}},V=null,U=null,stick='',look=0;const seen=new Set();
 const cur=()=>D.versions.find(v=>v.id===C.macos),secs=id=>V.guide.find(s=>s.id===id);
@@ -111,9 +110,9 @@ function draw(){$('#quit').textContent=t('quit');
  seen.add(at);const w=J?.kind==='write'&&J.result,n=Math.max(...[...seen].filter(x=>x<8));
  $('#steps').innerHTML=tl('st').map((s,i)=>`<li><button data-go="${i}" ${at===i?'aria-current="step"':''} class="${(i===2?w:i<n)&&at!==i?'did':''}" ${!D.best&&i?'disabled':''}><i>${i+1}</i>${s}</button></li>`).join('')+`<li><button class="stuck" data-go="9" ${at===9?'aria-current="step"':''}><i>?</i>${t('stuck')}</button></li>`+(D.best?`<li><button data-go="8" ${at===8?'aria-current="step"':''}><i>⚙</i>${t('pro')}</button></li>`:'');
  $('#stuck').hidden=at!==9;$('#tools').hidden=at!==8;
- if(at===9){$('#step').innerHTML=`<h2>${t('stuck')}</h2>${D.best?`<p>${t('stuckT')}</p>`:''}`;$('#help').hidden=!D.best;helpDraw();aiDraw()}
+ if(at===9){$('#step').innerHTML=`<h2>${t('stuck')}</h2>${D.best?`<p>${t('stuckT')}</p>`:''}`;$('#help').hidden=$('#guide').hidden=!D.best;if(D.best)guide();helpDraw();aiDraw()}
  else if(!V&&at)$('#step').innerHTML=`<p>${t('busy')}</p>`;
- else if(at===8){$('#step').innerHTML=expert();guide();efi();if(O?.record&&O.record.machine!==D.machine)$('#efi').insertAdjacentHTML('afterbegin',`<p class="warn">${t('differ')}</p>`)}
+ else if(at===8){$('#step').innerHTML=expert();efi();if(O?.record&&O.record.machine!==D.machine)$('#efi').insertAdjacentHTML('afterbegin',`<p class="warn">${t('differ')}</p>`)}
  else $('#step').innerHTML=views[at]()}
 async function go(i){at=i;sessionStorage.at=i;if(i===2||i===8)await usb();if(i>=8)({parts:P,backups:B}=await api('efi'));draw();scrollTo(0,0);$('#step').focus({preventScroll:true});spy()}
 async function usb(){U=(await api('pc/usb',{})).sticks;const good=U.filter(fat);if(!good.some(s=>s.id===stick))stick=good.length===1?good[0].id:''}

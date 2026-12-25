@@ -63,6 +63,7 @@ type Facts struct {
 	Accel, Backlight, PNLF, USBX                          bool
 	Codecs                                                []uint32
 	AppleHDA, BuiltinOut, BuiltinIn                       bool
+	OutTo                                                 string // where sound goes, if not to the built-in speakers
 	Battery, Camera                                       bool
 	BatCycles, BatHealth                                  int
 	BTOn                                                  bool
@@ -408,6 +409,9 @@ func scan(r Runner) *Facts {
 		json.Unmarshal([]byte(r.Out("audio", "system_profiler", "-json", "SPAudioDataType")), &d)
 		for _, a := range d.SPAudioDataType {
 			for _, i := range a.Items {
+				if i["coreaudio_default_audio_output_device"] == "spaudio_yes" && i["coreaudio_device_transport"] != "coreaudio_device_type_builtin" {
+					f.OutTo, _ = i["_name"].(string)
+				}
 				if i["coreaudio_device_transport"] == "coreaudio_device_type_builtin" {
 					if _, ok := i["coreaudio_device_output"]; ok {
 						f.BuiltinOut = true

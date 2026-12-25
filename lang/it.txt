@@ -20,13 +20,13 @@ a92f0449	Funziona
 7d9ff1cb	Note e opzioni
 3dc9f569	Sperimentale
 0d8bb923	Non è in elenco? Cercalo
-923b8ebd	Scrivi cosa succede, una parola del messaggio di errore, oppure scegli una categoria.
+9a8fe4a4	Qui ci sono {1} problemi, ognuno con una soluzione o un'alternativa. Scrivi cosa succede, una parola dell'ultimo testo sullo schermo, oppure scegli una categoria.
 e3497929	Per esempio: schermo nero, EXITBS, Bluetooth
 668813fc	Nessun risultato. Prova con una parola più corta.
 15af50a0	Portatile
 9bd88f24	Fisso
 4b1f31b1	Correzioni scelte
-84bc866d	Nessuna correzione scelta finora. Sceglile dai risultati o dalla guida.
+e07277e0	Nessuna correzione scelta. Sceglile dai risultati o dall'elenco di tutte le correzioni.
 5844b1db	Rivedi le correzioni scelte ({1})
 1a1d092e	Problemi trovati in questa EFI
 13c714d4	Nessun problema trovato in questa EFI.
@@ -93,8 +93,9 @@ e117a999	Fatto. Riavvia, togli la chiavetta, apri il menu di avvio e scegli il d
 e899e0a5	Hai un vero computer Apple? Windows e Linux su di esso, e ritorno a macOS
 1758aa9f	Fatto. Le modifiche sono sulla chiavetta; prova ad avviare da lì adesso.
 8c45a486	Condizioni d'uso
+ba445cff	Informativa sulla privacy
 3b83b75b	Leggile una volta prima di iniziare. Finché non accetti, HackFix non controlla e non modifica nulla.
-b722f987	Ho letto le condizioni e le accetto
+ca30f488	Ho letto le condizioni e l'informativa sulla privacy e le accetto
 cd9fb68c	Entra in HackFix
 494f0b08	Per esperti
 b65800cf	Ogni scelta e ogni correzione una per una, per chi sa cosa sta facendo. Non ti serve per far funzionare il computer.
@@ -122,6 +123,15 @@ c1628643	Annulla l'ultima modifica
 d9d895f7	L'ultima modifica è stata annullata. Riavvia.
 aed67af2	Bene. La modifica resta.
 19766ed6	Annulla
+00a05fb4	Tutte le correzioni ({1})
+9ce2ef08	All'avvio e durante l'installazione
+80207571	Con macOS in funzione
+9683cb72	Altro su questo problema
+4a6d4a7f	Procedi
+d4fecac3	Salta questa
+2415d13d	HackFix ha provato una soluzione. Riavvia e guarda.
+c03e2316	Questa parte si fa con macOS in funzione: apri la versione per Mac di HackFix, che è sulla chiavetta USB, e premi lo stesso problema.
+34873709	La soluzione viene scritta sulla chiavetta di avvio. Avvia da lì e, se il problema è sparito, premi “Sposta sul disco” nella versione per Mac.
 26a52cb7	Passo {1} di {2}
 6bf4675e	Prova questa correzione
 5c94fc64	Elenco delle soluzioni aggiornato il {1}
@@ -224,7 +234,6 @@ db379caf	Modifica la EFI sulla chiavetta
 81f383c6	Collega la chiavetta con la EFI e premi “Apri la EFI”.
 82e0cb43	Nessuna chiavetta con OpenCore trovata
 a1e98300	Questa EFI è stata creata per un altro computer. Le correzioni che dipendono dall'hardware, da qui, non sarebbero adatte.
-45d43534	Scrivi una parola dell'ultimo testo sullo schermo, o cosa succede.
 a3e0a5dc	Il macOS più recente per questo Mac
 bf7d830b	Installato ora: macOS {1}
 a4028074	Questo Mac ha la versione più recente
@@ -318,9 +327,9 @@ bd8901cd	Programmi di altri
 2d90c27c	La garanzia del tuo computer
 0beb0d79	Cambiare le impostazioni del BIOS o il sistema può influire sulla garanzia del computer. Se per te è importante, chiedi prima al produttore.
 d2a7115d	La tua privacy
-16c64fea	Tutti i controlli avvengono sul tuo computer. Non c'è nessun account né tracciamento, e i risultati non vengono inviati a nessuno. Il programma va online per scaricare ciò che chiedi e per cercare soluzioni e versioni più recenti; quei siti vedono il tuo indirizzo IP, come per ogni download. Il messaggio per un'IA viene scritto quando lo chiedi, e a inviarlo sei tu.
+c6d74006	Tutti i controlli avvengono sul tuo computer. Non c'è nessun account né tracciamento, e i risultati non vengono inviati a nessuno. Il programma va online per scaricare ciò che chiedi e per cercare soluzioni e versioni più recenti; quei siti vedono il tuo indirizzo IP, come per ogni download. Il messaggio per un'IA viene scritto quando lo chiedi, e a inviarlo sei tu. I dettagli sono nell'informativa sulla privacy.
 269416dd	Il tuo consenso
-13ff9c2f	Premendo “Entra in HackFix” confermi di aver letto queste condizioni e di accettarle. Se non le accetti, chiudi il programma ed eliminalo. Se non hai l'età per accettarle da solo, falle leggere e accettare a un genitore o tutore. Se le condizioni cambiano, il programma te lo chiede di nuovo. Se le lingue differiscono, vale il testo inglese.
+f4031185	Premendo “Entra in HackFix” confermi di aver letto queste condizioni e l'informativa sulla privacy e di accettarle. Se non le accetti, chiudi il programma ed eliminalo. Se non hai l'età per accettarle da solo, falle leggere e accettare a un genitore o tutore. Se le condizioni cambiano, il programma te lo chiede di nuovo. Se le lingue differiscono, vale il testo inglese.
 06657cc0	Sto ancora preparando in Windows
 376b938d	Il computer non parte dalla chiavetta
 f5738538	Il menu di OpenCore manca o è incompleto
@@ -334,52 +343,6 @@ cc728431	Qualcos'altro
 179c4ba1	Riga non riconosciuta e saltata: {1}
 208efc3b	La risposta ha una parte HACKFIX, ma non contiene nessuna modifica riconosciuta.
 5523b596	Tutte le correzioni pronte per lo stop sono al loro posto. Quello che resta, di solito, sono le porte USB, che richiedono una mappa che puoi fare solo tu, una volta sola: in Windows apri lo strumento USBToolBox, collega una chiavetta a ogni porta, una dopo l'altra, e ti dà UTBMap.kext. Mettilo in EFI/OC/Kexts, apri HackFix e in “Per esperti” scegli “Registra i kext che hai aggiunto tu”. Lo strumento: github.com/USBToolBox/tool
-9fe82572	Parte subito Windows, o il computer non vede la chiavetta
-c4a73d7b	Spegni del tutto (tieni premuto Maiusc mentre scegli Arresta), poi accendi premendo più volte il tasto del menu di avvio.
-e4d0a22f	Scegli la chiavetta con la scritta UEFI.
-991856e7	Non è in elenco? Prova un'altra porta USB del computer stesso, non un hub, e controlla che Secure Boot sia disattivato nel BIOS.
-5d73ab84	Dipende dalle impostazioni del BIOS, non dalla EFI. Torna al passo del BIOS e controllalo riga per riga.
-289e9413	Il menu appare, ma manca macOS o il disco
-2bf8a272	Premi Spazio nel menu; alcune voci sono nascoste.
-8f4bf1e3	Si ferma su molto testo o sul logo Apple
-2c40393e	Aspetta prima 10 minuti. Le pause lunghe sono normali, soprattutto la prima volta.
-161f67ca	Nessuno di questi
-395dc357	Lo schermo diventa nero e resta nero
-141d21a1	Con un monitor esterno, prova un altro cavo o un'altra porta (DisplayPort invece di HDMI).
-e55ebadc	Su un portatile, alza la luminosità e guarda bene: l'immagine potrebbe esserci, ma molto scura.
-86f8a160	Un segnale di divieto 🚫
-e7b2b650	Sposta la chiavetta su un'altra porta USB. Le migliori sono le USB 2.0 (quelle nere).
-6244eca3	Durante l'installazione il computer si riavvia 3 o 4 volte, ed è normale. Ogni volta parti dalla chiavetta e scegli macOS Installer.
-31ad83f1	L'installer non vede il disco
-6f5c2b19	In Utility Disco scegli “Vista > Mostra tutti i dispositivi”.
-eb4955a3	Nel BIOS la modalità del disco deve essere AHCI, non RAID, VMD o Optane.
-8af1caeb	L'installer dice che non c'è connessione
-e91a5394	Durante l'installazione il Wi-Fi non funziona. Usa un cavo di rete, o un iPhone collegato via USB con l'hotspot personale attivo.
-179cdc05	Se sei connesso e lo dice lo stesso, l'orologio è sbagliato. Apri Terminale dal menu “Utility” e scrivi: sntp -sS time.apple.com
-9cd20b8d	Se non funziona proprio la scheda di rete, un adattatore USB Ethernet (AX88179 o RTL8153) non richiede driver.
-0c08def0	Nessun suono
-52f1aae9	Apri “Impostazioni di Sistema > Suono” e controlla che gli altoparlanti siano scelti e non disattivati.
-aa402617	Per ora il tuo chip audio non ha un driver funzionante. L'audio USB e Bluetooth funziona subito, senza driver.
-0ea777c5	Il microfono o la presa cuffie non funziona
-a072b8ea	I microfoni dei portatili recenti di solito non hanno un driver per macOS. Un microfono USB o delle cuffie Bluetooth risolvono.
-c3df7dd1	La luminosità non cambia
-c51640bd	La tastiera o il trackpad non funziona
-44196e34	Collega una tastiera e un mouse USB per andare avanti finché non è risolto.
-d953d158	Si risveglia subito dopo lo stop
-e26b19d8	Non va mai in stop, o resta caldo durante lo stop
-b98a8642	Chiudi le app, scollega tutto dall'USB e scegli “Stop” dal menu Apple. Se ora va in stop, la causa è un'app o un dispositivo USB.
-b7b2d65d	Si riavvia o si spegne durante lo stop
-17075752	Dopo lo stop lo schermo resta nero
-74df5a38	È tutto lento e non c'è trasparenza
-4c997c4d	Vuol dire che il driver grafico non è in funzione. Tieni a portata di mano la chiavetta di avvio: se dopo un tentativo lo schermo diventa nero, parti da lì e premi “Annulla l'ultima modifica”.
-6cbda02b	Il Wi-Fi non funziona
-3fa93de0	Con le schede Intel, apri l'app HeliPort: è lei a mostrare le reti.
-93be547d	Una scheda che non è né Intel né Broadcom non ha driver. Usa una scheda Intel, un cavo o la connessione del telefono via USB.
-0005089c	Il Bluetooth non funziona
-a2cad501	Spegni, stacca la corrente per un minuto e riaccendi. Se non va ancora, probabilmente la scheda non ha driver, e un adattatore Bluetooth USB economico risolve.
-52a8f0cb	Una porta USB non funziona
-22e59fea	App Store o iMessage non fa accedere
-a49b0fe8	Questi tengono sveglio il computer adesso, chiudili: {1}
 42aaa10b	Collega la chiavetta di avvio a questo computer e riprova.
 d52c3455	È collegata più di una chiavetta con OpenCore. Lascia solo quella di avvio.
 1cc48a6b	Non è chiaro da quale partizione EFI sia partito il computer. Aprila tu in “Per esperti”.
@@ -537,6 +500,9 @@ fb8c2e93	Sincronizza gli orologi della CPU
 d0d32b5f	Gestione energetica delle CPU Intel
 ba5ab00f	Attiva la NVRAM sulle schede madri Intel serie 300
 931df092	Impedisci al BIOS di azzerarsi
+a9bba0c7	Togliere corrente all'USB allo spegnimento
+496e1123	Modalità tastiera per Dell
+275655b9	Registra OpenCore nell'elenco di avvio del BIOS
 21e782e2	Ferma i kernel panic durante lo stop o lo spegnimento
 74749c21	Disattiva i kext in conflitto
 43cdcfde	Mostra tutti i dischi nel menu di avvio
@@ -864,7 +830,6 @@ d8128693	Impostazione dello schermo Intel
 1c052a69	Lascialo attivo se non sei riuscito a cambiare DVMT Pre-Allocated. Se nel BIOS hai messo 96 MB o più, disattivalo.
 7df9391a	Lo schermo del portatile si spegne quando subentra macOS (Intel 11ª gen)
 dc0a18eb	Provalo solo se lo schermo si spegne dopo il testo di avvio.
-275655b9	Registra OpenCore nell'elenco di avvio del BIOS
 3c4b06b4	Utile quando la EFI è sul disco interno: OpenCore resta primo anche se Windows cambia l'ordine. Su una chiavetta lascialo disattivato.
 120a8dde	Mostra le voci aggiuntive nel menu di scelta
 9747d572	Come Recovery e l'azzeramento della NVRAM. Se è disattivato, premi Spazio per vederle.
@@ -952,6 +917,25 @@ b5c1fa28	È l'unica versione che il driver grafico supporta.
 bb61d756	Il macOS più recente che funziona su Intel e AMD, e supporta le parti essenziali di questo computer.
 d049a988	L'ultima versione che il tuo processore regge, perché le successive richiedono AVX2.
 932e4fb5	L'ultima versione con un driver per la tua grafica.
+9e90b1ac	In breve
+61499dbb	HackFix non raccoglie nulla su di te. Non ha account, pubblicità, tracciamento né un server proprio. Quello che scopre sul tuo computer resta sul tuo computer, e nulla viene venduto o ceduto.
+9893635c	Cosa legge sul tuo computer
+9345f2ee	Per trovare le impostazioni giuste legge l'elenco dei componenti, le tabelle del firmware, i dischi e le loro partizioni, i driver in uso e alcune impostazioni di sistema; su macOS anche i rapporti sui blocchi del sistema e i nomi delle macchine virtuali. Non apre documenti, foto, messaggi, password né il browser.
+d959459c	Cosa conserva
+be9e2f66	Sul tuo computer conserva la lingua, la data in cui hai accettato le condizioni, le tue scelte, le soluzioni provate, i file scaricati e i backup dei file di avvio. Un backup contiene il numero di serie presente nella tua EFI. Sulla chiavetta USB scrive i file di avvio, una guida e una descrizione dei tuoi componenti per il messaggio all'IA.
+74192064	Cosa passa da internet
+3163cfab	Quando HackFix ha bisogno di un file, o cerca soluzioni e versioni più recenti, lo chiede a GitHub, Apple o Ubuntu. Come per ogni download, quel sito vede il tuo indirizzo IP e l'ora. Non parte nulla su di te o sul tuo computer, tranne il numero di un modello di Mac, con cui il server di Apple sceglie il macOS giusto.
+fba64a3f	Il messaggio per un'IA
+9f9baa2b	Viene scritto solo quando lo chiedi. Contiene i tuoi componenti, le soluzioni provate e ciò che hai scritto tu, ma nessun numero di serie e non il tuo nome. Sei tu a copiarlo e a inviarlo, e da quel momento valgono le regole del servizio a cui lo mandi.
+912a8a46	Se segnali un problema su GitHub
+04b60a70	Quello che scrivi lì è pubblico e segue l'informativa sulla privacy di GitHub. Non caricare la tua cartella EFI né un backup, perché contengono un numero di serie.
+4ea8f5a3	I programmi che HackFix scarica o apre, come macOS, Boot Camp, HeliPort e Asahi Linux, hanno le proprie informative sulla privacy.
+d470ec38	Come eliminare tutto
+8e6df180	Elimina il programma e la sua cartella: %LocalAppData%\HackFix su Windows, ~/Library/Application Support/HackFix su macOS. Se prima premi “Annulla la modifica” per ogni modifica del sistema, non ne resta nulla. Non esiste nessun'altra copia.
+d349fdb1	I tuoi diritti e le tue domande
+bbb03358	A chi realizza HackFix non arriva alcun dato personale, né tuo né di bambini o di chiunque altro, quindi non ha nulla da consultare, correggere o cancellare. Tutto è nelle tue mani, sul tuo computer. Puoi fare domande sulla pagina del progetto su GitHub.
+ba3fefca	Se questa informativa cambia
+e46e5865	Se cambia in modo importante, il programma la mostra e te lo chiede di nuovo prima di continuare. Se le lingue differiscono, vale il testo inglese.
 adfa5f87	Il server di Apple ha risposto con il codice {1}. Riprova tra un po'.
 43e122c4	Una parte del download di macOS è danneggiata. Scaricalo di nuovo.
 826c2a39	Il download di macOS è più grande del dovuto. Scaricalo di nuovo.
@@ -968,6 +952,7 @@ dffd56b2	Versione consigliata: {1}.
 ed41e14e	Installalo su un altro disco o accanto a Windows, e non contarci per lavori importanti.
 17f6ee60	Scheda: {1} ({2})
 82123609	Per macOS su un portatile, cerca un processore Intel dalla 6ª alla 10ª generazione con la grafica integrata.
+7ad708b6	Se ti servono subito app per Mac su questo computer, noleggia un vero Mac e usalo via internet, per esempio da MacinCloud o Scaleway. Alla lunga conviene di più un Mac mini M1 usato.
 a4294b66	Il tuo computer è com'era: l'app non ha cambiato nulla.
 103e7e97	macOS non si può installare su questo computer
 aa4d75de	Possibile, ma a mano e non con questa app
@@ -1064,6 +1049,8 @@ a110d5a4	La luminosità aspetta il driver grafico
 96c64e46	Questa correzione aggiunge SSDT-PNLF e WhateverGreen.
 b641b7b6	I tasti della luminosità hanno bisogno di un aiuto
 af249ee5	Salta se i tasti della luminosità funzionano. Altrimenti BrightnessKeys risolve su quasi tutti i portatili.
+6c7d536a	L'audio va a un altro dispositivo
+642d1d80	In questo momento l'audio va a {1}, non agli altoparlanti. HackFix lo riporta indietro.
 980acc3b	Audio integrato rilevato
 2f5808f3	Se il suono sparisce dopo aver usato Windows, spegni Windows tenendo premuto Maiusc, poi avvia macOS.
 8a922e0d	macOS 26 non include più il driver audio
@@ -1151,6 +1138,79 @@ a2b327d5	L'archiviazione è in modalità RAID o VMD
 2f7d1b62	Facoltativo: NVMeFix riduce calore e consumi.
 187f0bbb	Il lettore di schede non ha un driver
 5aea9483	Se usi schede SD, questa correzione aggiunge il driver Realtek.
+751a484a	Riportare l'audio sugli altoparlanti
+044163c0	Un breve stop, così il chip audio riparte da zero
+c6fd4494	Prima salva il tuo lavoro. Il computer va in stop per circa mezzo minuto e si riattiva da solo. Se non lo fa, premi una volta il pulsante di accensione.
+14d400f3	Accendere l'amplificatore degli altoparlanti a ogni avvio e risveglio (HP)
+8f893b3e	Il firmware di questo computer non è del tipo con cui funziona questa correzione
+4f2f50f0	Rinominare {1} in {2}
+e988c09a	Questa correzione è solo per portatili Dell
+244f1e39	Aggiorna il BIOS all'ultima versione, carica le impostazioni predefinite e ripeti il passaggio del BIOS. Se non basta, crea la EFI per una versione più vecchia di macOS in “Per esperti”.
+3916e68b	Spegni, stacca il caricatore, tieni premuto il pulsante di accensione per 15 secondi, poi avvia direttamente macOS senza passare da Windows. Se non basta, l'audio USB o Bluetooth funziona subito senza driver.
+9fe82572	Parte subito Windows, o il computer non vede la chiavetta
+c4a73d7b	Spegni del tutto (tieni premuto Maiusc mentre scegli Arresta), poi accendi premendo più volte il tasto del menu di avvio.
+e4d0a22f	Scegli la chiavetta con la scritta UEFI.
+991856e7	Non è in elenco? Prova un'altra porta USB del computer stesso, non un hub, e controlla che Secure Boot sia disattivato nel BIOS.
+5d73ab84	Dipende dalle impostazioni del BIOS, non dalla EFI. Torna al passo del BIOS e controllalo riga per riga.
+289e9413	Il menu appare, ma manca macOS o il disco
+2bf8a272	Premi Spazio nel menu; alcune voci sono nascoste.
+fda6a38c	Avvia dalla chiavetta USB. Se macOS compare con la chiavetta ma non senza, premi “Sposta sul disco” nella versione per Mac.
+8f4bf1e3	Si ferma su molto testo o sul logo Apple
+2c40393e	Aspetta prima 10 minuti. Le pause lunghe sono normali, soprattutto la prima volta.
+161f67ca	Nessuno di questi
+395dc357	Lo schermo diventa nero e resta nero
+141d21a1	Con un monitor esterno, prova un altro cavo o un'altra porta (DisplayPort invece di HDMI).
+e55ebadc	Su un portatile, alza la luminosità e guarda bene: l'immagine potrebbe esserci, ma molto scura.
+a73a7484	Dice che questo Mac non è supportato
+be62c384	Crea una nuova EFI nella versione per Windows: sceglie un modello di Mac supportato dalla tua versione di macOS.
+86f8a160	Un segnale di divieto 🚫
+e7b2b650	Sposta la chiavetta su un'altra porta USB. Le migliori sono le USB 2.0 (quelle nere).
+6244eca3	Durante l'installazione il computer si riavvia 3 o 4 volte, ed è normale. Ogni volta parti dalla chiavetta e scegli macOS Installer.
+6e4217a1	Windows parte subito e macOS è sparito
+f049de85	Succede dopo gli aggiornamenti di Windows; macOS è ancora lì. HackFix rimette OpenCore in cima all'elenco di avvio del BIOS.
+76c4cef3	Se BitLocker è attivo, salva prima la sua chiave di ripristino.
+a155eeae	Entra nel BIOS e sposta OpenCore sopra Windows Boot Manager. Se OpenCore non è nell'elenco, avvia dalla chiavetta USB e premi “Sposta sul disco” nella versione per Mac.
+31ad83f1	L'installer non vede il disco
+6f5c2b19	In Utility Disco scegli “Vista > Mostra tutti i dispositivi”.
+eb4955a3	Nel BIOS la modalità del disco deve essere AHCI, non RAID, VMD o Optane.
+e9b3ed4d	I Samsung PM981 e PM991 e il Micron 2200S non funzionano con macOS. Qualsiasi altro SSD, SATA o NVMe, risolve.
+8af1caeb	L'installer dice che non c'è connessione
+e91a5394	Durante l'installazione il Wi-Fi non funziona. Usa un cavo di rete, o un iPhone collegato via USB con l'hotspot personale attivo.
+179cdc05	Se sei connesso e lo dice lo stesso, l'orologio è sbagliato. Apri Terminale dal menu “Utility” e scrivi: sntp -sS time.apple.com
+9cd20b8d	Se non funziona proprio la scheda di rete, un adattatore USB Ethernet (AX88179 o RTL8153) non richiede driver.
+41817b12	L'audio funzionava, poi si è fermato
+c421d7b9	Controlla che l'audio non sia disattivato e scollega cuffie e monitor esterni.
+0c08def0	Nessun suono
+52f1aae9	Apri “Impostazioni di Sistema > Suono” e controlla che gli altoparlanti siano scelti e non disattivati.
+0ea777c5	Il microfono o la presa cuffie non funziona
+a072b8ea	I microfoni dei portatili recenti di solito non hanno un driver per macOS. Un microfono USB o delle cuffie Bluetooth risolvono.
+c3df7dd1	La luminosità non cambia
+dd85314c	L'app gratuita BetterDisplay scurisce lo schermo senza driver: github.com/waydabber/BetterDisplay
+90a2b826	Un monitor esterno resta nero o senza audio
+26c82d86	Collega il monitor a computer acceso e prova ogni uscita e un altro cavo.
+42d03f8e	Molto probabilmente questa uscita è collegata a una scheda senza driver. Un adattatore USB di tipo DisplayLink fa funzionare un monitor senza la scheda grafica, insieme all'app gratuita DisplayLink Manager.
+c51640bd	La tastiera o il trackpad non funziona
+44196e34	Collega una tastiera e un mouse USB per andare avanti finché non è risolto.
+22b51851	Tastiera e mouse USB o Bluetooth funzionano sempre senza driver.
+d953d158	Si risveglia subito dopo lo stop
+e26b19d8	Non va mai in stop, o resta caldo durante lo stop
+b98a8642	Chiudi le app, scollega tutto dall'USB e scegli “Stop” dal menu Apple. Se ora va in stop, la causa è un'app o un dispositivo USB.
+b7b2d65d	Si riavvia o si spegne durante lo stop
+17075752	Dopo lo stop lo schermo resta nero
+74df5a38	È tutto lento e non c'è trasparenza
+4c997c4d	Vuol dire che il driver grafico non è in funzione. Tieni a portata di mano la chiavetta di avvio: se dopo un tentativo lo schermo diventa nero, parti da lì e premi “Annulla l'ultima modifica”.
+0e2b300b	La scheda grafica non ha un driver in questa versione di macOS. Apri la versione per Windows: ti dice quale versione ne ha uno per la tua scheda e la prepara.
+250c494f	Il cavo di rete non funziona
+6cbda02b	Il Wi-Fi non funziona
+3fa93de0	Con le schede Intel, apri l'app HeliPort: è lei a mostrare le reti.
+93be547d	Una scheda che non è né Intel né Broadcom non ha driver. Usa una scheda Intel, un cavo o la connessione del telefono via USB.
+0005089c	Il Bluetooth non funziona
+a2cad501	Spegni, stacca la corrente per un minuto e riaccendi. Se non va ancora, probabilmente la scheda non ha driver, e un adattatore Bluetooth USB economico risolve.
+52a8f0cb	Una porta USB non funziona
+e44a18c7	Collega un hub USB con alimentatore proprio a una porta che funziona: ti dà tutte le porte che ti servono.
+22e59fea	App Store o iMessage non fa accedere
+575fe895	Accedi prima ad account.apple.com da un browser, poi riprova in Impostazioni di Sistema. Se rifiuta ancora, la causa di solito è il numero di serie nella EFI.
+a49b0fe8	Questi tengono sveglio il computer adesso, chiudili: {1}
 961ee367	La chiavetta deve essere FAT32. Formattala prima con il pulsante accanto.
 7639ff59	Spazio insufficiente sulla chiavetta: servono {1} MB
 8a85e4f8	Copia dei file sulla chiavetta
@@ -1163,6 +1223,8 @@ ecc62f11	La chiavetta è troppo piccola. Usane una da 4 GB o più.
 9ecd77cc	Crea prima la EFI
 f7ef00d6	Il download si è fermato per la connessione. Controllala e riprova. ({1})
 2219bd71	macOS {1} su {2}
+59ce0715	OpenCore è il primo nell'elenco di avvio
+9dbf31c2	OpenCore non è sul disco di questo computer. Avvia dalla chiavetta USB e premi “Sposta sul disco” nella versione per Mac.
 64a1c9ce	Attiva il testo di avvio con questa correzione e fotografa le ultime righe prima del blocco.
 4868b919	Cerca qui una parola dell'ultima riga, come EXITBS, PCI o Waiting for root device.
 0f5cddff	Il computer non si avvia? Collega il suo disco o la chiavetta di avvio a un Mac funzionante e apri qui quella EFI.
@@ -1269,7 +1331,7 @@ f52376a0	Di solito sono gli orologi dei core del processore. Frequente su AMD, X
 99e8b98a	Il suono gracchia o si interrompe
 66c0abf6	Collega una tastiera USB e applica questa correzione.
 827ad4a7	La tastiera del portatile non scrive
-09837359	Alcuni Dell non inviano mai il segnale di tasto rilasciato. Per questo la guida ha il file SSDT-KEY-DELL-WN09.
+bd9cd91d	Alcuni Dell non segnalano mai il rilascio di un tasto. HackFix attiva la modalità Dell del driver della tastiera.
 e888ca0c	Un tasto continua a ripetersi da solo (Dell)
 66344fc1	Tasti della luminosità: BrightnessKeys.
 f2dbc074	Per usare i tasti da F1 a F12 senza Fn, applica la seconda correzione ed esci dall'account.
@@ -1287,8 +1349,11 @@ ee5003da	Il trackpad ThinkPad o Synaptics va male o non ha gesti
 30e4802c	Un trackpad moderno non funziona affatto
 87e68ce9	Questa correzione lo fa funzionare come in Windows dopo che esci dall'account.
 d1fb236f	Lo scorrimento va al contrario
+d86f57cc	Una fotocamera USB non ha bisogno di driver. Da macOS 13 anche un iPhone collegato via cavo fa da fotocamera, se usa lo stesso account Apple.
+8a53b276	La fotocamera non funziona
 597eb63c	Lo sblocco con il viso di Windows Hello non ha soluzione in macOS.
 0dcc07c9	I lettori di impronte non hanno driver, tranne il Goodix 27C6:533C con un progetto sperimentale.
+627045eb	macOS funziona normalmente con la tua password. Per farla chiedere meno spesso, scegli un tempo più lungo in Impostazioni di Sistema > Schermata di blocco.
 e8eddd86	Sblocco con impronta o viso
 8c0ddfee	Questa correzione copre quasi tutti i portatili. I più vecchi richiedono una patch DSDT della batteria dalla guida.
 26bf23f7	La batteria manca o il suo livello non cambia mai
@@ -1300,7 +1365,7 @@ cc74262a	La batteria dura poco o il computer scalda
 7936fa02	Il processore resta a una sola frequenza
 52a91247	Questa correzione sceglie quella giusta: Intel, Dell o AMD.
 1d10a2c8	Le app di temperatura e ventole non mostrano nulla
-2559a45a	Di solito è l'USB che resta alimentata. Il rimedio è l'SSDT FixShutdown, adattato al nome del tuo controller USB.
+dd246650	Di solito l'USB resta alimentato dopo lo spegnimento. HackFix fa in modo che macOS lo spenga.
 cabf703f	Sulle ASUS e altre schede madri, prova ad attivare ErP o a disattivare il risveglio da USB nel BIOS.
 b5dfd700	Il computer si riavvia invece di spegnersi
 9162e604	La prima correzione funziona se il firmware ha GPRW o UPRW; HackFix lo controlla per te.
@@ -1318,6 +1383,7 @@ ba823223	L'interfaccia en0 deve essere integrata. Lo fa la prima correzione.
 ebd0c30f	Se la numerazione è sbagliata (non c'è en0), reimposta le interfacce e riavvia. Le impostazioni Wi-Fi e VPN salvate vengono cancellate.
 5bf31f0c	Il numero di serie deve essere solo tuo, mai di qualcun altro.
 7dc8b1d2	App Store, iMessage o FaceTime non fanno accedere
+f3d51c09	Quello che funziona su ogni computer: l'app gratuita LocalSend (localsend.org). Invia file tra Mac, iPhone, Android e Windows sulla stessa rete.
 4e6cc7c9	Le schede Intel con itlwm non li supportano. ForbiddenItlwm aggiunge AirDrop in modo sperimentale, e il suo autore avverte che può impedire l'avvio del computer, quindi tieni pronta una chiavetta di avvio.
 ea73895f	Fino a macOS 13 le schede Broadcom erano la risposta affidabile. Da macOS 14 richiedono SimpleBCM o OpenCore Legacy Patcher.
 0ed7939d	AirDrop e Handoff non funzionano
@@ -1345,6 +1411,7 @@ adaed82a	L'iPhone o l'iPad si carica lentamente, o i dispositivi USB si scollega
 4d95c70d	RTS5228 e RTS5261 non sono ancora supportati.
 64d53a30	Il lettore di schede di memoria non funziona
 47344809	Collegalo prima di accendere. Per collegarlo a computer acceso serve un SSDT scritto apposta per il tuo.
+29d6c796	Un normale hub USB-C si può collegare in qualsiasi momento e fa quasi tutto quello che fa un dock Thunderbolt.
 aa4d1c7e	Thunderbolt o un dock non viene riconosciuto a computer acceso
 3d663a51	Problemi noti: Samsung PM981 e PM991, Micron 2200S, Intel 600p, SK hynix PC711 prima di macOS 26, e Intel Optane.
 21f5b914	NVMeFix a volte aiuta; la risposta definitiva è sostituire il disco.
@@ -1357,6 +1424,7 @@ a40396d0	È solo estetica; questa correzione mostra il nome vero.
 cd939531	Gli aggiornamenti di macOS non appaiono
 ead71bc9	Docker, Parallels e VMware richiedono un processore Intel. VirtualBox 6 funziona sui sistemi più vecchi.
 4a6eda55	Per alcune app Adobe la guida riporta soluzioni della comunità.
+c50b0244	Se ti serve Docker o una macchina virtuale, usali da Windows sullo stesso computer.
 98916c89	Le app si chiudono da sole su un processore AMD
 46f47478	I modelli più vecchi richiedono FeatureUnlock, e una scheda Wi-Fi che supporti AirDrop.
 b6440d3e	Manca Sidecar o AirPlay verso il Mac

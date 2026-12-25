@@ -311,7 +311,7 @@ func (a *App) hello(want []string) map[string]any {
 		d = dictionary(a.lang)
 	}
 	m := a.langView(d)
-	m["languages"], m["agreed"], m["terms"], m["version"] = languages, a.agreed(), terms, strconv.Itoa(termsVersion)
+	m["languages"], m["agreed"], m["terms"], m["privacy"], m["version"] = languages, a.agreed(), terms, privacy, strconv.Itoa(termsVersion)
 	return m
 }
 

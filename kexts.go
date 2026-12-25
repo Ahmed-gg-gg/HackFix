@@ -13,6 +13,7 @@ import (
 	"net/http"
 	"os"
 	"path/filepath"
+	"regexp"
 	"strings"
 	"sync"
 	"time"
@@ -91,7 +92,21 @@ func (s *Store) forget() {
 
 var client = &http.Client{Timeout: 3 * time.Minute}
 
-func get(url string) ([]byte, error) { return getWithin(url, client.Timeout) }
+// get downloads a file, and asks again when the connection broke on the way.
+func get(url string) (b []byte, err error) {
+	for n := range 3 {
+		if b, err = getWithin(url, client.Timeout); err == nil || !broke.MatchString(err.Error()) {
+			return
+		}
+		time.Sleep(time.Duration(n+1) * pause)
+	}
+	return
+}
+
+var (
+	broke = regexp.MustCompile(`EOF|connection reset|broken pipe|TLS handshake|HTTP 5\d\d`)
+	pause = time.Second
+)
 
 func getWithin(url string, d time.Duration) ([]byte, error) {
 	ctx, cancel := context.WithTimeout(context.Background(), d)

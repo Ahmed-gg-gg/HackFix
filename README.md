@@ -1,6 +1,6 @@
-# HackFix 5.0
+# HackFix 5.1
 
-**[Download the latest version](../../releases/latest)** · [العربية](README.ar.md) · [Terms of use](TERMS.md)
+**[Download the latest version](../../releases/latest)** · [العربية](README.ar.md) · [Terms of use](TERMS.md) · [Privacy policy](PRIVACY.md)
 
 HackFix helps you install macOS on an ordinary PC (a Hackintosh) and solves the problems that come after. It finds out by itself which parts are in the computer and picks the driver for each, so you do not need to know anything about kexts. There are two editions:
 
@@ -17,7 +17,7 @@ The Mac edition is copied to the USB drive by itself, so there is no need to dow
 
 **19 languages:** English, Arabic, Chinese (Simplified and Traditional), Spanish, Hindi, Portuguese, French, Russian, German, Indonesian, Japanese, Turkish, Korean, Vietnamese, Italian, Bengali, Urdu and Persian. HackFix starts in the language of your browser. The translations were written with AI and have not been reviewed by native speakers; please report mistakes under [Issues](../../issues).
 
-When it opens for the first time it shows its [terms of use](TERMS.md). Nothing runs before you accept them.
+When it opens for the first time it shows its [terms of use](TERMS.md) and [privacy policy](PRIVACY.md). Nothing runs before you accept them. In short: HackFix has no account, no tracking and no server, and collects nothing.
 
 > HackFix does not belong to Apple. Apple's licence allows macOS on Apple computers only; the decision is yours.
 
@@ -31,6 +31,7 @@ Needs Windows 10 or 11 (64-bit), an internet connection and a USB drive of 4 GB 
 - **Check:** it says right at the start whether the computer can run macOS, which version suits it and what will not work.
 - **One button:** it builds the boot files (EFI) for your computer from the official OpenCore, downloads macOS from Apple, checks Apple's signature, copies everything to the drive and verifies it.
 - **It stopped?** Click what you see on the screen (black screen, stuck at the logo, prohibited sign…). HackFix changes one thing on the drive, you try again and tell it whether that helped. If not, it takes the change back and tries the next one.
+- **Windows pushed macOS away?** After an update Windows often puts itself first. A button puts OpenCore back on top of the boot list.
 - **macOS next to Windows:** steps made for the size of your disk. HackFix does not touch its partitions.
 
 ## Mac edition
@@ -42,7 +43,12 @@ Needs macOS 11 or later. Repairs to the boot files need OpenCore.
 - **Move it to the disk:** when macOS was started from the USB drive, HackFix notices and offers to move the boot files, so that the computer starts without it. Files of Windows stay as they are.
 - **Fix everything:** one button for all problems with a known solution.
 - **What does not work?** No sound, brightness, touchpad, sleep, Wi-Fi… it tries the solutions for your computer one after another, and puts everything back if none of them helps.
+- **The sound worked, then stopped:** it brings the output back to the speakers, lets the audio chip start afresh with a short sleep, and on HP laptops with the ALC285 chip switches the speaker amplifier on at every start and wake (experimental).
+- **An external monitor stays black:** it goes through the connectors of Intel graphics one by one.
 - It works with any EFI that holds OpenCore, even if HackFix did not make it.
+
+## About 70 problems, in both editions
+Both editions hold the same list, with a search box. For most of them HackFix tries the solutions by itself; for the rest it gives the steps. Where no driver exists for a part, it says so and names what works instead, such as a USB adapter or a free app. What needs a running macOS is done by the Mac edition; everything in the EFI can also be repaired from Windows, on the boot drive.
 
 ## Real Apple computers
 

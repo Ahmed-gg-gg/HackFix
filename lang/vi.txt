@@ -20,13 +20,13 @@ a92f0449	Đang hoạt động
 7d9ff1cb	Ghi chú và tùy chọn
 3dc9f569	Thử nghiệm
 0d8bb923	Không có trong danh sách? Tìm ở đây
-923b8ebd	Gõ điều đang xảy ra, một từ trong thông báo lỗi, hoặc chọn một nhóm.
+9a8fe4a4	Ở đây có {1} vấn đề, mỗi vấn đề đều có cách giải quyết hoặc cách khác thay thế. Hãy gõ điều đang xảy ra, một từ trong dòng chữ cuối trên màn hình, hoặc chọn một nhóm.
 e3497929	Ví dụ: màn hình đen, EXITBS, Bluetooth
 668813fc	Không tìm thấy gì. Hãy thử từ ngắn hơn.
 15af50a0	Laptop
 9bd88f24	Máy bàn
 4b1f31b1	Các bản sửa đã chọn
-84bc866d	Chưa chọn bản sửa nào. Hãy chọn từ kết quả hoặc hướng dẫn.
+e07277e0	Chưa chọn cách sửa nào. Hãy chọn từ kết quả hoặc từ danh sách tất cả cách sửa.
 5844b1db	Xem lại các bản sửa đã chọn ({1})
 1a1d092e	Vấn đề tìm thấy trong EFI này
 13c714d4	Không tìm thấy vấn đề nào trong EFI này.
@@ -93,8 +93,9 @@ e117a999	Xong. Khởi động lại, rút USB, mở menu khởi động và ch�
 e899e0a5	Bạn có máy tính Apple thật? Windows và Linux trên đó, và quay lại macOS
 1758aa9f	Xong. Các thay đổi đã ở trên USB; hãy thử khởi động từ đó.
 8c45a486	Điều khoản sử dụng
+ba445cff	Chính sách quyền riêng tư
 3b83b75b	Hãy đọc một lần trước khi bắt đầu. HackFix không kiểm tra và không thay đổi gì cho đến khi bạn đồng ý.
-b722f987	Tôi đã đọc và đồng ý với các điều khoản
+ca30f488	Tôi đã đọc và đồng ý với các điều khoản và chính sách quyền riêng tư
 cd9fb68c	Vào HackFix
 494f0b08	Dành cho chuyên gia
 b65800cf	Từng lựa chọn và từng bản sửa riêng lẻ, cho người hiểu rõ mình đang làm gì. Bạn không cần phần này để máy chạy được.
@@ -122,6 +123,15 @@ c1628643	Hoàn tác thay đổi gần nhất
 d9d895f7	Đã hoàn tác thay đổi gần nhất. Hãy khởi động lại.
 aed67af2	Tốt. Giữ lại thay đổi.
 19766ed6	Hủy
+00a05fb4	Tất cả cách sửa ({1})
+9ce2ef08	Khi khởi động và cài đặt
+80207571	Khi macOS đang chạy
+9683cb72	Thêm về vấn đề này
+4a6d4a7f	Tiến hành
+d4fecac3	Bỏ qua cách này
+2415d13d	HackFix đã thử một cách. Hãy khởi động lại và xem.
+c03e2316	Phần này làm khi macOS đang chạy: mở bản HackFix cho Mac có trên USB rồi bấm vào đúng vấn đề đó.
+34873709	Cách sửa được ghi vào USB khởi động. Hãy khởi động từ đó, nếu hết lỗi thì bấm “Chuyển vào ổ đĩa” trong bản cho Mac.
 26a52cb7	Bước {1}/{2}
 6bf4675e	Thử bản sửa này
 5c94fc64	Danh sách giải pháp cập nhật ngày {1}
@@ -224,7 +234,6 @@ db379caf	Sửa EFI trên USB
 81f383c6	Cắm USB có EFI rồi bấm “Mở EFI”.
 82e0cb43	Không tìm thấy USB có OpenCore
 a1e98300	EFI này được tạo cho máy khác. Các bản sửa phụ thuộc phần cứng làm từ đây sẽ không hợp với nó.
-45d43534	Gõ một từ trong dòng chữ cuối trên màn hình, hoặc điều đang xảy ra.
 a3e0a5dc	macOS mới nhất cho máy Mac này
 bf7d830b	Đang có: macOS {1}
 a4028074	Máy Mac này đã có phiên bản mới nhất
@@ -318,9 +327,9 @@ bd8901cd	Chương trình của người khác
 2d90c27c	Bảo hành của máy bạn
 0beb0d79	Thay đổi cài đặt BIOS hoặc hệ thống có thể ảnh hưởng đến bảo hành của máy. Nếu bảo hành quan trọng với bạn, hãy hỏi nhà sản xuất trước.
 d2a7115d	Quyền riêng tư của bạn
-16c64fea	Mọi kiểm tra diễn ra trên máy của bạn. Không có tài khoản, không theo dõi, và kết quả không được gửi cho ai. Chương trình lên mạng để tải thứ bạn yêu cầu và tìm giải pháp, phiên bản mới; các trang đó thấy địa chỉ IP của bạn, như với mọi lần tải. Tin nhắn cho AI được viết khi bạn yêu cầu, và chính bạn là người gửi.
+c6d74006	Mọi kiểm tra diễn ra trên máy của bạn. Không có tài khoản, không theo dõi, và kết quả không được gửi cho ai. Chương trình lên mạng để tải thứ bạn yêu cầu và tìm giải pháp, phiên bản mới; các trang đó thấy địa chỉ IP của bạn, như với mọi lần tải. Tin nhắn cho AI được viết khi bạn yêu cầu, và chính bạn là người gửi. Chi tiết có trong chính sách quyền riêng tư.
 269416dd	Sự đồng ý của bạn
-13ff9c2f	Khi bấm “Vào HackFix”, bạn xác nhận đã đọc và đồng ý với các điều khoản này. Nếu không đồng ý, hãy thoát và xóa chương trình. Nếu bạn chưa đủ tuổi để tự đồng ý, hãy nhờ cha mẹ hoặc người giám hộ đọc và đồng ý. Nếu điều khoản thay đổi, chương trình sẽ hỏi lại. Nếu các ngôn ngữ khác nhau, bản tiếng Anh được áp dụng.
+f4031185	Khi bấm “Vào HackFix”, bạn xác nhận đã đọc và đồng ý với các điều khoản này và chính sách quyền riêng tư. Nếu không đồng ý, hãy thoát và xóa chương trình. Nếu bạn chưa đủ tuổi để tự đồng ý, hãy nhờ cha mẹ hoặc người giám hộ đọc và đồng ý. Nếu điều khoản thay đổi, chương trình sẽ hỏi lại. Nếu các ngôn ngữ khác nhau, bản tiếng Anh được áp dụng.
 06657cc0	Vẫn đang chuẩn bị trong Windows
 376b938d	Máy không khởi động từ USB
 f5738538	Menu OpenCore không có hoặc bị thiếu
@@ -334,52 +343,6 @@ cc728431	Điều khác
 179c4ba1	Dòng không nhận ra và đã bỏ qua: {1}
 208efc3b	Câu trả lời có phần HACKFIX, nhưng không nhận ra thay đổi nào trong đó.
 5523b596	Mọi bản sửa có sẵn cho chế độ ngủ đã được đặt. Phần còn lại thường là các cổng USB, cần một bản đồ mà chỉ bạn làm được, một lần duy nhất: mở công cụ USBToolBox trong Windows, lần lượt cắm USB vào từng cổng, và nó cho bạn UTBMap.kext. Đặt nó vào EFI/OC/Kexts, mở HackFix và trong “Dành cho chuyên gia” chọn “Đăng ký các kext bạn tự thêm”. Công cụ: github.com/USBToolBox/tool
-9fe82572	Vào thẳng Windows, hoặc máy không thấy USB
-c4a73d7b	Tắt máy hoàn toàn (giữ Shift khi chọn Tắt máy), rồi bật máy và bấm liên tục phím menu khởi động.
-e4d0a22f	Chọn ổ có ghi UEFI.
-991856e7	Không có trong danh sách? Thử cổng USB khác ngay trên máy, không qua hub, và kiểm tra Secure Boot đã tắt trong BIOS.
-5d73ab84	Điều này do cài đặt BIOS, không phải do EFI. Quay lại bước BIOS và kiểm tra từng dòng.
-289e9413	Menu hiện ra nhưng thiếu macOS hoặc ổ đĩa
-2bf8a272	Bấm phím cách trong menu; một số mục bị ẩn.
-8f4bf1e3	Dừng ở nhiều dòng chữ hoặc ở logo Apple
-2c40393e	Trước hết hãy chờ 10 phút. Dừng lâu là bình thường, nhất là lần đầu.
-161f67ca	Không phải cái nào trong số này
-395dc357	Màn hình chuyển đen và đen luôn
-141d21a1	Với màn hình ngoài, thử cáp hoặc cổng khác (DisplayPort thay vì HDMI).
-e55ebadc	Với laptop, tăng độ sáng và nhìn kỹ: có thể vẫn có hình nhưng rất tối.
-86f8a160	Biển cấm 🚫
-e7b2b650	Cắm USB sang cổng USB khác. Tốt nhất là USB 2.0 (cổng màu đen).
-6244eca3	Khi cài, máy khởi động lại 3 đến 4 lần, điều đó bình thường. Mỗi lần hãy khởi động từ USB và chọn macOS Installer.
-31ad83f1	Trình cài đặt không thấy ổ đĩa
-6f5c2b19	Trong Tiện ích ổ đĩa, chọn “Xem > Hiển thị tất cả thiết bị”.
-eb4955a3	Trong BIOS, chế độ ổ đĩa phải là AHCI, không phải RAID, VMD hay Optane.
-8af1caeb	Trình cài đặt báo không có kết nối
-e91a5394	Wi-Fi không chạy trong lúc cài. Dùng cáp mạng, hoặc iPhone nối USB có bật Điểm truy cập cá nhân.
-179cdc05	Nếu đã nối mạng mà vẫn hiện, thì đồng hồ sai. Mở Terminal từ menu “Tiện ích” và gõ: sntp -sS time.apple.com
-9cd20b8d	Nếu chính card mạng không chạy, bộ chuyển USB Ethernet (AX88179 hoặc RTL8153) không cần driver.
-0c08def0	Không có âm thanh
-52f1aae9	Mở “Cài đặt hệ thống > Âm thanh” và kiểm tra đã chọn loa và không tắt tiếng.
-aa402617	Chip âm thanh của bạn hiện chưa có driver chạy được. Âm thanh USB và Bluetooth chạy ngay mà không cần driver.
-0ea777c5	Micro hoặc giắc tai nghe không hoạt động
-a072b8ea	Micro của laptop đời mới thường không có driver macOS. Micro USB hoặc tai nghe Bluetooth sẽ giải quyết.
-c3df7dd1	Độ sáng không thay đổi
-c51640bd	Bàn phím hoặc bàn di chuột không hoạt động
-44196e34	Cắm bàn phím và chuột USB để dùng tạm cho đến khi giải quyết xong.
-d953d158	Vừa ngủ đã thức dậy
-e26b19d8	Không bao giờ ngủ, hoặc vẫn nóng khi ngủ
-b98a8642	Đóng các ứng dụng, rút mọi thứ khỏi USB rồi chọn “Ngủ” từ menu Apple. Nếu giờ máy ngủ được, nguyên nhân là một ứng dụng hoặc thiết bị USB.
-b7b2d65d	Khởi động lại hoặc tắt máy khi đang ngủ
-17075752	Màn hình vẫn đen sau khi ngủ
-74df5a38	Mọi thứ đều chậm và không có hiệu ứng trong suốt
-4c997c4d	Nghĩa là driver đồ họa không chạy. Để sẵn USB khởi động: nếu màn hình đen sau khi thử, khởi động từ đó và bấm “Hoàn tác thay đổi gần nhất”.
-6cbda02b	Wi-Fi không hoạt động
-3fa93de0	Với card Intel, mở ứng dụng HeliPort; nó hiện các mạng.
-93be547d	Card không phải Intel hay Broadcom thì không có driver. Dùng card Intel, cáp, hoặc mạng của điện thoại qua USB.
-0005089c	Bluetooth không hoạt động
-a2cad501	Tắt máy, rút điện một phút rồi bật lại. Nếu vẫn không được, có lẽ card không có driver, và một bộ chuyển Bluetooth USB giá rẻ sẽ giải quyết.
-52a8f0cb	Một cổng USB không hoạt động
-22e59fea	App Store hoặc iMessage không cho đăng nhập
-a49b0fe8	Những thứ này đang giữ máy thức, hãy đóng chúng: {1}
 42aaa10b	Cắm USB khởi động vào máy này rồi thử lại.
 d52c3455	Có hơn một USB chứa OpenCore đang cắm. Chỉ để lại USB khởi động.
 1cc48a6b	Không rõ máy đã khởi động từ phân vùng EFI nào. Hãy tự mở nó trong “Dành cho chuyên gia”.
@@ -537,6 +500,9 @@ fb8c2e93	Đồng bộ đồng hồ của CPU
 d0d32b5f	Quản lý điện của CPU Intel
 ba5ab00f	Bật NVRAM trên bo mạch Intel dòng 300
 931df092	Chặn BIOS tự đặt lại
+a9bba0c7	Ngắt điện USB khi tắt máy
+496e1123	Chế độ bàn phím cho Dell
+275655b9	Đăng ký OpenCore vào danh sách khởi động của BIOS
 21e782e2	Chặn kernel panic khi ngủ hoặc tắt máy
 74749c21	Tắt các kext xung đột
 43cdcfde	Hiện mọi ổ đĩa trong menu khởi động
@@ -864,7 +830,6 @@ d8128693	Cài đặt màn hình Intel
 1c052a69	Để bật nếu bạn không đổi được DVMT Pre-Allocated. Nếu đã đặt 96 MB trở lên trong BIOS thì tắt đi.
 7df9391a	Màn hình laptop tắt khi macOS tiếp quản (Intel thế hệ 11)
 dc0a18eb	Chỉ thử khi màn hình tắt sau phần chữ khởi động.
-275655b9	Đăng ký OpenCore vào danh sách khởi động của BIOS
 3c4b06b4	Có ích khi EFI đã ở ổ đĩa trong: OpenCore vẫn đứng đầu dù Windows đổi thứ tự. Trên USB thì để tắt.
 120a8dde	Hiện các mục phụ trong menu chọn
 9747d572	Như Khôi phục và đặt lại NVRAM. Khi tắt, bấm phím cách để thấy chúng.
@@ -952,6 +917,25 @@ b5c1fa28	Đây là phiên bản duy nhất driver đồ họa hỗ trợ.
 bb61d756	macOS mới nhất chạy trên Intel và AMD, và hỗ trợ các phần thiết yếu của máy này.
 d049a988	Phiên bản cuối cùng chạy trên bộ xử lý của bạn, vì các bản sau cần AVX2.
 932e4fb5	Phiên bản cuối cùng có driver cho đồ họa của bạn.
+9e90b1ac	Tóm tắt
+61499dbb	HackFix không thu thập gì về bạn. Không có tài khoản, quảng cáo, theo dõi hay máy chủ riêng. Những gì nó biết về máy của bạn đều nằm lại trên máy của bạn, không bán và không chuyển cho ai.
+9893635c	Nó đọc gì trên máy của bạn
+9345f2ee	Để tìm thiết lập đúng, nó đọc danh sách linh kiện, các bảng firmware, ổ đĩa và phân vùng, trình điều khiển đang dùng và vài thiết lập hệ thống; trên macOS còn có báo cáo sự cố hệ thống và tên các máy ảo. Nó không mở tài liệu, ảnh, tin nhắn, mật khẩu hay trình duyệt của bạn.
+d959459c	Nó lưu gì
+be9e2f66	Trên máy của bạn, nó lưu ngôn ngữ, ngày bạn chấp nhận điều khoản, các lựa chọn, những cách đã thử, các tệp đã tải và bản sao lưu tệp khởi động. Bản sao lưu có số sê-ri nằm trong EFI của bạn. Trên USB, nó ghi các tệp khởi động, một hướng dẫn và bản mô tả linh kiện cho tin nhắn gửi AI.
+74192064	Những gì đi qua internet
+3163cfab	Khi cần một tệp, hoặc khi tìm giải pháp và phiên bản mới, HackFix hỏi GitHub, Apple hoặc Ubuntu. Như mọi lần tải, trang đó thấy địa chỉ IP của bạn và thời gian. Không có gì về bạn hay máy của bạn được gửi kèm, trừ số hiệu một mẫu Mac để máy chủ của Apple chọn đúng macOS.
+fba64a3f	Tin nhắn cho AI
+9f9baa2b	Nó chỉ được viết khi bạn yêu cầu. Trong đó có linh kiện của bạn, những cách đã thử và điều bạn tự gõ, không có số sê-ri và không có tên bạn. Bạn tự sao chép và gửi đi, từ lúc đó quy định của dịch vụ bạn gửi tới sẽ áp dụng.
+912a8a46	Nếu bạn báo lỗi trên GitHub
+04b60a70	Những gì bạn viết ở đó là công khai và tuân theo chính sách quyền riêng tư của GitHub. Đừng tải lên thư mục EFI hay bản sao lưu, vì chúng có số sê-ri.
+4ea8f5a3	Các chương trình HackFix tải hoặc mở, như macOS, Boot Camp, HeliPort và Asahi Linux, có chính sách quyền riêng tư riêng.
+d470ec38	Cách xóa mọi thứ
+8e6df180	Xóa chương trình và thư mục của nó: %LocalAppData%\HackFix trên Windows, ~/Library/Application Support/HackFix trên macOS. Nếu trước đó bạn bấm “Hoàn tác” cho từng thay đổi hệ thống thì không còn lại gì. Không có bản sao nào khác ở bất cứ đâu.
+d349fdb1	Quyền và câu hỏi của bạn
+bbb03358	Những người làm HackFix không nhận được dữ liệu cá nhân nào, của bạn, của trẻ em hay của bất kỳ ai, nên họ không có gì để tra cứu, sửa hay xóa. Mọi thứ nằm trong tay bạn, trên máy của chính bạn. Bạn có thể đặt câu hỏi ở trang của dự án trên GitHub.
+ba3fefca	Nếu chính sách này thay đổi
+e46e5865	Nếu có thay đổi quan trọng, chương trình sẽ hiện nó ra và hỏi lại trước khi bạn tiếp tục. Nếu các ngôn ngữ khác nhau, bản tiếng Anh được áp dụng.
 adfa5f87	Máy chủ của Apple trả lời với mã {1}. Hãy thử lại sau ít phút.
 43e122c4	Một phần của bản tải macOS bị hỏng. Hãy tải lại.
 826c2a39	Bản tải macOS lớn hơn mức đáng lẽ. Hãy tải lại.
@@ -968,6 +952,7 @@ dffd56b2	Phiên bản gợi ý: {1}.
 ed41e14e	Hãy cài trên ổ đĩa khác hoặc bên cạnh Windows, và đừng dựa vào nó cho việc quan trọng.
 17f6ee60	Card: {1} ({2})
 82123609	Muốn chạy macOS trên laptop, hãy tìm bộ xử lý Intel thế hệ 6 đến 10 có đồ họa tích hợp.
+7ad708b6	Nếu cần dùng ứng dụng Mac trên máy này ngay bây giờ, hãy thuê một máy Mac thật và dùng qua internet, ví dụ ở MacinCloud hoặc Scaleway. Về lâu dài, một chiếc Mac mini M1 cũ sẽ rẻ hơn.
 a4294b66	Máy của bạn vẫn như cũ: ứng dụng không thay đổi gì.
 103e7e97	Không cài được macOS trên máy này
 aa4d75de	Được, nhưng phải làm bằng tay và không dùng ứng dụng này
@@ -1064,6 +1049,8 @@ a110d5a4	Độ sáng đang chờ driver đồ họa
 96c64e46	Bản sửa này thêm SSDT-PNLF và WhateverGreen.
 b641b7b6	Phím chỉnh độ sáng cần trợ giúp
 af249ee5	Bỏ qua nếu phím chỉnh độ sáng của bạn chạy. Nếu không, BrightnessKeys sửa được trên phần lớn laptop.
+6c7d536a	Âm thanh phát ra thiết bị khác
+642d1d80	Âm thanh đang phát ra {1}, không phải loa. HackFix sẽ đưa nó về.
 980acc3b	Đã phát hiện âm thanh tích hợp
 2f5808f3	Nếu mất tiếng sau khi dùng Windows, hãy tắt Windows trong khi giữ Shift, rồi khởi động macOS.
 8a922e0d	macOS 26 không còn kèm driver âm thanh
@@ -1151,6 +1138,79 @@ a2b327d5	Lưu trữ đang ở chế độ RAID hoặc VMD
 2f7d1b62	Tùy chọn: NVMeFix giảm nhiệt và điện tiêu thụ.
 187f0bbb	Đầu đọc thẻ không có driver
 5aea9483	Nếu bạn dùng thẻ SD, bản sửa này thêm driver Realtek.
+751a484a	Đưa âm thanh về loa
+044163c0	Ngủ một lát để chip âm thanh bắt đầu lại từ đầu
+c6fd4494	Hãy lưu công việc trước. Máy sẽ ngủ khoảng nửa phút rồi tự thức dậy. Nếu không, bấm nút nguồn một lần.
+14d400f3	Bật bộ khuếch đại loa mỗi lần khởi động và thức dậy (HP)
+8f893b3e	Firmware của máy này không thuộc loại dùng được cách sửa này
+4f2f50f0	Đổi tên {1} thành {2}
+e988c09a	Cách sửa này chỉ dành cho laptop Dell
+244f1e39	Cập nhật BIOS lên bản mới nhất, nạp thiết lập mặc định và làm lại bước BIOS. Nếu vẫn không được, tạo EFI cho một phiên bản macOS cũ hơn trong “Dành cho chuyên gia”.
+3916e68b	Tắt máy, rút sạc, giữ nút nguồn 15 giây, rồi vào thẳng macOS mà không mở Windows. Nếu vẫn không được, âm thanh qua USB hoặc Bluetooth dùng được ngay, không cần trình điều khiển.
+9fe82572	Vào thẳng Windows, hoặc máy không thấy USB
+c4a73d7b	Tắt máy hoàn toàn (giữ Shift khi chọn Tắt máy), rồi bật máy và bấm liên tục phím menu khởi động.
+e4d0a22f	Chọn ổ có ghi UEFI.
+991856e7	Không có trong danh sách? Thử cổng USB khác ngay trên máy, không qua hub, và kiểm tra Secure Boot đã tắt trong BIOS.
+5d73ab84	Điều này do cài đặt BIOS, không phải do EFI. Quay lại bước BIOS và kiểm tra từng dòng.
+289e9413	Menu hiện ra nhưng thiếu macOS hoặc ổ đĩa
+2bf8a272	Bấm phím cách trong menu; một số mục bị ẩn.
+fda6a38c	Khởi động từ USB. Nếu có USB thì thấy macOS mà không có thì không thấy, bấm “Chuyển vào ổ đĩa” trong bản cho Mac.
+8f4bf1e3	Dừng ở nhiều dòng chữ hoặc ở logo Apple
+2c40393e	Trước hết hãy chờ 10 phút. Dừng lâu là bình thường, nhất là lần đầu.
+161f67ca	Không phải cái nào trong số này
+395dc357	Màn hình chuyển đen và đen luôn
+141d21a1	Với màn hình ngoài, thử cáp hoặc cổng khác (DisplayPort thay vì HDMI).
+e55ebadc	Với laptop, tăng độ sáng và nhìn kỹ: có thể vẫn có hình nhưng rất tối.
+a73a7484	Máy báo Mac này không được hỗ trợ
+be62c384	Tạo EFI mới trong bản cho Windows: nó chọn mẫu Mac mà phiên bản macOS của bạn hỗ trợ.
+86f8a160	Biển cấm 🚫
+e7b2b650	Cắm USB sang cổng USB khác. Tốt nhất là USB 2.0 (cổng màu đen).
+6244eca3	Khi cài, máy khởi động lại 3 đến 4 lần, điều đó bình thường. Mỗi lần hãy khởi động từ USB và chọn macOS Installer.
+6e4217a1	Windows tự vào ngay và macOS biến mất
+f049de85	Chuyện này xảy ra sau khi Windows cập nhật; macOS vẫn còn đó. HackFix đưa OpenCore trở lại đầu danh sách khởi động của BIOS.
+76c4cef3	Nếu BitLocker đang bật, hãy lưu khóa khôi phục của nó trước.
+a155eeae	Vào BIOS và đặt OpenCore lên trên Windows Boot Manager. Nếu không thấy OpenCore trong danh sách, khởi động từ USB rồi bấm “Chuyển vào ổ đĩa” trong bản cho Mac.
+31ad83f1	Trình cài đặt không thấy ổ đĩa
+6f5c2b19	Trong Tiện ích ổ đĩa, chọn “Xem > Hiển thị tất cả thiết bị”.
+eb4955a3	Trong BIOS, chế độ ổ đĩa phải là AHCI, không phải RAID, VMD hay Optane.
+e9b3ed4d	Samsung PM981, PM991 và Micron 2200S không chạy với macOS. Bất kỳ SSD nào khác, SATA hay NVMe, đều giải quyết được.
+8af1caeb	Trình cài đặt báo không có kết nối
+e91a5394	Wi-Fi không chạy trong lúc cài. Dùng cáp mạng, hoặc iPhone nối USB có bật Điểm truy cập cá nhân.
+179cdc05	Nếu đã nối mạng mà vẫn hiện, thì đồng hồ sai. Mở Terminal từ menu “Tiện ích” và gõ: sntp -sS time.apple.com
+9cd20b8d	Nếu chính card mạng không chạy, bộ chuyển USB Ethernet (AX88179 hoặc RTL8153) không cần driver.
+41817b12	Âm thanh đang có rồi mất
+c421d7b9	Kiểm tra xem âm thanh có bị tắt không, rồi rút tai nghe và màn hình ngoài.
+0c08def0	Không có âm thanh
+52f1aae9	Mở “Cài đặt hệ thống > Âm thanh” và kiểm tra đã chọn loa và không tắt tiếng.
+0ea777c5	Micro hoặc giắc tai nghe không hoạt động
+a072b8ea	Micro của laptop đời mới thường không có driver macOS. Micro USB hoặc tai nghe Bluetooth sẽ giải quyết.
+c3df7dd1	Độ sáng không thay đổi
+dd85314c	Ứng dụng miễn phí BetterDisplay làm tối màn hình mà không cần trình điều khiển: github.com/waydabber/BetterDisplay
+90a2b826	Màn hình ngoài vẫn đen hoặc không có tiếng
+26c82d86	Cắm màn hình khi máy đang chạy, thử từng cổng ra và một dây khác.
+42d03f8e	Cổng này nhiều khả năng nối với card không có trình điều khiển. Bộ chuyển USB loại DisplayLink chạy được màn hình mà không cần card đồ họa, cùng với ứng dụng miễn phí DisplayLink Manager.
+c51640bd	Bàn phím hoặc bàn di chuột không hoạt động
+44196e34	Cắm bàn phím và chuột USB để dùng tạm cho đến khi giải quyết xong.
+22b51851	Bàn phím và chuột USB hoặc Bluetooth luôn dùng được mà không cần trình điều khiển.
+d953d158	Vừa ngủ đã thức dậy
+e26b19d8	Không bao giờ ngủ, hoặc vẫn nóng khi ngủ
+b98a8642	Đóng các ứng dụng, rút mọi thứ khỏi USB rồi chọn “Ngủ” từ menu Apple. Nếu giờ máy ngủ được, nguyên nhân là một ứng dụng hoặc thiết bị USB.
+b7b2d65d	Khởi động lại hoặc tắt máy khi đang ngủ
+17075752	Màn hình vẫn đen sau khi ngủ
+74df5a38	Mọi thứ đều chậm và không có hiệu ứng trong suốt
+4c997c4d	Nghĩa là driver đồ họa không chạy. Để sẵn USB khởi động: nếu màn hình đen sau khi thử, khởi động từ đó và bấm “Hoàn tác thay đổi gần nhất”.
+0e2b300b	Card đồ họa không có trình điều khiển trong phiên bản macOS này. Mở bản cho Windows: nó cho biết phiên bản nào có trình điều khiển cho card của bạn và chuẩn bị sẵn.
+250c494f	Dây mạng không hoạt động
+6cbda02b	Wi-Fi không hoạt động
+3fa93de0	Với card Intel, mở ứng dụng HeliPort; nó hiện các mạng.
+93be547d	Card không phải Intel hay Broadcom thì không có driver. Dùng card Intel, cáp, hoặc mạng của điện thoại qua USB.
+0005089c	Bluetooth không hoạt động
+a2cad501	Tắt máy, rút điện một phút rồi bật lại. Nếu vẫn không được, có lẽ card không có driver, và một bộ chuyển Bluetooth USB giá rẻ sẽ giải quyết.
+52a8f0cb	Một cổng USB không hoạt động
+e44a18c7	Cắm một hub USB có nguồn riêng vào cổng còn dùng được; bạn sẽ có đủ số cổng cần dùng.
+22e59fea	App Store hoặc iMessage không cho đăng nhập
+575fe895	Trước hết đăng nhập account.apple.com bằng trình duyệt, rồi thử lại trong System Settings. Nếu vẫn bị từ chối, nguyên nhân thường là số sê-ri trong EFI.
+a49b0fe8	Những thứ này đang giữ máy thức, hãy đóng chúng: {1}
 961ee367	USB phải là FAT32. Hãy định dạng trước bằng nút bên cạnh.
 7639ff59	USB không đủ chỗ: cần {1} MB
 8a85e4f8	Đang chép tệp vào USB
@@ -1163,6 +1223,8 @@ ecc62f11	USB quá nhỏ. Hãy dùng cái từ 4 GB trở lên.
 9ecd77cc	Tạo EFI trước
 f7ef00d6	Việc tải bị dừng do kết nối. Hãy kiểm tra và thử lại. ({1})
 2219bd71	macOS {1} trên {2}
+59ce0715	OpenCore đứng đầu danh sách khởi động
+9dbf31c2	OpenCore không có trên ổ đĩa của máy này. Khởi động từ USB rồi bấm “Chuyển vào ổ đĩa” trong bản cho Mac.
 64a1c9ce	Bật chữ khi khởi động bằng bản sửa này và chụp lại những dòng cuối trước khi dừng.
 4868b919	Tìm ở đây một từ trong dòng cuối, như EXITBS, PCI hoặc Waiting for root device.
 0f5cddff	Máy không khởi động? Cắm ổ đĩa hoặc USB khởi động của nó vào một máy Mac đang chạy và mở EFI đó ở đây.
@@ -1269,7 +1331,7 @@ f52376a0	Thường do đồng hồ của các nhân bộ xử lý. Hay gặp tr�
 99e8b98a	Tiếng bị rè hoặc ngắt quãng
 66c0abf6	Cắm bàn phím USB rồi áp dụng bản sửa này.
 827ad4a7	Bàn phím laptop không gõ được
-09837359	Một số máy Dell không bao giờ gửi tín hiệu nhả phím. Hướng dẫn có tệp SSDT-KEY-DELL-WN09 cho việc này.
+bd9cd91d	Một số máy Dell không bao giờ báo là phím đã được nhả. HackFix bật chế độ Dell của trình điều khiển bàn phím.
 e888ca0c	Một phím cứ tự lặp (Dell)
 66344fc1	Phím chỉnh độ sáng: BrightnessKeys.
 f2dbc074	Để dùng F1 đến F12 không cần Fn, áp dụng bản sửa thứ hai rồi đăng xuất.
@@ -1287,8 +1349,11 @@ ee5003da	Bàn di chuột ThinkPad hoặc Synaptics chạy kém hoặc không có
 30e4802c	Bàn di chuột đời mới hoàn toàn không chạy
 87e68ce9	Bản sửa này làm nó chạy như Windows sau khi bạn đăng xuất.
 d1fb236f	Cuộn bị ngược chiều
+d86f57cc	Camera USB không cần trình điều khiển. Từ macOS 13, iPhone cắm dây cũng dùng làm camera được nếu cùng tài khoản Apple.
+8a53b276	Camera không hoạt động
 597eb63c	Mở khóa khuôn mặt Windows Hello không có giải pháp trên macOS.
 0dcc07c9	Đầu đọc vân tay không có driver, trừ Goodix 27C6:533C qua một dự án thử nghiệm.
+627045eb	macOS vẫn chạy bình thường với mật khẩu của bạn. Để ít bị hỏi hơn, chọn thời gian dài hơn trong System Settings > Lock Screen.
 e8eddd86	Mở khóa bằng vân tay hoặc khuôn mặt
 8c0ddfee	Bản sửa này dùng được cho phần lớn laptop. Máy cũ cần bản vá pin DSDT theo hướng dẫn.
 26bf23f7	Không thấy pin hoặc mức pin không bao giờ đổi
@@ -1300,7 +1365,7 @@ cc74262a	Pin mau hết hoặc máy nóng
 7936fa02	Bộ xử lý đứng ở một tốc độ
 52a91247	Bản sửa này chọn đúng loại: Intel, Dell hoặc AMD.
 1d10a2c8	Ứng dụng xem nhiệt độ và quạt không hiện gì
-2559a45a	Thường do USB vẫn còn điện. Cách chữa là SSDT FixShutdown, chỉnh theo tên bộ điều khiển USB của bạn.
+dd246650	Thường là USB vẫn còn điện sau khi tắt máy. HackFix khiến macOS ngắt nó.
 cabf703f	Trên ASUS và bo mạch khác, thử bật ErP hoặc tắt đánh thức qua USB trong BIOS.
 b5dfd700	Máy khởi động lại thay vì tắt
 9162e604	Bản sửa đầu chạy được nếu firmware có GPRW hoặc UPRW; HackFix kiểm tra giúp bạn.
@@ -1318,6 +1383,7 @@ ba823223	Giao diện en0 phải là tích hợp sẵn. Bản sửa đầu làm v
 ebd0c30f	Nếu đánh số bị sai (không có en0), hãy đặt lại các giao diện rồi khởi động lại. Các cài đặt Wi-Fi và VPN đã lưu sẽ bị xóa.
 5bf31f0c	Số sê-ri phải là của riêng bạn, không bao giờ là của người khác.
 7dc8b1d2	App Store, iMessage hoặc FaceTime không cho đăng nhập
+f3d51c09	Cách dùng được trên mọi máy: ứng dụng miễn phí LocalSend (localsend.org). Nó gửi tệp giữa Mac, iPhone, Android và Windows trong cùng một mạng.
 4e6cc7c9	Card Intel dùng itlwm không hỗ trợ chúng. ForbiddenItlwm thêm AirDrop ở mức thử nghiệm, và tác giả cảnh báo nó có thể khiến máy không khởi động được, nên hãy để sẵn USB khởi động.
 ea73895f	Đến macOS 13, card Broadcom là lựa chọn đáng tin. Từ macOS 14, chúng cần SimpleBCM hoặc OpenCore Legacy Patcher.
 0ed7939d	AirDrop và Handoff không hoạt động
@@ -1345,6 +1411,7 @@ adaed82a	iPhone hoặc iPad sạc chậm, hoặc thiết bị USB bị ngắt
 4d95c70d	RTS5228 và RTS5261 chưa được hỗ trợ.
 64d53a30	Đầu đọc thẻ nhớ không hoạt động
 47344809	Hãy cắm trước khi bật máy. Muốn cắm nóng cần một SSDT viết riêng cho đúng máy của bạn.
+29d6c796	Một hub USB-C thường có thể cắm bất cứ lúc nào và làm được hầu hết việc của dock Thunderbolt.
 aa4d1c7e	Thunderbolt hoặc dock không được nhận khi máy đang chạy
 3d663a51	Trục trặc đã biết: Samsung PM981 và PM991, Micron 2200S, Intel 600p, SK hynix PC711 trước macOS 26, và Intel Optane.
 21f5b914	NVMeFix đôi khi có ích; thay ổ đĩa là cách dứt điểm.
@@ -1357,6 +1424,7 @@ a40396d0	Chỉ là hình thức; bản sửa này hiện tên thật.
 cd939531	Bản cập nhật macOS không hiện ra
 ead71bc9	Docker, Parallels và VMware cần bộ xử lý Intel. VirtualBox 6 chạy trên các hệ thống cũ.
 4a6eda55	Một số ứng dụng Adobe có cách khắc phục của cộng đồng trong hướng dẫn.
+c50b0244	Nếu cần Docker hoặc máy ảo, hãy chạy chúng từ Windows trên cùng máy này.
 98916c89	Ứng dụng bị sập trên bộ xử lý AMD
 46f47478	Các đời cũ cần FeatureUnlock, và một card Wi-Fi hỗ trợ AirDrop.
 b6440d3e	Không có Sidecar hoặc AirPlay tới máy Mac

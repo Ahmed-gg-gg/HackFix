@@ -5,6 +5,7 @@ import (
 	"encoding/binary"
 	"errors"
 	"fmt"
+	"os"
 	"os/exec"
 	"path/filepath"
 	"regexp"
@@ -428,6 +429,29 @@ func windowsTask(name string) error {
 	}
 	str := windows.StringToUTF16Ptr
 	err = windows.ShellExecute(0, str(verb), str(file), str(args), nil, windows.SW_SHOWNORMAL)
+	if errors.Is(err, windows.ERROR_CANCELLED) {
+		return errCancelled
+	}
+	return err
+}
+
+// hidden runs one of Windows's own tools without a console window.
+func hidden(name string, args ...string) *exec.Cmd {
+	dir, err := windows.GetSystemDirectory()
+	c := exec.Command(filepath.Join(dir, name), args...)
+	c.SysProcAttr = &syscall.SysProcAttr{HideWindow: true, CreationFlags: windows.CREATE_NO_WINDOW}
+	c.Err = errors.Join(c.Err, err)
+	return c
+}
+
+// elevate starts this program once more, after Windows has asked the user.
+func elevate(args string) error {
+	self, err := os.Executable()
+	if err != nil {
+		return err
+	}
+	str := windows.StringToUTF16Ptr
+	err = windows.ShellExecute(0, str("runas"), str(self), str(args), nil, windows.SW_HIDE)
 	if errors.Is(err, windows.ERROR_CANCELLED) {
 		return errCancelled
 	}

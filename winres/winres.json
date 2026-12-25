@@ -1,7 +1,7 @@
 {
   "RT_GROUP_ICON": {"APP": {"0000": "icon.png"}},
   "RT_MANIFEST": {"#1": {"0409": {
-    "identity": {"name": "HackFix", "version": "5.0.0.0"},
+    "identity": {"name": "HackFix", "version": "5.1.0.0"},
     "description": "HackFix",
     "minimum-os": "win10",
     "execution-level": "as invoker",
@@ -12,7 +12,7 @@
     "use-common-controls-v6": true
   }}},
   "RT_VERSION": {"#1": {"0000": {
-    "fixed": {"file_version": "5.0.0.0", "product_version": "5.0.0.0"},
-    "info": {"0409": {"FileDescription": "HackFix: build an EFI and install macOS", "ProductName": "HackFix", "FileVersion": "5.0", "ProductVersion": "5.0", "OriginalFilename": "HackFix.exe"}}
+    "fixed": {"file_version": "5.1.0.0", "product_version": "5.1.0.0"},
+    "info": {"0409": {"FileDescription": "HackFix: build an EFI and install macOS", "ProductName": "HackFix", "FileVersion": "5.1", "ProductVersion": "5.1", "OriginalFilename": "HackFix.exe"}}
   }}}
 }

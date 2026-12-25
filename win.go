@@ -11,6 +11,7 @@ import (
 	"maps"
 	"os"
 	"path/filepath"
+	"regexp"
 	"slices"
 	"strings"
 	"time"
@@ -128,8 +129,8 @@ func (a *App) pcView() (any, error) {
 	}
 	return map[string]any{"machine": p.name(), "cpu": p.CPU, "chip": c.Name, "laptop": p.Laptop, "ram": p.RAM, "windows": p.Windows,
 		"versions": vs, "best": best, "why": why, "verdict": p.verdict(best, why), "preflight": p.preflight(), "saved": s, "notes": p.Notes, "built": built,
-		"fixes": titles, "symptoms": symptoms, "stages": aiStages, "codecs": codecs, "found": p.Codecs,
-		"troubles": troublesFor(true, p.Laptop, nil), "pending": a.pending(), "keys": keys, "know": know.Date, "newer": newer(), "get": know.Get}, nil
+		"fixes": titles, "stages": aiStages, "codecs": codecs, "found": p.Codecs,
+		"troubles": troublesFor(true, p.Laptop, nil, ""), "pending": a.pending(), "keys": keys, "know": know.Date, "newer": newer(), "get": know.Get}, nil
 }
 
 // preview applies choices to a config.plist in memory and returns the options
@@ -505,4 +506,115 @@ func (a *App) winAPI(api func(string, func([]byte) (any, error))) {
 	})
 	post("pc/write", func(q req) (any, error) { return ok, a.startWrite(q.Dev, q.All, q.All || q.Mac) })
 	post("pc/windows", func(q req) (any, error) { return ok, windowsTask(q.Dev) })
+}
+
+// --- What the Windows edition can do about a trouble outside the EFI ---
+
+var winFixes = map[string]Fix{
+	"oc-first": {Title: T{"OpenCore بقى أول واحد في قايمة الإقلاع", "OpenCore is first in the boot list"}, Live: func(a *App) error { return a.elevated("oc-first") }},
+}
+
+// elevated runs a task in a second copy of the app that Windows asks
+// permission for, and waits for what it reports.
+func (a *App) elevated(task string) error {
+	dir, err := os.MkdirTemp("", "hackfix-root-")
+	if err != nil {
+		return err
+	}
+	defer os.RemoveAll(dir)
+	file := filepath.Join(dir, "task")
+	if err := elevate("-root \"" + file + "\" -task " + task); err != nil {
+		return err
+	}
+	for range 240 {
+		var end struct{ Error *T }
+		if b, err := os.ReadFile(file + ".end"); err == nil && json.Unmarshal(b, &end) == nil {
+			if end.Error != nil {
+				return tErr(*end.Error)
+			}
+			return nil
+		}
+		time.Sleep(250 * time.Millisecond)
+	}
+	return errors.New("the task ended without a result")
+}
+
+// winRoot is the other side of elevated.
+func winRoot(file, task string) {
+	err := errors.New("unknown task")
+	if task == "oc-first" {
+		err = ocFirst(func(name string, args ...string) (string, error) {
+			b, err := hidden(name, args...).CombinedOutput()
+			return string(b), err
+		}, exists)
+	}
+	end := map[string]any{}
+	if err != nil {
+		e := T{err.Error(), err.Error()}
+		var x tErr
+		if errors.As(err, &x) {
+			e = T(x)
+		}
+		end["Error"] = e
+	}
+	putJSON(file+".end", end)
+}
+
+const ocPath = `\EFI\OC\OpenCore.efi`
+
+var bcdRe = regexp.MustCompile(`\{[0-9a-fA-F]{8}(-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}\}`)
+
+// ocFirst puts OpenCore at the top of the firmware's boot list, where Windows
+// likes to put itself. The names in what bcdedit prints depend on the language
+// of Windows, so only paths and identifiers count.
+func ocFirst(run func(string, ...string) (string, error), there func(string) bool) error {
+	bcd := func(args ...string) (string, error) {
+		out, err := run("bcdedit.exe", args...)
+		if err != nil {
+			err = errors.New(strings.TrimSpace("bcdedit: " + err.Error() + " " + out))
+		}
+		return out, err
+	}
+	list, err := bcd("/enum", "firmware")
+	if err != nil {
+		return err
+	}
+	id := ""
+	for _, b := range strings.Split(strings.ReplaceAll(list, "\r", ""), "\n\n") {
+		if strings.Contains(strings.ToLower(b), strings.ToLower(ocPath)) {
+			id = bcdRe.FindString(b)
+		}
+	}
+	if id == "" { // the firmware forgot it: make a new entry, if the file is there
+		disk := ""
+		for _, l := range []string{"S:", "T:", "U:", "V:", "Y:"} {
+			if there(l + `\`) {
+				continue
+			}
+			if _, err := run("mountvol.exe", l, "/S"); err == nil {
+				disk = l
+				break
+			}
+		}
+		found := disk != "" && there(disk+ocPath)
+		if disk != "" {
+			run("mountvol.exe", disk, "/D")
+		}
+		if !found {
+			return tErr{"OpenCore مش موجود على هارد الجهاز. قوم من الفلاشة، ودوس «انقله للهارد» في نسخة الماك.", "OpenCore is not on the disk of this machine. Start from the USB drive and press Move it to the disk in the Mac edition."}
+		}
+		out, err := bcd("/copy", "{bootmgr}", "/d", "OpenCore")
+		if err != nil {
+			return err
+		}
+		if id = bcdRe.FindString(out); id == "" {
+			return errors.New("bcdedit made no entry: " + strings.TrimSpace(out))
+		}
+		if _, err := bcd("/set", id, "path", ocPath); err != nil {
+			bcd("/delete", id)
+			return err
+		}
+	}
+	_, err = bcd("/set", "{fwbootmgr}", "displayorder", id, "/addfirst")
+	return err
 }

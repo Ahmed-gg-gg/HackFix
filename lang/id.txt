@@ -20,13 +20,13 @@ a92f0449	Berfungsi
 7d9ff1cb	Catatan dan opsi
 3dc9f569	Eksperimental
 0d8bb923	Tidak ada di daftar? Cari
-923b8ebd	Tulis apa yang terjadi, satu kata dari pesan kesalahan, atau pilih kategori.
+9a8fe4a4	Ada {1} masalah di sini, masing-masing dengan solusi atau jalan lain. Tulis apa yang terjadi, satu kata dari teks terakhir di layar, atau pilih kategori.
 e3497929	Contoh: layar hitam, EXITBS, Bluetooth
 668813fc	Tidak ada yang ditemukan. Coba kata yang lebih pendek.
 15af50a0	Laptop
 9bd88f24	Desktop
 4b1f31b1	Perbaikan yang dipilih
-84bc866d	Belum ada perbaikan yang dipilih. Pilih dari hasil atau panduan.
+e07277e0	Belum ada perbaikan yang dipilih. Pilih dari hasil atau dari daftar semua perbaikan.
 5844b1db	Tinjau perbaikan yang dipilih ({1})
 1a1d092e	Masalah yang ditemukan di EFI ini
 13c714d4	Tidak ada masalah di EFI ini.
@@ -93,8 +93,9 @@ e117a999	Selesai. Mulai ulang, cabut flashdisk, buka menu boot, lalu pilih disk.
 e899e0a5	Punya komputer Apple asli? Windows dan Linux di dalamnya, dan cara kembali ke macOS
 1758aa9f	Selesai. Perubahan sudah ada di flashdisk; coba nyalakan dari sana sekarang.
 8c45a486	Ketentuan penggunaan
+ba445cff	Kebijakan privasi
 3b83b75b	Baca ini sekali sebelum mulai. HackFix tidak memeriksa atau mengubah apa pun sampai kamu setuju.
-b722f987	Saya sudah membaca ketentuan ini dan setuju
+ca30f488	Saya sudah membaca ketentuan dan kebijakan privasi ini dan setuju
 cd9fb68c	Masuk ke HackFix
 494f0b08	Untuk ahli
 b65800cf	Setiap opsi dan setiap perbaikan satu per satu, bagi yang paham caranya. Komputermu bisa berfungsi tanpa ini.
@@ -122,6 +123,15 @@ c1628643	Batalkan perubahan terakhir
 d9d895f7	Perubahan terakhir dibatalkan. Mulai ulang.
 aed67af2	Bagus. Perubahannya tetap dipakai.
 19766ed6	Batal
+00a05fb4	Semua perbaikan ({1})
+9ce2ef08	Saat menyala dan memasang
+80207571	Saat macOS berjalan
+9683cb72	Selengkapnya tentang masalah ini
+4a6d4a7f	Lanjutkan
+d4fecac3	Lewati yang ini
+2415d13d	HackFix mencoba satu solusi. Mulai ulang dan lihat hasilnya.
+c03e2316	Bagian ini dikerjakan saat macOS berjalan: buka HackFix versi Mac, yang ada di flashdisk, lalu tekan masalah yang sama.
+34873709	Solusinya ditulis ke flashdisk boot. Mulai dari sana, dan jika masalahnya hilang, tekan "Pindahkan ke disk" di versi Mac.
 26a52cb7	Langkah {1} dari {2}
 6bf4675e	Coba perbaikan ini
 5c94fc64	Daftar solusi diperbarui {1}
@@ -224,7 +234,6 @@ db379caf	Ubah EFI di flashdisk
 81f383c6	Colokkan flashdisk berisi EFI, lalu tekan "Buka EFI".
 82e0cb43	Flashdisk berisi OpenCore tidak ditemukan
 a1e98300	EFI ini dibuat untuk komputer lain. Perbaikan yang bergantung pada perangkat keras tidak cocok diterapkan dari sini.
-45d43534	Ketik satu kata dari teks terakhir di layar, atau apa yang terjadi.
 a3e0a5dc	macOS terbaru untuk Mac ini
 bf7d830b	Terpasang sekarang: macOS {1}
 a4028074	Mac ini memakai versi terbaru
@@ -318,9 +327,9 @@ bd8901cd	Program milik orang lain
 2d90c27c	Garansi komputermu
 0beb0d79	Mengubah pengaturan BIOS atau sistem dapat memengaruhi garansi komputermu. Jika garansi penting, tanyakan dulu ke produsennya.
 d2a7115d	Privasimu
-16c64fea	Semua pemeriksaan berlangsung di komputermu. Tidak ada akun, tidak ada pelacakan, dan hasilnya tidak dikirim ke siapa pun. Program terhubung ke internet untuk mengunduh yang kamu minta dan mencari solusi serta versi baru; situs-situs itu melihat alamat IP-mu, seperti unduhan lainnya. Pesan untuk AI ditulis saat kamu memintanya, dan kamu yang mengirimnya sendiri.
+c6d74006	Semua pemeriksaan berlangsung di komputermu. Tidak ada akun, tidak ada pelacakan, dan hasilnya tidak dikirim ke siapa pun. Program terhubung ke internet untuk mengunduh yang kamu minta dan mencari solusi serta versi baru; situs-situs itu melihat alamat IP-mu, seperti unduhan lainnya. Pesan untuk AI ditulis saat kamu memintanya, dan kamu yang mengirimnya sendiri. Rinciannya ada di kebijakan privasi.
 269416dd	Persetujuanmu
-13ff9c2f	Dengan menekan "Masuk ke HackFix", kamu menyatakan sudah membaca dan menyetujui ketentuan ini. Jika tidak setuju, tutup program dan hapus. Jika kamu belum cukup umur untuk menyetujui sendiri, minta orang tua atau wali membaca dan menyetujuinya. Jika ketentuan berubah, program akan bertanya lagi. Jika terjemahan berbeda, teks bahasa Inggris yang berlaku.
+f4031185	Dengan menekan "Masuk ke HackFix", kamu menyatakan sudah membaca dan menyetujui ketentuan ini dan kebijakan privasi. Jika tidak setuju, tutup program dan hapus. Jika kamu belum cukup umur untuk menyetujui sendiri, minta orang tua atau wali membaca dan menyetujuinya. Jika ketentuan berubah, program akan bertanya lagi. Jika terjemahan berbeda, teks bahasa Inggris yang berlaku.
 06657cc0	Masih menyiapkan di Windows
 376b938d	Komputer tidak menyala dari flashdisk
 f5738538	Menu OpenCore tidak ada atau tidak lengkap
@@ -334,52 +343,6 @@ cc728431	Yang lain
 179c4ba1	Baris yang tidak dimengerti dan dilewati: {1}
 208efc3b	Jawabannya punya bagian HACKFIX, tetapi tidak ada perubahan yang dikenali di dalamnya.
 5523b596	Semua perbaikan tidur yang siap pakai sudah terpasang. Sisanya biasanya port USB, yang perlu peta yang hanya bisa kamu buat, sekali saja: di Windows, buka alat USBToolBox, colokkan flashdisk ke setiap port bergantian, dan kamu mendapat UTBMap.kext. Taruh di EFI/OC/Kexts, buka HackFix, lalu di "Untuk ahli" pilih "Daftarkan kext yang kamu tambahkan sendiri". Alat: github.com/USBToolBox/tool
-9fe82572	Langsung masuk Windows, atau komputer tidak melihat flashdisk
-c4a73d7b	Matikan sepenuhnya (tahan Shift saat memilih Matikan), lalu nyalakan sambil menekan tombol menu boot berulang kali.
-e4d0a22f	Pilih drive yang bertanda UEFI.
-991856e7	Tidak ada? Coba port USB lain di komputernya langsung, bukan hub, dan pastikan Secure Boot mati di BIOS.
-5d73ab84	Ini soal pengaturan BIOS, bukan EFI. Kembali ke langkah BIOS dan periksa baris demi baris.
-289e9413	Menu muncul, tetapi macOS atau disk tidak ada
-2bf8a272	Tekan tombol spasi di menu; beberapa entri tersembunyi.
-8f4bf1e3	Berhenti di teks panjang atau logo Apple
-2c40393e	Tunggu 10 menit dulu. Jeda lama itu normal, terutama saat pertama kali.
-161f67ca	Bukan salah satunya
-395dc357	Layar menjadi hitam dan tetap hitam
-141d21a1	Pada monitor eksternal, coba kabel atau port lain (DisplayPort, bukan HDMI).
-e55ebadc	Pada laptop, naikkan kecerahan dan perhatikan baik-baik: gambarnya mungkin ada tetapi sangat gelap.
-86f8a160	Tanda larangan 🚫
-e7b2b650	Pindahkan flashdisk ke port USB lain. USB 2.0 (yang hitam) paling aman.
-6244eca3	Selama pemasangan, komputer mulai ulang 3 sampai 4 kali, dan itu normal. Setiap kali, nyalakan dari flashdisk dan pilih macOS Installer.
-31ad83f1	Penginstal tidak melihat disk
-6f5c2b19	Di Utilitas Disk, pilih "Lihat > Tampilkan Semua Perangkat".
-eb4955a3	Di BIOS, mode disk harus AHCI, bukan RAID, VMD, atau Optane.
-8af1caeb	Penginstal bilang tidak ada koneksi
-e91a5394	Wi-Fi tidak berfungsi saat pemasangan. Pakai kabel jaringan, atau iPhone lewat USB dengan Hotspot Pribadi aktif.
-179cdc05	Jika sudah terhubung tetapi tetap muncul, jamnya salah. Buka Terminal dari menu "Utilitas" dan ketik: sntp -sS time.apple.com
-9cd20b8d	Jika kartu jaringannya sendiri tidak berfungsi, adaptor USB Ethernet (AX88179 atau RTL8153) tidak perlu driver.
-0c08def0	Tidak ada suara
-52f1aae9	Buka "Pengaturan Sistem > Suara" dan pastikan speaker dipilih dan tidak dibisukan.
-aa402617	Chip suaramu belum punya driver yang berfungsi. Audio USB dan Bluetooth langsung berfungsi tanpa driver.
-0ea777c5	Mikrofon atau colokan headphone tidak berfungsi
-a072b8ea	Mikrofon laptop baru biasanya tidak punya driver macOS. Mikrofon USB atau headphone Bluetooth menyelesaikannya.
-c3df7dd1	Kecerahan tidak berubah
-c51640bd	Keyboard atau trackpad tidak berfungsi
-44196e34	Sambungkan keyboard dan mouse USB untuk sementara sampai beres.
-d953d158	Bangun tepat setelah tidur
-e26b19d8	Tidak pernah tidur, atau tetap panas saat tidur
-b98a8642	Tutup aplikasimu, cabut semua yang ada di USB, lalu pilih "Tidur" dari menu Apple. Jika sekarang bisa tidur, penyebabnya aplikasi atau perangkat USB.
-b7b2d65d	Mulai ulang atau mati saat tidur
-17075752	Layar tetap hitam setelah tidur
-74df5a38	Semuanya lambat dan tidak ada transparansi
-4c997c4d	Artinya driver grafis tidak berjalan. Siapkan flashdisk boot: jika layar menjadi hitam setelah percobaan, nyalakan dari sana dan tekan "Batalkan perubahan terakhir".
-6cbda02b	Wi-Fi tidak berfungsi
-3fa93de0	Dengan kartu Intel, buka aplikasi HeliPort; di sanalah jaringan ditampilkan.
-93be547d	Kartu selain Intel dan Broadcom tidak punya driver. Pakai kartu Intel, kabel, atau tethering USB ponselmu.
-0005089c	Bluetooth tidak berfungsi
-a2cad501	Matikan komputer, cabut listriknya satu menit, lalu nyalakan lagi. Jika masih belum, kartunya kemungkinan tidak punya driver, dan adaptor Bluetooth USB yang murah menyelesaikannya.
-52a8f0cb	Port USB tidak berfungsi
-22e59fea	App Store atau iMessage tidak bisa masuk
-a49b0fe8	Ini yang membuat komputer tetap bangun sekarang, jadi tutup: {1}
 42aaa10b	Colokkan flashdisk boot ke komputer ini dan coba lagi.
 d52c3455	Ada lebih dari satu flashdisk OpenCore yang terpasang. Sisakan yang dipakai untuk boot saja.
 1cc48a6b	Tidak jelas komputer menyala dari partisi EFI yang mana. Buka sendiri di "Untuk ahli".
@@ -537,6 +500,9 @@ fb8c2e93	Sinkronkan jam CPU
 d0d32b5f	Manajemen daya CPU Intel
 ba5ab00f	Aktifkan NVRAM di motherboard Intel seri 300
 931df092	Cegah BIOS mereset sendiri
+a9bba0c7	Putuskan daya USB saat dimatikan
+496e1123	Mode keyboard untuk Dell
+275655b9	Daftarkan OpenCore di daftar boot BIOS
 21e782e2	Hentikan kernel panic saat tidur atau mematikan
 74749c21	Nonaktifkan kext yang bentrok
 43cdcfde	Tampilkan semua disk di menu boot
@@ -864,7 +830,6 @@ d8128693	Pengaturan layar Intel
 1c052a69	Biarkan aktif jika DVMT Pre-Allocated tidak bisa diubah. Jika di BIOS sudah 96 MB atau lebih, matikan.
 7df9391a	Layar laptop mati saat macOS mengambil alih (Intel gen 11)
 dc0a18eb	Coba hanya jika layar mati setelah teks boot.
-275655b9	Daftarkan OpenCore di daftar boot BIOS
 3c4b06b4	Berguna setelah EFI ada di disk internal: OpenCore tetap pertama meski Windows mengubah urutannya. Di flashdisk, biarkan nonaktif.
 120a8dde	Tampilkan entri tambahan di menu pemilihan
 9747d572	Seperti Pemulihan dan reset NVRAM. Saat nonaktif, tekan spasi untuk melihatnya.
@@ -952,6 +917,25 @@ b5c1fa28	Satu-satunya versi yang didukung driver grafisnya.
 bb61d756	macOS terbaru yang berjalan di Intel dan AMD, dan mendukung bagian utama komputer ini.
 d049a988	Versi terakhir yang berjalan di prosesormu, karena yang berikutnya perlu AVX2.
 932e4fb5	Versi terakhir yang punya driver untuk grafismu.
+9e90b1ac	Singkatnya
+61499dbb	HackFix tidak mengumpulkan apa pun tentangmu. Tidak ada akun, iklan, pelacakan, atau server sendiri. Yang diketahuinya tentang komputermu tetap di komputermu, dan tidak ada yang dijual atau diteruskan.
+9893635c	Yang dibacanya di komputermu
+9345f2ee	Untuk menemukan pengaturan yang tepat, HackFix membaca daftar komponen, tabel firmware, disk dan partisinya, driver yang dipakai, dan beberapa pengaturan sistem; di macOS juga laporan kerusakan sistem dan nama mesin virtual. HackFix tidak membuka dokumen, foto, pesan, kata sandi, atau browsermu.
+d959459c	Yang disimpannya
+be9e2f66	Di komputermu tersimpan bahasamu, tanggal kamu menyetujui ketentuan, pilihanmu, solusi yang sudah dicoba, file yang diunduh, dan cadangan file boot. Cadangan berisi nomor seri yang ada di EFI-mu. Di flashdisk, HackFix menulis file boot, panduan, dan keterangan komponenmu untuk pesan AI.
+74192064	Yang lewat internet
+3163cfab	Saat HackFix membutuhkan file, atau mencari solusi dan versi baru, ia memintanya dari GitHub, Apple, atau Ubuntu. Seperti unduhan lainnya, situs itu melihat alamat IP-mu dan waktunya. Tidak ada apa pun tentang kamu atau komputermu yang ikut dikirim, kecuali nomor model Mac, yang dipakai server Apple untuk memilih macOS yang tepat.
+fba64a3f	Pesan untuk AI
+9f9baa2b	Pesan ini hanya ditulis saat kamu memintanya. Isinya komponenmu, solusi yang sudah dicoba, dan yang kamu ketik sendiri, tanpa nomor seri dan tanpa namamu. Kamu sendiri yang menyalin dan mengirimnya, dan sejak itu berlaku aturan layanan yang kamu kirimi.
+912a8a46	Jika kamu melaporkan masalah di GitHub
+04b60a70	Yang kamu tulis di sana bersifat publik dan tunduk pada kebijakan privasi GitHub. Jangan unggah folder EFI atau cadangan, karena berisi nomor seri.
+4ea8f5a3	Program yang diunduh atau dibuka HackFix, seperti macOS, Boot Camp, HeliPort, dan Asahi Linux, punya kebijakan privasi sendiri.
+d470ec38	Cara menghapus semuanya
+8e6df180	Hapus program dan foldernya: %LocalAppData%\HackFix di Windows, ~/Library/Application Support/HackFix di macOS. Jika sebelumnya kamu menekan "Batalkan perubahan" untuk setiap perubahan sistem, tidak ada yang tersisa. Tidak ada salinan lain di mana pun.
+d349fdb1	Hak dan pertanyaanmu
+bbb03358	Tidak ada data pribadi yang sampai ke pembuat HackFix, baik milikmu, anak-anak, maupun siapa pun, jadi tidak ada yang bisa dilihat, diperbaiki, atau dihapus di pihak mereka. Semuanya ada di tanganmu, di komputermu sendiri. Pertanyaan bisa diajukan di halaman proyek di GitHub.
+ba3fefca	Jika kebijakan ini berubah
+e46e5865	Jika ada perubahan penting, program menampilkannya dan bertanya lagi sebelum kamu melanjutkan. Jika terjemahan berbeda, teks bahasa Inggris yang berlaku.
 adfa5f87	Server Apple mengembalikan kode {1}. Coba lagi sebentar lagi.
 43e122c4	Sebagian unduhan macOS rusak. Unduh lagi.
 826c2a39	Unduhan macOS lebih besar dari seharusnya. Unduh lagi.
@@ -968,6 +952,7 @@ dffd56b2	Versi yang disarankan: {1}.
 ed41e14e	Pasang di disk lain atau di samping Windows, dan jangan andalkan untuk pekerjaan penting.
 17f6ee60	Kartu: {1} ({2})
 82123609	Untuk macOS di laptop, cari prosesor Intel gen 6 sampai 10 dengan grafis bawaan.
+7ad708b6	Jika kamu butuh aplikasi Mac di komputer ini sekarang, sewa Mac sungguhan dan pakai lewat internet, misalnya dari MacinCloud atau Scaleway. Untuk jangka panjang, Mac mini M1 bekas lebih murah.
 a4294b66	Komputermu tetap seperti semula: aplikasi tidak mengubah apa pun.
 103e7e97	macOS tidak bisa dipasang di komputer ini
 aa4d75de	Bisa, tetapi secara manual dan tanpa aplikasi ini
@@ -1064,6 +1049,8 @@ a110d5a4	Kecerahan menunggu driver grafis
 96c64e46	Perbaikan ini menambahkan SSDT-PNLF dan WhateverGreen.
 b641b7b6	Tombol kecerahan perlu bantuan
 af249ee5	Lewati jika tombol kecerahanmu berfungsi. Jika tidak, BrightnessKeys menyelesaikannya di kebanyakan laptop.
+6c7d536a	Suara keluar ke perangkat lain
+642d1d80	Saat ini suara keluar ke {1}, bukan ke speaker. HackFix mengembalikannya.
 980acc3b	Suara bawaan terdeteksi
 2f5808f3	Jika suara hilang setelah memakai Windows, matikan Windows sambil menahan Shift, lalu nyalakan macOS.
 8a922e0d	macOS 26 tidak punya driver suara lagi
@@ -1151,6 +1138,79 @@ a2b327d5	Penyimpanan dalam mode RAID atau VMD
 2f7d1b62	Opsional: NVMeFix mengurangi panas dan pemakaian baterai.
 187f0bbb	Pembaca kartu tidak punya driver
 5aea9483	Jika kamu memakai kartu SD, perbaikan ini menambahkan driver Realtek.
+751a484a	Kembalikan suara ke speaker
+044163c0	Tidur sebentar, agar chip audio mulai dari awal
+c6fd4494	Simpan dulu pekerjaanmu. Komputer akan tidur sekitar setengah menit lalu bangun sendiri. Jika tidak bangun, tekan tombol daya sekali.
+14d400f3	Nyalakan amplifier speaker setiap kali mulai dan bangun (HP)
+8f893b3e	Firmware komputer ini bukan jenis yang cocok dengan perbaikan ini
+4f2f50f0	Ganti nama {1} menjadi {2}
+e988c09a	Perbaikan ini hanya untuk laptop Dell
+244f1e39	Perbarui BIOS ke versi terbaru, muat pengaturan bawaannya, dan ulangi langkah BIOS. Jika belum berhasil, buat EFI untuk versi macOS yang lebih lama di "Untuk ahli".
+3916e68b	Matikan komputer, cabut pengisi daya, tahan tombol daya 15 detik, lalu langsung masuk macOS tanpa membuka Windows. Jika belum berhasil, audio USB dan Bluetooth langsung jalan tanpa driver.
+9fe82572	Langsung masuk Windows, atau komputer tidak melihat flashdisk
+c4a73d7b	Matikan sepenuhnya (tahan Shift saat memilih Matikan), lalu nyalakan sambil menekan tombol menu boot berulang kali.
+e4d0a22f	Pilih drive yang bertanda UEFI.
+991856e7	Tidak ada? Coba port USB lain di komputernya langsung, bukan hub, dan pastikan Secure Boot mati di BIOS.
+5d73ab84	Ini soal pengaturan BIOS, bukan EFI. Kembali ke langkah BIOS dan periksa baris demi baris.
+289e9413	Menu muncul, tetapi macOS atau disk tidak ada
+2bf8a272	Tekan tombol spasi di menu; beberapa entri tersembunyi.
+fda6a38c	Mulai dari flashdisk. Jika macOS muncul dengan flashdisk tetapi tidak tanpa flashdisk, tekan "Pindahkan ke disk" di versi Mac.
+8f4bf1e3	Berhenti di teks panjang atau logo Apple
+2c40393e	Tunggu 10 menit dulu. Jeda lama itu normal, terutama saat pertama kali.
+161f67ca	Bukan salah satunya
+395dc357	Layar menjadi hitam dan tetap hitam
+141d21a1	Pada monitor eksternal, coba kabel atau port lain (DisplayPort, bukan HDMI).
+e55ebadc	Pada laptop, naikkan kecerahan dan perhatikan baik-baik: gambarnya mungkin ada tetapi sangat gelap.
+a73a7484	Katanya Mac ini tidak didukung
+be62c384	Buat EFI baru di versi Windows: versi itu memilih model Mac yang didukung versi macOS-mu.
+86f8a160	Tanda larangan 🚫
+e7b2b650	Pindahkan flashdisk ke port USB lain. USB 2.0 (yang hitam) paling aman.
+6244eca3	Selama pemasangan, komputer mulai ulang 3 sampai 4 kali, dan itu normal. Setiap kali, nyalakan dari flashdisk dan pilih macOS Installer.
+6e4217a1	Windows langsung terbuka dan macOS hilang
+f049de85	Ini terjadi setelah pembaruan Windows; macOS masih ada. HackFix mengembalikan OpenCore ke urutan teratas daftar boot BIOS.
+76c4cef3	Jika BitLocker aktif, simpan dulu kunci pemulihannya.
+a155eeae	Masuk ke BIOS dan taruh OpenCore di atas Windows Boot Manager. Jika OpenCore tidak ada di daftar, mulai dari flashdisk dan tekan "Pindahkan ke disk" di versi Mac.
+31ad83f1	Penginstal tidak melihat disk
+6f5c2b19	Di Utilitas Disk, pilih "Lihat > Tampilkan Semua Perangkat".
+eb4955a3	Di BIOS, mode disk harus AHCI, bukan RAID, VMD, atau Optane.
+e9b3ed4d	Samsung PM981 dan PM991 serta Micron 2200S tidak jalan dengan macOS. SSD lain apa pun, SATA atau NVMe, menyelesaikannya.
+8af1caeb	Penginstal bilang tidak ada koneksi
+e91a5394	Wi-Fi tidak berfungsi saat pemasangan. Pakai kabel jaringan, atau iPhone lewat USB dengan Hotspot Pribadi aktif.
+179cdc05	Jika sudah terhubung tetapi tetap muncul, jamnya salah. Buka Terminal dari menu "Utilitas" dan ketik: sntp -sS time.apple.com
+9cd20b8d	Jika kartu jaringannya sendiri tidak berfungsi, adaptor USB Ethernet (AX88179 atau RTL8153) tidak perlu driver.
+41817b12	Suara tadinya jalan, lalu mati
+c421d7b9	Pastikan suara tidak dibisukan, lalu cabut headphone dan monitor eksternal.
+0c08def0	Tidak ada suara
+52f1aae9	Buka "Pengaturan Sistem > Suara" dan pastikan speaker dipilih dan tidak dibisukan.
+0ea777c5	Mikrofon atau colokan headphone tidak berfungsi
+a072b8ea	Mikrofon laptop baru biasanya tidak punya driver macOS. Mikrofon USB atau headphone Bluetooth menyelesaikannya.
+c3df7dd1	Kecerahan tidak berubah
+dd85314c	Aplikasi gratis BetterDisplay meredupkan layar tanpa driver: github.com/waydabber/BetterDisplay
+90a2b826	Monitor eksternal tetap hitam atau tanpa suara
+26c82d86	Sambungkan monitor saat komputer menyala, lalu coba setiap keluaran dan kabel lain.
+42d03f8e	Keluaran ini kemungkinan besar tersambung ke kartu tanpa driver. Adaptor USB jenis DisplayLink menjalankan monitor tanpa kartu grafis, bersama aplikasi gratis DisplayLink Manager.
+c51640bd	Keyboard atau trackpad tidak berfungsi
+44196e34	Sambungkan keyboard dan mouse USB untuk sementara sampai beres.
+22b51851	Keyboard dan mouse USB atau Bluetooth selalu jalan tanpa driver.
+d953d158	Bangun tepat setelah tidur
+e26b19d8	Tidak pernah tidur, atau tetap panas saat tidur
+b98a8642	Tutup aplikasimu, cabut semua yang ada di USB, lalu pilih "Tidur" dari menu Apple. Jika sekarang bisa tidur, penyebabnya aplikasi atau perangkat USB.
+b7b2d65d	Mulai ulang atau mati saat tidur
+17075752	Layar tetap hitam setelah tidur
+74df5a38	Semuanya lambat dan tidak ada transparansi
+4c997c4d	Artinya driver grafis tidak berjalan. Siapkan flashdisk boot: jika layar menjadi hitam setelah percobaan, nyalakan dari sana dan tekan "Batalkan perubahan terakhir".
+0e2b300b	Kartu grafis ini tidak punya driver di versi macOS ini. Buka versi Windows: di sana disebutkan versi mana yang punya driver untuk kartumu, lalu disiapkan.
+250c494f	Kabel jaringan tidak berfungsi
+6cbda02b	Wi-Fi tidak berfungsi
+3fa93de0	Dengan kartu Intel, buka aplikasi HeliPort; di sanalah jaringan ditampilkan.
+93be547d	Kartu selain Intel dan Broadcom tidak punya driver. Pakai kartu Intel, kabel, atau tethering USB ponselmu.
+0005089c	Bluetooth tidak berfungsi
+a2cad501	Matikan komputer, cabut listriknya satu menit, lalu nyalakan lagi. Jika masih belum, kartunya kemungkinan tidak punya driver, dan adaptor Bluetooth USB yang murah menyelesaikannya.
+52a8f0cb	Port USB tidak berfungsi
+e44a18c7	Sambungkan hub USB dengan adaptor daya sendiri ke port yang berfungsi; kamu akan punya port sebanyak yang dibutuhkan.
+22e59fea	App Store atau iMessage tidak bisa masuk
+575fe895	Masuk dulu ke account.apple.com lewat browser, lalu coba lagi di System Settings. Jika masih ditolak, penyebabnya biasanya nomor seri di EFI.
+a49b0fe8	Ini yang membuat komputer tetap bangun sekarang, jadi tutup: {1}
 961ee367	Flashdisk harus FAT32. Format dulu dengan tombol di sebelahnya.
 7639ff59	Ruang di flashdisk tidak cukup: perlu {1} MB
 8a85e4f8	Menyalin file ke flashdisk
@@ -1163,6 +1223,8 @@ ecc62f11	Flashdisk terlalu kecil. Pakai yang 4 GB atau lebih.
 9ecd77cc	Buat EFI dulu
 f7ef00d6	Unduhan berhenti karena koneksi. Periksa dan coba lagi. ({1})
 2219bd71	macOS {1} di {2}
+59ce0715	OpenCore ada di urutan pertama daftar boot
+9dbf31c2	OpenCore tidak ada di disk komputer ini. Mulai dari flashdisk dan tekan "Pindahkan ke disk" di versi Mac.
 64a1c9ce	Aktifkan teks boot dengan perbaikan ini dan foto baris-baris terakhir sebelum berhenti.
 4868b919	Cari di sini satu kata dari baris terakhir, seperti EXITBS, PCI, atau Waiting for root device.
 0f5cddff	Komputer tidak menyala? Sambungkan disk atau flashdisk bootnya ke Mac yang berfungsi dan buka EFI itu di sini.
@@ -1269,7 +1331,7 @@ f52376a0	Penyebabnya sering jam inti prosesor. Umum di AMD, X99, dan X299.
 99e8b98a	Suara berderak atau terputus-putus
 66c0abf6	Sambungkan keyboard USB, lalu terapkan perbaikan ini.
 827ad4a7	Keyboard laptop tidak bisa mengetik
-09837359	Beberapa Dell tidak pernah mengirim sinyal tombol dilepas. Panduan punya file SSDT-KEY-DELL-WN09 untuk itu.
+bd9cd91d	Beberapa Dell tidak pernah memberi tahu bahwa tombol sudah dilepas. HackFix menyalakan mode Dell di driver keyboard.
 e888ca0c	Tombol berulang sendiri (Dell)
 66344fc1	Tombol kecerahan: BrightnessKeys.
 f2dbc074	Untuk memakai F1 sampai F12 tanpa Fn, terapkan perbaikan kedua dan keluar.
@@ -1287,8 +1349,11 @@ ee5003da	Trackpad ThinkPad atau Synaptics kurang baik atau tanpa gerakan
 30e4802c	Trackpad modern sama sekali tidak berfungsi
 87e68ce9	Perbaikan ini membuatnya seperti Windows setelah kamu keluar.
 d1fb236f	Arah gulir terbalik
+d86f57cc	Kamera USB tidak perlu driver. Mulai macOS 13, iPhone yang tersambung kabel juga bisa jadi kamera, asalkan memakai akun Apple yang sama.
+8a53b276	Kamera tidak berfungsi
 597eb63c	Pembuka kunci wajah Windows Hello tidak punya solusi di macOS.
 0dcc07c9	Pembaca sidik jari tidak punya driver, kecuali Goodix 27C6:533C yang punya proyek eksperimental.
+627045eb	macOS berjalan normal dengan kata sandimu. Agar lebih jarang ditanya, pilih waktu yang lebih lama di System Settings > Lock Screen.
 e8eddd86	Buka kunci dengan sidik jari atau wajah
 8c0ddfee	Perbaikan ini berfungsi di kebanyakan laptop. Yang lama perlu patch baterai DSDT dari panduan.
 26bf23f7	Baterai tidak tampil, atau levelnya tidak pernah berubah
@@ -1300,7 +1365,7 @@ cc74262a	Baterai cepat habis atau komputer panas
 7936fa02	Prosesor tertahan di satu frekuensi
 52a91247	Perbaikan ini memilih yang tepat: Intel, Dell, atau AMD.
 1d10a2c8	Aplikasi suhu dan kipas tidak menampilkan apa pun
-2559a45a	Sering karena USB tetap bertenaga. Solusinya SSDT FixShutdown yang disesuaikan dengan nama pengendali USB-mu.
+dd246650	Biasanya USB tetap mendapat daya setelah dimatikan. HackFix membuat macOS memutuskannya.
 cabf703f	Di ASUS dan lainnya, coba aktifkan ErP atau matikan bangun lewat USB di BIOS.
 b5dfd700	Komputer mulai ulang alih-alih mati
 9162e604	Perbaikan pertama berhasil jika firmware punya GPRW atau UPRW; HackFix memeriksanya untukmu.
@@ -1318,6 +1383,7 @@ ba823223	Antarmuka en0 harus bawaan. Perbaikan pertama melakukannya.
 ebd0c30f	Jika nomornya salah (tidak ada en0), reset antarmuka dan mulai ulang. Pengaturan Wi-Fi dan VPN yang tersimpan akan terhapus.
 5bf31f0c	Nomor serinya harus milikmu sendiri, jangan pernah milik orang lain.
 7dc8b1d2	App Store, iMessage, atau FaceTime tidak bisa masuk
+f3d51c09	Yang jalan di semua komputer: aplikasi gratis LocalSend (localsend.org). Aplikasi ini mengirim file antara Mac, iPhone, Android, dan Windows di jaringan yang sama.
 4e6cc7c9	Kartu Intel dengan itlwm tidak mendukungnya. ForbiddenItlwm menambahkan AirDrop secara eksperimental, dan pembuatnya memperingatkan komputer bisa tidak menyala, jadi siapkan flashdisk boot.
 ea73895f	Sampai macOS 13, kartu Broadcom adalah pilihan andal. Sejak macOS 14 perlu SimpleBCM atau OpenCore Legacy Patcher.
 0ed7939d	AirDrop dan Handoff tidak berfungsi
@@ -1345,6 +1411,7 @@ adaed82a	iPhone atau iPad mengisi lambat, atau perangkat USB terputus
 4d95c70d	RTS5228 dan RTS5261 belum didukung.
 64d53a30	Pembaca kartu tidak berfungsi
 47344809	Sambungkan sebelum boot. Menyambungkan saat menyala perlu SSDT yang ditulis khusus untuk komputermu.
+29d6c796	Hub USB-C biasa bisa dicolok kapan saja dan bisa melakukan sebagian besar fungsi dock Thunderbolt.
 aa4d1c7e	Thunderbolt atau dok tidak terlihat setelah komputer menyala
 3d663a51	Masalah yang diketahui: Samsung PM981 dan PM991, Micron 2200S, Intel 600p, SK hynix PC711 sebelum macOS 26, dan Intel Optane.
 21f5b914	NVMeFix kadang membantu; mengganti disk adalah solusi pastinya.
@@ -1357,6 +1424,7 @@ a40396d0	Hanya soal tampilan; perbaikan ini menampilkan nama aslinya.
 cd939531	Pembaruan macOS tidak muncul
 ead71bc9	Docker, Parallels, dan VMware perlu prosesor Intel. VirtualBox 6 berfungsi di sistem lama.
 4a6eda55	Beberapa aplikasi Adobe punya cara alternatif dari komunitas di panduan.
+c50b0244	Jika butuh Docker atau mesin virtual, jalankan dari Windows di komputer yang sama.
 98916c89	Aplikasi crash di prosesor AMD
 46f47478	Model lama perlu FeatureUnlock dan kartu Wi-Fi yang mendukung AirDrop.
 b6440d3e	Tidak ada Sidecar atau AirPlay ke Mac
