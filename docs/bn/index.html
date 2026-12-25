@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>HackFix: আপনার পিসিতে macOS ইনস্টল করুন, আর যা চলে না তা ঠিক করুন</title>
+<meta name="description" content="আপনার কম্পিউটার পরীক্ষা করে, বুট ফাইল বানায় আর পেনড্রাইভ তৈরি করে। ইনস্টলের পর macOS ঠিক করে। Apple কম্পিউটারে Windows ও Linux ইনস্টল করে, আবার সরায়। বিনা মূল্যে, অ্যাকাউন্ট ছাড়া, ১৯টি ভাষায়।">
+<meta property="og:title" content="HackFix"><meta property="og:description" content="আপনার পিসিতে macOS ইনস্টল করুন, আর যা চলে না তা ঠিক করুন"><meta property="og:image" content="https://ahmed-gg-gg.github.io/HackFix/img/card.png"><meta property="og:url" content="https://ahmed-gg-gg.github.io/HackFix/bn/"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ahmed-gg-gg.github.io/HackFix/bn/"><link rel="icon" href="../img/icon.png">
+<link rel="alternate" hreflang="en" href="https://ahmed-gg-gg.github.io/HackFix/">
+<link rel="alternate" hreflang="ar" href="https://ahmed-gg-gg.github.io/HackFix/ar/">
+<link rel="alternate" hreflang="zh" href="https://ahmed-gg-gg.github.io/HackFix/zh/">
+<link rel="alternate" hreflang="zh-TW" href="https://ahmed-gg-gg.github.io/HackFix/zh-TW/">
+<link rel="alternate" hreflang="es" href="https://ahmed-gg-gg.github.io/HackFix/es/">
+<link rel="alternate" hreflang="hi" href="https://ahmed-gg-gg.github.io/HackFix/hi/">
+<link rel="alternate" hreflang="pt" href="https://ahmed-gg-gg.github.io/HackFix/pt/">
+<link rel="alternate" hreflang="fr" href="https://ahmed-gg-gg.github.io/HackFix/fr/">
+<link rel="alternate" hreflang="ru" href="https://ahmed-gg-gg.github.io/HackFix/ru/">
+<link rel="alternate" hreflang="de" href="https://ahmed-gg-gg.github.io/HackFix/de/">
+<link rel="alternate" hreflang="id" href="https://ahmed-gg-gg.github.io/HackFix/id/">
+<link rel="alternate" hreflang="ja" href="https://ahmed-gg-gg.github.io/HackFix/ja/">
+<link rel="alternate" hreflang="tr" href="https://ahmed-gg-gg.github.io/HackFix/tr/">
+<link rel="alternate" hreflang="ko" href="https://ahmed-gg-gg.github.io/HackFix/ko/">
+<link rel="alternate" hreflang="vi" href="https://ahmed-gg-gg.github.io/HackFix/vi/">
+<link rel="alternate" hreflang="it" href="https://ahmed-gg-gg.github.io/HackFix/it/">
+<link rel="alternate" hreflang="bn" href="https://ahmed-gg-gg.github.io/HackFix/bn/">
+<link rel="alternate" hreflang="ur" href="https://ahmed-gg-gg.github.io/HackFix/ur/">
+<link rel="alternate" hreflang="fa" href="https://ahmed-gg-gg.github.io/HackFix/fa/">
+<link rel="alternate" hreflang="x-default" href="https://ahmed-gg-gg.github.io/HackFix/">
+<style>:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#0b0f1c,#f1f4ff);--mute:light-dark(#4b5573,#a5afcc);--line:light-dark(#c9d3f5,#2a3353);--blue:light-dark(#1240e0,#8ea6ff)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 -apple-system,"SF Arabic","Segoe UI",Tahoma,sans-serif}
+.in{max-width:1080px;margin:auto;padding-inline:max(5vw,20px)}
+.top{background:#1240e0;color:#fff;padding-bottom:210px}.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px}
+.bar b{font-size:22px}select{font:inherit;font-size:16px;min-height:44px;max-width:60%;padding:6px 12px;border-radius:8px;border:1px solid #ffffff88;background:#1240e0;color:#fff}
+h1{font-size:clamp(34px,6vw,62px);line-height:1.12;letter-spacing:-.015em;margin:40px 0 14px;max-width:17ch;text-wrap:balance}:lang(ar) h1,:lang(ur) h1,:lang(fa) h1,:lang(hi) h1,:lang(bn) h1{letter-spacing:0;line-height:1.3}
+.lead{font-size:20px;margin:0 0 30px;max-width:48ch}
+.get{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;max-width:820px}
+.get a{display:block;background:#fff;color:#0b0f1c;border-radius:12px;padding:16px 20px;text-decoration:none}.get b{display:block;font-size:20px;color:#1240e0}.get span{display:block;font-size:16px;line-height:1.5}
+.get a:hover{background:#eef2ff}:focus-visible{outline:3px solid #ffb300;outline-offset:3px}
+.shot{margin-top:-170px}.shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 24px 60px #0b0f1c33}
+.ask{color:var(--mute);font-size:16px;max-width:76ch;margin:22px 0 0}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:34px 44px;margin:64px 0}dt{font-size:22px;font-weight:700;line-height:1.3;margin-bottom:6px}dd{margin:0;color:var(--mute)}
+.new{border-block:1px solid var(--line);padding-block:26px}.new h2{font-size:26px;margin:0 0 4px}.new p{margin:0;max-width:66ch}
+footer{padding-block:28px 60px;display:flex;flex-wrap:wrap;gap:8px 26px;font-size:16px}a{color:var(--blue)}</style>
+</head>
+<body>
+<div class="top"><div class="in"><div class="bar"><b>HackFix</b><select id="lang" aria-label="ভাষা"><option value="" lang="en">English</option><option value="ar/" lang="ar">العربية</option><option value="zh/" lang="zh">简体中文</option><option value="zh-TW/" lang="zh-TW">繁體中文</option><option value="es/" lang="es">Español</option><option value="hi/" lang="hi">हिन्दी</option><option value="pt/" lang="pt">Português (Brasil)</option><option value="fr/" lang="fr">Français</option><option value="ru/" lang="ru">Русский</option><option value="de/" lang="de">Deutsch</option><option value="id/" lang="id">Bahasa Indonesia</option><option value="ja/" lang="ja">日本語</option><option value="tr/" lang="tr">Türkçe</option><option value="ko/" lang="ko">한국어</option><option value="vi/" lang="vi">Tiếng Việt</option><option value="it/" lang="it">Italiano</option><option value="bn/" selected lang="bn">বাংলা</option><option value="ur/" lang="ur">اردو</option><option value="fa/" lang="fa">فارسی</option></select></div>
+<h1>আপনার পিসিতে macOS ইনস্টল করুন, আর যা চলে না তা ঠিক করুন</h1><p class="lead">বিনা মূল্যে, অ্যাকাউন্ট ছাড়া, ১৯টি ভাষায়।</p>
+<div class="get"><a href="https://github.com/Ahmed-gg-gg/HackFix/releases/latest/download/HackFix-Windows.zip"><b>Windows-এর জন্য নামান</b><span>আপনার কম্পিউটার পরীক্ষা করে, বুট ফাইল বানায় আর পেনড্রাইভ তৈরি করে।</span></a><a href="https://github.com/Ahmed-gg-gg/HackFix/releases/latest/download/HackFix-Mac.zip"><b>Mac-এর জন্য নামান</b><span>ইনস্টলের পর macOS ঠিক করে। Apple কম্পিউটারে Windows ও Linux ইনস্টল করে, আবার সরায়।</span></a></div>
+</div></div>
+<main class="in"><div class="shot"><img src="../img/bn.webp" width="1650" height="1140" alt="HackFix"></div>
+<p class="ask">প্রোগ্রামটি স্বাক্ষরিত নয়, তাই সিস্টেম প্রথমবার জিজ্ঞেস করে। Windows-এ “More info”, তারপর “Run anyway” চাপুন। Mac-এ System Settings &gt; Privacy &amp; Security খুলে “Open Anyway” চাপুন।</p>
+<dl>
+<div><dt>পেনড্রাইভ তৈরি করুন</dt><dd>HackFix আপনার কম্পিউটারের প্রতিটি অংশ চেনে এবং নিজেই প্রতিটির ড্রাইভার দেয়। আপনাকে কিছু বাছতে হয় না।</dd></div>
+<div><dt>কী কাজ করছে না?</dt><dd>যা দেখছেন সেটা চাপুন। HackFix আপনার কম্পিউটারের উপযুক্ত সমাধানটি চেষ্টা করে, না হলে পরেরটি।</dd></div>
+<div><dt>গোপনীয়তা নীতি</dt><dd>HackFix আপনার সম্পর্কে কিছুই সংগ্রহ করে না। এর কোনো অ্যাকাউন্ট, বিজ্ঞাপন, নজরদারি বা নিজস্ব সার্ভার নেই। আপনার কম্পিউটার সম্পর্কে যা জানে তা আপনার কম্পিউটারেই থাকে; কিছুই বিক্রি বা কাউকে দেওয়া হয় না।</dd></div>
+</dl>
+<section class="new"><h2>এখনো নতুন</h2><p>এখন পর্যন্ত HackFix শুধু কৃত্রিম (সিমুলেটেড) কম্পিউটারে পরীক্ষা করা হয়েছে। আগে আপনার ফাইলের ব্যাকআপ নিন, তারপর কেমন হলো আমাদের জানান। <a href="https://github.com/Ahmed-gg-gg/HackFix/issues">GitHub Issues</a></p></section>
+<footer><a href="https://github.com/Ahmed-gg-gg/HackFix">GitHub-এ সোর্স কোড</a><a href="https://github.com/Ahmed-gg-gg/HackFix/blob/main/TERMS.md">ব্যবহারের শর্ত</a><a href="https://github.com/Ahmed-gg-gg/HackFix/blob/main/PRIVACY.md">গোপনীয়তা নীতি</a></footer>
+</main>
+<script>document.getElementById("lang").onchange=e=>{location.href="../"+e.target.value||"./"};</script>
+</body>
+</html>

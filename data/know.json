@@ -2,6 +2,7 @@
  "format": 1,
  "date": "2026-12-25",
  "app": "5.1",
+ "get": "https://github.com/Ahmed-gg-gg/HackFix/releases/latest",
  "routes": [
   {"key": "xe",
    "name": "WhateverXe",

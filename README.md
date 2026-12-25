@@ -1,6 +1,6 @@
 # HackFix 5.1
 
-**[Download the latest version](../../releases/latest)** · [العربية](README.ar.md) · [Terms of use](TERMS.md) · [Privacy policy](PRIVACY.md)
+**[Download the latest version](../../releases/latest)** · [Website](https://ahmed-gg-gg.github.io/HackFix/) · [العربية](README.ar.md) · [Terms of use](TERMS.md) · [Privacy policy](PRIVACY.md)
 
 HackFix helps you install macOS on an ordinary PC (a Hackintosh) and solves the problems that come after. It finds out by itself which parts are in the computer and picks the driver for each, so you do not need to know anything about kexts. There are two editions:
 
