@@ -42,8 +42,18 @@ jobs:
         run: mkdir -p dist && echo test > dist/HackFix-Mac.zip
       - run: go vet .
       - run: go test -count=1 .
+
+  # Whether other people's servers answer today says nothing about this version,
+  # so nothing waits for it either.
+  downloads:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: "1.24.11"
       - name: Every download the app can ask for
-        if: runner.os == 'Linux'
         run: ONLINE=1 go test -count=1 -v -run Online .
 
   build:
